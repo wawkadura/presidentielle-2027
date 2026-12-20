@@ -1,0 +1,19 @@
+// Réglages du site. Les liens vides ne s'affichent pas.
+export const SITE = {
+  titre: "Présidentielle 2027",
+  // Lien public, en lecture seule, vers le Google Drive du projet. À remplir
+  // seulement quand le responsable a décidé de le partager.
+  lienDrive: "",
+  // Dépôt GitHub (à remplir s'il devient public).
+  lienDepot: "",
+  miseAJour: "14 décembre 2026",
+};
+
+// Les présidences, affichées de la même façon sur tous les graphes.
+export const PRESIDENCES = [
+  { nom: "Mitterrand", debut: 1981.38, fin: 1995.37 },
+  { nom: "Chirac", debut: 1995.37, fin: 2007.37 },
+  { nom: "Sarkozy", debut: 2007.37, fin: 2012.37 },
+  { nom: "Hollande", debut: 2012.37, fin: 2017.37 },
+  { nom: "Macron", debut: 2017.37, fin: 2027.0 },
+];

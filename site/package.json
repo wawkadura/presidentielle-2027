@@ -1,0 +1,24 @@
+{
+  "name": "presidentielle-2027-site",
+  "private": true,
+  "version": "0.1.0",
+  "scripts": {
+    "donnees": "node scripts/build-data.mjs",
+    "predev": "node scripts/build-data.mjs",
+    "dev": "next dev",
+    "prebuild": "node scripts/build-data.mjs",
+    "build": "next build",
+    "deployer": "npm run build && firebase deploy --only hosting"
+  },
+  "dependencies": {
+    "marked": "^18.4.2",
+    "next": "^16.5.3",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "@types/react": "^19.3.4",
+    "typescript": "^7.1.2"
+  }
+}

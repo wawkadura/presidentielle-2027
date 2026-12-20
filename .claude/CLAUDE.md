@@ -92,6 +92,15 @@ Si tu repères une information nouvelle ou une erreur, rédige ce signalement ; 
 7. Mets à jour la date « Dernière mise à jour » du `README.md`.
 8. Ne commite et ne pousse qu'avec l'accord explicite du propriétaire. Le message du commit donne la date de la mise à jour et un résumé des changements.
 
+## Le site (`site/`)
+
+Un site Next.js statique présente la base thème par thème. Il se construit **uniquement à partir de `notebook/`** : `site/scripts/build-data.mjs` découpe les fiches en JSON (dossier `site/data/`, généré, non suivi) sans réécrire aucun texte ni chiffre. `npm run build` le relance tout seul.
+
+- Les graphes de chaque thème sont déclarés dans `site/config/graphes.mjs` : une entrée = un tableau d'une fiche (document, identifiant `SRC-…`, colonnes à tracer) et une phrase « pourquoi ce graphe » factuelle.
+- Les règles d'affichage sont écrites sur la page Méthode (`site/app/methodologie/page.tsx`) et s'appliquent à toute modification du site : même structure pour chaque thème, même grille pour chaque candidat, ordre des candidats tiré au hasard, indicateurs officiels sur toute la période, axe à zéro par défaut, présidences toutes affichées pareil, aucune couleur de parti, aucun classement ni score.
+- Le site est publié sur Firebase Hosting : https://election-2027.web.app (`site/firebase.json`). `npm run deployer` reconstruit et publie ; ne le lance qu'avec l'accord explicite du responsable.
+- Après un renouvellement de `notebook/`, lance `npm run build` dans `site/` : le script s'arrête avec `ERREUR` si un tableau ou une fiche attendue a disparu ou changé de nom. Corrige alors la configuration, jamais les documents.
+
 ## Ce qu'il ne faut pas faire dans ce dépôt
 
 - Ne modifie jamais à la main un document de `notebook/`, même pour une faute de frappe : la correction se fait dans le corpus du Drive, sinon elle disparaît à la mise à jour suivante.
