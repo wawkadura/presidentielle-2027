@@ -35,7 +35,7 @@ jobs:
       - name: Installer
         run: npm ci
 
-      - name: Construire (vérifie aussi les données : 0 erreur attendue)
+      - name: "Construire (vérifie aussi les données, 0 erreur attendue)"
         run: npm run build
 
       - name: Publier sur Firebase Hosting
