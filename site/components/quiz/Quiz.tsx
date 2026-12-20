@@ -4,7 +4,7 @@ import { useEffect, useMemo, useRef, useState } from "react";
 import Picto from "@/components/Picto";
 import Icone from "@/components/Icone";
 import type { DonneesQuiz, Question, PersonneQuiz } from "@/lib/quiz";
-import { Axe, Arguments, FichePosition, Courbe } from "./Morceaux";
+import { Axe, FichePosition, Courbe, Aujourdhui, Mots, ArgumentsSimples, Comprendre, placeEnClair } from "./Morceaux";
 import { calculer, enClair, ordonner, pourcent, LIBELLES_ACCORD, type Etat, type Resultat } from "./outils";
 
 // Le quiz. Tout est gardé dans le navigateur (localStorage) : aucune réponse
@@ -80,7 +80,7 @@ export default function Quiz({ d }: { d: DonneesQuiz }) {
               <button type="button" className="bouton" onClick={() => setEtape("priorites")}>Commencer</button>
             )}
           </div>
-          <p className="aide">Environ 8 minutes. Ce quiz n&apos;est pas un conseil de vote : il compare vos réponses à ce que disent les documents, sur ces questions seulement. <a href="/methodologie/#quiz">Comment il est fait</a></p>
+          <p className="aide">Environ 8 minutes, 15 si vous lisez les explications. Chaque question est expliquée en mots simples, avec la situation actuelle en France. Ce quiz n&apos;est pas un conseil de vote : il compare vos réponses à ce que disent les documents, sur ces questions seulement. <a href="/methodologie/#quiz">Comment il est fait</a></p>
         </header>
       )}
 
@@ -161,6 +161,9 @@ function UneQuestion({ d, q, numero, total, valeur, repondre, retour, finir }: {
       <p className="quiz-sur"><Picto num={q.theme} taille={18} /> {theme.nom} · curseur {numero + 1} sur {total}</p>
       <h1>{q.titre}</h1>
       {q.enonce && <p className="quiz-chapo">{q.enonce}</p>}
+      <p className="quiz-enclair"><strong>En clair.</strong> {q.explication.question}</p>
+      <p className="exemple"><strong>Un exemple.</strong> {q.explication.exemple}</p>
+      <Aujourdhui q={q} date={d.miseAJour} />
 
       <div className={`curseur${v === null ? " vierge" : ""}`}>
         {duel && (
@@ -183,11 +186,15 @@ function UneQuestion({ d, q, numero, total, valeur, repondre, retour, finir }: {
       </div>
 
       <details className="quiz-comprendre">
-        <summary>Comprendre avant de répondre : arguments et objections</summary>
-        <Arguments q={q} sansQui />
+        <summary>Les mots de la question ({q.explication.mots.length})</summary>
+        <Mots q={q} />
+      </details>
+      <details className="quiz-comprendre" open>
+        <summary>Les arguments, des deux côtés</summary>
+        <ArgumentsSimples q={q} sansQui />
       </details>
 
-      <div className="quiz-actions">
+      <div className="quiz-actions quiz-actions-fixes">
         <button type="button" className="bouton bouton-clair" onClick={retour}>Retour</button>
         <button type="button" className="bouton bouton-clair" onClick={() => repondre(null)}>Sans avis, passer</button>
         <button type="button" className="bouton" disabled={v === null} onClick={() => repondre(v)}>{numero + 1 < total ? "Suivant" : "Voir mon résultat"}</button>
@@ -336,9 +343,9 @@ function LeResultat({ d, etat, questions, modifier, priorites, effacer }: {
                 <article key={q.id} className="curseur-vu">
                   <h3>{q.titre}</h3>
                   {q.enonce && <p className="aide">{q.enonce}</p>}
-                  <Axe q={q} personnes={d.personnes} moi={etat.reponses[q.id]} />
+                  <Axe q={q} d={d} moi={etat.reponses[q.id]} />
                   {(etat.reponses[q.id] === null || etat.reponses[q.id] === undefined) && <p className="aide">Vous n&apos;avez pas répondu à ce curseur.</p>}
-                  <details><summary>Les arguments, des deux côtés</summary><Arguments q={q} /></details>
+                  <details><summary>Comprendre ce débat : la situation actuelle, les mots, les arguments</summary><Comprendre q={q} date={d.miseAJour} /></details>
                 </article>
               ))}
             </details>
@@ -418,11 +425,13 @@ function Perspective({ d, p, r, nbReponses, fermer }: { d: DonneesQuiz; p: Perso
                 {q.enonce && <p className="aide">{q.enonce}</p>}
                 <div className="persp-deux">
                   <div className="persp-moi"><span>Vous</span><p>{enClair(q, moi)}</p></div>
-                  <div className="persp-lui"><span>{p.cle}</span><p>{enClair(q, pos.v)}</p></div>
+                  <div className="persp-lui"><span>{p.cle}</span><p>{placeEnClair(q, pos.v)}</p></div>
                 </div>
+                {pos.cite && <p className="qui-dit-cite"><span dangerouslySetInnerHTML={{ __html: pos.cite }} /></p>}
                 <p className="persp-preuve">
                   <Icone nom="fiche" taille={15} />{" "}
                   {pos.fiche ? <>Placé d&apos;après sa position publiée : « {pos.fiche} ».</> : <>Placé d&apos;après la fiche du thème, option {pos.opt}, rubrique « Qui la défend ».</>}
+                  {pos.nuance && <> {pos.nuance}</>}
                   {pos.reserve && <> {pos.reserve}</>}
                 </p>
                 {g === 0 ? (
@@ -430,7 +439,7 @@ function Perspective({ d, p, r, nbReponses, fermer }: { d: DonneesQuiz; p: Perso
                 ) : (
                   <details><summary>Ce que propose {p.prenomNom} sur ce thème</summary><FichePosition l={ligne} /></details>
                 )}
-                <details><summary>Les arguments et les objections</summary><Arguments q={q} /></details>
+                <details><summary>Comprendre ce débat : la situation actuelle, les mots, les arguments</summary><Comprendre q={q} date={d.miseAJour} /></details>
               </article>
             );
           })}

@@ -9,13 +9,24 @@
 //               les cite (jamais dans un ordre politique) ;
 //  - "accord" : une seule option, « pas d'accord » ↔ « d'accord ».
 //
-// Une position = [nom, côté, preuve] :
-//  - côté   : "a", "b", "m" (entre les deux, écrit tel quel dans le document),
-//             "pour" ou "contre" ;
+// Une position = [nom, côté, preuve, précisions] :
+//  - côté   : "a", "b" (tout à fait de ce côté), "plutot-a", "plutot-b",
+//             "m" (entre les deux), "pour", "contre", "plutot-pour",
+//             "plutot-contre" ;
 //  - preuve : la lettre de l'option dont la rubrique « Qui la défend » nomme la
 //             personne, ou { fiche: "…" } = un extrait EXACT de sa « Position
 //             résumée » sur ce thème (matrice des candidats) ;
-//  - 4e case facultative : une réserve écrite dans le document.
+//  - précisions (4e case, facultative) : une chaîne = une réserve écrite dans
+//             le document ; ou { nuance, extrait, reserve }.
+//
+// « Plutôt » se mérite : la personne est de ce côté, mais les documents disent
+// aussi autre chose (une mesure qui va dans l'autre sens, une version atténuée,
+// ou seulement une partie de la proposition). Il faut alors :
+//  - nuance  : une phrase simple qui le dit ;
+//  - extrait : les mots EXACTS du document qui le prouvent (fiche du thème ou
+//              « Position résumée » de la personne).
+// Sans cela, la personne est placée « tout à fait » du côté où le document la
+// cite. On ne devine jamais une intensité.
 //
 // Une personne absente d'un curseur n'y est « pas documentée » : ce n'est ni
 // un accord ni un désaccord, et la question ne compte pas pour elle.
@@ -35,7 +46,8 @@ export const QUESTIONS = [
       ["Philippe", "a", "A"], ["Retailleau", "a", "A"], ["Le Pen", "a", "A"], ["Lisnard", "a", "A"], ["Attal", "a", "A"],
       ["Zemmour", "a", { fiche: "800 000 postes publics non renouvelés" }],
       ["Dupont-Aignan", "a", { fiche: "Économies d'environ 40 milliards d'euros par an au bout de cinq ans" }],
-      ["Mélenchon", "b", "B"], ["Glucksmann", "b", "B"], ["Villepin", "b", "B"], ["Roussel", "b", "B"],
+      ["Mélenchon", "b", "B"], ["Glucksmann", "b", "B"], ["Roussel", "b", "B"],
+      ["Villepin", "plutot-b", "B", { nuance: "Les documents le citent pour le retour de l'impôt sur la fortune et une réforme de l'héritage, mais aussi pour une baisse d'impôts : la suppression des impôts de production. Ils ne relèvent chez lui aucun plan chiffré de baisse des dépenses.", extrait: "suppression des impôts de production" }],
     ],
   },
   {
@@ -45,7 +57,7 @@ export const QUESTIONS = [
     b: { opt: "D", texte: "Non : suspendre ou renégocier la règle européenne des 3 %" },
     positions: [
       ["Attal", "a", "D"], ["Philippe", "a", "D"], ["Le Pen", "a", "D"], ["Villepin", "a", "D"],
-      ["Lisnard", "a", { fiche: "règle d'or sur les dépenses de fonctionnement" }],
+      ["Lisnard", "plutot-a", { fiche: "règle d'or sur les dépenses de fonctionnement" }, { nuance: "Sa règle ne porte que sur les dépenses de fonctionnement, pas sur tout le budget.", extrait: "règle d'or sur les dépenses de fonctionnement" }],
       ["Mélenchon", "b", "D"],
     ],
   },
@@ -57,7 +69,9 @@ export const QUESTIONS = [
     a: { opt: "A", texte: "Par la loi : hausse du Smic, salaires indexés sur les prix, hausse générale" },
     b: { opt: "B", texte: "En baissant les cotisations ou la CSG, pour un salaire net plus élevé" },
     positions: [
-      ["Mélenchon", "a", "A"], ["Roussel", "a", "A"], ["Le Pen", "a", "A"], ["Glucksmann", "a", "A"],
+      ["Mélenchon", "a", "A"], ["Roussel", "a", "A"],
+      ["Le Pen", "plutot-a", "A", { nuance: "Une hausse de 10 % des salaires est annoncée, sans dire comment : par la loi ou autrement.", extrait: "modalités non publiées" }],
+      ["Glucksmann", "plutot-a", "A", { nuance: "Une hausse de 85 à 150 € des salaires nets sous 4 000 € est annoncée, sans dire comment.", extrait: "modalités non publiées" }],
       ["Arthaud", "a", { fiche: "revenu minimal de 2 200 euros net indexé sur les prix" }],
       ["Attal", "b", "B"], ["Zemmour", "b", "B"], ["Lisnard", "b", "B"], ["Philippe", "b", "B"],
       ["Dupont-Aignan", "b", { fiche: "Smic net porté à 1 600 euros par baisse dégressive des cotisations salariales" }],
@@ -67,7 +81,10 @@ export const QUESTIONS = [
     id: "temps-travail", theme: "02", type: "accord", opt: "C",
     titre: "Faut-il allonger ou assouplir le temps de travail ?",
     enonce: "Fin des 35 heures obligatoires, durée annuelle relevée ou heures supplémentaires sans cotisations",
-    positions: [["Philippe", "pour", "C"], ["Retailleau", "pour", "C"], ["Attal", "pour", "C"]],
+    positions: [
+      ["Philippe", "pour", "C"], ["Retailleau", "pour", "C"],
+      ["Attal", "plutot-pour", "C", { nuance: "Les documents le citent seulement pour la fin du plafond d'heures supplémentaires.", extrait: "fin du plafond d'heures supplémentaires" }],
+    ],
   },
   {
     id: "chomage", theme: "02", type: "duel",
@@ -90,7 +107,10 @@ export const QUESTIONS = [
     titre: "Aides sociales : poser des conditions, ou relever les minima ?",
     a: { opt: "E", texte: "Conditionner, réserver ou fusionner des aides" },
     b: { opt: "E", texte: "Relever les minima sociaux" },
-    positions: [["Zemmour", "a", "E"], ["Lisnard", "a", "E"], ["Retailleau", "a", "E"], ["Philippe", "a", "E"], ["Mélenchon", "b", "E"]],
+    positions: [["Zemmour", "a", "E"], ["Lisnard", "a", "E"], ["Retailleau", "a", "E"],
+      ["Philippe", "plutot-a", "E", { nuance: "Les documents le citent pour un suivi renforcé des personnes au RSA, pas pour des aides réservées à certains.", extrait: "30 % d'allocataires du RSA en moins par un suivi renforcé" }],
+      ["Mélenchon", "b", "E"],
+    ],
   },
 
   // 04 — Retraites
@@ -100,16 +120,21 @@ export const QUESTIONS = [
     a: { opt: "A", texte: "Le relever vers 65 ans, ou allonger la durée de cotisation" },
     b: { opt: "B", texte: "Le ramener à 62 ans, puis à 60 ans" },
     positions: [
-      ["Philippe", "a", "A"], ["Lisnard", "a", "A"], ["Retailleau", "a", "A"],
-      ["Dupont-Aignan", "m", { fiche: "Maintien de l'âge minimal de départ et de la durée de cotisation actuels" }],
-      ["Mélenchon", "b", "B"], ["Roussel", "b", "B"], ["Le Pen", "b", "B"],
+      ["Philippe", "a", "A"], ["Lisnard", "a", "A"],
+      ["Retailleau", "plutot-a", "A", { nuance: "Une pension réduite (décote) pour un départ entre 63 et 65 ans. Les documents ne relèvent pas chez lui de nouvel âge légal.", extrait: "décote entre 63 et 65 ans" }],
+      ["Dupont-Aignan", "m", { fiche: "Maintien de l'âge minimal de départ et de la durée de cotisation actuels" }, { nuance: "Il garde l'âge de départ et la durée de cotisation d'aujourd'hui.", extrait: "Maintien de l'âge minimal de départ et de la durée de cotisation actuels" }],
+      ["Glucksmann", "m", "C", { nuance: "Pas de retour à 60 ans : un départ plus tôt pour les carrières hachées et les métiers difficiles, plus tard pour les autres.", extrait: "plus tôt pour les carrières hachées et métiers difficiles, plus tard pour les autres" }],
+      ["Mélenchon", "b", "B"], ["Roussel", "b", "B"],
+      ["Le Pen", "plutot-b", "B", { nuance: "Un départ entre 60 et 62 ans, selon l'âge où l'on a commencé à travailler.", extrait: "60 à 62 ans selon l'âge de début" }],
     ],
   },
   {
     id: "capitalisation", theme: "04", type: "accord", opt: "D",
     titre: "Faut-il ajouter une part de capitalisation aux retraites ?",
     enonce: "Une épargne placée, obligatoire ou collective, en plus du système actuel par répartition",
-    positions: [["Philippe", "pour", "D"], ["Lisnard", "pour", "D"], ["Le Pen", "pour", "D"], ["Attal", "pour", "D"], ["Retailleau", "pour", "D"], ["Villepin", "pour", "D"]],
+    positions: [["Philippe", "pour", "D"], ["Lisnard", "pour", "D"], ["Le Pen", "pour", "D"], ["Attal", "pour", "D"], ["Retailleau", "pour", "D"],
+      ["Villepin", "plutot-pour", "D", { nuance: "Une retraite « à trois étages », mais seulement après un an passé à chercher un accord.", extrait: "après un an de recherche de consensus" }],
+    ],
   },
 
   // 05 — Éducation et recherche
@@ -154,7 +179,7 @@ export const QUESTIONS = [
     b: { opt: "B", texte: "Arrêter les aides publiques, voire les nouvelles installations" },
     positions: [
       ["Mélenchon", "a", "B"],
-      ["Philippe", "m", "B"],
+      ["Philippe", "m", "B", { nuance: "Il garde les énergies renouvelables là où elles sont efficaces.", extrait: "les retient là où elles sont efficaces" }],
       ["Retailleau", "b", "B"], ["Lisnard", "b", "B"],
       ["Le Pen", "b", "B", "Position rapportée par un média engagé, d'après le document."],
       ["Zemmour", "b", { fiche: "Fin du soutien public aux énergies renouvelables" }],
@@ -166,9 +191,9 @@ export const QUESTIONS = [
     a: { opt: "D", texte: "Tenir le calendrier (voitures, logements mal isolés, zones à faibles émissions, sols)" },
     b: { opt: "D", texte: "Le reporter, l'assouplir ou le supprimer" },
     positions: [
-      ["Villepin", "a", "D"],
+      ["Villepin", "plutot-a", "D", { nuance: "Les documents le citent seulement pour l'objectif sur les sols : moins de terres recouvertes de béton.", extrait: "objectif d'artificialisation rendu effectif" }],
       ["Le Pen", "b", "D"],
-      ["Dupont-Aignan", "b", { fiche: "suppression des zones à faibles émissions" }],
+      ["Dupont-Aignan", "plutot-b", { fiche: "suppression des zones à faibles émissions" }, { nuance: "Les documents le citent seulement pour la suppression des zones à faibles émissions.", extrait: "suppression des zones à faibles émissions" }],
     ],
   },
 
@@ -178,9 +203,12 @@ export const QUESTIONS = [
     titre: "Faut-il des peines plus dures ?",
     enonce: "Peines minimales (« peines planchers »), courtes peines de prison dès la première infraction, moins d'aménagements de peine",
     positions: [
-      ["Philippe", "pour", "A"], ["Zemmour", "pour", "A"], ["Retailleau", "pour", "A"], ["Attal", "pour", "A"], ["Le Pen", "pour", "A"],
+      ["Philippe", "pour", "A"], ["Zemmour", "pour", "A"],
       ["Dupont-Aignan", "pour", { fiche: "peines planchers rétablies" }],
-      ["Lisnard", "pour", { fiche: "fin des réductions de peine automatiques" }],
+      ["Retailleau", "plutot-pour", "A", { nuance: "Les documents le citent pour la suppression du juge qui aménage les peines, pas pour des peines minimales.", extrait: "suppression du juge de l'application des peines" }],
+      ["Attal", "plutot-pour", "A", { nuance: "Les documents le citent pour la suppression du juge qui aménage les peines, pas pour des peines minimales.", extrait: "suppression du juge de l'application des peines" }],
+      ["Le Pen", "plutot-pour", "A", { nuance: "Les documents la citent pour des peines toujours exécutées, pas pour des peines minimales.", extrait: "certitude de l'exécution" }],
+      ["Lisnard", "plutot-pour", { fiche: "fin des réductions de peine automatiques" }, { nuance: "Les documents le citent pour la fin des réductions de peine automatiques, pas pour des peines minimales.", extrait: "fin des réductions de peine automatiques" }],
     ],
   },
   {
@@ -221,7 +249,9 @@ export const QUESTIONS = [
     a: { opt: "E", texte: "Poser des conditions : priorité nationale, délai de résidence, droit du sol restreint" },
     b: { opt: "E", texte: "Garder les mêmes droits pour tous et le droit du sol" },
     positions: [
-      ["Le Pen", "a", "E"], ["Lisnard", "a", "E"], ["Philippe", "a", "E"], ["Retailleau", "a", "E"],
+      ["Le Pen", "a", "E"], ["Lisnard", "a", "E"],
+      ["Philippe", "plutot-a", "E", { nuance: "Les documents le citent pour des aides ramenées à la moyenne européenne, pas pour une priorité nationale.", extrait: "aides alignées sur la moyenne européenne" }],
+      ["Retailleau", "plutot-a", "E", { nuance: "Les documents le citent pour l'assimilation exigée avant d'obtenir la nationalité.", extrait: "assimilation exigée pour la nationalité" }],
       ["Dupont-Aignan", "a", { fiche: "Suppression du droit du sol par référendum" }],
       ["Mélenchon", "b", "E"],
       ["Arthaud", "b", { fiche: "rejet de la « préférence nationale »" }],
@@ -235,8 +265,9 @@ export const QUESTIONS = [
     a: { opt: "A", texte: "L'État : investissement public et logement social" },
     b: { opt: "B", texte: "Le privé : moins de normes, aides à l'achat et aux propriétaires bailleurs" },
     positions: [
-      ["Mélenchon", "a", "A"], ["Roussel", "a", "A"], ["Attal", "a", "A"],
-      ["Villepin", "m", "A", "Le document le cite pour les deux directions."],
+      ["Mélenchon", "a", "A"], ["Roussel", "a", "A"],
+      ["Attal", "plutot-a", "A", { nuance: "Les documents le citent seulement pour une loi qui programme le logement sur cinq ans.", extrait: "loi de programmation du logement sur cinq ans" }],
+      ["Villepin", "m", "A", { nuance: "Le document le cite des deux côtés : une banque publique du logement, et plus de construction par le privé.", extrait: "production du parc privé" }],
       ["Philippe", "b", "B"], ["Retailleau", "b", "B"],
       ["Dupont-Aignan", "b", { fiche: "Trois Français sur quatre propriétaires en vingt ans" }],
     ],
@@ -255,8 +286,12 @@ export const QUESTIONS = [
     a: { opt: "A", texte: "Aller plus loin ensemble : budget européen plus gros, défense commune" },
     b: { opt: "E", texte: "Se retirer de certains mécanismes : contribution réduite, OTAN, marché européen de l'électricité" },
     positions: [
-      ["Attal", "a", "A"], ["Glucksmann", "a", "A"], ["Philippe", "a", "A"], ["Villepin", "a", "A"],
-      ["Le Pen", "b", "E"], ["Zemmour", "b", "E"], ["Roussel", "b", "E"], ["Mélenchon", "b", "E"],
+      ["Attal", "a", "A"], ["Glucksmann", "a", "A"],
+      ["Philippe", "plutot-a", "A", { nuance: "Des armes achetées en commun en Europe, mais en restant dans les traités d'aujourd'hui.", extrait: "achèvement du marché unique" }],
+      ["Villepin", "plutot-a", "A", { nuance: "Un pacte et un conseil de sécurité européens. Les documents le citent aussi pour une réforme de l'OTAN.", extrait: "réforme de l'OTAN" }],
+      ["Le Pen", "plutot-b", "E", { nuance: "Une contribution française réduite, mais la sortie de l'Union n'est « nullement à l'ordre du jour ».", extrait: "nullement à l'ordre du jour" }],
+      ["Zemmour", "plutot-b", "E", { nuance: "Les documents le citent seulement pour une contribution européenne ramenée à son niveau d'avant 2020.", extrait: "contribution ramenée à son niveau d'avant 2020" }],
+      ["Roussel", "b", "E"], ["Mélenchon", "b", "E"],
       ["Dupont-Aignan", "b", { fiche: "référendum sur l'appartenance à l'Union européenne, sortie de Schengen" }],
     ],
   },

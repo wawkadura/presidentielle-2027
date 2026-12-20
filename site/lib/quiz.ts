@@ -2,19 +2,33 @@ import { themes, nomTheme } from "@/lib/data";
 import { personnes } from "@/lib/candidats";
 import { sousParties, champs, enLigne } from "@/lib/md";
 import { QUESTIONS, REGLAGES } from "@/config/quiz.mjs";
+import { EXPLICATIONS_1 } from "@/config/quiz-explications-1.mjs";
+import { EXPLICATIONS_2 } from "@/config/quiz-explications-2.mjs";
+import { SITE } from "@/config/site.mjs";
 
 // Prépare, à la construction du site, tout ce dont le quiz et la page
-// « Comparer » ont besoin. Aucun texte n'est réécrit : les rubriques des
-// options et les positions viennent telles quelles des documents.
+// « Comparer » ont besoin. Les rubriques des options et les positions viennent
+// telles quelles des documents. Seules les « explications en clair » du quiz
+// sont un texte simplifié (config/quiz-explications-*.mjs) : chaque fait
+// qu'elles donnent sur la situation actuelle est vérifié ici contre la fiche.
 
-export type Cote = "a" | "b" | "m" | "pour" | "contre";
-export type Position = { cle: string; cote: Cote; v: number; opt?: string; fiche?: string; reserve?: string };
+export type Cote = "a" | "plutot-a" | "m" | "plutot-b" | "b" | "contre" | "plutot-contre" | "plutot-pour" | "pour";
+export type Position = {
+  cle: string; cote: Cote; v: number; opt?: string; fiche?: string; reserve?: string;
+  nuance?: string;   // pourquoi « plutôt » ou « entre les deux », en une phrase
+  cite?: string;     // ce que la fiche du thème écrit sur la personne, pour ce débat (HTML)
+};
 export type OptionTexte = { lettre: string; titre: string; rubriques: [string, string][] };
+export type Explication = {
+  question: string; exemple: string; mots: [string, string][];
+  aujourdhui: { texte: string; partie: string }[];
+  cotes: { titre: string; pour: string[]; contre: string[] }[]; // deux côtés pour un duel, un seul pour un accord
+};
 export type Question = {
   id: string; theme: string; type: "duel" | "accord"; titre: string;
   gauche: string; droite: string; enonce?: string;
   optGauche?: string; optDroite?: string;
-  options: OptionTexte[]; positions: Position[];
+  options: OptionTexte[]; positions: Position[]; explication: Explication;
 };
 export type Ligne = { position: string; phare: string; chiffrage: string; source: string; date: string; statut: string; docs: string[] };
 export type Chiffre = { valeur: string; unite: string; libelle: string; annee: number };
@@ -24,11 +38,31 @@ export type DonneesQuiz = {
   questions: Question[]; themes: ThemeQuiz[]; personnes: PersonneQuiz[];
   lignes: Record<string, Record<string, Ligne>>; // thème → clé de la personne → sa ligne
   reglages: typeof REGLAGES;
+  miseAJour: string;
 };
 
 const RUBRIQUES = ["Ce que c'est", "Qui la défend", "Arguments pour", "Objections", "Évaluations publiées", "Ce qu'on ne sait pas"];
-const VALEUR: Record<Cote, number> = { a: -2, contre: -2, m: 0, b: 2, pour: 2 };
+const VALEUR: Record<Cote, number> = { a: -2, "plutot-a": -1, m: 0, "plutot-b": 1, b: 2, contre: -2, "plutot-contre": -1, "plutot-pour": 1, pour: 2 };
+const DUEL: Cote[] = ["a", "plutot-a", "m", "plutot-b", "b"];
 const espaces = (s: string) => s.replace(/[\u00a0\u202f]/g, " ");
+const net = (s: string) => espaces(s).replace(/\*/g, "").replace(/\s+/g, " ");
+const EXPLICATIONS: Record<string, any> = { ...EXPLICATIONS_1, ...EXPLICATIONS_2 };
+
+// Découpe « Qui la défend » en morceaux, sans couper dans les parenthèses ni les guillemets.
+function morceaux(texte: string): string[] {
+  const res: string[] = [];
+  let niveau = 0, debut = 0;
+  for (let i = 0; i < texte.length; i++) {
+    const c = texte[i];
+    if (c === "(" || c === "«") niveau++;
+    else if (c === ")" || c === "»") niveau = Math.max(0, niveau - 1);
+    else if (niveau === 0 && (c === ";" || (c === "." && /^\s+[A-ZÀ-Ý]/.test(texte.slice(i + 1, i + 4))))) { res.push(texte.slice(debut, i)); debut = i + 1; }
+  }
+  res.push(texte.slice(debut));
+  return res.map((x) => x.trim().replace(/\.$/, "")).filter(Boolean);
+}
+// Les renvois internes [H12] alourdissent la lecture : on les retire de l'affichage, la fiche du thème les garde.
+const sansRenvois = (x: string) => x.replace(/,?\s*\[H\d+\]/g, "").replace(/\(\s*[,;]\s*/g, "(").replace(/\s*\(\s*\)/g, "");
 const fmt = (v: number) => v.toLocaleString("fr-FR", { maximumFractionDigits: 1 }).replace(/\u202f/g, "\u00a0");
 
 function erreur(q: string, message: string): never {
@@ -58,23 +92,50 @@ function construire(): DonneesQuiz {
     for (const l of lettres) if (!opts[l]) erreur(q.id, `l'option ${l} du thème ${q.theme} est introuvable`);
 
     const vus = new Set<string>();
-    const positions: Position[] = q.positions.map(([cle, cote, preuve, reserve]: [string, Cote, string | { fiche: string }, string?]) => {
+    const t = themes.find((x) => x.num === q.theme)!;
+    const texteTheme = t.fiche.sections.map((x) => x.md).join("\n");
+    const positions: Position[] = q.positions.map(([cle, cote, preuve, precisions]: [string, Cote, string | { fiche: string }, (string | { nuance?: string; extrait?: string; reserve?: string })?]) => {
       const p = personnes.find((x) => x.cle === cle);
       if (!p) erreur(q.id, `personne inconnue « ${cle} »`);
       if (vus.has(cle)) erreur(q.id, `« ${cle} » est placé deux fois`);
       vus.add(cle);
-      if ((q.type === "duel") !== ["a", "b", "m"].includes(cote)) erreur(q.id, `côté « ${cote} » impossible pour ${cle}`);
+      if (!(cote in VALEUR) || (q.type === "duel") !== DUEL.includes(cote)) erreur(q.id, `côté « ${cote} » impossible pour ${cle}`);
+      const plus = typeof precisions === "string" ? { reserve: precisions } : precisions ?? {};
+      const l = ligneDe(q.theme, cle);
+      const nomme = (texte: string) => texte.includes(p.prenomNom) || new RegExp(`(?<![\\wÀ-ÿ-])${cle}(?![\\wÀ-ÿ-])`).test(texte);
+
+      // « Plutôt » : il faut une nuance, et les mots du document qui la prouvent.
+      if (cote.startsWith("plutot-") && !(plus.nuance && plus.extrait)) erreur(q.id, `${cle} est placé « plutôt » sans nuance ni extrait`);
+      if (plus.extrait && !net(texteTheme + " " + (l?.["Position résumée"] ?? "")).includes(net(plus.extrait))) erreur(q.id, `l'extrait « ${plus.extrait} » (nuance de ${cle}) n'est plus dans les documents`);
+      const commun = { cle, cote, v: VALEUR[cote], reserve: plus.reserve, nuance: plus.nuance };
+
       if (typeof preuve === "string") {
         const qui = opts[preuve]?.brut["Qui la défend"] ?? "";
-        const nomme = qui.includes(p.prenomNom) || new RegExp(`(?<![\\wÀ-ÿ-])${cle}(?![\\wÀ-ÿ-])`).test(qui);
-        if (!nomme) erreur(q.id, `${cle} n'est plus nommé dans « Qui la défend » de l'option ${preuve}`);
-        return { cle, cote, v: VALEUR[cote], opt: preuve, reserve };
+        if (!nomme(qui)) erreur(q.id, `${cle} n'est plus nommé dans « Qui la défend » de l'option ${preuve}`);
+        const cite = morceaux(qui).find(nomme);
+        return { ...commun, opt: preuve, cite: cite ? enLigne(sansRenvois(cite)) : undefined };
       }
-      const l = ligneDe(q.theme, cle);
       if (!l || /aucune position/i.test(l["Statut"])) erreur(q.id, `${cle} n'a pas de position relevée sur le thème ${q.theme}`);
       if (!espaces(l["Position résumée"]).includes(espaces(preuve.fiche))) erreur(q.id, `l'extrait « ${preuve.fiche} » n'est plus dans la position de ${cle}`);
-      return { cle, cote, v: VALEUR[cote], fiche: preuve.fiche, reserve };
+      return { ...commun, fiche: preuve.fiche };
     });
+
+    // Les explications en clair : chaque fait sur la situation actuelle doit se retrouver dans la fiche.
+    const e = EXPLICATIONS[q.id];
+    if (!e) erreur(q.id, "pas d'explication en clair dans config/quiz-explications-*.mjs");
+    const parties = [...t.fiche.sections, ...t.complements.map((c) => ({ titre: c.titre, md: c.md }))];
+    const explication: Explication = {
+      question: e.question, exemple: e.exemple, mots: e.mots,
+      aujourdhui: e.aujourdhui.map(({ texte, preuve }: { texte: string; preuve: string }) => {
+        const partie = parties.find((x) => net(x.md).includes(net(preuve)));
+        if (!partie) erreur(q.id, `l'extrait « ${preuve} » (situation actuelle) n'est plus dans la fiche du thème`);
+        return { texte, partie: partie.titre.replace(/^\d+\.\s*/, "") };
+      }),
+      cotes: q.type === "duel"
+        ? [{ titre: q.a.texte, ...e.a }, { titre: q.b.texte, ...e.b }]
+        : [{ titre: q.enonce ?? q.titre, pour: e.pour, contre: e.contre }],
+    };
+    for (const c of explication.cotes) if (!Array.isArray(c.pour) || !Array.isArray(c.contre)) erreur(q.id, "explication en clair incomplète (arguments)");
 
     return {
       id: q.id, theme: q.theme, type: q.type, titre: q.titre,
@@ -87,7 +148,7 @@ function construire(): DonneesQuiz {
         lettre: l, titre: opts[l].titre,
         rubriques: RUBRIQUES.filter((r) => opts[l].brut[r]).map((r) => [r, enLigne(opts[l].brut[r])] as [string, string]),
       })),
-      positions,
+      positions, explication,
     };
   });
 
@@ -125,6 +186,7 @@ function construire(): DonneesQuiz {
     personnes: personnes.map(({ cle, prenomNom, parti, slug, couleur }) => ({ cle, prenomNom, parti, slug, couleur })),
     lignes,
     reglages: REGLAGES,
+    miseAJour: SITE.miseAJour,
   };
 }
 

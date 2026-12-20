@@ -4,7 +4,7 @@ import { useEffect, useMemo, useState } from "react";
 import Picto from "@/components/Picto";
 import Icone from "@/components/Icone";
 import type { DonneesQuiz, PersonneQuiz, Question } from "@/lib/quiz";
-import { Axe, Arguments, FichePosition } from "./Morceaux";
+import { Axe, Comprendre, FichePosition, placeEnClair } from "./Morceaux";
 import { melanger } from "./outils";
 
 // Trois façons de voir ce que disent les candidats, sans note ni classement :
@@ -33,8 +33,8 @@ export function Curseurs({ d }: { d: DonneesQuiz }) {
               <p className="persp-theme"><Picto num={q.theme} taille={16} /> <a href={`/themes/${q.theme}/`}>{t.nom}</a></p>
               <h3>{q.titre}</h3>
               {q.enonce && <p className="aide">{q.enonce}</p>}
-              <Axe q={q} personnes={d.personnes} />
-              <details><summary>Les arguments, des deux côtés</summary><Arguments q={q} /></details>
+              <Axe q={q} d={d} />
+              <details><summary>Comprendre ce débat : la situation actuelle, les mots, les arguments</summary><Comprendre q={q} date={d.miseAJour} /></details>
             </article>
           );
         })}
@@ -122,10 +122,8 @@ export function CartePositions({ d }: { d: DonneesQuiz }) {
 }
 
 // --- 3. Le face-à-face ---------------------------------------------------------
-function cote(q: Question, v: number) {
-  if (v === 0) return "entre les deux";
-  return v < 0 ? q.gauche : q.droite;
-}
+// Deux places sur un curseur : du même côté, en face, ou l'une des deux entre les deux.
+const rapport = (va: number, vb: number) => (va * vb > 0 || va === vb ? "meme" : va * vb < 0 ? "face" : "nuance");
 
 export function FaceAFace({ d }: { d: DonneesQuiz }) {
   const [a, setA] = useState(d.personnes[0].cle);
@@ -138,9 +136,9 @@ export function FaceAFace({ d }: { d: DonneesQuiz }) {
     const deux = paires.filter((x) => x.va !== undefined && x.vb !== undefined);
     return {
       paires,
-      meme: deux.filter((x) => x.va === x.vb).length,
-      face: deux.filter((x) => Math.abs(x.va! - x.vb!) === 4).length,
-      nuance: deux.filter((x) => Math.abs(x.va! - x.vb!) === 2).length,
+      meme: deux.filter((x) => rapport(x.va!, x.vb!) === "meme").length,
+      face: deux.filter((x) => rapport(x.va!, x.vb!) === "face").length,
+      nuance: deux.filter((x) => rapport(x.va!, x.vb!) === "nuance").length,
       unSeul: paires.filter((x) => (x.va === undefined) !== (x.vb === undefined)).length,
     };
   }, [d.questions, a, b]);
@@ -172,7 +170,7 @@ export function FaceAFace({ d }: { d: DonneesQuiz }) {
       <ul className="face-bilan">
         <li><strong>{bilan.meme}</strong><span>curseur{bilan.meme > 1 ? "s" : ""} du même côté</span></li>
         <li><strong>{bilan.face}</strong><span>curseur{bilan.face > 1 ? "s" : ""} en face l&apos;un de l&apos;autre</span></li>
-        {bilan.nuance > 0 && <li><strong>{bilan.nuance}</strong><span>avec une nuance</span></li>}
+        {bilan.nuance > 0 && <li><strong>{bilan.nuance}</strong><span>où l&apos;un des deux est entre les deux</span></li>}
         <li className="face-bilan-gris"><strong>{bilan.unSeul}</strong><span>où une seule position est documentée</span></li>
       </ul>
       <p className="aide">Ce décompte ne porte que sur les {d.questions.length} curseurs, et seulement là où les documents placent les deux personnes. Ce n&apos;est pas une mesure de leur proximité politique.</p>
@@ -189,13 +187,13 @@ export function FaceAFace({ d }: { d: DonneesQuiz }) {
             {curseurs.length > 0 && (
               <ul className="face-curseurs">
                 {curseurs.map(({ q, va, vb }) => {
-                  const etat = va === undefined || vb === undefined ? "seul" : va === vb ? "meme" : Math.abs(va - vb) === 4 ? "face" : "nuance";
+                  const etat = va === undefined || vb === undefined ? "seul" : rapport(va, vb);
                   return (
                     <li key={q.id} className={`face-${etat}`}>
-                      <span className="face-etat">{{ seul: "Une seule position", meme: "Même côté", face: "En face", nuance: "Nuance" }[etat]}</span>
+                      <span className="face-etat">{{ seul: "Une seule position", meme: "Même côté", face: "En face", nuance: "Entre les deux" }[etat]}</span>
                       <strong>{q.titre}</strong>
-                      <span><b>{pa.cle}</b> : {va === undefined ? "pas de position relevée" : cote(q, va)}</span>
-                      <span><b>{pb.cle}</b> : {vb === undefined ? "pas de position relevée" : cote(q, vb)}</span>
+                      <span><b>{pa.cle}</b> : {va === undefined ? "pas de position relevée" : placeEnClair(q, va)}</span>
+                      <span><b>{pb.cle}</b> : {vb === undefined ? "pas de position relevée" : placeEnClair(q, vb)}</span>
                     </li>
                   );
                 })}

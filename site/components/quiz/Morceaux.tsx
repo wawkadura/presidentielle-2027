@@ -1,11 +1,17 @@
+"use client";
+
+import { useState } from "react";
 import Icone from "@/components/Icone";
-import type { Question, PersonneQuiz, Ligne, Position } from "@/lib/quiz";
+import type { DonneesQuiz, Question, PersonneQuiz, Ligne, Position } from "@/lib/quiz";
+import { LIBELLES_ACCORD } from "./outils";
 
 // Morceaux d'affichage communs au quiz et à la page « Comparer ».
 
 const H = ({ html }: { html: string }) => <span dangerouslySetInnerHTML={{ __html: html }} />;
 
-export function Visage({ p, taille = 40, lien = true, marque }: { p: PersonneQuiz; taille?: number; lien?: boolean; marque?: string }) {
+export function Visage({ p, taille = 40, lien = true, marque, action, ouvert }: {
+  p: PersonneQuiz; taille?: number; lien?: boolean; marque?: string; action?: () => void; ouvert?: boolean;
+}) {
   const dedans = (
     <>
       {/* eslint-disable-next-line @next/next/no-img-element */}
@@ -14,46 +20,173 @@ export function Visage({ p, taille = 40, lien = true, marque }: { p: PersonneQui
     </>
   );
   const style = { "--c": p.couleur, "--t": `${taille}px` } as React.CSSProperties;
+  const titre = `${p.prenomNom} (${p.parti})`;
+  if (action) return <button type="button" className="visage" title={`${titre} : voir ce que disent les documents`} aria-expanded={ouvert} onClick={action} style={style}>{dedans}</button>;
   return lien
-    ? <a className="visage" href={`/candidats/${p.slug}/`} title={`${p.prenomNom} (${p.parti})`} style={style}>{dedans}</a>
-    : <span className="visage" title={`${p.prenomNom} (${p.parti})`} style={style}>{dedans}</span>;
+    ? <a className="visage" href={`/candidats/${p.slug}/`} title={titre} style={style}>{dedans}</a>
+    : <span className="visage" title={titre} style={style}>{dedans}</span>;
 }
 
-// Un curseur : les deux directions, et les visages placés du côté que disent les documents.
-export function Axe({ q, personnes, moi, vedette }: { q: Question; personnes: PersonneQuiz[]; moi?: number | null; vedette?: string }) {
+// Où le document place une personne, en clair : « Plutôt : … », « Tout à fait d'accord »…
+export function placeEnClair(q: Question, v: number): string {
+  if (q.type === "accord") return LIBELLES_ACCORD[v + 2];
+  if (v === 0) return "Entre les deux";
+  return `${Math.abs(v) === 2 ? "Tout à fait" : "Plutôt"} : ${v < 0 ? q.gauche : q.droite}`;
+}
+
+// Ce que les documents disent d'une personne sur un curseur : sa place, la preuve, puis sa position sur tout le thème.
+function CeQuIlDit({ q, d, p, fermer }: { q: Question; d: DonneesQuiz; p: PersonneQuiz; fermer: () => void }) {
+  const pos = q.positions.find((x) => x.cle === p.cle);
+  const ligne = d.lignes[q.theme]?.[p.cle];
+  const theme = d.themes.find((t) => t.num === q.theme)!;
+  return (
+    <section className="qui-dit" style={{ "--c": p.couleur } as React.CSSProperties} aria-label={`${p.prenomNom}, sur ce curseur`}>
+      <header>
+        {/* eslint-disable-next-line @next/next/no-img-element */}
+        <img src={`/candidats/${p.slug}.jpg`} alt="" width={52} height={52} />
+        <div>
+          <h4>{p.prenomNom}</h4>
+          <p>{pos ? placeEnClair(q, pos.v) : "Pas de position relevée sur ce point"}</p>
+        </div>
+        <button type="button" className="bouton bouton-clair" onClick={fermer}>Fermer</button>
+      </header>
+      {pos ? (
+        <>
+          <div className="qui-dit-bloc">
+            <h5>Ce que les documents relèvent, sur cette question</h5>
+            {pos.cite ? <p className="qui-dit-cite"><H html={pos.cite} /></p> : <p className="qui-dit-cite">« {pos.fiche} »</p>}
+            <p className="arguments-source">
+              {pos.cite ? <>Fiche du thème, option {pos.opt}, rubrique « Qui la défend ».</> : <>Extrait de sa position publiée sur ce thème.</>}
+              {" "}<a href={`/themes/${q.theme}/#options`}>Voir la fiche et ses sources</a>
+            </p>
+          </div>
+          {pos.nuance && <p className="qui-dit-nuance"><strong>{pos.v === 0 ? "Pourquoi « entre les deux »" : Math.abs(pos.v) === 1 ? "Pourquoi « plutôt »" : "À savoir"}.</strong> {pos.nuance}</p>}
+          {pos.reserve && <p className="qui-dit-nuance"><strong>Réserve.</strong> {pos.reserve}</p>}
+        </>
+      ) : (
+        <p className="qui-dit-nuance">Les documents lus ne disent pas de quel côté {p.prenomNom} se place sur cette question. Ce n&apos;est ni un accord ni un désaccord.</p>
+      )}
+      <div className="qui-dit-bloc">
+        <h5>Sa position sur tout le thème « {theme.nom} »</h5>
+        <FichePosition l={ligne} />
+      </div>
+      <p className="arguments-source"><a href={`/candidats/${p.slug}/`}>Toutes les positions : {p.prenomNom}</a></p>
+    </section>
+  );
+}
+
+// Un curseur : les deux directions, et les visages placés là où les documents les mettent.
+// Cinq places, comme pour le lecteur : tout à fait, plutôt, entre les deux, plutôt, tout à fait.
+// Un visage se touche : on lit alors ce que la personne dit sur cette question.
+export function Axe({ q, d, moi, vedette }: { q: Question; d: DonneesQuiz; moi?: number | null; vedette?: string }) {
+  const [qui, setQui] = useState<string | null>(null);
+  const personnes = d.personnes;
   const de = (v: number) => q.positions.filter((x) => x.v === v);
   const absents = personnes.filter((p) => !q.positions.some((x) => x.cle === p.cle));
-  const groupe = (liste: Position[]) => liste.length
-    ? (
-      <ul className="axe-visages">
-        {liste.map((x) => {
-          const p = personnes.find((y) => y.cle === x.cle)!;
-          return <li key={x.cle} className={vedette === x.cle ? "vedette" : vedette ? "discret" : undefined}><Visage p={p} marque={x.reserve ? " *" : undefined} /></li>;
-        })}
-      </ul>
-    )
-    : <p className="axe-vide">Personne, dans les documents lus</p>;
+  const toucher = (cle: string) => setQui((x) => (x === cle ? null : cle));
+  const visages = (liste: Position[]) => (
+    <ul className="axe-visages">
+      {liste.map((x) => {
+        const p = personnes.find((y) => y.cle === x.cle)!;
+        return <li key={x.cle} className={vedette === x.cle ? "vedette" : vedette ? "discret" : undefined}><Visage p={p} marque={x.reserve ? " *" : undefined} action={() => toucher(x.cle)} ouvert={qui === x.cle} /></li>;
+      })}
+    </ul>
+  );
+  const cote = (classe: string, texte: string, niveaux: [number, string][]) => {
+    const pleins = niveaux.filter(([v]) => de(v).length);
+    return (
+      <div className={`axe-cote ${classe}`}>
+        <p className="axe-texte">{texte}</p>
+        {pleins.length === 0 ? <p className="axe-vide">Personne, dans les documents lus</p> : (
+          <div className="axe-niveaux">
+            {pleins.map(([v, nom]) => <div key={v} className="axe-niveau"><span className="axe-niveau-nom">{nom}</span>{visages(de(v))}</div>)}
+          </div>
+        )}
+      </div>
+    );
+  };
   const milieu = de(0);
   const reserves = q.positions.filter((x) => x.reserve);
+  const ouvert = qui ? personnes.find((p) => p.cle === qui) : undefined;
   return (
     <div className={`axe axe-${q.type}`}>
       <div className={`axe-cotes${milieu.length ? " avec-milieu" : ""}`}>
-        <div className="axe-cote axe-g"><p className="axe-texte">{q.gauche}</p>{groupe(de(-2))}</div>
-        {milieu.length > 0 && <div className="axe-cote axe-m"><p className="axe-texte">Entre les deux</p>{groupe(milieu)}</div>}
-        <div className="axe-cote axe-d"><p className="axe-texte">{q.droite}</p>{groupe(de(2))}</div>
+        {cote("axe-g", q.gauche, [[-2, "Tout à fait"], [-1, "Plutôt"]])}
+        {milieu.length > 0 && <div className="axe-cote axe-m"><p className="axe-texte">Entre les deux</p>{visages(milieu)}</div>}
+        {cote("axe-d", q.droite, [[1, "Plutôt"], [2, "Tout à fait"]])}
       </div>
       <div className="axe-piste" aria-hidden="true">
         <i /><i /><i /><i /><i />
         {moi !== null && moi !== undefined && <span className="axe-moi" style={{ "--x": `${(moi + 2) * 25}%` } as React.CSSProperties}>Vous</span>}
       </div>
-      {moi !== null && moi !== undefined && <p className="sr-only">Votre réponse : {moi < 0 ? "du côté gauche" : moi > 0 ? "du côté droit" : "entre les deux"}.</p>}
+      {moi !== null && moi !== undefined && <p className="sr-only">Votre réponse : {placeEnClair(q, moi)}.</p>}
       {absents.length > 0 && (
         <div className="axe-absents">
           <span>Pas de position relevée sur ce point :</span>
-          <ul>{absents.map((p) => <li key={p.cle}><Visage p={p} taille={26} /></li>)}</ul>
+          <ul>{absents.map((p) => <li key={p.cle}><Visage p={p} taille={26} action={() => toucher(p.cle)} ouvert={qui === p.cle} /></li>)}</ul>
         </div>
       )}
       {reserves.map((x) => <p key={x.cle} className="axe-reserve">* {x.cle} : {x.reserve}</p>)}
+      {ouvert ? <CeQuIlDit q={q} d={d} p={ouvert} fermer={() => setQui(null)} /> : <p className="axe-astuce"><Icone nom="oeil" taille={15} /> Touchez un visage pour lire ce que la personne dit sur cette question.</p>}
+    </div>
+  );
+}
+
+// La situation actuelle en France sur la question, en phrases simples, chaque fait retrouvé dans la fiche du thème.
+export function Aujourdhui({ q, date }: { q: Question; date: string }) {
+  const parties = [...new Set(q.explication.aujourdhui.map((a) => a.partie))];
+  return (
+    <section className="aujourdhui">
+      <h3><Icone nom="loi" taille={20} /> Aujourd&apos;hui en France</h3>
+      <ul>{q.explication.aujourdhui.map((a) => <li key={a.texte}>{a.texte}</li>)}</ul>
+      <p className="arguments-source">Résumé simplifié de la fiche du thème ({parties.map((x) => `« ${x} »`).join(", ")}), à jour au {date}. <a href={`/themes/${q.theme}/`}>Lire la fiche et ses sources</a></p>
+    </section>
+  );
+}
+
+// Les mots de la question, expliqués en une phrase.
+export function Mots({ q }: { q: Question }) {
+  return (
+    <dl className="mots">
+      {q.explication.mots.map(([mot, sens]) => <div key={mot}><dt>{mot}</dt><dd>{sens}</dd></div>)}
+    </dl>
+  );
+}
+
+// Les arguments en clair : pour chaque côté, ce que disent ses défenseurs, puis ce qu'on leur répond.
+// Le texte complet de la fiche reste à un clic.
+export function ArgumentsSimples({ q, sansQui = false }: { q: Question; sansQui?: boolean }) {
+  const vide = <li className="manque">Rien de relevé dans la fiche du thème.</li>;
+  return (
+    <div className="args">
+      <div className={`args-cotes${q.explication.cotes.length > 1 ? " deux" : ""}`}>
+        {q.explication.cotes.map((c) => (
+          <section key={c.titre}>
+            <h4>{c.titre}</h4>
+            <div className="args-pour"><h5><Icone nom="pour" taille={16} /> Ceux qui sont pour disent</h5><ul>{c.pour.length ? c.pour.map((x) => <li key={x}>{x}</li>) : vide}</ul></div>
+            <div className="args-contre"><h5><Icone nom="contre" taille={16} /> Ce qu&apos;on leur répond</h5><ul>{c.contre.length ? c.contre.map((x) => <li key={x}>{x}</li>) : vide}</ul></div>
+          </section>
+        ))}
+      </div>
+      <details className="args-complet">
+        <summary>Le texte complet de la fiche, avec les chiffres et les sources</summary>
+        <Arguments q={q} sansQui={sansQui} />
+      </details>
+    </div>
+  );
+}
+
+// Tout pour comprendre un curseur, hors du quiz : la question en clair, un exemple, la situation actuelle, les mots, les arguments.
+export function Comprendre({ q, date }: { q: Question; date: string }) {
+  return (
+    <div className="comprendre">
+      <p className="comprendre-question">{q.explication.question}</p>
+      <p className="exemple"><strong>Un exemple.</strong> {q.explication.exemple}</p>
+      <Aujourdhui q={q} date={date} />
+      <h4 className="comprendre-titre">Les mots</h4>
+      <Mots q={q} />
+      <h4 className="comprendre-titre">Les arguments, des deux côtés</h4>
+      <ArgumentsSimples q={q} />
     </div>
   );
 }
