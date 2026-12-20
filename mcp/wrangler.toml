@@ -1,0 +1,8 @@
+# Serveur MCP « Présidentielle 2027 » (Cloudflare Workers, offre gratuite).
+# Il lit les données publiées par le site : https://election-2027.web.app/api/donnees.json
+name = "election-2027-mcp"
+main = "src/index.js"
+compatibility_date = "2026-12-01"
+
+[vars]
+SITE = "https://election-2027.web.app"

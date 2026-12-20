@@ -606,3 +606,57 @@ table.sources tr:target td { background: var(--ombre-zone-fond); }
   .frise-mandat ol li { grid-template-columns: 1fr; }
   .filtres { position: static; }
 }
+
+/* En-tête : GitHub et menu mobile */
+.entete { flex-wrap: nowrap; }
+.marque { white-space: nowrap; }
+.marque img { display: block; border-radius: 8px; }
+.entete nav.nav-large { margin-left: auto; }
+.entete nav a[aria-current="page"]:not(.nav-demande) { background: var(--isoloir); font-weight: 700; }
+.entete-outils { display: flex; align-items: center; gap: 6px; }
+.nav-github { display: grid; place-items: center; width: 40px; height: 40px; border-radius: 50%; color: var(--encre); transition: background 0.15s, transform 0.15s; }
+.nav-github:hover { background: var(--isoloir); color: var(--encre); transform: rotate(-8deg); }
+.burger { display: none; position: relative; z-index: 62; width: 44px; height: 44px; border: 0; border-radius: 12px; background: var(--isoloir); cursor: pointer; padding: 0; }
+.burger span { position: absolute; left: 12px; right: 12px; height: 2.5px; border-radius: 2px; background: var(--encre); transition: transform 0.25s, opacity 0.2s, top 0.25s; }
+.burger span:nth-child(1) { top: 14px; }
+.burger span:nth-child(2) { top: 21px; }
+.burger span:nth-child(3) { top: 28px; }
+.burger[aria-expanded="true"] span:nth-child(1) { top: 21px; transform: rotate(45deg); }
+.burger[aria-expanded="true"] span:nth-child(2) { opacity: 0; }
+.burger[aria-expanded="true"] span:nth-child(3) { top: 21px; transform: rotate(-45deg); }
+.tiroir, .voile { display: none; }
+
+@media (max-width: 900px) {
+  .entete nav.nav-large { display: none; }
+  .burger { display: block; }
+  .voile { display: block; position: fixed; inset: 0; z-index: 60; background: rgba(23, 32, 51, 0.45); opacity: 0; pointer-events: none; transition: opacity 0.25s; }
+  .voile.visible { opacity: 1; pointer-events: auto; }
+  .tiroir {
+    display: flex; flex-direction: column; gap: 4px; position: fixed; top: 0; right: 0; bottom: 0; z-index: 61;
+    width: min(320px, 84vw); padding: 84px 20px 28px; background: var(--papier); box-shadow: -20px 0 50px -20px rgba(23, 32, 51, 0.5);
+    transform: translateX(105%); transition: transform 0.32s cubic-bezier(0.22, 1, 0.36, 1); overflow-y: auto;
+  }
+  .tiroir.ouvert { transform: none; }
+  .tiroir > a:not(.bouton) { font-family: var(--f-titre); font-weight: 800; font-size: 1.5rem; letter-spacing: -0.02em; color: var(--encre); text-decoration: none; padding: 10px 14px; border-radius: 12px; }
+  .tiroir.ouvert > a { animation: tiroir-lien 0.4s cubic-bezier(0.22, 1, 0.36, 1) both; animation-delay: calc(var(--i, 5) * 40ms + 80ms); }
+  .tiroir > a[aria-current="page"] { background: var(--isoloir); color: var(--outremer); }
+  .tiroir-demande { margin-top: 16px; justify-content: center; }
+  .tiroir > a.tiroir-github { display: flex; gap: 10px; align-items: center; margin-top: auto; font-size: 1rem; font-weight: 600; color: var(--gris); }
+  body.menu-ouvert { overflow: hidden; }
+  body.menu-ouvert .entete { z-index: 70; background: var(--papier); }
+}
+@keyframes tiroir-lien { from { opacity: 0; transform: translateX(24px); } }
+@media (prefers-reduced-motion: reduce) {
+  .tiroir, .voile, .burger span { transition: none; }
+  .tiroir.ouvert > a { animation: none; }
+}
+
+/* Page Données : IA et dépôt */
+.ia-acces { padding: 24px; border-radius: 18px; background: var(--isoloir); margin-bottom: 40px; }
+.ia-acces h2 { margin-top: 0; }
+.ia-adresse code { display: inline-block; font-size: 1.05rem; padding: 10px 16px; border-radius: 10px; background: var(--papier); border: 1.5px solid var(--trait); user-select: all; word-break: break-all; }
+.ia-etapes { padding-left: 1.2em; display: grid; gap: 6px; }
+.ia-donnees { font-family: var(--f-titre); font-size: 0.9rem; color: var(--gris); }
+.carte-depot { margin-top: 40px; }
+.carte-depot > svg { flex: none; color: var(--encre); }
+.ia-acces .h2-icone { background: var(--papier); }

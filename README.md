@@ -29,7 +29,11 @@ Le dossier [`notebook/`](notebook/) contient 61 documents au format Markdown.
 
 **Avec une IA dans le dépôt** (Claude Code, Codex, Cursor, Copilot, Gemini…) : ouvrir ce dossier. Claude lit automatiquement [`.claude/CLAUDE.md`](.claude/CLAUDE.md) ; les autres IA lisent [`AGENTS.md`](AGENTS.md) (ou `GEMINI.md`), qui les renvoie aux mêmes règles et à la mémoire partagée [`.claude/MEMOIRE.md`](.claude/MEMOIRE.md).
 
-**Sur le site** : le dossier [`site/`](site/) contient un site (Next.js) qui présente la base thème par thème : état des lieux, graphes interactifs, options en débat, propositions de chaque candidat, sources. Pour le voir sur son ordinateur : `cd site && npm install && npm run dev`. Il est en ligne sur https://election-2027.web.app (Firebase Hosting) ; il se republie tout seul à chaque envoi sur `main` (GitHub Actions), ou à la main avec `cd site && npm run deployer`. Les demandes envoyées depuis la page « Demandes » arrivent dans la base Firestore du projet Firebase et ne sont jamais publiées.
+**Sur le site** : le dossier [`site/`](site/) contient un site (Next.js) qui présente la base thème par thème : état des lieux, graphes interactifs, options en débat, propositions de chaque candidat, sources. Pour le voir sur son ordinateur : `cd site && npm install && npm run dev`. Il est en ligne sur https://election-2027.web.app (Firebase Hosting) ; il se republie tout seul à chaque envoi sur `main` (GitHub Actions), ou à la main avec `cd site && npm run deployer`. Les demandes envoyées depuis la page « Demandes » arrivent dans la base Firestore du projet Firebase et ne sont jamais publiées. Le site s'installe comme une application sur téléphone et ordinateur (« Ajouter à l'écran d'accueil »), et les pages déjà vues restent lisibles hors ligne.
+
+**Données ouvertes** : toute la base en un seul fichier JSON, https://election-2027.web.app/api/donnees.json (thèmes, positions des candidats, séries chiffrées, sources), régénéré à chaque publication.
+
+**Interroger la base avec une IA (MCP)** : le dossier [`mcp/`](mcp/) contient un serveur MCP (Cloudflare Workers, sans dépendance) qui lit ces données. Une IA (Claude, ChatGPT…) peut alors lister les thèmes, lire une fiche, comparer les candidats sur un thème, obtenir les séries chiffrées ou chercher dans les sources, toujours avec les identifiants `SRC-…`. Voir [`mcp/README.md`](mcp/README.md).
 
 **À la main** : commencer par [`NB-00_Guide-du-notebook.md`](notebook/NB-00_Guide-du-notebook.md).
 

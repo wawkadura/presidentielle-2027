@@ -4,8 +4,10 @@ export const SITE = {
   // Lien public, en lecture seule, vers le Google Drive du projet. À remplir
   // seulement quand le responsable a décidé de le partager.
   lienDrive: "https://drive.google.com/drive/folders/1jpY4F8-s29voRQpr2Sh5QwWBPzZXx9TI?usp=sharing",
-  // Dépôt GitHub (à remplir s'il devient public).
-  lienDepot: "",
+  // Dépôt GitHub du projet (code du site et documents).
+  lienDepot: "https://github.com/wawkadura/presidentielle-2027",
+  // Adresse du serveur MCP (dossier ../mcp, Cloudflare Workers). Vide : la section ne s'affiche pas.
+  lienMcp: "https://election-2027-mcp.election-2027-mcp.workers.dev/mcp",
   miseAJour: "14 décembre 2026",
 };
 

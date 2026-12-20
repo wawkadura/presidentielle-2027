@@ -12,7 +12,8 @@ for (const d of domaines) {
   const dest = new URL(`${d}.png`, DOSSIER);
   if (fs.existsSync(dest)) { ok++; continue; }
   const r = await fetch(`https://www.google.com/s2/favicons?domain=${d}&sz=128`);
-  if (!r.ok) { console.error("pas de logo :", d); continue; }
+  // Un refus renvoie parfois une page web au lieu d'une image : ne garder que les images.
+  if (!r.ok || !(r.headers.get("content-type") || "").startsWith("image/")) { console.error("pas de logo :", d); continue; }
   fs.writeFileSync(dest, Buffer.from(await r.arrayBuffer()));
   ok++;
 }

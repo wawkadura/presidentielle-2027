@@ -8,3 +8,5 @@ data/
 # documents copiés depuis ../notebook par scripts/build-data.mjs
 public/documents/
 .firebase/
+# données ouvertes générées par scripts/build-data.mjs
+public/api/

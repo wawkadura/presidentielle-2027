@@ -196,6 +196,37 @@ fs.rmSync(PUBLIC, { recursive: true, force: true });
 fs.mkdirSync(PUBLIC, { recursive: true });
 for (const f of fichiers) fs.copyFileSync(path.join(NB, f), path.join(PUBLIC, f));
 
+// --- Données ouvertes (/api/) : lues par le serveur MCP et par qui veut -----
+// Un seul fichier, pour qu'une IA ou un script ait tout d'un coup.
+const sansAccent = (t) => t.normalize("NFD").replace(/[\u0300-\u036f]/g, "");
+const partis = new Map();
+for (const t of themes) for (const c of t.candidats) {
+  const m = (c["Personne (parti)"] || "").match(/^(.+?)\s*\((.+)\)\s*$/);
+  if (m) partis.set(m[1], m[2]);
+}
+const candidats = [...partis.entries()].sort(([a], [b]) => a.localeCompare(b, "fr")).map(([nom, parti]) => {
+  const d = documents.find((x) => /^NB-(6[2-9]|7\d)_/.test(x.fichier) && sansAccent(x.titre).includes(sansAccent(nom)));
+  return { nom, prenomNom: d ? d.titre.replace(/^Candidat\s*:\s*/, "") : nom, parti, fiche: d?.fichier || "" };
+});
+const API = path.join(RACINE, "public", "api");
+fs.mkdirSync(API, { recursive: true });
+fs.writeFileSync(path.join(API, "donnees.json"), JSON.stringify({
+  site: "https://election-2027.web.app",
+  genere: new Date().toISOString().slice(0, 10),
+  licence: "Faits sourcés : chaque information renvoie à une source SRC-xxxx (voir sources).",
+  candidats,
+  themes: themes.map((t) => ({
+    num: t.num, nom: t.nom, fichier: t.fichier,
+    sections: (t.fiche?.sections || []).map((x) => ({ titre: x.titre, md: x.md })),
+    complements: (t.complements || []).map((c) => ({ id: c.id, titre: c.titre, md: c.md })),
+    candidats: t.candidats,
+    graphes: t.graphes.map(({ organismes: _o, ...g }) => g),
+  })),
+  sources: sources.map(({ organismes: _o, ...x }) => x),
+  documents,
+  methode: { titre: methode?.titre || "", md: methode?.corps || "" },
+}));
+
 for (const e of erreurs) console.error("ERREUR", e);
 console.log(`données : ${themes.length} thèmes ; ${themes.reduce((n, t) => n + t.graphes.length, 0)} graphes ; ${sources.length} sources ; ${documents.length} documents ; erreurs : ${erreurs.length}`);
 if (erreurs.length) process.exit(1);

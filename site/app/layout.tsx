@@ -1,6 +1,8 @@
 import "./globals.css";
 import { Schibsted_Grotesk, Newsreader } from "next/font/google";
 import { SITE } from "@/config/site.mjs";
+import Entete from "@/components/Entete";
+import ApplicationWeb from "@/components/ApplicationWeb";
 
 const titres = Schibsted_Grotesk({ subsets: ["latin"], weight: ["500", "700", "900"], variable: "--f-titre" });
 const texte = Newsreader({ subsets: ["latin"], weight: ["400", "500", "600"], style: ["normal", "italic"], variable: "--f-texte" });
@@ -8,24 +10,19 @@ const texte = Newsreader({ subsets: ["latin"], weight: ["400", "500", "600"], st
 export const metadata = {
   title: { default: SITE.titre, template: `%s | Présidentielle 2027` },
   description: "Les chiffres et les programmes de l'élection présidentielle 2027, thème par thème : les mêmes questions pour chaque candidat, chaque fait avec sa source.",
+  applicationName: "Présidentielle 2027",
+  appleWebApp: { capable: true, title: "Élection 2027", statusBarStyle: "default" as const },
 };
+
+export const viewport = { themeColor: "#ffffff" };
 
 export default function Layout({ children }: { children: React.ReactNode }) {
   return (
     <html lang="fr" className={`${titres.variable} ${texte.variable}`}>
       <body>
         <a className="evitement" href="#contenu">Aller au contenu</a>
-        <header className="entete">
-          <a href="/" className="marque"><span className="marque-carre" aria-hidden="true" />Présidentielle 2027</a>
-          <nav aria-label="Navigation principale">
-            <a href="/themes/">Thèmes</a>
-            <a href="/candidats/">Candidats</a>
-            <a href="/methodologie/">Méthode</a>
-            <a href="/sources/">Sources</a>
-            <a href="/acces/">Données</a>
-            <a href="/demandes/" className="nav-demande">Demandes</a>
-          </nav>
-        </header>
+        <ApplicationWeb />
+        <Entete depot={SITE.lienDepot} />
         <main id="contenu">{children}</main>
         <footer className="pied">
           <div>
