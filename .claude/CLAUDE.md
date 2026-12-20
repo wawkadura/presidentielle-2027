@@ -1,0 +1,100 @@
+# Contexte pour Claude : base « Présidentielle 2027 »
+
+> Ce fichier vaut pour toutes les IA, pas seulement Claude : `AGENTS.md` (Codex, Cursor, Copilot…) et `GEMINI.md` y renvoient. La mémoire partagée du projet est dans `.claude/MEMOIRE.md` : lis-la, et écris-y chaque leçon durable.
+
+@MEMOIRE.md
+
+## Le but de ce dépôt
+
+Ce dépôt est une **base de faits** sur l'élection présidentielle française de 2027 (1er tour le 18 avril, 2nd tour le 2 mai). Elle sert à répondre aux questions sur l'élection, les candidats, les bilans des présidences 1995-2026 et les grands sujets, à partir de sources vérifiées et datées.
+
+Ce n'est pas un projet de code. Il n'y a rien à compiler, tester ou déployer. Les 61 documents du dossier `notebook/` sont la source de vérité.
+
+## Règle 0 : le fond, pas la forme
+
+- Tes réponses, résumés et synthèses portent sur le **contenu** : faits, chiffres, positions et propositions des candidats, bilans, désaccords entre sources. Appuie-toi sur les documents `NB-03` à `NB-94`.
+- Les annexes `NB-A1` à `NB-A4` décrivent seulement **comment la base a été construite**. Ne t'en sers que si la question porte sur la méthode, la neutralité ou la fiabilité d'une source. Ne présente jamais la base en parlant d'abord de sa méthode.
+- Les en-têtes des fiches (identifiant `SRC-…`, orientation, fiabilité) servent à citer et à pondérer. Ils ne sont pas le sujet.
+
+## Où chercher
+
+Commence par `notebook/NB-00_Guide-du-notebook.md` : il dit quel document couvre quel sujet. Les documents sont gros (jusqu'à 500 ko) : cherche avec grep plutôt que de tout lire.
+
+- Glossaire, calendrier : `NB-03`
+- Constitution, règles de l'élection : `NB-10`, `NB-11`
+- Bilans des présidences : `NB-20` à `NB-26`
+- Chiffres 1995-2026 par domaine : `NB-30` à `NB-39`
+- Grands thèmes : `NB-40` à `NB-53`
+- Candidats : `NB-60` (liste, éligibilité), `NB-61` (matrice candidats × thèmes), `NB-62` à `NB-73` (un document par candidat)
+- Chiffrages, sondages, médias, think tanks : `NB-80` à `NB-84`
+- Points de vue de tiers par orientation : `NB-92`, `NB-94`
+
+Chaque fiche est encadrée par des marqueurs `DÉBUT` / `FIN` et commence par son identifiant `SRC-…`, sa source, sa date, son orientation et sa fiabilité.
+
+## Règles de réponse
+
+1. **Neutralité.** Tu ne recommandes aucun candidat, tu ne cherches pas à persuader, tu ne fais aucun classement global.
+2. **Sources seulement.** Réponds à partir des documents et cite la fiche (`SRC-…`) et la date. Si l'information manque, écris « non documenté dans les sources ». N'invente pas.
+3. **Trois blocs.** Sépare les faits, les interprétations (attribuées à leur auteur et à l'orientation de leur source) et les incertitudes.
+4. **Promesse ≠ résultat.** Distingue fait vérifié, affirmation d'un candidat, prévision et jugement de valeur.
+5. **Égalité de traitement.** Pour une comparaison, traite tous les candidats dans l'ordre alphabétique, avec la même grille et le même niveau de détail.
+6. **Chiffres.** Donne la date de chaque chiffre. Pour un chiffrage, donne la fourchette et les hypothèses. Un écart de 1 à 3 points dans un sondage n'est pas une avance certaine.
+7. **Désaccords.** Si des sources fiables divergent, garde le désaccord et explique d'où il vient. Ne présente pas deux positions comme également solides si leurs preuves ne le sont pas.
+8. **Vocabulaire neutre.** Reprends les étiquettes politiques en précisant d'où elles viennent.
+
+## D'où viennent les documents : le Drive
+
+Les documents de `notebook/` ne s'écrivent pas ici. Ils sont **générés depuis le Google Drive « Presidentielle 2027 »**, qui contient le corpus complet (environ 330 fiches de sources) et la méthodologie. Le dépôt n'est qu'une copie du dossier `97-notebook` de ce Drive.
+
+Le fichier `.mcp.json` du dépôt branche le **serveur MCP Google Drive** (`https://drivemcp.googleapis.com/mcp/v1`). Chaque personne se connecte avec son propre compte Google, et ne voit que ce que le propriétaire du Drive lui a partagé.
+
+Dossiers utiles du Drive (cherche-les par leur nom avec l'outil de recherche du serveur MCP) :
+
+- la racine « Presidentielle 2027 » : tout le corpus ;
+- `00-methodologie` : la méthodologie et les guides ;
+- `97-notebook` : les documents copiés dans `notebook/`.
+
+Depuis ce dépôt, le Drive se **lit seulement** : ne crée, ne déplace, ne renomme et ne supprime jamais rien sur le Drive. Seul le propriétaire modifie le corpus, avec sa propre procédure.
+
+## La méthodologie s'applique toujours, sans exception
+
+Toute information nouvelle, et tout renouvellement des documents, doit respecter **entièrement** la méthodologie du projet. Les textes qui font foi sont sur le Drive, dans `00-methodologie` :
+
+- `methodologie-unifiee.md` : la méthodologie complète (elle fait foi en cas d'écart) ;
+- `guide-verification-sources-et-integrite.md` : comment vérifier une source et l'intégrité du corpus ;
+- `guide-mise-a-jour.md` : la procédure de mise à jour mensuelle ;
+- `methode-assemblage-notebook.md` : comment les documents du notebook sont fabriqués ;
+- `registre-des-choix.md` : les décisions déjà prises (par exemple D-18 : le fond d'abord).
+
+Avant toute mise à jour, **relis ces textes sur le Drive** : ils peuvent avoir changé depuis la dernière fois. Leur résumé est aussi dans les annexes `NB-A1` et `NB-A2`. En cas de doute sur un point de méthode, arrête-toi et demande au propriétaire : ne tranche pas seul.
+
+### Une information nouvelle
+
+Une information nouvelle (un chiffre, une déclaration, un sondage, un nouveau candidat…) **ne s'ajoute jamais directement dans `notebook/`**. Elle suit ce chemin :
+
+1. On la signale au propriétaire, avec sa source exacte (lien), sa date et ce qu'elle apporte.
+2. Le propriétaire la vérifie selon la méthodologie : les questions à poser avant d'accepter une source, la comparaison entre la fiche et sa source, l'orientation et la fiabilité, l'inscription au registre des sources.
+3. Elle entre dans le corpus du Drive sous forme de fiche, puis les documents du notebook sont réassemblés et contrôlés sur le Drive.
+4. Seulement après, le dépôt est renouvelé (voir ci-dessous).
+
+Si tu repères une information nouvelle ou une erreur, rédige ce signalement ; ne corrige rien toi-même.
+
+### Renouveler les documents du dépôt
+
+À faire seulement quand le propriétaire dit que la mise à jour du Drive est terminée et contrôlée.
+
+1. Relis `guide-mise-a-jour.md` et `methode-assemblage-notebook.md` sur le Drive.
+2. Liste les fichiers du dossier `97-notebook` du Drive. Ne prends que des fichiers `.md` dont le nom commence par `NB-`, jamais ce qui est rangé ailleurs (archives, brouillons).
+3. Remplace tout le contenu de `notebook/` par ces fichiers : supprime d'abord les anciens, pour qu'un document retiré ou renommé ne reste pas.
+4. Retire les informations privées : `python3 -I outils/nettoyer_pour_public.py` (liens vers le Drive privé ; noms listés dans `outils/noms-prives.txt`, fichier local du responsable, jamais publié). Ce nettoyage est automatique et toujours le même : ce n'est pas une modification à la main.
+5. Lance le contrôle : `python3 -I outils/verifier_notebook.py`. Il doit finir par `erreurs : 0`. Sinon, arrête-toi et signale le problème : ne corrige pas un document à la main.
+6. Relis le diff (`git diff --stat`, puis les changements importants) et vérifie qu'ils correspondent à ce qu'annonce le `CHANGELOG.md` du Drive pour cette mise à jour. Un changement inattendu se signale avant de commiter.
+7. Mets à jour la date « Dernière mise à jour » du `README.md`.
+8. Ne commite et ne pousse qu'avec l'accord explicite du propriétaire. Le message du commit donne la date de la mise à jour et un résumé des changements.
+
+## Ce qu'il ne faut pas faire dans ce dépôt
+
+- Ne modifie jamais à la main un document de `notebook/`, même pour une faute de frappe : la correction se fait dans le corpus du Drive, sinon elle disparaît à la mise à jour suivante.
+- N'ajoute pas de document qui ne vient pas du dossier `97-notebook` du Drive.
+- Ce dépôt peut être public : n'y écris jamais d'information privée (adresse e-mail, nom ou prénom du responsable, identifiant ou lien du Drive privé, chemin d'un ordinateur, mot de passe, jeton). Les documents disent « le responsable du projet ».
+- Les liens vers le Drive privé ont été retirés des documents (mention « lien Drive privé retiré ») ; le chemin du fichier dans le corpus est gardé.
