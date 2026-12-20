@@ -3,9 +3,9 @@ node_modules/
 out/
 next-env.d.ts
 *.tsbuildinfo
-# données générées depuis ../notebook par scripts/build-data.mjs
+# données générées depuis ../documents par scripts/build-data.mjs
 data/
-# documents copiés depuis ../notebook par scripts/build-data.mjs
+# documents copiés depuis ../documents par scripts/build-data.mjs
 public/documents/
 .firebase/
 # données ouvertes générées par scripts/build-data.mjs

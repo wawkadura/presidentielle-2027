@@ -42,7 +42,7 @@ export default function Acces() {
       </section>
 
       <h2>Les documents de la base</h2>
-      <p>Les {documents.length} documents à partir desquels ce site est construit, au format texte (Markdown). Ils peuvent être importés tels quels dans un notebook (Gemini Notebook, NotebookLM) ou donnés à une IA.</p>
+      <p>Les {documents.length} documents à partir desquels ce site est construit, au format texte (Markdown). Chacun peut être lu tel quel ou donné à une IA.</p>
       <ul className="documents">
         {documents.map((d) => (
           <li key={d.fichier}><a href={`/documents/${d.fichier}`} download><Icone nom="telecharger" taille={16} />{d.titre}</a> <span>{d.fichier}</span></li>

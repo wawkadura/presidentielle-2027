@@ -15,7 +15,7 @@ const essais = [
   ["lister_themes", {}], ["lire_theme", { theme: "retraites", partie: "options" }], ["lister_candidats", {}],
   ["positions_candidat", { candidat: "Le Pen", theme: "04" }], ["comparer_candidats", { theme: "2", candidats: ["Roussel", "Attal"] }],
   ["chiffres", { theme: "01" }], ["chiffres", { theme: "01", graphe: "dette" }], ["chercher", { texte: "âge légal" }],
-  ["chercher_sources", { type: "STAT", limite: 3 }], ["source", { id: "SRC-0106, 4" }], ["lire_document", { fichier: "NB-22" }], ["lire_document", { fichier: "NB-22", page: 2 }], ["positions_candidat", { candidat: "Zemmour", fiche_complete: true }],
+  ["chercher_sources", { type: "STAT", limite: 3 }], ["source", { id: "SRC-0106, 4" }], ["lire_document", { fichier: "22" }], ["lire_document", { fichier: "22", page: 2 }], ["positions_candidat", { candidat: "Zemmour", fiche_complete: true }],
   ["methode", {}], ["lire_theme", { theme: "inexistant" }],
 ];
 let echecs = 0;

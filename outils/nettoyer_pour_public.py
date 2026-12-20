@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Retire les informations privées des documents copiés depuis le Drive.
 
-Usage : python3 -I outils/nettoyer_pour_public.py [dossier]   (défaut : notebook)
+Usage : python3 -I outils/nettoyer_pour_public.py [dossier]   (défaut : documents)
 
 À lancer juste après avoir copié les documents du Drive, avant le contrôle.
 Le script modifie les fichiers sur place, toujours de la même façon :
@@ -17,7 +17,7 @@ import pathlib
 import re
 import sys
 
-dossier = pathlib.Path(sys.argv[1] if len(sys.argv) > 1 else "notebook")
+dossier = pathlib.Path(sys.argv[1] if len(sys.argv) > 1 else "documents")
 
 URL = r"https://(?:drive|docs)\.google\.com/[^\s)\]>|;,]*"
 lien_md = re.compile(r"\[([^\]]*)\]\(" + URL + r"\)")   # [texte](lien) -> texte

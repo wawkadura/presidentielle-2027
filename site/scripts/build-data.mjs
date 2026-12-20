@@ -1,4 +1,4 @@
-// Prépare les données du site à partir des documents de ../notebook.
+// Prépare les données du site à partir des documents de ../documents.
 // Rien n'est réécrit : les textes et les chiffres sont repris tels quels des
 // fiches ; ce script ne fait que les découper et les ranger en JSON.
 // Usage : node scripts/build-data.mjs   (lancé tout seul avant dev et build)
@@ -10,15 +10,15 @@ import { ORGANISMES } from "../config/organismes.mjs";
 // Logos disponibles (téléchargés par `npm run logos`).
 const LOGOS = new Set(fs.existsSync(new URL("../public/logos/", import.meta.url)) ? fs.readdirSync(new URL("../public/logos/", import.meta.url)).map((f) => f.replace(/\.png$/, "")) : []);
 const RACINE = path.resolve(import.meta.dirname, "..");
-const NB = path.resolve(RACINE, "../notebook");
+const DOCS = path.resolve(RACINE, "../documents");
 const SORTIE = path.join(RACINE, "data");
 fs.mkdirSync(SORTIE, { recursive: true });
 
-const fichiers = fs.readdirSync(NB).filter((f) => f.endsWith(".md"));
-const lire = (f) => fs.readFileSync(path.join(NB, f), "utf8");
+const fichiers = fs.readdirSync(DOCS).filter((f) => f.endsWith(".md"));
+const lire = (f) => fs.readFileSync(path.join(DOCS, f), "utf8");
 const doc = (prefixe) => {
   const f = fichiers.find((x) => x.startsWith(prefixe + "_"));
-  if (!f) throw new Error(`document ${prefixe} introuvable dans notebook/`);
+  if (!f) throw new Error(`document ${prefixe} introuvable dans documents/`);
   return f;
 };
 const erreurs = [];
@@ -86,9 +86,9 @@ const nombre = (s) => {
   return Number(t);
 };
 
-// --- Sources (registre, annexe NB-A4) --------------------------------------
-const registre = tableaux(lire(doc("NB-A4"))).find((t) => t.entete[0] === "id" && t.entete.includes("institution"));
-if (!registre) erreurs.push("registre des sources introuvable dans NB-A4");
+// --- Sources (registre, annexe A4) --------------------------------------
+const registre = tableaux(lire(doc("A4"))).find((t) => t.entete[0] === "id" && t.entete.includes("institution"));
+if (!registre) erreurs.push("registre des sources introuvable dans l'annexe A4");
 const GARDER = ["id", "institution", "url_origine", "strate", "type", "orientation", "theme", "candidat", "date_donnees", "date_collecte", "fiabilite", "statut", "remarque"];
 const sources = (registre?.rangs || []).map((r) => {
   const o = {};
@@ -118,19 +118,19 @@ function organismes(texte) {
     .map((o) => ({ nom: o.nom, domaine: o.domaine, logo: LOGOS.has(o.domaine) }));
 }
 
-// --- Matrice candidats × thèmes (NB-61) ------------------------------------
+// --- Matrice candidats × thèmes (document 61) ----------------------------------
 const matrice = {};
-const nb61 = fiches(lire(doc("NB-61"))).find((f) => /Matrice des positions/.test(f.titre));
+const nb61 = fiches(lire(doc("61"))).find((f) => /Matrice des positions/.test(f.titre));
 for (const t of tableaux(nb61?.corps || "")) {
   const m = t.h2.match(/^Thème (\d\d)/);
   if (!m || t.entete[0] !== "Personne (parti)") continue;
   matrice[m[1]] = t.rangs.map((r) => Object.fromEntries(t.entete.map((k, j) => [k, r[j] ?? ""])));
 }
 
-// --- Thèmes (NB-41 à NB-52) ------------------------------------------------
+// --- Thèmes (documents 41 à 52) ----------------------------------------------
 const themes = [];
 for (let n = 41; n <= 52; n++) {
-  const f = doc(`NB-${n}`);
+  const f = doc(`${n}`);
   const texte = lire(f);
   const num = (texte.match(/^# Thème (\d\d)/m) || [])[1];
   const nom = (texte.match(/^# Thème \d\d : (.+)$/m) || [])[1];
@@ -151,7 +151,7 @@ for (let n = 41; n <= 52; n++) {
     candidats: matrice[num] || [],
     graphes,
   });
-  if (!matrice[num]) erreurs.push(`thème ${num} : pas de ligne dans la matrice NB-61`);
+  if (!matrice[num]) erreurs.push(`thème ${num} : pas de ligne dans la matrice (document 61)`);
 }
 
 function graphe(g) {
@@ -180,8 +180,8 @@ function graphe(g) {
   };
 }
 
-// --- Méthode (annexe NB-A1) -------------------------------------------------
-const methode = fiches(lire(doc("NB-A1")))[0];
+// --- Méthode (annexe A1) -----------------------------------------------
+const methode = fiches(lire(doc("A1")))[0];
 
 const ecrire = (nom, obj) => fs.writeFileSync(path.join(SORTIE, nom), JSON.stringify(obj));
 ecrire("themes.json", themes);
@@ -194,7 +194,7 @@ ecrire("methode.json", { titre: methode?.titre || "", md: methode?.corps || "" }
 const PUBLIC = path.join(RACINE, "public", "documents");
 fs.rmSync(PUBLIC, { recursive: true, force: true });
 fs.mkdirSync(PUBLIC, { recursive: true });
-for (const f of fichiers) fs.copyFileSync(path.join(NB, f), path.join(PUBLIC, f));
+for (const f of fichiers) fs.copyFileSync(path.join(DOCS, f), path.join(PUBLIC, f));
 
 // --- Données ouvertes (/api/) : lues par le serveur MCP et par qui veut -----
 // Un seul fichier, pour qu'une IA ou un script ait tout d'un coup.
@@ -205,7 +205,7 @@ for (const t of themes) for (const c of t.candidats) {
   if (m) partis.set(m[1], m[2]);
 }
 const candidats = [...partis.entries()].sort(([a], [b]) => a.localeCompare(b, "fr")).map(([nom, parti]) => {
-  const d = documents.find((x) => /^NB-(6[2-9]|7\d)_/.test(x.fichier) && sansAccent(x.titre).includes(sansAccent(nom)));
+  const d = documents.find((x) => /^(6[2-9]|7\d)_/.test(x.fichier) && sansAccent(x.titre).includes(sansAccent(nom)));
   return { nom, prenomNom: d ? d.titre.replace(/^Candidat\s*:\s*/, "") : nom, parti, fiche: d?.fichier || "" };
 });
 const API = path.join(RACINE, "public", "api");

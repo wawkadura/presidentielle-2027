@@ -224,13 +224,14 @@ const OUTILS = [
     inputSchema: {
       type: "object",
       properties: {
-        fichier: { type: "string", description: "Nom du fichier (NB-22_…md) ou son préfixe (NB-22)" },
+        fichier: { type: "string", description: "Nom du fichier (22_Bilan-Chirac-1995-2007.md) ou son numéro (22)" },
         page: { type: "number", description: "Facultatif : page à lire pour les longs documents (défaut 1)" },
       },
     },
     run: async (d, a, env) => {
       if (!a.fichier) return d.documents.map((x) => `- ${x.fichier} : ${x.titre}`).join("\n");
-      const f = d.documents.find((x) => x.fichier === a.fichier) || d.documents.find((x) => simple(x.fichier).startsWith(simple(a.fichier)));
+      const demande = String(a.fichier).replace(/^NB-/i, ""); // anciens noms « NB-22 » encore acceptés
+      const f = d.documents.find((x) => x.fichier === demande) || d.documents.find((x) => simple(x.fichier).startsWith(simple(demande)));
       if (!f) return erreur("Document inconnu. Appeler lire_document sans argument pour la liste.");
       const texte = await lireDocument(env, f.fichier);
       const taille = LIMITE - 2000, pages = Math.max(1, Math.ceil(texte.length / taille));

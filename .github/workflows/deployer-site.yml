@@ -6,9 +6,9 @@ name: Déployer le site
 on:
   push:
     branches: [main]
-    paths: ["site/**", "notebook/**", ".github/workflows/deployer-site.yml"]
+    paths: ["site/**", "documents/**", ".github/workflows/deployer-site.yml"]
   pull_request:
-    paths: ["site/**", "notebook/**", ".github/workflows/deployer-site.yml"]
+    paths: ["site/**", "documents/**", ".github/workflows/deployer-site.yml"]
   workflow_dispatch:
 
 concurrency:

@@ -6,7 +6,7 @@ Ce fichier est lu par les assistants de code et les agents IA : Codex, Cursor, G
 
 1. [`.claude/CLAUDE.md`](.claude/CLAUDE.md) : le but du dépôt, la règle « le fond d'abord », où chercher chaque sujet, les règles de réponse, la méthodologie et la procédure de mise à jour. **Ces règles s'appliquent à toi exactement comme à Claude**, même si le fichier dit « Claude ».
 2. [`.claude/MEMOIRE.md`](.claude/MEMOIRE.md) : la mémoire partagée du projet, c'est-à-dire les leçons déjà apprises.
-3. [`notebook/NB-00_Guide-du-notebook.md`](notebook/NB-00_Guide-du-notebook.md) : le plan de la base.
+3. [`documents/00_Guide-des-documents.md`](documents/00_Guide-des-documents.md) : le plan de la base.
 
 Si ton outil ne suit pas les liens tout seul, ouvre ces trois fichiers toi-même avant de répondre ou de modifier quoi que ce soit.
 
@@ -17,7 +17,7 @@ Si ton outil ne suit pas les liens tout seul, ouvre ces trois fichiers toi-même
 
 ## L'accès au Google Drive (MCP)
 
-Les documents de `notebook/` sont copiés depuis le Google Drive du projet, qui contient aussi la méthodologie complète. Pour le lire, branche le serveur MCP Google Drive :
+Les documents de `documents/` sont copiés depuis le Google Drive du projet, qui contient aussi la méthodologie complète. Pour le lire, branche le serveur MCP Google Drive :
 
 - adresse : `https://drivemcp.googleapis.com/mcp/v1` (serveur HTTP) ;
 - connexion avec ton propre compte Google : tu ne vois que ce que le responsable t'a partagé ;
@@ -33,11 +33,11 @@ Où le déclarer selon l'outil :
 | Codex | `~/.codex/config.toml` : section `[mcp_servers.google-drive]` avec `url = "https://drivemcp.googleapis.com/mcp/v1"` |
 | Autres | la configuration MCP de l'outil, avec l'adresse ci-dessus |
 
-Sans accès au Drive, tu peux quand même répondre aux questions à partir de `notebook/`. En revanche, tu ne peux pas renouveler les documents.
+Sans accès au Drive, tu peux quand même répondre aux questions à partir de `documents/`. En revanche, tu ne peux pas renouveler les documents.
 
 ## Rappels essentiels
 
-- **Le fond d'abord** : réponds sur les faits, chiffres, positions et bilans. Les annexes `NB-A1` à `NB-A4` (méthode) ne servent que pour une question de méthode.
+- **Le fond d'abord** : réponds sur les faits, chiffres, positions et bilans. Les annexes `A1` à `A4` (méthode) ne servent que pour une question de méthode.
 - **Neutralité** : aucun candidat recommandé, même traitement pour tous, ordre alphabétique pour les comparaisons, sources et dates citées.
-- **Jamais de modification à la main dans `notebook/`** : les corrections et les informations nouvelles passent par le corpus du Drive et sa méthodologie.
+- **Jamais de modification à la main dans `documents/`** : les corrections et les informations nouvelles passent par le corpus du Drive et sa méthodologie.
 - **Pas de commit ni de push sans l'accord explicite du responsable.**

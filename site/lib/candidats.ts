@@ -25,7 +25,7 @@ for (const t of themes) for (const c of t.candidats) {
 export const personnes: Personne[] = [...cles.entries()]
   .sort(([a], [b]) => a.localeCompare(b, "fr"))
   .map(([cle, parti], i) => {
-    const doc = documents.find((d) => /^NB-(6[2-9]|7\d)_/.test(d.fichier) && sansAccent(d.titre).includes(sansAccent(cle)));
+    const doc = documents.find((d) => /^(6[2-9]|7\d)_/.test(d.fichier) && sansAccent(d.titre).includes(sansAccent(cle)));
     const prenomNom = doc ? doc.titre.replace(/^Candidat\s*:\s*/, "") : cle;
     return { cle, nom: cle, prenomNom, parti, slug: slugifier(prenomNom), couleur: PALETTE[i % PALETTE.length], fichier: doc?.fichier };
   });
