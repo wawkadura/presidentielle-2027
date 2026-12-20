@@ -332,7 +332,8 @@ table.sources tr:target td { background: var(--ombre-zone-fond); }
 
 /* Tuiles */
 .tuile-picto { display: grid; place-items: center; width: 52px; height: 52px; border-radius: 14px; background: var(--isoloir); color: var(--outremer); transition: background 0.2s, color 0.2s; }
-.tuile:hover .tuile-picto { background: var(--outremer); color: #fff; }
+.tuile:hover .tuile-picto, .tuile:focus-visible .tuile-picto { background: var(--outremer); color: #fff; }
+.tuile:hover .tuile-picto .picto, .tuile:focus-visible .tuile-picto .picto { color: #fff; }
 .tuile-chiffre { display: flex; flex-direction: column; margin-top: auto; }
 .tuile-chiffre strong { font-size: 1.5rem; font-weight: 900; letter-spacing: -0.02em; color: var(--encre); }
 .tuile-pied { display: flex; gap: 6px; align-items: center; font-size: 0.8rem; color: var(--gris); border-top: 1px solid var(--trait); padding-top: 10px; }
