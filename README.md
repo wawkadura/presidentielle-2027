@@ -29,7 +29,7 @@ Le dossier [`notebook/`](notebook/) contient 61 documents au format Markdown.
 
 **Avec une IA dans le dépôt** (Claude Code, Codex, Cursor, Copilot, Gemini…) : ouvrir ce dossier. Claude lit automatiquement [`.claude/CLAUDE.md`](.claude/CLAUDE.md) ; les autres IA lisent [`AGENTS.md`](AGENTS.md) (ou `GEMINI.md`), qui les renvoie aux mêmes règles et à la mémoire partagée [`.claude/MEMOIRE.md`](.claude/MEMOIRE.md).
 
-**Sur le site** : le dossier [`site/`](site/) contient un site (Next.js) qui présente la base thème par thème : état des lieux, graphes interactifs, options en débat, propositions de chaque candidat, sources. Pour le voir sur son ordinateur : `cd site && npm install && npm run dev`. Il est en ligne sur https://election-2027.web.app (Firebase Hosting) ; pour le republier : `cd site && npm run deployer`. Les demandes envoyées depuis la page « Demandes » arrivent dans la base Firestore du projet Firebase et ne sont jamais publiées.
+**Sur le site** : le dossier [`site/`](site/) contient un site (Next.js) qui présente la base thème par thème : état des lieux, graphes interactifs, options en débat, propositions de chaque candidat, sources. Pour le voir sur son ordinateur : `cd site && npm install && npm run dev`. Il est en ligne sur https://election-2027.web.app (Firebase Hosting) ; il se republie tout seul à chaque envoi sur `main` (GitHub Actions), ou à la main avec `cd site && npm run deployer`. Les demandes envoyées depuis la page « Demandes » arrivent dans la base Firestore du projet Firebase et ne sont jamais publiées.
 
 **À la main** : commencer par [`NB-00_Guide-du-notebook.md`](notebook/NB-00_Guide-du-notebook.md).
 

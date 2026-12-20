@@ -1,0 +1,49 @@
+# Publie le site sur Firebase Hosting (https://election-2027.web.app)
+# à chaque envoi sur main qui touche le site ou les documents.
+# Sur une demande de fusion (pull request) : construit seulement, sans publier.
+name: Déployer le site
+
+on:
+  push:
+    branches: [main]
+    paths: ["site/**", "notebook/**", ".github/workflows/deployer-site.yml"]
+  pull_request:
+    paths: ["site/**", "notebook/**", ".github/workflows/deployer-site.yml"]
+  workflow_dispatch:
+
+concurrency:
+  group: deployer-site
+  cancel-in-progress: false
+
+jobs:
+  construire-et-publier:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    defaults:
+      run:
+        working-directory: site
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+          cache-dependency-path: site/package-lock.json
+
+      - name: Installer
+        run: npm ci
+
+      - name: Construire (vérifie aussi les données : 0 erreur attendue)
+        run: npm run build
+
+      - name: Publier sur Firebase Hosting
+        if: github.event_name != 'pull_request'
+        uses: FirebaseExtended/action-hosting-deploy@v0
+        with:
+          repoToken: ${{ secrets.GITHUB_TOKEN }}
+          firebaseServiceAccount: ${{ secrets.FIREBASE_SERVICE_ACCOUNT }}
+          projectId: edub-websites
+          entryPoint: site
+          channelId: live
