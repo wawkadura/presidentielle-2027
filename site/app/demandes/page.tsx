@@ -9,6 +9,7 @@ export default function Demandes() {
       <header className="page-tete">
         <h1>Faire une demande</h1>
         <p>Une source à ajouter, un candidat ou un sujet qui manque, une erreur à corriger : dites-le ici. Chaque demande est signée d&apos;un nom ou d&apos;un prénom.</p>
+        <p className="aide">C&apos;est le seul endroit du site où vous envoyez quelque chose. Le quiz et les comparaisons restent sur votre appareil.</p>
       </header>
       <ol className="parcours parcours-court">
         <li><span className="parcours-icone"><Icone nom="crayon" taille={26} /></span><strong>Vous envoyez</strong><span>votre demande, avec un lien si possible.</span></li>

@@ -28,6 +28,7 @@ export default function Layout({ children }: { children: React.ReactNode }) {
           <div>
             <p className="pied-titre">Présidentielle 2027</p>
             <p>Une base de faits non partisane. Elle ne soutient aucun candidat et ne donne aucune consigne de vote. Chaque fait est donné avec sa source et sa date.</p>
+            <p>Pas de compte, pas de publicité, pas de traceur. Ce que vous faites sur le site (quiz, curseurs, comparaisons) reste sur votre appareil. Seule exception : le formulaire <a href="/demandes/">Faire une demande</a>, que vous choisissez d&apos;envoyer.</p>
           </div>
           <p className="pied-maj">Données mises à jour le {SITE.miseAJour}.</p>
         </footer>

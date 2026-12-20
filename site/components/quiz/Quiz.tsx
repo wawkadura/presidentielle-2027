@@ -57,6 +57,9 @@ export default function Quiz({ d }: { d: DonneesQuiz }) {
 
   return (
     <div className="quiz" ref={haut}>
+      {etape !== "accueil" && (
+        <p className="quiz-local"><Icone nom="verif" taille={18} /><span><strong>Tout reste sur cet appareil.</strong> Vos réponses ne sont envoyées ni au site, ni à personne.</span></p>
+      )}
       {etape === "accueil" && (
         <header className="quiz-accueil">
           <p className="quiz-sur">Le quiz</p>

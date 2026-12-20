@@ -62,6 +62,7 @@ code { font-size: 0.85em; background: var(--isoloir); padding: 1px 5px; border-r
   padding: 48px clamp(16px, 4vw, 48px); background: var(--encre); color: #c9d0de; font-size: 0.95rem; margin-top: 96px;
 }
 .pied p { max-width: 60ch; margin: 0.3em 0; }
+.pied a { color: #fff; }
 .pied-titre { color: #fff; font-weight: 900; font-size: 1.3rem; letter-spacing: -0.02em; }
 
 /* Boutons */
@@ -986,3 +987,9 @@ button.case-prog[aria-pressed="true"] { background: var(--outremer); }
 .carte-defile { position: relative; }
 .face-bilan { grid-template-columns: repeat(auto-fit, minmax(140px, 1fr)); }
 @media (max-width: 760px) { .visage { width: calc(var(--t) + 20px); font-size: 0.56rem; } }
+
+/* Rappel « tout reste en local », visible à chaque étape du quiz */
+.quiz-local { display: flex; gap: 8px; align-items: flex-start; width: fit-content; max-width: 100%; margin: 0 0 20px; padding: 8px 14px; border: 1px solid var(--trait); border-radius: 999px; background: var(--papier); color: var(--gris); font-family: var(--f-titre); font-size: 0.88rem; line-height: 1.4; }
+.quiz-local svg { flex: none; color: var(--outremer); margin-top: 1px; }
+.quiz-local strong { color: var(--encre); }
+@media (max-width: 760px) { .quiz-local { border-radius: var(--r); font-size: 0.84rem; } }

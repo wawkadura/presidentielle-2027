@@ -12,6 +12,7 @@ export default function PageComparer() {
       <header className="page-tete">
         <h1>Comparer</h1>
         <p>Trois façons de voir ce que disent les candidats, d&apos;un coup d&apos;œil. Aucune note, aucun classement : seulement ce que les documents permettent d&apos;affirmer, et ce qu&apos;ils ne disent pas.</p>
+        <p className="aide">Vos choix sur cette page ne sont ni gardés ni envoyés : tout se passe sur votre appareil.</p>
         <p className="page-tete-lien"><a className="bouton" href="/quiz/">Et vous ? Faire le quiz</a></p>
       </header>
       <Comparer d={donneesQuiz} />

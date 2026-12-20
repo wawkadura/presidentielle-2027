@@ -184,7 +184,7 @@ export default function Methode() {
           <h2>Comment marche le quiz</h2>
           <p>Le <a href="/quiz/">quiz</a> est le seul endroit du site où un pourcentage apparaît à côté d&apos;un nom. Ce n&apos;est pas un classement du site : c&apos;est la comparaison entre vos réponses et ce que disent les documents. Voici ses règles.</p>
           <ul className="quiz-regles">
-            <li><strong>Tout reste chez vous.</strong> Vos réponses sont gardées dans votre navigateur. Elles ne sont envoyées ni au site, ni à personne. Le calcul se fait sur votre appareil.</li>
+            <li><strong>Tout reste chez vous.</strong> Vos réponses sont gardées dans votre navigateur. Elles ne sont envoyées ni au site, ni à personne. Le calcul se fait sur votre appareil. Pour les effacer : le bouton « Tout effacer et recommencer », en bas du résultat.</li>
             <li><strong>Les curseurs viennent des fiches.</strong> Chaque curseur reprend deux options de la partie « Les grandes options en débat » d&apos;un thème, avec leurs arguments et leurs objections, mot pour mot.</li>
             <li><strong>Une place = une preuve.</strong> Un candidat n&apos;est placé d&apos;un côté que si la fiche le nomme parmi ceux qui défendent cette option, ou si sa position publiée le dit. La preuve est affichée. Sans preuve, il n&apos;est pas placé : ce n&apos;est compté ni pour, ni contre.</li>
             <li><strong>Le calcul.</strong> Pour chaque curseur commun, même place = 100 % d&apos;accord, bouts opposés = 0 %. Le résultat est la moyenne. Vos sujets prioritaires pèsent jusqu&apos;à {donneesQuiz.reglages.poidsMax} fois plus.</li>
