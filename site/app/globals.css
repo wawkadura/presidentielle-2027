@@ -321,14 +321,24 @@ table.sources tr:target td { background: var(--ombre-zone-fond); }
 .page > .trombi .carte-parti { font-size: 0.85rem; }
 
 /* Calendrier */
-.calendrier { background: var(--encre); color: #fff; padding: 22px clamp(16px, 5vw, 72px); }
+.calendrier { background: var(--encre); color: #fff; padding: 28px clamp(16px, 5vw, 72px) 30px; }
 .calendrier ol { list-style: none; margin: 0 auto; padding: 0; max-width: 1136px; display: grid; grid-template-columns: repeat(3, 1fr); position: relative; }
-.calendrier ol::before { content: ""; position: absolute; left: 22px; right: 22px; top: 21px; height: 2px; background: repeating-linear-gradient(90deg, #8d96ab 0 6px, transparent 6px 12px); }
-.calendrier li { position: relative; display: grid; grid-template-columns: 44px 1fr; grid-template-rows: auto auto; column-gap: 10px; align-items: center; font-family: var(--f-titre); }
-.calendrier .icone { grid-row: span 2; width: 44px; height: 44px; padding: 10px; border-radius: 50%; background: var(--outremer); color: #fff; position: relative; }
-.calendrier .cal-aujourdhui .icone { background: #fff; color: var(--encre); }
-.calendrier strong { font-size: 1.1rem; }
-.calendrier span { color: #c9d0de; font-size: 0.88rem; }
+.calendrier ol::before { content: ""; position: absolute; left: calc(100% / 6); right: calc(100% / 6); top: 23px; height: 2px; background: repeating-linear-gradient(90deg, #5d6782 0 8px, transparent 8px 14px); }
+.calendrier li { position: relative; display: flex; flex-direction: column; align-items: center; text-align: center; gap: 3px; font-family: var(--f-titre); }
+.calendrier .icone { width: 48px; height: 48px; padding: 12px; margin-bottom: 10px; border-radius: 50%; background: var(--outremer); color: #fff; position: relative; box-shadow: 0 0 0 8px var(--encre); }
+.calendrier .cal-aujourdhui .icone { background: #fff; color: var(--encre); box-shadow: 0 0 0 8px var(--encre), 0 0 0 11px rgba(255, 255, 255, 0.18); }
+.calendrier strong { font-size: 1.15rem; line-height: 1.2; }
+.calendrier span { color: #aeb6c8; font-size: 0.88rem; }
+@media (max-width: 640px) {
+  .calendrier { padding-block: 22px; }
+  .calendrier ol { grid-template-columns: 1fr; gap: 34px; }
+  .calendrier ol::before { left: 23px; right: auto; top: 24px; bottom: 24px; width: 2px; height: auto; background: repeating-linear-gradient(180deg, #5d6782 0 8px, transparent 8px 14px); }
+  .calendrier li { display: grid; grid-template-columns: 48px 1fr; grid-template-rows: auto auto; column-gap: 14px; row-gap: 2px; align-items: center; text-align: left; }
+  .calendrier .icone { grid-row: span 2; margin: 0; box-shadow: 0 0 0 5px var(--encre); }
+  .calendrier .cal-aujourdhui .icone { box-shadow: 0 0 0 5px var(--encre), 0 0 0 8px rgba(255, 255, 255, 0.18); }
+  .calendrier strong { align-self: end; }
+  .calendrier span { align-self: start; }
+}
 
 /* Tuiles */
 .tuile-picto { display: grid; place-items: center; width: 52px; height: 52px; border-radius: 14px; background: var(--isoloir); color: var(--outremer); transition: background 0.2s, color 0.2s; }
@@ -597,8 +607,6 @@ table.sources tr:target td { background: var(--ombre-zone-fond); }
   .carte img { width: 56px; height: 56px; }
   .carte-nom { font-size: 0.8rem; }
   .carte-parti { display: none; }
-  .calendrier ol { grid-template-columns: 1fr; gap: 12px; }
-  .calendrier ol::before { display: none; }
   .couches, .ia { grid-template-columns: 1fr; }
   .options-liste { grid-template-columns: 1fr; }
   .champs-demande { grid-template-columns: 1fr; }
