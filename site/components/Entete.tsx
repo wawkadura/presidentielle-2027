@@ -5,6 +5,8 @@ import { usePathname } from "next/navigation";
 const LIENS = [
   { href: "/themes/", texte: "Thèmes" },
   { href: "/candidats/", texte: "Candidats" },
+  { href: "/comparer/", texte: "Comparer" },
+  { href: "/quiz/", texte: "Quiz" },
   { href: "/methodologie/", texte: "Méthode" },
   { href: "/sources/", texte: "Sources" },
   { href: "/acces/", texte: "Données" },

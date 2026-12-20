@@ -3,6 +3,7 @@ import Icone from "@/components/Icone";
 import Picto from "@/components/Picto";
 import { methode, themes, sources, documents, nomTheme } from "@/lib/data";
 import { personnes } from "@/lib/candidats";
+import { donneesQuiz } from "@/lib/quiz";
 
 export const metadata = { title: "Méthode" };
 
@@ -169,7 +170,7 @@ export default function Methode() {
             <article className="piege">
               <div className="piege-icone"><Icone nom="podium" taille={40} /></div>
               <h3>Le classement</h3>
-              <p>Pas de note, pas de score, pas de « meilleur candidat ». Le site montre ; vous décidez selon vos priorités.</p>
+              <p>Pas de note, pas de « meilleur candidat ». Le site montre ; vous décidez selon vos priorités. Une seule exception, assumée : <a href="#quiz">le quiz</a>, qui compare vos propres réponses aux positions documentées.</p>
             </article>
             <article className="piege">
               <div className="piege-icone"><Icone nom="balance" taille={40} /></div>
@@ -177,6 +178,20 @@ export default function Methode() {
               <p>Mêmes questions pour tous, mais une affirmation mal étayée n&apos;est pas présentée comme aussi solide qu&apos;un fait vérifié par dix sources.</p>
             </article>
           </div>
+        </section>
+
+        <section className="m-bloc" id="quiz">
+          <h2>Comment marche le quiz</h2>
+          <p>Le <a href="/quiz/">quiz</a> est le seul endroit du site où un pourcentage apparaît à côté d&apos;un nom. Ce n&apos;est pas un classement du site : c&apos;est la comparaison entre vos réponses et ce que disent les documents. Voici ses règles.</p>
+          <ul className="quiz-regles">
+            <li><strong>Tout reste chez vous.</strong> Vos réponses sont gardées dans votre navigateur. Elles ne sont envoyées ni au site, ni à personne. Le calcul se fait sur votre appareil.</li>
+            <li><strong>Les curseurs viennent des fiches.</strong> Chaque curseur reprend deux options de la partie « Les grandes options en débat » d&apos;un thème, avec leurs arguments et leurs objections, mot pour mot.</li>
+            <li><strong>Une place = une preuve.</strong> Un candidat n&apos;est placé d&apos;un côté que si la fiche le nomme parmi ceux qui défendent cette option, ou si sa position publiée le dit. La preuve est affichée. Sans preuve, il n&apos;est pas placé : ce n&apos;est compté ni pour, ni contre.</li>
+            <li><strong>Le calcul.</strong> Pour chaque curseur commun, même place = 100 % d&apos;accord, bouts opposés = 0 %. Le résultat est la moyenne. Vos sujets prioritaires pèsent jusqu&apos;à {donneesQuiz.reglages.poidsMax} fois plus.</li>
+            <li><strong>Pas de pourcentage sans matière.</strong> En dessous de {donneesQuiz.reglages.minCommunes} curseurs en commun, aucun pourcentage n&apos;est affiché pour la personne.</li>
+            <li><strong>Toujours les deux côtés.</strong> Pour la personne la plus proche comme pour la plus éloignée, vous lisez sa position, ses arguments et les objections qu&apos;on lui fait.</li>
+          </ul>
+          <p><strong>Les limites.</strong> {donneesQuiz.questions.length} curseurs ne résument pas un programme. Ranger une personne d&apos;un côté simplifie sa position : ce rangement est un choix d&apos;édition, vérifiable ligne par ligne. Les candidats qui ont publié un programme détaillé sont placés sur plus de curseurs que les autres. Le quiz n&apos;est pas un conseil de vote.</p>
         </section>
 
         <section className="m-bloc">

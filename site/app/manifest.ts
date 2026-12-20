@@ -26,6 +26,7 @@ export default function manifest(): MetadataRoute.Manifest {
     shortcuts: [
       { name: "Thèmes", url: "/themes/", icons: [{ src: "/icones/icone-192.png", sizes: "192x192" }] },
       { name: "Candidats", url: "/candidats/", icons: [{ src: "/icones/icone-192.png", sizes: "192x192" }] },
+      { name: "Le quiz", url: "/quiz/", icons: [{ src: "/icones/icone-192.png", sizes: "192x192" }] },
       { name: "Faire une demande", url: "/demandes/", icons: [{ src: "/icones/icone-192.png", sizes: "192x192" }] },
     ],
   };
