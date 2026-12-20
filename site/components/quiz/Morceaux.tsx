@@ -78,6 +78,8 @@ function CeQuIlDit({ q, d, p, fermer }: { q: Question; d: DonneesQuiz; p: Person
 // Un curseur : les deux directions, et les visages placés là où les documents les mettent.
 // Cinq places, comme pour le lecteur : tout à fait, plutôt, entre les deux, plutôt, tout à fait.
 // Un visage se touche : on lit alors ce que la personne dit sur cette question.
+const CRANS = ["Tout à fait", "Plutôt", "Entre les deux", "Plutôt", "Tout à fait"];
+
 export function Axe({ q, d, moi, vedette }: { q: Question; d: DonneesQuiz; moi?: number | null; vedette?: string }) {
   const [qui, setQui] = useState<string | null>(null);
   const personnes = d.personnes;
@@ -92,32 +94,35 @@ export function Axe({ q, d, moi, vedette }: { q: Question; d: DonneesQuiz; moi?:
       })}
     </ul>
   );
-  const cote = (classe: string, texte: string, niveaux: [number, string][]) => {
-    const pleins = niveaux.filter(([v]) => de(v).length);
-    return (
-      <div className={`axe-cote ${classe}`}>
-        <p className="axe-texte">{texte}</p>
-        {pleins.length === 0 ? <p className="axe-vide">Personne, dans les documents lus</p> : (
-          <div className="axe-niveaux">
-            {pleins.map(([v, nom]) => <div key={v} className="axe-niveau"><span className="axe-niveau-nom">{nom}</span>{visages(de(v))}</div>)}
-          </div>
-        )}
-      </div>
-    );
-  };
-  const milieu = de(0);
   const reserves = q.positions.filter((x) => x.reserve);
   const ouvert = qui ? personnes.find((p) => p.cle === qui) : undefined;
+  const aMoi = moi !== null && moi !== undefined;
+  // Une frise à cinq crans, à distance égale : les visages au-dessus du trait, « Vous » sur le trait.
   return (
     <div className={`axe axe-${q.type}`}>
-      <div className={`axe-cotes${milieu.length ? " avec-milieu" : ""}`}>
-        {cote("axe-g", q.gauche, [[-2, "Tout à fait"], [-1, "Plutôt"]])}
-        {milieu.length > 0 && <div className="axe-cote axe-m"><p className="axe-texte">Entre les deux</p>{visages(milieu)}</div>}
-        {cote("axe-d", q.droite, [[1, "Plutôt"], [2, "Tout à fait"]])}
+      <div className="axe-poles">
+        <p className="axe-pole axe-pole-g">{q.gauche}</p>
+        <p className="axe-pole axe-pole-d">{q.droite}</p>
       </div>
-      <div className="axe-piste" aria-hidden="true">
-        <i /><i /><i /><i /><i />
-        {moi !== null && moi !== undefined && <span className="axe-moi" style={{ "--x": `${(moi + 2) * 25}%` } as React.CSSProperties}>Vous</span>}
+      <div className="axe-frise">
+        <div className="axe-cols">
+          {CRANS.map((_, i) => {
+            const v = i - 2;
+            const liste = de(v);
+            return (
+              <div key={v} className={`axe-col axe-col-${v < 0 ? "g" : v > 0 ? "d" : "m"}`}>
+                {liste.length > 0 && <><span className="sr-only">{placeEnClair(q, v)} :</span>{visages(liste)}</>}
+              </div>
+            );
+          })}
+        </div>
+        <div className="axe-piste" aria-hidden="true">
+          <i /><i /><i /><i /><i />
+          {aMoi && <span className="axe-moi" style={{ "--x": `${10 + (moi + 2) * 20}%` } as React.CSSProperties}>Vous</span>}
+        </div>
+        <ol className="axe-crans" aria-hidden="true">
+          {CRANS.map((c, i) => <li key={i} className={aMoi && moi + 2 === i ? "ici" : undefined}>{c}</li>)}
+        </ol>
       </div>
       {moi !== null && moi !== undefined && <p className="sr-only">Votre réponse : {placeEnClair(q, moi)}.</p>}
       {absents.length > 0 && (
