@@ -3,6 +3,7 @@
 import { useMemo, useState } from "react";
 import type { Graphe as G } from "@/lib/data";
 import { PRESIDENCES } from "@/config/site.mjs";
+import { Organismes } from "@/components/Logo";
 
 // Palette neutre (Okabe-Ito, lisible par les daltoniens) : aucune couleur de parti.
 const COULEURS = ["#0072B2", "#E69F00", "#009E73", "#CC79A7", "#56B4E9", "#D55E00", "#666666", "#F0E442"];
@@ -89,6 +90,7 @@ export default function Graphe({ g }: { g: G }) {
         <label><input type="checkbox" checked={zero} onChange={(e) => setZero(e.target.checked)} /> Axe à partir de zéro</label>
         <label><input type="checkbox" checked={mandats} onChange={(e) => setMandats(e.target.checked)} /> Présidences</label>
       </div>
+      {g.note && <p className="avertissement">{g.note}</p>}
       {!zero && <p className="avertissement">Axe zoomé : les écarts paraissent plus grands qu&apos;ils ne sont.</p>}
 
       <svg viewBox={`0 0 ${L} ${H}`} role="img" aria-label={`${g.titre}, ${debut}-${fin}`}
@@ -138,6 +140,7 @@ export default function Graphe({ g }: { g: G }) {
       </div>
 
       <p className="source">
+        {g.organismes?.length ? <Organismes liste={g.organismes} max={4} /> : null}
         Source : {g.source}{g.date ? `, données du ${g.date}` : ""} ; fiche <a className="src" href={`/sources/#${g.src}`}>{g.src}</a>
         {g.url && /^https?:\/\//.test(g.url.split(" ")[0]) && <> ; <a href={g.url.split(" ")[0]} target="_blank" rel="noreferrer">source d&apos;origine</a></>}
       </p>

@@ -1,37 +1,220 @@
 import Markdown from "@/components/Markdown";
-import { methode } from "@/lib/data";
+import Icone from "@/components/Icone";
+import Picto from "@/components/Picto";
+import { methode, themes, sources, documents, nomTheme } from "@/lib/data";
+import { personnes } from "@/lib/candidats";
 
 export const metadata = { title: "Méthode" };
 
+const RUBRIQUES = ["Position résumée", "Mesure phare", "Chiffrage annoncé", "Source primaire", "Date"];
+const rempli = (v?: string) => !!v && v !== "—" && !/^non (documenté|relevé|publié)/i.test(v);
+const nbGraphes = themes.reduce((n, t) => n + t.graphes.length, 0);
+const compte = (k: string, v: string) => sources.filter((s) => s[k] === v).length;
+
+const ETAPES = [
+  ["collecte", "Collecter", "On part des sources primaires : statistique publique (Insee, Eurostat…), textes de loi, programmes publiés. La presse et les think tanks ne servent qu'à repérer les angles morts, toujours par paires de sensibilités opposées."],
+  ["tri", "Classer", "Chaque source reçoit trois étiquettes visibles : sa strate (quel poids comme preuve), sa fiabilité (note sur 5 critères) et son orientation (déclarée, jamais devinée)."],
+  ["verif", "Vérifier", "Chaque affirmation est découpée, qualifiée, confrontée à la source primaire et à la meilleure critique, puis reçoit un verdict factuel, jamais politique."],
+  ["grille", "Rédiger", "Les informations sont rangées dans des fiches au même gabarit : même plan pour les 12 thèmes, mêmes rubriques pour les 12 candidats."],
+  ["oeil", "Contrôler", "Des contrôles automatiques vérifient la cohérence de toutes les fiches avant chaque mise à jour. La méthode prévoit aussi une relecture par plusieurs IA de familles différentes et par deux personnes."],
+  ["maj", "Publier et corriger", "Le site est mis à jour à partir de la base. Toute correction laisse une trace : ancienne version, erreur, source, nouvelle version, date."],
+];
+
+const VERDICTS = [
+  ["pour", "Confirmé"], ["pour", "Globalement confirmé, chiffre imprécis"], ["info", "Dépend fortement des hypothèses"],
+  ["inconnu", "Causalité non établie"], ["contre", "Données contradictoires"], ["inconnu", "Non vérifiable à ce stade"],
+];
+
 export default function Methode() {
+  const total = sources.length;
   return (
-    <div className="page lecture">
-      <header className="page-tete">
-      <h1>Méthode</h1>
-      <p>Une neutralité parfaite n&apos;existe pas : choisir un chiffre, un graphe ou un ordre, c&apos;est déjà faire un choix. Ce site ne prétend pas l&apos;éviter. Il s&apos;engage à faire <strong>les mêmes choix pour tout le monde</strong>, à les <strong>montrer</strong>, et à laisser le lecteur les <strong>modifier</strong>.</p>
+    <div className="methode">
+      <header className="methode-hero">
+        <div className="methode-hero-in">
+          <h1>Comment ce site est fabriqué</h1>
+          <p>Une neutralité parfaite n&apos;existe pas : choisir un chiffre, un graphe ou un ordre, c&apos;est déjà faire un choix. Ce site s&apos;engage à faire <strong>les mêmes choix pour tout le monde</strong>, à les <strong>montrer</strong>, et à vous laisser les <strong>modifier</strong>.</p>
+          <ul className="compteurs">
+            <li><strong>{total}</strong><span>sources</span></li>
+            <li><strong>330</strong><span>fiches vérifiées</span></li>
+            <li><strong>{documents.length}</strong><span>documents</span></li>
+            <li><strong>{nbGraphes}</strong><span>graphes</span></li>
+            <li><strong>{themes.length} × {personnes.length}</strong><span>thèmes × candidats</span></li>
+          </ul>
+        </div>
       </header>
 
-      <h2>Les règles d&apos;affichage du site</h2>
-      <ol className="regles">
-        <li><strong>Même structure pour chaque thème</strong> : état des lieux, chiffres, options en débat, propositions des candidats, questions pour comparer, sources et limites.</li>
-        <li><strong>Même grille pour chaque candidat</strong> : mêmes rubriques, même place. Une information absente est écrite « non documenté dans les sources », jamais omise en silence.</li>
-        <li><strong>Ordre des candidats tiré au sort</strong> à chaque visite ; l&apos;ordre alphabétique reste disponible.</li>
-        <li><strong>Indicateurs officiels</strong> (Insee, Eurostat, Banque de France, ministères…), repris tels quels des fiches sources, sans indice ni note maison.</li>
-        <li><strong>Toute la période disponible</strong> est affichée par défaut ; le lecteur peut la restreindre lui-même.</li>
-        <li><strong>Axe à partir de zéro</strong> par défaut ; s&apos;il est zoomé, le graphe le signale.</li>
-        <li><strong>Les présidences sont toutes affichées de la même façon</strong>, sans attribuer une courbe à une seule personne.</li>
-        <li><strong>Une couleur par candidat, sans couleur de parti</strong> : les couleurs sont attribuées dans l&apos;ordre alphabétique, dans une palette choisie pour n&apos;évoquer aucun camp. Les courbes des graphes utilisent une palette lisible par les daltoniens.</li>
-        <li><strong>Chaque graphe dit pourquoi il est là</strong>, d&apos;où viennent les chiffres et à quelle date, et permet de voir et télécharger les données brutes.</li>
-        <li><strong>Chaque option en débat</strong> est présentée avec ses arguments et ses critiques, chacun attribué à qui l&apos;avance.</li>
-        <li><strong>Aucun classement, aucun score, aucune recommandation.</strong></li>
-      </ol>
+      <div className="page">
+        <section className="m-bloc">
+          <h2>Le principe : trois couches qui ne se mélangent pas</h2>
+          <div className="couches">
+            <div className="couche couche-faits"><Icone nom="stat" taille={30} /><h3>Les faits</h3><p>Le droit, les statistiques publiques, les votes, les programmes tels que publiés. Les mêmes pour tout le monde.</p><span className="ou">Sur ce site</span></div>
+            <div className="couche couche-persp"><Icone nom="bulle" taille={30} /><h3>Les points de vue</h3><p>Analyses, chiffrages, critiques. Toujours attribués à qui les avance, et confrontés à l&apos;avis opposé.</p><span className="ou">Sur ce site, étiquetés</span></div>
+            <div className="couche couche-valeurs"><Icone nom="personne" taille={30} /><h3>Vos valeurs</h3><p>Ce qui compte le plus pour vous, vos lignes rouges. Personne ne peut les choisir à votre place.</p><span className="ou">Chez vous</span></div>
+          </div>
+        </section>
 
-      <h2>La méthode complète du corpus</h2>
-      <p>Comment les sources ont été choisies, vérifiées, classées par strate, par orientation et par fiabilité. Texte repris tel quel de l&apos;annexe du projet.</p>
-      <details>
-        <summary>{methode.titre || "Méthodologie unifiée"}</summary>
-        <Markdown md={methode.md} />
-      </details>
+        <section className="m-bloc">
+          <h2>Le chemin d&apos;une information, étape par étape</h2>
+          <ol className="etapes">
+            {ETAPES.map(([ic, titre, texte], i) => (
+              <li key={titre}>
+                <span className="etape-num">{i + 1}</span>
+                <span className="etape-icone"><Icone nom={ic} taille={28} /></span>
+                <h3>{titre}</h3>
+                <p>{texte}</p>
+              </li>
+            ))}
+          </ol>
+        </section>
+
+        <section className="m-bloc">
+          <h2>Exemple : vérifier une promesse</h2>
+          <div className="exemple">
+            <p className="exemple-citation"><Icone nom="bulle" taille={24} /> « Notre réforme créera 500 000 emplois, augmentera les salaires et ne coûtera rien. »</p>
+            <p className="aide">On ne juge pas la phrase en bloc : on la découpe en trois affirmations, et chacune est vérifiée séparément.</p>
+            <ol className="exemple-morceaux">
+              <li><strong>Créera 500 000 emplois</strong><span>C&apos;est une prévision : sur quelle étude repose-t-elle ? Qu&apos;en disent des sources indépendantes ?</span></li>
+              <li><strong>Augmentera les salaires</strong><span>C&apos;est un lien de cause à effet : est-il établi ? Salaire brut, net, ou pouvoir d&apos;achat ?</span></li>
+              <li><strong>Ne coûtera rien</strong><span>C&apos;est un chiffrage : par qui, avec quelles hypothèses ? Y a-t-il un chiffrage indépendant ?</span></li>
+            </ol>
+            <p className="aide">Chaque morceau reçoit un verdict factuel :</p>
+            <ul className="verdicts">{VERDICTS.map(([ic, v]) => <li key={v}><Icone nom={ic} taille={18} /> {v}</li>)}</ul>
+          </div>
+        </section>
+
+        <section className="m-bloc">
+          <h2>D&apos;où viennent les {total} sources</h2>
+          <p className="aide">La strate dit quel poids une source a comme preuve. La grande majorité sont des faits et du droit.</p>
+          <div className="barre" role="img" aria-label="Répartition des sources par strate">
+            {[["A", "Faits et droit"], ["B", "Engagements déclarés"], ["C", "Modélisations, chiffrages"], ["D", "Presse, sondages"]].map(([k, nom]) => {
+              const n = compte("strate", k);
+              return <span key={k} className={`barre-part strate-fond-${k}`} style={{ flexGrow: n }}><strong>{n}</strong> {nom}</span>;
+            })}
+          </div>
+          <div className="barre barre-fiab" role="img" aria-label="Répartition des sources par fiabilité">
+            {["A", "B", "C"].map((k) => {
+              const n = compte("fiabilite", k);
+              return <span key={k} className={`barre-part fiab-fond-${k}`} style={{ flexGrow: n }}><strong>{n}</strong> fiabilité {k}</span>;
+            })}
+          </div>
+          <p className="aide">Aucune source notée D ou E n&apos;est utilisée. <a href="/sources/">Voir toutes les sources, avec leurs logos</a>.</p>
+        </section>
+
+        <section className="m-bloc">
+          <h2>Ce qui a été rempli, candidat par candidat</h2>
+          <p className="aide">Chaque case : combien des 5 rubriques (position, mesure phare, chiffrage, source, date) sont documentées pour ce candidat sur ce thème. Les cases claires sont des manques, montrés tels quels.</p>
+          <div className="matrice-defile">
+            <table className="matrice">
+              <thead>
+                <tr><th />{themes.map((t) => <th key={t.num} title={nomTheme(t)}><Picto num={t.num} taille={22} /></th>)}</tr>
+              </thead>
+              <tbody>
+                {personnes.map((p) => (
+                  <tr key={p.slug}>
+                    <th>
+                      <a href={`/candidats/${p.slug}/`} style={{ "--c": p.couleur } as React.CSSProperties}>
+                        {/* eslint-disable-next-line @next/next/no-img-element */}
+                        <img src={`/candidats/${p.slug}.jpg`} alt="" width={28} height={28} />{p.prenomNom}
+                      </a>
+                    </th>
+                    {themes.map((t) => {
+                      const c = t.candidats.find((x) => x["Personne (parti)"].startsWith(p.cle + " ("));
+                      const n = c ? RUBRIQUES.filter((r) => rempli(c[r])).length : 0;
+                      return <td key={t.num} className={`niveau-${n}`} title={`${p.prenomNom}, ${nomTheme(t)} : ${n} rubriques sur 5`}>{n}</td>;
+                    })}
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+          <p className="legende-matrice"><span className="niveau-0">0</span><span className="niveau-2">2</span><span className="niveau-4">4</span><span className="niveau-5">5</span> rubriques documentées sur 5</p>
+        </section>
+
+        <section className="m-bloc">
+          <h2>Les pièges qu&apos;on évite</h2>
+          <div className="pieges">
+            <article className="piege">
+              <div className="mini-graphes" aria-hidden="true">
+                <svg viewBox="0 0 120 70"><path d="M8 62h108M8 8v54" stroke="#5b6476" fill="none" /><path d="M12 50 L40 30 L70 38 L112 12" stroke="#c0307a" strokeWidth="3" fill="none" /><text x="60" y="8" textAnchor="middle" fontSize="9" fill="#8a5a00">axe coupé</text></svg>
+                <svg viewBox="0 0 120 70"><path d="M8 62h108M8 8v54" stroke="#5b6476" fill="none" /><path d="M12 40 L40 36 L70 38 L112 33" stroke="#2f3fc6" strokeWidth="3" fill="none" /><text x="60" y="8" textAnchor="middle" fontSize="9" fill="#1e9a5f">axe à zéro</text></svg>
+              </div>
+              <h3>Le graphe qui exagère</h3>
+              <p>Un axe qui ne part pas de zéro grossit les écarts. Nos graphes partent de zéro ; si vous zoomez, un message le signale.</p>
+            </article>
+            <article className="piege">
+              <div className="piege-icone"><Icone nom="calendrier" taille={40} /></div>
+              <h3>La période choisie exprès</h3>
+              <p>En choisissant bien les années, on fait dire n&apos;importe quoi à une courbe. Par défaut, toute la période disponible est affichée ; c&apos;est vous qui la réduisez.</p>
+            </article>
+            <article className="piege">
+              <div className="piege-icone"><Icone nom="des" taille={40} /></div>
+              <h3>Le premier de la liste</h3>
+              <p>Être affiché en premier avantage. L&apos;ordre des candidats est tiré au sort à chaque visite ; l&apos;ordre alphabétique reste disponible.</p>
+            </article>
+            <article className="piege">
+              <div className="piege-icone"><Icone nom="palette" taille={40} /></div>
+              <h3>Les couleurs qui orientent</h3>
+              <p>Aucune couleur de parti. Chaque candidat a une couleur donnée par ordre alphabétique ; les courbes sont lisibles par les personnes daltoniennes.</p>
+            </article>
+            <article className="piege">
+              <div className="piege-icone"><Icone nom="trou" taille={40} /></div>
+              <h3>Le silence</h3>
+              <p>Une information absente n&apos;est jamais cachée : elle est écrite « non documenté dans les sources », en orange, pour tout le monde pareil.</p>
+            </article>
+            <article className="piege">
+              <div className="piege-icone"><Icone nom="sondage" taille={40} /></div>
+              <h3>Le sondage isolé</h3>
+              <p>Un écart de 1 à 3 points n&apos;est jamais lu comme une avance : la marge d&apos;erreur est d&apos;environ ±3 points pour 1 000 personnes interrogées.</p>
+            </article>
+            <article className="piege">
+              <div className="piege-icone"><Icone nom="podium" taille={40} /></div>
+              <h3>Le classement</h3>
+              <p>Pas de note, pas de score, pas de « meilleur candidat ». Le site montre ; vous décidez selon vos priorités.</p>
+            </article>
+            <article className="piege">
+              <div className="piege-icone"><Icone nom="balance" taille={40} /></div>
+              <h3>La fausse égalité</h3>
+              <p>Mêmes questions pour tous, mais une affirmation mal étayée n&apos;est pas présentée comme aussi solide qu&apos;un fait vérifié par dix sources.</p>
+            </article>
+          </div>
+        </section>
+
+        <section className="m-bloc">
+          <h2>Ce qui est écarté, sans exception</h2>
+          <ul className="exclusions">
+            <li><Icone nom="contre" taille={20} /> Les sondages sans notice déposée à la Commission des sondages, et les « consultations en ligne » non représentatives</li>
+            <li><Icone nom="contre" taille={20} /> Les contenus sponsorisés, les tracts non sourcés, les blogs anonymes</li>
+            <li><Icone nom="contre" taille={20} /> Les extraits vidéo courts coupés de leur contexte</li>
+            <li><Icone nom="contre" taille={20} /> Les tribunes qui attaquent une personne plutôt qu&apos;une idée</li>
+            <li><Icone nom="contre" taille={20} /> Les polémiques « à chaud » : rien n&apos;entre avant deux jours</li>
+          </ul>
+        </section>
+
+        <section className="m-bloc">
+          <h2>Plusieurs IA qui se contrôlent entre elles</h2>
+          <p className="aide">Des IA aident à rassembler et rédiger. Pour limiter leurs biais, la méthode prévoit qu&apos;aucune ne relise son propre travail.</p>
+          <ol className="ia">
+            <li><Icone nom="fiche" taille={26} /><strong>Une IA rédige</strong><span>la synthèse, à partir des seules sources du corpus.</span></li>
+            <li><Icone nom="collecte" taille={26} /><strong>Une autre cherche</strong><span>les oublis, les contre-arguments manquants, les biais.</span></li>
+            <li><Icone nom="balance" taille={26} /><strong>Une troisième vérifie</strong><span>la neutralité des mots et le traitement égal des candidats.</span></li>
+          </ol>
+          <p className="aide">Règle prévue : chaque phrase est comparée à ses sources, et si moins de 95 % sont confirmées, la fiche est réécrite à la main. Les comparaisons entre deux candidats sont refaites en inversant l&apos;ordre, et parfois avec les noms masqués.</p>
+        </section>
+
+        <section className="m-bloc">
+          <h2>Une erreur ? Une source manquante ?</h2>
+          <p>Toute demande est vérifiée avec la même méthode avant d&apos;être ajoutée. <a className="bouton" href="/demandes/"><Icone nom="crayon" taille={18} />Faire une demande</a></p>
+        </section>
+
+        <section className="m-bloc">
+          <h2>Le texte complet de la méthode</h2>
+          <p className="aide">Pour aller au bout du détail : le document de référence, repris tel quel.</p>
+          <details>
+            <summary>{methode.titre || "Méthodologie unifiée"}</summary>
+            <Markdown md={methode.md} />
+          </details>
+        </section>
+      </div>
     </div>
   );
 }

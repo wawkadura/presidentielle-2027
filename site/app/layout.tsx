@@ -23,6 +23,7 @@ export default function Layout({ children }: { children: React.ReactNode }) {
             <a href="/methodologie/">Méthode</a>
             <a href="/sources/">Sources</a>
             <a href="/acces/">Données</a>
+            <a href="/demandes/" className="nav-demande">Demandes</a>
           </nav>
         </header>
         <main id="contenu">{children}</main>

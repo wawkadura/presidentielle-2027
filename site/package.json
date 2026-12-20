@@ -8,7 +8,8 @@
     "dev": "next dev",
     "prebuild": "node scripts/build-data.mjs",
     "build": "next build",
-    "deployer": "npm run build && firebase deploy --only hosting"
+    "deployer": "npm run build && firebase deploy --only hosting",
+    "logos": "node scripts/logos.mjs"
   },
   "dependencies": {
     "marked": "^18.4.2",

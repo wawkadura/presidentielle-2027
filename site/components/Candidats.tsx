@@ -39,6 +39,7 @@ export default function Candidats({ liste, infos }: { liste: Candidat[]; infos: 
           return (
             <article key={c["Personne (parti)"]} className="bulletin" style={{ "--c": info?.couleur ?? "#777", "--i": i } as React.CSSProperties}>
               <header>
+                {info && <img className="bulletin-photo" src={`/candidats/${info.slug}.jpg`} alt="" width={72} height={72} />}
                 <h3><a href={info ? `/candidats/${info.slug}/` : undefined}>{info?.prenomNom ?? c["Personne (parti)"]}</a></h3>
                 <p className="bulletin-parti">{info?.parti}</p>
               </header>

@@ -1,0 +1,24 @@
+rules_version = '2';
+// Demandes envoyées depuis la page « Demandes » du site election-2027.
+// Écriture seule, champs contrôlés ; personne ne peut lire depuis le site :
+// le responsable lit les demandes dans la console Firebase.
+service cloud.firestore {
+  match /databases/{database}/documents {
+    match /demandes/{id} {
+      allow read, update, delete: if false;
+      allow create: if request.resource.data.keys().hasOnly(['type', 'nom', 'contact', 'sujet', 'message', 'lien', 'page', 'date', 'statut'])
+        && request.resource.data.type in ['source', 'candidat', 'sujet', 'correction', 'autre']
+        && request.resource.data.nom is string && request.resource.data.nom.size() >= 2 && request.resource.data.nom.size() <= 80
+        && request.resource.data.message is string && request.resource.data.message.size() >= 10 && request.resource.data.message.size() <= 4000
+        && request.resource.data.get('contact', '') is string && request.resource.data.get('contact', '').size() <= 120
+        && request.resource.data.get('sujet', '') is string && request.resource.data.get('sujet', '').size() <= 200
+        && request.resource.data.get('lien', '') is string && request.resource.data.get('lien', '').size() <= 500
+        && request.resource.data.get('page', '') is string && request.resource.data.get('page', '').size() <= 200
+        && request.resource.data.statut == 'nouvelle'
+        && request.resource.data.date == request.time;
+    }
+    match /{autre=**} {
+      allow read, write: if false;
+    }
+  }
+}

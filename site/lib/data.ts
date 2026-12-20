@@ -6,8 +6,9 @@ import methodeJson from "@/data/methode.json";
 
 export type Serie = { nom: string; points: [number, number][] };
 export type Graphe = {
-  id: string; titre: string; unite: string; pourquoi: string; src: string;
+  id: string; titre: string; unite: string; pourquoi: string; note?: string; src: string;
   source: string; date: string; url: string; series: Serie[];
+  organismes?: { nom: string; domaine: string; logo?: boolean }[];
 };
 export type Candidat = Record<string, string>;
 export type Section = { titre: string; md: string };
@@ -18,7 +19,7 @@ export type Theme = {
   candidats: Candidat[];
   graphes: Graphe[];
 };
-export type Source = Record<string, string>;
+export type Source = Record<string, string> & { organismes: { nom: string; domaine: string; logo?: boolean }[] };
 
 export const themes = themesJson as unknown as Theme[];
 export const sources = sourcesJson as unknown as Source[];

@@ -3,7 +3,7 @@ export const SITE = {
   titre: "Présidentielle 2027",
   // Lien public, en lecture seule, vers le Google Drive du projet. À remplir
   // seulement quand le responsable a décidé de le partager.
-  lienDrive: "",
+  lienDrive: "https://drive.google.com/drive/folders/1jpY4F8-s29voRQpr2Sh5QwWBPzZXx9TI?usp=sharing",
   // Dépôt GitHub (à remplir s'il devient public).
   lienDepot: "",
   miseAJour: "14 décembre 2026",
@@ -17,3 +17,11 @@ export const PRESIDENCES = [
   { nom: "Hollande", debut: 2012.37, fin: 2017.37 },
   { nom: "Macron", debut: 2017.37, fin: 2027.0 },
 ];
+
+// Envoi des demandes (page Demandes) : base Firestore du projet Firebase.
+// La clé web Firebase est publique par conception ; ce sont les règles
+// (firestore.rules) qui n'autorisent que l'ajout d'une demande bien formée.
+export const DEMANDES = {
+  projet: "edub-websites",
+  cleWeb: "AIzaSyCd9vQ8WfMr4yRSV6GatvtEaPPuo7fKmoA",
+};

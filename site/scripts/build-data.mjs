@@ -5,7 +5,10 @@
 import fs from "node:fs";
 import path from "node:path";
 import { GRAPHES } from "../config/graphes.mjs";
+import { ORGANISMES } from "../config/organismes.mjs";
 
+// Logos disponibles (téléchargés par `npm run logos`).
+const LOGOS = new Set(fs.existsSync(new URL("../public/logos/", import.meta.url)) ? fs.readdirSync(new URL("../public/logos/", import.meta.url)).map((f) => f.replace(/\.png$/, "")) : []);
 const RACINE = path.resolve(import.meta.dirname, "..");
 const NB = path.resolve(RACINE, "../notebook");
 const SORTIE = path.join(RACINE, "data");
@@ -101,7 +104,19 @@ for (const f of fichiers.sort()) {
   documents.push({ fichier: f, titre: (texte.match(/^# (.+)$/m) || [])[1] || f });
   for (const fi of fiches(texte)) if (/^SRC-/.test(fi.id) && !titres[fi.id]) titres[fi.id] = fi.titre;
 }
-for (const s of sources) s.titre = titres[s.id] || "";
+for (const s of sources) {
+  s.titre = titres[s.id] || "";
+  s.organismes = organismes(`${s.institution} ${s.url_origine}`);
+}
+
+// Organismes cités dans un texte (institution, adresse) → [{ nom, domaine }],
+// sans doublon, dans l'ordre de la liste ORGANISMES.
+function organismes(texte) {
+  const vus = new Set();
+  return ORGANISMES.filter((o) => o.motif.test(texte) || texte.includes(o.domaine))
+    .filter((o) => !vus.has(o.nom) && vus.add(o.nom))
+    .map((o) => ({ nom: o.nom, domaine: o.domaine, logo: LOGOS.has(o.domaine) }));
+}
 
 // --- Matrice candidats × thèmes (NB-61) ------------------------------------
 const matrice = {};
@@ -156,10 +171,11 @@ function graphe(g) {
   });
   const sourceFiche = sources.find((s) => s.id === g.src);
   return {
-    id: g.id, titre: g.titre, unite: g.unite, pourquoi: g.pourquoi, src: g.src,
+    id: g.id, titre: g.titre, unite: g.unite, pourquoi: g.pourquoi, note: g.note || "", src: g.src,
     source: fi.meta.auteur_ou_institution || sourceFiche?.institution || "",
     date: fi.meta.date_donnees || sourceFiche?.date_donnees || "",
     url: sourceFiche?.url_origine || "",
+    organismes: organismes(`${fi.meta.auteur_ou_institution || ""} ${sourceFiche?.institution || ""}`),
     series,
   };
 }
