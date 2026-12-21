@@ -9,7 +9,8 @@ Le script modifie les fichiers sur place, toujours de la même façon :
      docs.google.com) sont retirés ; le texte du lien et le chemin du fichier
      dans le corpus sont gardés ;
   2. les noms listés dans outils/noms-prives.txt (un par ligne ; fichier
-     local, exclu du dépôt) sont remplacés par « le responsable du projet ».
+     local, exclu du dépôt) sont remplacés par « le responsable du projet »,
+     y compris en minuscules dans un nom de fichier (« le-responsable »).
 Il ne touche à rien d'autre : faits, chiffres, sources publiques et dates
 restent identiques. Sortie : le nombre de remplacements par catégorie.
 """
@@ -47,7 +48,9 @@ def un_nom(texte, PRENOM):
     texte = re.sub(r"\bpar " + PRENOM + r"\b", "par le responsable du projet", texte)
     texte = debut_phrase.sub(lambda m: m.group(1) + "Le responsable du projet", texte)
     texte = re.sub(r"\b" + PRENOM + r"\b", "le responsable du projet", texte)
-    return texte, n
+    # le nom écrit en minuscules dans un nom de fichier (« a-recuperer-par-xxx.md »)
+    texte, k = re.subn(r"(?<=[-_])" + PRENOM.lower() + r"(?![a-z])", "le-responsable", texte)
+    return texte, n + k
 
 
 total = {"liens Drive": 0, "prénom": 0}

@@ -857,9 +857,11 @@ button.case:hover { transform: scale(1.12); border-color: var(--encre); }
 .case b { font-weight: 800; }
 .case-decl { background: repeating-linear-gradient(135deg, var(--outremer) 0 4px, #8a94e0 4px 8px); }
 .case-presse { background: var(--papier); color: var(--outremer); }
+.case-parti { background: radial-gradient(circle, #8a94e0 1.5px, transparent 2px) 0 0 / 7px 7px var(--papier); color: var(--outremer); }
 .case-rien { background: var(--papier); border: 2px dashed #c3cada; }
 .case.actif, button.case[aria-pressed="true"] { box-shadow: 0 0 0 3px #fff, 0 0 0 6px var(--encre); border-color: var(--encre); }
 button.case-presse[aria-pressed="true"], button.case-rien[aria-pressed="true"] { background: var(--papier); color: var(--outremer); }
+button.case-parti[aria-pressed="true"] { background: radial-gradient(circle, #8a94e0 1.5px, transparent 2px) 0 0 / 7px 7px var(--papier); color: var(--outremer); }
 button.case-prog[aria-pressed="true"] { background: var(--outremer); }
 .carte-legende { list-style: none; padding: 0; margin: 8px 0 18px; display: flex; flex-wrap: wrap; gap: 8px 20px; font-family: var(--f-titre); font-size: 0.85rem; color: var(--gris); }
 .carte-legende li { display: flex; gap: 8px; align-items: center; }

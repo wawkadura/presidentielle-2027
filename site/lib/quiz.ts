@@ -115,7 +115,8 @@ function construire(): DonneesQuiz {
         const cite = morceaux(qui).find(nomme);
         return { ...commun, opt: preuve, cite: cite ? enLigne(sansRenvois(cite)) : undefined };
       }
-      if (!l || /aucune position/i.test(l["Statut"])) erreur(q.id, `${cle} n'a pas de position relevée sur le thème ${q.theme}`);
+      // Un texte du parti seul ne place jamais la personne (choix D-22 et D-23).
+      if (!l || /aucune position|texte du parti/i.test(l["Statut"])) erreur(q.id, `${cle} n'a pas de position relevée sur le thème ${q.theme}`);
       if (!espaces(l["Position résumée"]).includes(espaces(preuve.fiche))) erreur(q.id, `l'extrait « ${preuve.fiche} » n'est plus dans la position de ${cle}`);
       return { ...commun, fiche: preuve.fiche };
     });

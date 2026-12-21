@@ -48,9 +48,10 @@ const STATUTS: [RegExp, string, string][] = [
   [/programme/i, "prog", "Programme publié"],
   [/déclaration/i, "decl", "Déclaration publique"],
   [/presse/i, "presse", "Connu par la presse seulement"],
+  [/texte du parti/i, "parti", "Texte du parti seulement, pas du candidat"],
   [/./, "rien", "Aucune position relevée"],
 ];
-const statutDe = (s: string) => STATUTS.find(([r]) => r.test(/aucune position/i.test(s) ? "" : s)) ?? STATUTS[3];
+const statutDe = (s: string) => STATUTS.find(([r]) => r.test(/aucune position/i.test(s) ? "" : s)) ?? STATUTS[STATUTS.length - 1];
 
 export function CartePositions({ d }: { d: DonneesQuiz }) {
   const [ordre, setOrdre] = useState<PersonneQuiz[]>(d.personnes);

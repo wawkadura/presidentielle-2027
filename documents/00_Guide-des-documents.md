@@ -48,19 +48,19 @@ Ces documents rassemblent une base de faits pour comprendre l'élection préside
 | `52_Theme-12-numerique-ia.md` | Thème 12 : numérique et intelligence artificielle | 2 | 48 ko |
 | `53_Themes-recueils-communs.md` | Thèmes : recueils communs à plusieurs thèmes | 2 | 20 ko |
 | `60_Candidats-recensement-eligibilite.md` | Candidats : recensement, éligibilité, primaires, résultats de référence | 10 | 263 ko |
-| `61_Candidats-matrice-themes.md` | Candidats : matrice candidats × thèmes | 2 | 172 ko |
-| `62_Candidat-Nathalie-Arthaud.md` | Candidat : Nathalie Arthaud | 1 | 20 ko |
-| `63_Candidat-Gabriel-Attal.md` | Candidat : Gabriel Attal | 4 | 53 ko |
-| `64_Candidat-Nicolas-Dupont-Aignan.md` | Candidat : Nicolas Dupont-Aignan | 1 | 21 ko |
-| `65_Candidat-Raphael-Glucksmann.md` | Candidat : Raphaël Glucksmann | 4 | 43 ko |
-| `66_Candidat-Marine-Le-Pen.md` | Candidat : Marine Le Pen | 3 | 35 ko |
-| `67_Candidat-David-Lisnard.md` | Candidat : David Lisnard | 4 | 38 ko |
-| `68_Candidat-Jean-Luc-Melenchon.md` | Candidat : Jean-Luc Mélenchon | 3 | 46 ko |
-| `69_Candidat-Edouard-Philippe.md` | Candidat : Édouard Philippe | 5 | 80 ko |
-| `70_Candidat-Bruno-Retailleau.md` | Candidat : Bruno Retailleau | 4 | 56 ko |
-| `71_Candidat-Fabien-Roussel.md` | Candidat : Fabien Roussel | 4 | 38 ko |
-| `72_Candidat-Dominique-de-Villepin.md` | Candidat : Dominique de Villepin | 3 | 38 ko |
-| `73_Candidat-Eric-Zemmour.md` | Candidat : Éric Zemmour | 3 | 38 ko |
+| `61_Candidats-matrice-themes.md` | Candidats : matrice candidats × thèmes | 2 | 338 ko |
+| `62_Candidat-Nathalie-Arthaud.md` | Candidat : Nathalie Arthaud | 2 | 66 ko |
+| `63_Candidat-Gabriel-Attal.md` | Candidat : Gabriel Attal | 6 | 509 ko |
+| `64_Candidat-Nicolas-Dupont-Aignan.md` | Candidat : Nicolas Dupont-Aignan | 2 | 85 ko |
+| `65_Candidat-Raphael-Glucksmann.md` | Candidat : Raphaël Glucksmann | 5 | 116 ko |
+| `66_Candidat-Marine-Le-Pen.md` | Candidat : Marine Le Pen | 4 | 120 ko |
+| `67_Candidat-David-Lisnard.md` | Candidat : David Lisnard | 5 | 141 ko |
+| `68_Candidat-Jean-Luc-Melenchon.md` | Candidat : Jean-Luc Mélenchon | 4 | 169 ko |
+| `69_Candidat-Edouard-Philippe.md` | Candidat : Édouard Philippe | 6 | 166 ko |
+| `70_Candidat-Bruno-Retailleau.md` | Candidat : Bruno Retailleau | 5 | 367 ko |
+| `71_Candidat-Fabien-Roussel.md` | Candidat : Fabien Roussel | 5 | 127 ko |
+| `72_Candidat-Dominique-de-Villepin.md` | Candidat : Dominique de Villepin | 4 | 147 ko |
+| `73_Candidat-Eric-Zemmour.md` | Candidat : Éric Zemmour | 4 | 124 ko |
 | `80_Chiffrages-des-programmes.md` | Chiffrages des programmes | 4 | 37 ko |
 | `81_Sondages-premier-tour.md` | Sondages : premier tour | 2 | 1273 ko |
 | `82_Sondages-second-tour-moyennes-popularite.md` | Sondages : second tour, moyennes, popularité, fiabilité, notices | 13 | 323 ko |
@@ -74,9 +74,9 @@ Ces documents rassemblent une base de faits pour comprendre l'élection préside
 | Document | Contenu | Fiches | Taille |
 |---|---|---|---|
 | `A1_Annexe-methode-unifiee.md` | Annexe méthode : méthodologie unifiée du projet | 1 | 79 ko |
-| `A2_Annexe-regles-choix-et-protocoles.md` | Annexe méthode : règles, registre des choix, charte, guides et protocoles | 15 | 134 ko |
-| `A3_Annexe-registres-contradictions-corrections.md` | Annexe méthode : contradictions entre sources, points à revérifier, état des documents, journal des corrections | 7 | 189 ko |
-| `A4_Annexe-liste-des-sources.md` | Annexe méthode : liste de toutes les sources du corpus (registre des sources) | 1 | 175 ko |
+| `A2_Annexe-regles-choix-et-protocoles.md` | Annexe méthode : règles, registre des choix, charte, guides et protocoles | 15 | 135 ko |
+| `A3_Annexe-registres-contradictions-corrections.md` | Annexe méthode : contradictions entre sources, points à revérifier, état des documents, journal des corrections | 8 | 317 ko |
+| `A4_Annexe-liste-des-sources.md` | Annexe méthode : liste de toutes les sources du corpus (registre des sources) | 1 | 185 ko |
 
 ## Note technique : correspondance fiche du corpus → document
 
@@ -308,47 +308,60 @@ Ces documents rassemblent une base de faits pour comprendre l'élection préside
 | `40-candidats/recensement/B_FICHE_NA_CAMPAGNE_NA_2026-12-10_B_v3_Recensement-des-candidatures.csv` | `60_Candidats-recensement-eligibilite.md` |
 | `40-candidats/recensement/B_FICHE_NA_CAMPAGNE_NA_2026-12-10_B_v3_Recensement-des-candidatures.md` | `60_Candidats-recensement-eligibilite.md` |
 | `40-candidats/recensement/B_PRES_NA_CAMPAGNE_Asselineau_2026-12-12_B_v1_Recueil-Asselineau-renvoi-en-proces.md` | `60_Candidats-recensement-eligibilite.md` |
-| `40-candidats/D_FICHE_NA_CAMPAGNE_NA_2026-12-12_B_v5_Matrice-candidats-themes.csv` | `61_Candidats-matrice-themes.md` |
-| `40-candidats/D_FICHE_NA_CAMPAGNE_NA_2026-12-12_B_v5_Matrice-candidats-themes.md` | `61_Candidats-matrice-themes.md` |
-| `40-candidats/arthaud/B_FICHE_NA_CAMPAGNE_Arthaud_2026-12-13_B_v2_Dossier-Arthaud.md` | `62_Candidat-Nathalie-Arthaud.md` |
+| `40-candidats/D_FICHE_NA_CAMPAGNE_NA_2026-12-12_B_v6_Matrice-candidats-themes.csv` | `61_Candidats-matrice-themes.md` |
+| `40-candidats/D_FICHE_NA_CAMPAGNE_NA_2026-12-12_B_v6_Matrice-candidats-themes.md` | `61_Candidats-matrice-themes.md` |
+| `40-candidats/arthaud/B_FICHE_NA_CAMPAGNE_Arthaud_2026-12-13_B_v3_Dossier-Arthaud.md` | `62_Candidat-Nathalie-Arthaud.md` |
+| `40-candidats/arthaud/B_PROG_EG_CAMPAGNE_Arthaud_2026-12-21_B_v1_Recueil-Arthaud-programme-2027-releve-a-la-source.md` | `62_Candidat-Nathalie-Arthaud.md` |
 | `40-candidats/attal/A_PRIM_C_CAMPAGNE_Attal_2026-12-12_B_v1_Recueil-Attal-HATVP-fiche-nominative-meetings-d-octobre-et-enquete-ingerence.md` | `63_Candidat-Gabriel-Attal.md` |
 | `40-candidats/attal/A_PRIM_C_CAMPAGNE_Attal_2026-12-12_B_v1_Recueil-Attal-livret-2026-decret-2024-124-PPL-448-et-HATVP.md` | `63_Candidat-Gabriel-Attal.md` |
-| `40-candidats/attal/B_FICHE_C_CAMPAGNE_Attal_2026-12-12_B_v3_Dossier-Attal.md` | `63_Candidat-Gabriel-Attal.md` |
+| `40-candidats/attal/B_FICHE_C_CAMPAGNE_Attal_2026-12-12_B_v4_Dossier-Attal.md` | `63_Candidat-Gabriel-Attal.md` |
 | `40-candidats/attal/B_INST_C_CAMPAGNE_Attal_2026-12-12_A_v1_Recueil-Attal-fonctions-gouvernementales.md` | `63_Candidat-Gabriel-Attal.md` |
-| `40-candidats/dupont-aignan/B_FICHE_NA_CAMPAGNE_Dupont-Aignan_2026-12-13_B_v1_Dossier-Dupont-Aignan.md` | `64_Candidat-Nicolas-Dupont-Aignan.md` |
+| `40-candidats/attal/B_PROG_C_CAMPAGNE_Attal_2026-12-21_B_v1_Recueil-Attal-224-mesures-du-site-de-campagne.md` | `63_Candidat-Gabriel-Attal.md` |
+| `40-candidats/attal/B_PROG_C_CAMPAGNE_Attal_2026-12-21_B_v1_Recueil-Attal-programme-2027-releve-a-la-source.md` | `63_Candidat-Gabriel-Attal.md` |
+| `40-candidats/dupont-aignan/B_FICHE_NA_CAMPAGNE_Dupont-Aignan_2026-12-13_B_v2_Dossier-Dupont-Aignan.md` | `64_Candidat-Nicolas-Dupont-Aignan.md` |
+| `40-candidats/dupont-aignan/B_PROG_D_CAMPAGNE_Dupont-Aignan_2026-12-21_B_v1_Recueil-Dupont-Aignan-programme-2027-releve-a-la-source.md` | `64_Candidat-Nicolas-Dupont-Aignan.md` |
 | `40-candidats/glucksmann/A_PRIM_G_CAMPAGNE_Glucksmann_2026-12-12_B_v1_Recueil-Glucksmann-simulateur-livret-100-jours-votes-Parlement-europeen-et-enquete-ingerence.md` | `65_Candidat-Raphael-Glucksmann.md` |
-| `40-candidats/glucksmann/B_FICHE_G_CAMPAGNE_Glucksmann_2026-12-12_B_v3_Dossier-Glucksmann.md` | `65_Candidat-Raphael-Glucksmann.md` |
+| `40-candidats/glucksmann/B_FICHE_G_CAMPAGNE_Glucksmann_2026-12-12_B_v4_Dossier-Glucksmann.md` | `65_Candidat-Raphael-Glucksmann.md` |
 | `40-candidats/glucksmann/B_INST_G_CAMPAGNE_Glucksmann_2026-12-12_B_v1_Recueil-Glucksmann-HATVP-et-programme-europeen.md` | `65_Candidat-Raphael-Glucksmann.md` |
 | `40-candidats/glucksmann/B_PROG_G_CAMPAGNE_Glucksmann_2026-11-09_B_v1_Recueil-Glucksmann-livret-Revolution-ecologique-100-premiers-jours.md` | `65_Candidat-Raphael-Glucksmann.md` |
+| `40-candidats/glucksmann/B_PROG_G_CAMPAGNE_Glucksmann_2026-12-21_B_v1_Recueil-Glucksmann-programme-2027-releve-a-la-source.md` | `65_Candidat-Raphael-Glucksmann.md` |
 | `40-candidats/le-pen/A_PRIM_ED_CAMPAGNE_Le-Pen_2026-12-12_B_v1_Recueil-Le-Pen-RN-statuts-contre-budget-2026-equipe-de-campagne-et-enquetes-parquet.md` | `66_Candidat-Marine-Le-Pen.md` |
-| `40-candidats/le-pen/B_FICHE_ED_CAMPAGNE_Le-Pen_2026-12-12_B_v4_Dossier-Le-Pen.md` | `66_Candidat-Marine-Le-Pen.md` |
+| `40-candidats/le-pen/B_FICHE_ED_CAMPAGNE_Le-Pen_2026-12-12_B_v5_Dossier-Le-Pen.md` | `66_Candidat-Marine-Le-Pen.md` |
+| `40-candidats/le-pen/B_PROG_ED_CAMPAGNE_Le-Pen_2026-12-21_B_v1_Recueil-Le-Pen-programme-2027-releve-a-la-source.md` | `66_Candidat-Marine-Le-Pen.md` |
 | `40-candidats/le-pen/D_PRES_ED_CAMPAGNE_Le-Pen_2024-07-09_C_v2_Recueil-Le-Pen-information-judiciaire-campagne-2022.md` | `66_Candidat-Marine-Le-Pen.md` |
 | `40-candidats/lisnard/A_PRIM_NA_CAMPAGNE_Lisnard_2025-02-20_A_v1_Recueil-Lisnard-Cannes-projet-de-deliberation-budget-2025-taux-communaux.md` | `67_Candidat-David-Lisnard.md` |
 | `40-candidats/lisnard/A_PRIM_NA_CAMPAGNE_Lisnard_2026-12-12_B_v1_Recueil-Lisnard-site-Nouvelle-Energie-et-annonce-de-candidature.md` | `67_Candidat-David-Lisnard.md` |
-| `40-candidats/lisnard/B_FICHE_NA_CAMPAGNE_Lisnard_2026-12-12_B_v3_Dossier-Lisnard.md` | `67_Candidat-David-Lisnard.md` |
+| `40-candidats/lisnard/B_FICHE_NA_CAMPAGNE_Lisnard_2026-12-12_B_v4_Dossier-Lisnard.md` | `67_Candidat-David-Lisnard.md` |
 | `40-candidats/lisnard/B_PROG_NA_CAMPAGNE_Lisnard_2026-12-12_B_v1_Recueil-Lisnard-Nouvelle-Energie-et-programme-europeen.md` | `67_Candidat-David-Lisnard.md` |
+| `40-candidats/lisnard/B_PROG_NA_CAMPAGNE_Lisnard_2026-12-21_B_v1_Recueil-Lisnard-programme-2027-releve-a-la-source.md` | `67_Candidat-David-Lisnard.md` |
 | `40-candidats/melenchon/A_INST_EG_CAMPAGNE_Melenchon_2026-12-12_B_v1_Recueil-Melenchon-HATVP-declarations-2014-2020-jugement-Bobigny-et-enquetes-LFI.md` | `68_Candidat-Jean-Luc-Melenchon.md` |
-| `40-candidats/melenchon/B_FICHE_EG_CAMPAGNE_Melenchon_2026-12-12_B_v4_Dossier-Melenchon.md` | `68_Candidat-Jean-Luc-Melenchon.md` |
+| `40-candidats/melenchon/B_FICHE_EG_CAMPAGNE_Melenchon_2026-12-12_B_v5_Dossier-Melenchon.md` | `68_Candidat-Jean-Luc-Melenchon.md` |
 | `40-candidats/melenchon/B_PROG_EG_CAMPAGNE_Melenchon_2026-12-12_B_v1_Recueil-Melenchon-comptes-publics-decret-2000-HATVP-et-procedures.md` | `68_Candidat-Jean-Luc-Melenchon.md` |
+| `40-candidats/melenchon/B_PROG_EG_CAMPAGNE_Melenchon_2026-12-21_B_v1_Recueil-Melenchon-programme-2027-releve-a-la-source.md` | `68_Candidat-Jean-Luc-Melenchon.md` |
 | `40-candidats/philippe/A_PRIM_C_CAMPAGNE_Philippe_2026-11-18_B_v2_Recueil-Philippe-programme-Croire-en-nous-volume-1.md` | `69_Candidat-Edouard-Philippe.md` |
 | `40-candidats/philippe/A_PRIM_C_CAMPAGNE_Philippe_2026-12-12_B_v1_Recueil-Philippe-49-3-retraites-2020-et-HATVP.md` | `69_Candidat-Edouard-Philippe.md` |
 | `40-candidats/philippe/A_PRIM_C_CAMPAGNE_Philippe_2026-12-12_B_v1_Recueil-Philippe-comite-de-campagne-decret-2018-487-jugement-TA-Rouen-et-enquete-ingerence.md` | `69_Candidat-Edouard-Philippe.md` |
-| `40-candidats/philippe/B_FICHE_C_CAMPAGNE_Philippe_2026-12-12_B_v4_Dossier-Philippe.md` | `69_Candidat-Edouard-Philippe.md` |
+| `40-candidats/philippe/B_FICHE_C_CAMPAGNE_Philippe_2026-12-12_B_v5_Dossier-Philippe.md` | `69_Candidat-Edouard-Philippe.md` |
 | `40-candidats/philippe/B_PRES_C_DEFENSE_Philippe_2026-12-12_B_v1_Recueil-Philippe-deplacement-a-Kiev.md` | `69_Candidat-Edouard-Philippe.md` |
+| `40-candidats/philippe/B_PROG_C_CAMPAGNE_Philippe_2026-12-21_B_v1_Recueil-Philippe-programme-2027-complement-par-theme.md` | `69_Candidat-Edouard-Philippe.md` |
 | `40-candidats/retailleau/A_PRIM_D_CAMPAGNE_Retailleau_2026-12-12_B_v1_Recueil-Retailleau-decrets-Interieur-circulaires-2025-HATVP-livrets-LR.md` | `70_Candidat-Bruno-Retailleau.md` |
-| `40-candidats/retailleau/B_FICHE_D_CAMPAGNE_Retailleau_2026-12-12_B_v4_Dossier-Retailleau.md` | `70_Candidat-Bruno-Retailleau.md` |
+| `40-candidats/retailleau/B_FICHE_D_CAMPAGNE_Retailleau_2026-12-12_B_v5_Dossier-Retailleau.md` | `70_Candidat-Bruno-Retailleau.md` |
 | `40-candidats/retailleau/B_INST_D_IMMIGRATION_Retailleau_2026-12-12_B_v1_Recueil-Retailleau-circulaires-et-programme-europeen.md` | `70_Candidat-Bruno-Retailleau.md` |
+| `40-candidats/retailleau/B_PROG_D_CAMPAGNE_Retailleau_2026-12-21_B_v1_Recueil-Retailleau-programme-2027-releve-a-la-source.md` | `70_Candidat-Bruno-Retailleau.md` |
 | `50-chiffrages/B_CHIF_D_CHIFFRAGE_Retailleau_2026-10-12_B_v1_Recueil-Retailleau-plan-Retablir-l-ordre-dans-les-comptes-publics.md` | `70_Candidat-Bruno-Retailleau.md` |
 | `40-candidats/roussel/A_INST_G_CAMPAGNE_Roussel_2026-12-12_B_v1_Recueil-Roussel-HATVP-liste-publique-des-declarations.md` | `71_Candidat-Fabien-Roussel.md` |
 | `40-candidats/roussel/A_INST_G_CAMPAGNE_Roussel_2026-12-12_B_v1_Recueil-Roussel-declarations-HATVP-2017-2022-et-enquete-PNF.md` | `71_Candidat-Fabien-Roussel.md` |
-| `40-candidats/roussel/B_FICHE_G_CAMPAGNE_Roussel_2026-12-12_B_v3_Dossier-Roussel.md` | `71_Candidat-Fabien-Roussel.md` |
+| `40-candidats/roussel/B_FICHE_G_CAMPAGNE_Roussel_2026-12-12_B_v4_Dossier-Roussel.md` | `71_Candidat-Fabien-Roussel.md` |
 | `40-candidats/roussel/B_PRES_G_CAMPAGNE_Roussel_2026-12-12_B_v1_Recueil-Roussel-mandataire-PPL-432-soutien-Renaud.md` | `71_Candidat-Fabien-Roussel.md` |
+| `40-candidats/roussel/B_PROG_G_CAMPAGNE_Roussel_2026-12-21_B_v1_Recueil-Roussel-programme-2027-releve-a-la-source.md` | `71_Candidat-Fabien-Roussel.md` |
 | `40-candidats/villepin/A_PRIM_NA_CAMPAGNE_Villepin_2026-12-12_B_v1_Recueil-Villepin-ONU-2003-49-3-2006-Clearstream-Strasbourg-HATVP.md` | `72_Candidat-Dominique-de-Villepin.md` |
 | `40-candidats/villepin/A_PRIM_NA_CAMPAGNE_Villepin_2026-12-12_C_v1_Recueil-Villepin-presse-sur-l-information-judiciaire-de-Strasbourg.md` | `72_Candidat-Dominique-de-Villepin.md` |
-| `40-candidats/villepin/B_FICHE_NA_CAMPAGNE_Villepin_2026-12-12_B_v3_Dossier-Villepin.md` | `72_Candidat-Dominique-de-Villepin.md` |
+| `40-candidats/villepin/B_FICHE_NA_CAMPAGNE_Villepin_2026-12-12_B_v4_Dossier-Villepin.md` | `72_Candidat-Dominique-de-Villepin.md` |
+| `40-candidats/villepin/B_PROG_NA_CAMPAGNE_Villepin_2026-12-21_B_v1_Recueil-Villepin-programme-2027-releve-a-la-source.md` | `72_Candidat-Dominique-de-Villepin.md` |
 | `40-candidats/zemmour/A_PRIM_ED_CAMPAGNE_Zemmour_2026-12-12_B_v1_Recueil-Zemmour-arrets-de-cassation-2025-2026-programme-2022-HATVP.md` | `73_Candidat-Eric-Zemmour.md` |
 | `40-candidats/zemmour/A_PRIM_ED_CAMPAGNE_Zemmour_2026-12-12_B_v1_Recueil-Zemmour-decisions-de-cassation-2026-et-entretiens-BFMTV.md` | `73_Candidat-Eric-Zemmour.md` |
-| `40-candidats/zemmour/B_FICHE_ED_CAMPAGNE_Zemmour_2026-12-12_B_v4_Dossier-Zemmour.md` | `73_Candidat-Eric-Zemmour.md` |
+| `40-candidats/zemmour/B_FICHE_ED_CAMPAGNE_Zemmour_2026-12-12_B_v5_Dossier-Zemmour.md` | `73_Candidat-Eric-Zemmour.md` |
+| `40-candidats/zemmour/B_PROG_ED_CAMPAGNE_Zemmour_2026-12-21_B_v1_Recueil-Zemmour-programme-2027-releve-a-la-source.md` | `73_Candidat-Eric-Zemmour.md` |
 | `50-chiffrages/A_CHIF_NA_CHIFFRAGE_NA_2026-04-30_A_v1_Recueil-OFCE-Revue-194-perspectives-2026-2027-France.md` | `80_Chiffrages-des-programmes.md` |
 | `50-chiffrages/C_CHIF_NA_CHIFFRAGE_NA_2026-12-12_C_v1_Recueil-OFCE-note-de-juin-2026-citee-par-ElyseeScope.md` | `80_Chiffrages-des-programmes.md` |
 | `50-chiffrages/D_FICHE_NA_CHIFFRAGE_NA_2026-12-12_B_v2_Etat-des-lieux-des-chiffrages.csv` | `80_Chiffrages-des-programmes.md` |
@@ -403,6 +416,7 @@ Ces documents rassemblent une base de faits pour comprendre l'élection préside
 | `40-candidats/01-inclusions-decidees-par-le-responsable.md` | `A2_Annexe-regles-choix-et-protocoles.md` |
 | `80-decision/00-mode-d-emploi-decision.md` | `A2_Annexe-regles-choix-et-protocoles.md` |
 | `90-audits/00-protocole-audit-et-tests.md` | `A2_Annexe-regles-choix-et-protocoles.md` |
+| `02-registres/a-recuperer-programmes_2026-12-21.md` | `A3_Annexe-registres-contradictions-corrections.md` |
 | `02-registres/etat-des-documents-demandes_2026-12-13.csv` | `A3_Annexe-registres-contradictions-corrections.md` |
 | `02-registres/etat-des-documents-demandes_2026-12-13.md` | `A3_Annexe-registres-contradictions-corrections.md` |
 | `02-registres/index-des-series.md` | `A3_Annexe-registres-contradictions-corrections.md` |

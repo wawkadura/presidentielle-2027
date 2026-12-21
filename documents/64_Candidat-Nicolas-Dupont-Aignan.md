@@ -1,14 +1,15 @@
 # Candidat : Nicolas Dupont-Aignan
 
-> **Ce document porte sur le fond.** Il réunit 1 fiches : faits, chiffres, textes, positions et propositions, chacun avec sa source et sa date. C'est ce contenu qui sert à répondre aux questions sur l'élection, les candidats, les bilans et les grands sujets. Les en-têtes des fiches (identifiant, orientation, fiabilité) servent à citer et à pondérer les sources ; ils ne sont pas le sujet.
+> **Ce document porte sur le fond.** Il réunit 2 fiches : faits, chiffres, textes, positions et propositions, chacun avec sa source et sa date. C'est ce contenu qui sert à répondre aux questions sur l'élection, les candidats, les bilans et les grands sujets. Les en-têtes des fiches (identifiant, orientation, fiabilité) servent à citer et à pondérer les sources ; ils ne sont pas le sujet.
 
 ## Contenu
 
 | N° | Identifiant | Titre | Orientation | Fiabilité | Date des données |
 |---|---|---|---|---|---|
 | 1 | SRC-0791 | Dossier — Nicolas Dupont-Aignan | NA | B | 2026-12-13 |
+| 2 | SRC-0795 | Recueil — Nicolas Dupont-Aignan : programme 2027, propositions relevées à la source | D | B | 2026-12-21 |
 
-<<<<< DÉBUT FICHE SRC-0791 · fichier du corpus : 40-candidats/dupont-aignan/B_FICHE_NA_CAMPAGNE_Dupont-Aignan_2026-12-13_B_v1_Dossier-Dupont-Aignan.md >>>>>
+<<<<< DÉBUT FICHE SRC-0791 · fichier du corpus : 40-candidats/dupont-aignan/B_FICHE_NA_CAMPAGNE_Dupont-Aignan_2026-12-13_B_v2_Dossier-Dupont-Aignan.md >>>>>
 ---
 id: SRC-0791
 strate: B
@@ -20,18 +21,20 @@ url_origine: https://www.dupontaignan.fr ; https://www.debout-la-france.fr/notre
 auteur_ou_institution: projet Présidentielle 2027 (synthèse)
 orientation: D (grille des nuances du ministère de l'Intérieur, circulaire du 2 février 2026 (NOR INTP2602966C), annexe 1 lue par l'intermédiaire de SRC-0690 : nuance DSV « droite souverainiste, Debout la France, etc. » ; annexe 3 : DSV appartient au bloc DTE ; le parti se décrit comme souverainiste ; rattachement non contesté par le parti dans les sources lues)
 fiabilite: B
-date_des_donnees: 2026-12-13
+date_des_donnees: 2026-12-21
 date_de_collecte: 2026-12-13
 statut: synthèse du projet
-sources_utilisees: SRC-0400, SRC-0401, SRC-0402, SRC-0403, SRC-0421, SRC-0460, SRC-0690
+sources_utilisees: SRC-0400, SRC-0401, SRC-0402, SRC-0403, SRC-0421, SRC-0460, SRC-0690, SRC-0795
 confiance: moyenne
-version: 1
+version: 2
+date_de_mise_a_jour: 2026-12-21
+modifications_v2: "Rubriques 4, 5, 8, 12, 14, 16, sources et lacunes refaites d'après le recueil SRC-0795 (19 pages thématiques de Debout la France relues en texte brut le 21 décembre 2026, discours du 19 septembre 2026, communiqué du 19 novembre 2026, page du 27 novembre 2026) ; chaque proposition porte désormais son étiquette [P] (page du parti non signée du candidat) ou [C] (texte signé du candidat) ; chiffres corrigés d'après le texte français ; mentions « 12 000 places de médecine », « 10 000 lits de réanimation » retirées (non retrouvées à la source)."
 decision_d_inclusion: D-14 (pluralisme, décision du responsable du projet ; hors seuil des deux critères sur trois)
 ---
 
 # Dossier — Nicolas Dupont-Aignan
 
-État au 13 décembre 2026 ; pages lues le 13 décembre 2026. Statuts : confirmé (source officielle ou primaire lue), source secondaire (presse ou encyclopédie lue), déduit, non confirmé. Les numéros entre crochets renvoient à la liste des sources. Ce dossier est ajouté au corpus par la décision D-14 (pluralisme) ; il suit le même gabarit que les autres.
+État au 21 décembre 2026 ; pages lues les 13 et 21 décembre 2026. Statuts : confirmé (source officielle ou primaire lue), source secondaire (presse ou encyclopédie lue), déduit, non confirmé. Les numéros entre crochets renvoient à la liste des sources. Ce dossier est ajouté au corpus par la décision D-14 (pluralisme) ; il suit le même gabarit que les autres.
 
 ## 1. Identité et statut
 
@@ -66,27 +69,28 @@ Toute personne non condamnée définitivement est présumée innocente.
 
 ## 4. Programme
 
-- Version : le site renvoie à « notre projet » en sept priorités et à une trentaine de pages thématiques [2] [3]. La page principale indique : « Nos équipes travaillent actuellement à l'actualisation de notre programme pour l'élection présidentielle de 2027 » [3] (confirmé). Livre-programme *2027 La liberté ou la mort* (Fayard), paru le 22 avril 2026 [9] (source secondaire).
-- Dates : pages thématiques non datées ; plusieurs citent des données de 2018 à 2020 (santé, retraites) et d'autres des données de 2025 et 2026 (finances, sécurité) [3]. Le projet n'est donc pas daté d'un seul tenant.
+- Version : le site du parti renvoie à « notre projet » (page d'ensemble, dernière modification le 8 septembre 2026) et à une trentaine de pages thématiques [2] [3]. La page dit que les équipes travaillent « à l'actualisation de notre programme pour l'élection présidentielle de 2027 » et que les pages mises à jour portent un badge « Projet 2027 » (SRC-0795, R-320 à R-327). Ce badge n'apparaît, ni dans le texte ni dans le code, sur aucune des 19 pages thématiques relues le 21 décembre 2026. Livre-programme *2027 La liberté ou la mort* (Fayard), paru le 22 avril 2026 [9] (source secondaire, non lu).
+- Statut des pages : la page « Économie et finances » se présente comme « le financement du programme présidentiel 2027 » et parle du « projet de N. Dupont-Aignan » à la troisième personne ; elle n'est ni signée ni datée (SRC-0795, R-320). Le 27 novembre 2026, le candidat signe sur son site un texte où il dit avoir présenté « les 25 mesures de mon projet présidentiel » pour l'équilibre des territoires, avec un lien vers la page Équilibre du territoire du parti (SRC-0795, R-328) : c'est le seul lien nominatif daté du 18 décembre ou avant que la relecture ait trouvé. Les autres pages thématiques sont donc des textes du parti non signés du candidat [P], sauf pour les mesures qu'il reprend lui-même dans son discours du 19 septembre 2026 ou dans son communiqué du 19 novembre 2026 [C]. Ses publications du 20 décembre 2026 parlant de « mon projet présidentiel » ne sont pas utilisées (règle des 48 heures).
+- Dates : pages thématiques non datées dans le texte ; le code donne des dates de dernière modification : 5 février 2024 (retraites, enseignement supérieur, sciences), 29 octobre 2025 (environnement), 12 octobre 2026 (éducation), 25 novembre 2026 (Europe, IA), 4 décembre 2026 (territoire, famille, sécurité, affaires étrangères), 14 et 15 décembre 2026 (économie, produire en France, justice, immigration, défense, démocratie), 17 décembre 2026 (logement), 18 décembre 2026 (santé). Plusieurs textes citent des données de 2018 à 2021 (retraites, environnement, défense) et d'autres des données de 2025 et 2026 (finances, sécurité, justice). Le projet n'est donc pas daté d'un seul tenant.
 - Archive : aucune version archivée par le projet.
 - Changements : voir la rubrique 12.
 
 ## 5. Propositions par thème
 
-(M) = promesse de moyens ; (R) = promesse de résultats. Toutes les positions viennent des pages thématiques du parti lues le 13 décembre 2026 [3] (confirmé, pages non datées), sauf mention contraire.
+(M) = promesse de moyens ; (R) = promesse de résultats. [P] = page de Debout la France non signée du candidat, lue en texte brut le 21 décembre 2026 : ce n'est pas une promesse personnelle tant qu'il ne la reprend pas sous son nom ; [C] = texte signé du candidat ou publié sur son site. Les renvois « SRC-0795, R-NNN » désignent le recueil.
 
-1. Finances publiques, dette, fiscalité : économies d'environ 40 milliards d'euros par an au bout de cinq ans (R), dont 15 par la sortie de l'UE, 7 sur l'aide à l'Ukraine, 20 sur la fraude sociale, 5 sur la politique migratoire ; 20 milliards d'économies sur les agences d'État en trois ans (R) ; emprunt auprès de la Banque de France à 0 % (M) ; baisse des impôts de production, exonération de 90 % des titres d'entreprise transmis (M).
-2. Pouvoir d'achat, travail, emploi, industrie : Smic net porté à 1 600 euros par baisse dégressive des cotisations salariales (R) ; industrie à 15 % du PIB en dix ans, un million d'emplois relocalisés et un million créés (R) ; prix de l'électricité divisé par deux, tarif réglementé de 11 centimes par kilowattheure (R); abrogation de la directive « travailleurs détachés » (M).
-3. Protection sociale, retraites, santé : retraites : maintien de l'âge minimal et de la durée de cotisation actuels, indexation au moins sur l'inflation, congé parental à 75 % du Smic net (M) ; santé : places en médecine portées à 12 000 par an, réanimation doublée à 10 000 lits en cinq ans (R), suppression de l'aide médicale d'État remplacée par une aide limitée aux urgences (M).
-4. Éducation, jeunesse, recherche : soixante mesures, dont l'uniforme obligatoire, le retour des filières S, ES et L, 30 % d'heures de français et de mathématiques en plus en primaire, salaires des enseignants relevés de 15 % en quatre ans (M) ; recherche à 3 % du PIB dès 2029 (R).
-5. Logement, transports, territoires : trois Français sur quatre propriétaires en vingt ans, de 57,4 % à 75 % (R) ; 400 000 logements par an en 2028 (R) ; suppression des régions (M).
-6. Écologie, climat, énergie, agriculture : au minimum 70 % de nucléaire dans la production électrique, réacteurs de génération IV, MaPrimeRénov' doublée (M) ; suppression des zones à faibles émissions (M).
-7. Sécurité intérieure, justice : 10 000 policiers et gendarmes de plus en cinq ans, 40 000 places de prison, armée aux frontières (M) ; peines planchers rétablies, budget de la justice porté à 15 milliards d'euros (M).
-8. Immigration, asile, intégration : suppression du droit du sol par référendum, regroupement familial strictement limité, quotas d'étudiants étrangers, plafond annuel de naturalisations voté par le Parlement (M).
-9. Institutions, démocratie, libertés : référendum d'initiative citoyenne à un million de pétitionnaires, septennat avec référendum révocatoire à mi-mandat, 500 députés et 300 sénateurs (M).
-10. Défense, diplomatie : 2,5 % du PIB pour la défense (R), sortie du commandement intégré de l'OTAN, service civique obligatoire de trois mois (M) ; fin des sanctions contre la Russie et plan de paix pour l'Ukraine fondé sur la neutralité de l'Ukraine (tribune du JDD, 5 mars 2025) [10] (source secondaire).
-11. Union européenne, commerce : référendum sur l'appartenance à l'Union, sortie de Schengen, fin de la contribution nette, primauté du droit national (M) ; « Europe des Nations libres et des coopérations concrètes » ; protectionnisme avec droits compensateurs [3] ; en septembre 2026, il présente la sortie de l'UE comme un choix que les Français doivent avoir [8].
-12. Numérique, IA, souveraineté technologique : fonds souverain d'IA de plusieurs milliards d'euros, cloud souverain, label « IA Made in France » (M).
+1. Finances publiques, dette, fiscalité : [P] Debout la France (DLF) annonce 100 Md€ d'économies annuelles à terme et 40 Md€ de recettes nouvelles (fraude fiscale et TVA, multinationales, taxe antidumping, taxe sur les données), pour 90 Md€ de dépenses nouvelles et de baisses d'impôts (R) (SRC-0795, R-320). Les 40 Md€ du « millefeuille » visent les agences, les régions, les intercommunalités jugées inutiles, le CESE et les subventions aux associations ; la sortie de l'UE (15 Md€), la fraude sociale (20 Md€), la politique migratoire (5 Md€) et les emprunts à 0 % auprès de la Banque de France (10 Md€) s'y ajoutent (M) (SRC-0795, R-320). [C] Dans son discours du 19 septembre 2026, il propose un « projet d'assainissement des comptes publics », de « baisser les taxes » et d'emprunter à zéro pour cent auprès de la Banque de France (M) (SRC-0795, R-328). Le tableau du parti place le déficit à −2,0 % du PIB et la dette à 129 % en 2032 (R) [P]. Manque : aucun chiffrage indépendant, aucune règle budgétaire proposée, livrets PDF non lus.
+2. Pouvoir d'achat, travail, emploi, industrie : [P] Smic net porté à 1 600 € (+98 € par mois) par baisse dégressive des cotisations salariales pour 2,5 millions de salariés (R), heures supplémentaires défiscalisées au-delà de 1 607 h/an dans la limite de 300 h (M) et électricité divisée par deux, avec un tarif de 11 c€/kWh (R) (SRC-0795, R-320). [P] Industrie à 15 % du PIB en dix ans, avec 1 million d'emplois relocalisés et 1 million créés (R) ; la page « Produire en France » parle de 1 million d'emplois en cinq ans (SRC-0795, R-320). [C] Dans son discours du 19 septembre 2026, il propose de « relocaliser deux millions d'emplois », de défiscaliser les heures supplémentaires, de réserver 50 % puis 75 % des achats publics à des produits français, de baisser de 50 centimes les taxes sur le carburant et de « plafonner le cumul des aides sociales en dessous du SMIC » (M) (SRC-0795, R-328). Manque : aucune position sur la fin des 35 heures ni sur l'indemnisation du chômage ; le Smic ne figure pas dans les textes signés du candidat.
+3. Protection sociale, retraites, santé : [P] retraites : âge minimal et durée de cotisation maintenus (62 ans et 9 mois), indexation au moins sur l'inflation, cumul emploi-retraite entre 62 et 67 ans, congé parental à 75 % du Smic net (M) (SRC-0795, R-321, R-320). [C] Dans son discours du 19 septembre 2026, il propose de maintenir l'indexation des pensions et de verser 10 000 € à chaque naissance, placés dans un fonds souverain, pour « un minimum retraite par capitalisation à 60 ans » (R) (SRC-0795, R-328). [P] santé : médecins diplômés de 8 500 à 13 000 par an (R), moratoire de cinq ans sur les fermetures de lits, suppression des ARS, aide médicale d'État supprimée (M) (SRC-0795, R-321, R-325). Manque : l'âge de départ n'est dit que par le parti ; remboursement des soins : seule la transparence des complémentaires santé est proposée ; page « Dépendance et fin de vie » non lue.
+4. Éducation, jeunesse, recherche : [P] la page Éducation annonce 60 mesures et en numérote 58 : uniforme obligatoire, 30 % d'heures de français et de mathématiques en plus en primaire, examen de fin de primaire, brevet exigé pour entrer au lycée, redoublement rétabli, filières S, ES et L, salaires nets des professeurs +15 % en quatre ans (M) (SRC-0795, R-322). [P] Enseignement supérieur : accès gratuit, tirage au sort interdit, 1 million d'apprentis à la fin du mandat ; recherche à plus de 3 % du PIB dès 2029 (R) (SRC-0795, R-322, R-320) ; la page Sciences dit « dès 2024 » (SRC-0795, R-327). [C] Dans son discours du 19 septembre 2026, il propose de reconstruire l'école publique « des savoirs, de l'effort et du mérite » et d'« investir dans la science », sans mesure précise (SRC-0795, R-328). Manque : aucune mesure scolaire dans un texte signé ; Parcoursup « à réformer » dans la seule page du parti ; sélection à l'université non dite.
+5. Logement, transports, territoires : [P] objectif de trois Français sur quatre propriétaires (de 57,4 % à 75 % en vingt ans) (R) et d'« au moins 400 000 » logements par an d'ici 2028 (R), prêt à taux zéro élargi, droits de succession supprimés sur la résidence principale, garantie universelle des loyers impayés (M) (SRC-0795, R-325). [C] Le 27 novembre 2026, il dit avoir présenté « les 25 mesures de mon projet présidentiel » pour l'équilibre des territoires : suppression des grandes régions et des conseils régionaux, commune et département renforcés, loi NOTRe revue, moratoire sur le ZAN, dotations accrues aux communes de moins de 5 000 habitants, réseau ferré traditionnel maintenu (M) (SRC-0795, R-323, R-328). Manque : le logement ne figure que dans la page du parti (l'entretien du 24 novembre 2026 sur l'immobilier est une vidéo sans texte) ; aucun gel ni encadrement des loyers ; la page « Automobilistes et motards » n'est pas lue.
+6. Écologie, climat, énergie, agriculture : [P] au moins 70 % de nucléaire (abandon de l'objectif de 50 % en 2035), réacteurs de génération IV, EPR2 et petits réacteurs accélérés, MaPrimeRénov' de 3 à 6 Md€, suppression des zones à faibles émissions et des aides à l'éolien et au solaire (M) (SRC-0795, R-323, R-320). [C] Dans son discours du 19 septembre 2026, il propose de baisser le prix de l'électricité en s'appuyant sur les centrales nucléaires et en sortant du marché européen de l'électricité, pour la diviser par deux (R) (SRC-0795, R-328). [C] Le 27 novembre 2026, il reprend « Stopper les projets éoliens » et un moratoire sur le ZAN ; son communiqué du 19 novembre 2026 propose un plan de sauvetage de l'agriculture à 2,1 Md€ par an, un moratoire sur les normes de l'UE et −10 centimes sur le gazole non routier (M) (SRC-0795, R-323, R-328). Manque : aucune position signée sur la prolongation ou la construction de réacteurs, sur les zones à faibles émissions ni sur le solaire ; la page Environnement cite des données de 2019 et 2020.
+7. Sécurité intérieure, justice : [P] 10 000 policiers et gendarmes nets en cinq ans, 10 000 douaniers et policiers aux frontières, armée aux frontières, 40 000 places de prison, 20 000 surveillants (M) (SRC-0795, R-324). [P] Peines planchers rétablies et étendues, mandat de dépôt à l'audience comme règle, majorité pénale à 16 ans, perpétuité réelle, référendum sur la peine de mort pour les meurtres d'enfants, budget de la justice de 10,1 à 15 Md€ (M) (SRC-0795, R-324). [C] Dans son discours du 19 septembre 2026, il propose de « vaincre le crime organisé » et de rétablir l'ordre public, et affirme que la supériorité du droit national renforcera les forces de police (SRC-0795, R-328). Manque : aucune mesure de sécurité ou de justice précise dans un texte signé ; police de proximité et prévention non proposées sous cette forme.
+8. Immigration, asile, intégration : [C] Dans son discours du 19 septembre 2026, il propose de « bloquer l'immigration » et affirme que le rétablissement des frontières « limitera l'immigration » (R) (SRC-0795, R-328). [P] Sortie de Schengen, 10 000 agents aux frontières, délit de séjour irrégulier, regroupement familial « strictement limité » (l'introduction de la page parle de « suspension »), quotas d'étudiants étrangers, droit du sol supprimé par référendum, naturalisation après dix ans avec plafond annuel voté par le Parlement, aide médicale d'État et aides non contributives supprimées pour les étrangers (M) (SRC-0795, R-325). [P] Économie annoncée de 5 Md€ (R) (SRC-0795, R-320). Manque : régularisation des sans-papiers, droit du sol et nationalité n'apparaissent que dans la page du parti ; condition de cinq ans de résidence (texte) ou de travail légal (tableau).
+9. Institutions, démocratie, libertés : [C] Dans son discours du 19 septembre 2026, il propose un RIC « à partir d'un million de signatures », un RIC constituant, la reconnaissance du vote blanc, le référendum de l'article 11 « dans tous les domaines » et la suppression des régions et des intercommunalités forcées (M) (SRC-0795, R-328). [P] RIC à un million d'inscrits après six mois de débat, référendum obligatoire pour toute révision de la Constitution, septennat avec référendum révocatoire à mi-mandat, vote blanc comptant (scrutin reporté si les blancs sont majoritaires), 500 députés et 300 sénateurs, indemnités −25 %, CESE supprimé (M) (SRC-0795, R-327). Manque : proportionnelle et VIe République, rien trouvé ; nouvelle Constitution non proposée dans les textes lus.
+10. Défense, diplomatie : [P] défense à 2,5 % du PIB sur la page Défense (2,3 % au tableau de financement) (R), garde nationale de 100 000 réservistes, service civique de trois mois, 250 Rafale en 2030, 20 frégates, deux porte-avions, fin du SCAF (M) (SRC-0795, R-326, R-320). [C] Dans son discours du 19 septembre 2026, il propose de sortir de l'OTAN (il dit y parvenir en accord avec les États-Unis) et un plan de paix en Ukraine fondé sur la neutralité et la démilitarisation de l'Ukraine, un référendum au Donbass, des forces de l'ONU autour des centrales et la « fin des sanctions contre-productives » (M) (SRC-0795, R-328). [C-presse] Une tribune du JDD du 5 mars 2025 est rapportée avec le même contenu (SRC-0795, R-329) ; elle n'a pas été retrouvée à la source. Manque : pas de budget de défense dans un texte signé ; pages « Afrique » et « Français de l'étranger » non lues.
+11. Union européenne, commerce : [C] Dans son discours du 19 septembre 2026, il juge « beaucoup plus périlleux de rester dans l'Union européenne » que d'en sortir et propose de sortir de l'UE pour bâtir une « Europe des nations libres », de rétablir les frontières nationales, de sortir du marché européen de l'électricité et de rétablir la supériorité du droit national (M) (SRC-0795, R-328). [P] Référendum sur l'appartenance, arrêt des contributions pendant la négociation puis moratoire d'un an et référendum sur la sortie, contribution nette de 10 Md€, refus du Mercosur, rupture avec le CETA, la Nouvelle-Zélande, le Kenya et le Chili (M) (SRC-0795, R-326, R-327). [C-presse] Info.fr du 23 avril 2026 décrit la sortie comme envisagée « en dernier recours » (SRC-0795, R-329). Manque : l'euro (monnaie) n'est pas traité par le parti ; le discours parle de « nos monnaies » ; budget européen et défense commune : rien trouvé.
+12. Numérique, IA, souveraineté technologique : [P] fonds souverain d'IA de « plusieurs milliards d'euros », cloud souverain, label « IA Made in France », préférence nationale dans les marchés publics, agence nationale de l'éthique et de la sécurité des IA, audits des modèles, statut de « Personne numérique » (M) (SRC-0795, R-327). [P] La page présente l'AI Act de l'UE comme imposé ; elle ne dit pas que l'agence s'ajoute à ce texte (SRC-0795, R-327). [C] Dans son discours du 19 septembre 2026, il cite l'IA, la robotique et le quantique parmi les domaines à financer par des emprunts à 0 % et critique le Digital Services Act (SRC-0795, R-328). Manque : aucune règle sur l'IA dans un texte signé.
 
 ## 6. Mise en œuvre
 
@@ -102,9 +106,11 @@ Les mesures relevées dépendent du Parlement (lois, lois de finances), du pouvo
 
 ## 8. Chiffrage
 
-- Candidat : économies d'environ 40 milliards d'euros par an au bout de cinq ans ; fonds de relocalisation de 4 milliards par an, dotation de 10 000 euros par nouveau-né pour environ 6 milliards par an [3]. Aucune source indépendante pour les montants.
+- [P] Chiffrage de la page « Économie et finances » de DLF (dernière modification le 15 décembre 2026, SRC-0795, R-320) : 100 Md€ d'économies annuelles à terme, 40 Md€ de recettes nouvelles, 90 Md€ de dépenses nouvelles et de baisses d'impôts (dont 20 Md€ pour relocaliser, 25 Md€ pour le travail et le pouvoir d'achat, 20 Md€ pour l'État régalien, 25 Md€ pour les services publics et les territoires), 50 Md€ de réduction du déficit hors croissance et 50 Md€ de recettes liées à la relance (hypothèse de 2 millions d'emplois en cinq ans, un point de croissance valant 10 Md€ de recettes). Trajectoire du tableau : croissance de 0,5 % (2026) à 2,0 % (2030-2032), déficit de −5,5 % (2026) à −2,0 % (2032), dette de 119 % à 129 %, dépense publique de 56,9 % à 51,6 % du PIB. Le texte renvoie aux livres du candidat pour le détail. Aucune source indépendante pour les montants.
+- Mesures chiffrées par le candidat : fonds de relocalisation de 4 Md€ par an, dotation de 10 000 € par nouveau-né (page du parti et discours du 19 septembre 2026), pour environ 6 Md€ par an selon la page du parti ; plan de sauvetage de l'agriculture à 2,1 Md€ par an pour l'État (communiqué du 19 novembre 2026, SRC-0795, R-328) [C].
 - Indépendant A, indépendant B d'orientation opposée : aucun chiffrage indépendant du projet 2027 relevé.
-- Hypothèses, scénarios bas, central, haut, effets non comptabilisés : non documentés. La page retraites affiche un objectif d'un million d'emplois et une autre page deux millions, incohérence relevée [3].
+- Hypothèses, scénarios bas, central, haut, effets non comptabilisés : non documentés.
+- Écarts internes relevés en texte brut, non tranchés : « 3 % dès 2030 » (intertitre) contre −2,9 % (tableau) ; déficit 2026 de 150 Md€ (texte) contre −167 Md€ (tableau) ; dette « 120 % » (texte) contre 119 % (tableau) ; taxe sur les données 1 Md€ en 2027 (texte) contre 2 Md€ (tableau) ; défense à 2,3 % du PIB (financement) contre 2,5 % (page Défense) ; 2 millions d'emplois (Économie) contre 1 million (Produire en France) ; congé parental à 75 % du Smic net (Retraites) contre 50 % du salaire jusqu'à 3 000 € nets (financement) ; salaires des enseignants +15 % en quatre ans (Éducation) contre +20 % puis +20 % (financement) ; carburants −40 centimes (page) contre −50 centimes (discours).
 
 ## 9. Gagnants et perdants
 
@@ -126,8 +132,9 @@ Non documenté : aucune étude d'incidence lue. Le projet désigne comme bénéf
 
 ## 12. Cohérence temporelle
 
-- Union européenne : le livre d'avril 2026 évoque la sortie « en dernier recours » [9] ; la page du parti et les entretiens de novembre 2026 portent la sortie par référendum comme proposition centrale [2] [3] (« UE : le plus grand danger c'est d'y rester », BFM TV, 16 novembre 2026).
-- Russie : plan de paix et levée des sanctions (5 mars 2025) ; « totalement neutre » (mars 2024) [10].
+- Union européenne : le livre d'avril 2026 évoque la sortie « en dernier recours » [9] (Info.fr du 23 avril 2026, source secondaire) ; l'AFP du 18 septembre 2026 la décrit comme son offre propre [8] ; dans son discours du 19 septembre 2026, il juge plus périlleux de rester dans l'UE que d'en sortir [C] (SRC-0795, R-328) ; le communiqué du 19 novembre 2026 parle de « la sortie de l'UE » à venir [C] ; la page du parti porte la sortie par référendum comme proposition centrale [3] (« UE : le plus grand danger c'est d'y rester », BFM TV, 16 novembre 2026).
+- Russie : plan de paix et levée des sanctions (tribune du JDD du 5 mars 2025, rapportée par la presse) ; « totalement neutre » (mars 2024) [10] ; discours du 19 septembre 2026 : plan de paix qu'il dit avoir proposé dès le 7 mars 2022 et « fin des sanctions contre-productives » [C] ; les pages du parti disent paix et partenariat avec la Russie sans parler de sanctions.
+- Données des pages du parti : la page Sciences vise 3 % de dépenses de recherche « dès 2024 » (page modifiée en 2024) tandis que la page Économie dit « dès 2029 » ; la page Environnement cite des données de 2019 et de 2020 et une page modifiée en octobre 2025 ; la page Retraites cite des données de 2018 à 2021 (SRC-0795, R-320, R-321, R-323, R-327).
 - Marine Le Pen : accord en 2017, appel à voter pour elle en 2022 [8], position du RN sur l'Ukraine jugée « incompréhensible » (20 septembre 2026) [11].
 
 ## 13. Sondages
@@ -136,7 +143,7 @@ Premier tour, fenêtre du 11 novembre au 10 décembre 2026 (14 sondages, 8 insti
 
 ## 14. Lacunes documentaires et niveau de confiance
 
-Confiance moyenne. Élevée sur le statut de candidat déclaré, les mandats parlementaires et le contenu des pages du projet (sources officielles) ; faible sur la date d'officialisation, la datation des pages thématiques, les actes municipaux et le chiffrage. Détail en fin de dossier.
+Confiance moyenne. Élevée sur le statut de candidat déclaré, les mandats parlementaires, le contenu des 19 pages thématiques du parti (relues en texte brut le 21 décembre 2026) et le contenu des textes signés du candidat (discours du 19 septembre 2026, communiqué du 19 novembre 2026, page du 27 novembre 2026) ; faible sur la datation des pages thématiques, sur la part du projet que le candidat reprend sous son nom (un seul lien nominatif trouvé, pour la page Équilibre du territoire), sur le chiffrage et sur les actes municipaux. Les pages thématiques sont des textes du parti [P] ; deux livrets PDF (Économie, Défense) ne sont pas lus. Détail en fin de dossier.
 
 ## 15. Critiques principales et arguments de soutien
 
@@ -153,7 +160,7 @@ Arguments de soutien (formulés par le candidat ou rapportés sans source ; aucu
 
 ## 16. Dernière mise à jour
 
-13 décembre 2026. Révision à prévoir après le meeting du 6 février 2027, à la publication d'un décompte de parrainages, à l'actualisation annoncée du programme et à toute décision sur la primaire de la droite et du centre.
+21 décembre 2026. Révision à prévoir après le meeting du 6 février 2027, à la publication d'un décompte de parrainages, à l'actualisation annoncée du programme (badge « Projet 2027 »), à la lecture des publications du candidat postérieures au 18 décembre 2026 (notamment celles du 20 décembre qui parlent de « mon projet présidentiel ») et à toute décision sur la primaire de la droite et du centre.
 
 ## Ce que ce dossier ne dit pas
 
@@ -163,7 +170,7 @@ Arguments de soutien (formulés par le candidat ou rapportés sans source ; aucu
 
 ## Sources
 
-Pages lues le 13 décembre 2026, sauf indication.
+Pages lues le 13 décembre 2026, sauf indication ; les pages 3, 13 et 14 ont été relues en texte brut le 21 décembre 2026.
 
 1. Corpus : SRC-0028, SRC-0400, SRC-0401, SRC-0402, SRC-0403, SRC-0421, SRC-0460, SRC-0690.
 2. Site du candidat : accueil, actualités, parrainages. https://www.dupontaignan.fr ; https://www.dupontaignan.fr/actualite/ ; https://www.dupontaignan.fr/parrainage/
@@ -177,11 +184,15 @@ Pages lues le 13 décembre 2026, sauf indication.
 10. L'Essentiel de l'éco, candidats et Russie, 9 novembre 2026. https://lessentieldeleco.fr/9338-presidentielle-les-candidats-francais-les-plus-proches-de-vladimir-poutine/
 11. Sud Radio, entretien du 20 septembre 2026. https://www.sudradio.fr/linvite-politique/nicolas-dupont-aignan-la-position-du-rn-est-incomprehensible
 12. L'Essentiel de l'éco, primaire de la droite. https://lessentieldeleco.fr/10010-primaire-de-la-droite-faut-il-ouvrir-la-porte-a-eric-zemmour/
-
+13. Recueil SRC-0795 : Debout la France, 19 pages thématiques (domaine debout-la-france.fr/projet/ : economie-travail, produire-en-france, retraites, famille, sante, instruction-publique, enseignement-superieur, environnement-energie, equilibre-territoire-monde-rural, securite, justice, immigration-et-assimilation, logement, affaires-europeennes, affaires-etrangeres, defense, refonder-et-moraliser-notre-democratie, intelligence-artificielle, sciences-souverainete-industrielle), lues en texte brut le 21 décembre 2026.
+14. Site du candidat, textes signés lus le 21 décembre 2026 : discours « Libérons la France » du 19 septembre 2026, communiqué « plan de sauvetage pour notre agriculture » du 19 novembre 2026, article du 27 novembre 2026 sur ses 25 mesures pour les communes, présentées au Salon des maires. https://www.dupontaignan.fr/actualite/
 ## Lacunes et points à revérifier
 
 - Date d'officialisation : 8 mars 2025 (page du parti), 19 septembre 2026 (index du projet), avril 2026 (article de presse incohérent) ; à trancher sur une dépêche d'agence. Le site de l'Ouest-France du recensement a répondu par une erreur 403, non contournée.
-- Programme : pages non datées, certaines fondées sur des chiffres de 2018 à 2020 ; l'actualisation annoncée n'est pas publiée. Livre de 2026 non lu.
+- Programme : les 19 pages thématiques du parti sont non signées, non datées dans le texte et de dates de modification très différentes (février 2024 à décembre 2026) ; l'actualisation annoncée n'est pas publiée. Seule la page Équilibre du territoire est reprise sous son nom (27 novembre 2026), avant une modification de la page le 4 décembre 2026. Livre de 2026 non lu.
+- Livrets PDF (Économie, Défense) : non téléchargés ; ils apporteraient le tableau du livret, la date et le détail de la défense.
+- Publications du candidat du 19 au 21 décembre 2026 (dont celles sur « mon projet présidentiel ») : non utilisées (règle des 48 heures) ; vidéos d'entretiens sans transcription.
+- Écarts internes du parti non tranchés : 2,3 % ou 2,5 % du PIB pour la défense ; 1 ou 2 millions d'emplois ; déficit 2026 de 150 ou 167 Md€ ; congé parental (75 % du Smic net ou 50 % du salaire) ; salaires des enseignants (+15 % ou +20 % et +20 %) ; carburants (−40 ou −50 centimes).
 - Mandats : dates de la mairie entre 2017 et 2026 lues sur sources secondaires ; résultat de mars 2026 à relire sur https://www.resultats-elections.interieur.gouv.fr/municipales2026/ensemble_geographique/11/91/91691/.
 - Votes : numéros de scrutins non relevés ; liste des scrutins de la 16e législature à relever sur https://www.assemblee-nationale.fr/dyn/deputes/PA1206/seance-publique?legislature=archive.
 - HATVP : fiche non lue (connexion interrompue) ; adresse https://www.hatvp.fr/fiche-nominative/?declarant=dupont-aignan-nicolas à vérifier.
@@ -189,7 +200,255 @@ Pages lues le 13 décembre 2026, sauf indication.
 - Refus de la primaire : 18 novembre ou 1er décembre 2026 selon les sources ; à préciser.
 - Chiffrage et mandataire : aucun chiffrage indépendant ; rôle de « AFE NDA 2027 » non précisé.
 - Susceptible de changer avant avril 2027 : parrainages, meeting du 6 février 2027, programme actualisé, primaire, ralliements, liste officielle des candidats.
-<<<<< FIN FICHE SRC-0791 · 40-candidats/dupont-aignan/B_FICHE_NA_CAMPAGNE_Dupont-Aignan_2026-12-13_B_v1_Dossier-Dupont-Aignan.md >>>>>
+<<<<< FIN FICHE SRC-0791 · 40-candidats/dupont-aignan/B_FICHE_NA_CAMPAGNE_Dupont-Aignan_2026-12-13_B_v2_Dossier-Dupont-Aignan.md >>>>>
+
+<<<<< DÉBUT FICHE SRC-0795 · fichier du corpus : 40-candidats/dupont-aignan/B_PROG_D_CAMPAGNE_Dupont-Aignan_2026-12-21_B_v1_Recueil-Dupont-Aignan-programme-2027-releve-a-la-source.md >>>>>
+---
+id: SRC-0795
+strate: B
+type: PROG
+theme: CAMPAGNE
+candidat_ou_president: Nicolas Dupont-Aignan
+source_primaire: Recueil de 10 documents (détail par section)
+url_origine: https://www.debout-la-france.fr/notre-projet/ (pages thématiques « projet ») ; https://www.dupontaignan.fr
+auteur_ou_institution: Debout la France (pages thématiques, non signées) ; campagne de Nicolas Dupont-Aignan (site dupontaignan.fr)
+orientation: D (grille des nuances du ministère de l'Intérieur, circulaire du 2 février 2026 (NOR INTP2602966C), annexe 1 lue par l'intermédiaire de SRC-0690 : nuance DSV « droite souverainiste, Debout la France, etc. » ; annexe 3 : DSV appartient au bloc DTE ; le parti se décrit comme souverainiste ; rattachement non contesté par le parti dans les sources lues)
+fiabilite: B
+date_des_donnees: 2026-12-21 (date de lecture ; les pages thématiques ne portent pas de date, voir Réserves)
+date_de_collecte: 2026-12-21
+statut: résumé
+---
+
+# Recueil — Nicolas Dupont-Aignan : programme 2027, propositions relevées à la source
+
+Ce recueil relève, page par page, ce que publient Debout la France (parti qu'il préside) et le site de campagne de Nicolas Dupont-Aignan pour la présidentielle des 18 avril et 2 mai 2027. Tout ce qui suit présente des propositions et des affirmations de leurs auteurs, que le corpus ne reprend pas à son compte. Étiquettes : [P] = texte de Debout la France non signé par le candidat ; [C] = texte du site de campagne du candidat ; [C-presse] = presse. (M) = promesse de moyens, (R) = promesse de résultats. Pages lues le 2026-12-21 (texte brut) ; rien de daté après le 18 décembre 2026.
+
+Statut du « programme » : la page d'ensemble https://www.debout-la-france.fr/notre-projet/ dit « Nos équipes travaillent actuellement à l'actualisation de notre programme pour l'élection présidentielle de 2027 » et annonce un badge « Projet 2027 » pour les articles déjà mis à jour. Ce badge n'apparaît, dans le texte ni dans le code, sur aucune des 19 pages thématiques relues le 21 décembre 2026. La page « Économie et finances » présente son contenu comme « le financement du programme présidentiel 2027 » et parle du « projet de N. Dupont-Aignan » à la troisième personne ; elle n'est ni signée ni datée. Sur le site du candidat, un texte du 27 novembre 2026 qu'il signe à la première personne dit avoir présenté « les 25 mesures de mon projet présidentiel » pour l'équilibre des territoires et renvoie, par un lien « Lisez le programme », à la page Équilibre du territoire de Debout la France ; c'est le seul lien nominatif daté du 18 décembre ou avant que cette relecture ait trouvé. Les sources présentent donc ces pages à la fois comme le programme du parti (« notre programme ») et, pour l'une d'elles, comme le projet du candidat ; les autres pages sont étiquetées [P] sauf quand le candidat reprend la même mesure dans un texte signé (discours du 19 septembre 2026, communiqué du 19 novembre 2026). Il n'a pas été trouvé de livret unique de campagne.
+
+## R-320 — Debout la France [P], « Économie et finances » et « Produire en France »
+- **Source** : pages https://www.debout-la-france.fr/projet/economie-travail/ et https://www.debout-la-france.fr/projet/produire-en-france/ ; non signées, non datées ; lues le 2026-12-21.
+- **Ce que dit le document** : 30 mesures en trois blocs (relocalisation, pouvoir d'achat, finances publiques), tableau de financement et trajectoire macroéconomique.
+- **Chiffres et faits relevés** : voir thèmes 01, 02, 04 ; économies de 100 Md€/an à terme, recettes nouvelles de 40 Md€, dépenses nouvelles de 90 Md€ ; déficit −5,8 % (2027) à −2,0 % (2032) ; dette 124 % (2027) puis 129 % (2032).
+- **Réserves** : PDF du livret non lu ; incohérences internes relues en texte brut (voir « Chiffrage et financement »).
+
+## R-321 — Debout la France [P], « Retraites », « Famille », « Santé »
+- **Source** : https://www.debout-la-france.fr/projet/retraites/ , …/famille/ , …/sante/ ; non signées, non datées ; lues le 2026-12-21.
+- **Ce que dit le document** : retraites 10 mesures ; famille 24 ; santé 46.
+- **Réserves** : page Retraites avec chiffres de 2018 (ASPA) ; dates inconnues.
+
+## R-322 — Debout la France [P], « Éducation » et « Enseignement supérieur »
+- **Source** : https://www.debout-la-france.fr/projet/instruction-publique/ (« Nos 60 mesures », 58 numérotées) et …/enseignement-superieur/ (21 mesures) ; lues le 2026-12-21.
+- **Réserves** : pas de date ; n° 26 et 27 absents de la page Éducation.
+
+## R-323 — Debout la France [P], « Environnement et Énergie » et « Équilibre du territoire »
+- **Source** : https://www.debout-la-france.fr/projet/environnement-energie/ et …/equilibre-territoire-monde-rural/ ; lues le 2026-12-21.
+- **Réserves** : page Territoire apparemment ancienne (PDF « 2024 »).
+
+## R-324 — Debout la France [P], « Sécurité » et « Justice »
+- **Source** : https://www.debout-la-france.fr/projet/securite/ (30 mesures ; PDF nommé 2025_10-31) et …/justice/ (18 mesures) ; lues le 2026-12-21.
+- **Réserves** : pas de chiffrage budgétaire sur la page Sécurité.
+
+## R-325 — Debout la France [P], « Immigration et assimilation » et « Logement »
+- **Source** : https://www.debout-la-france.fr/projet/immigration-et-assimilation/ (27 mesures) et …/logement/ (30 mesures) ; lues le 2026-12-21.
+
+## R-326 — Debout la France [P], « Affaires européennes », « Affaires étrangères », « Défense nationale »
+- **Source** : https://www.debout-la-france.fr/projet/affaires-europeennes/ (9 mesures), …/affaires-etrangeres/ (23 mesures, 9 relevées), …/defense/ (15 mesures) ; lues le 2026-12-21.
+- **Réserves** : relevé partiel des Affaires étrangères ; pages France-Afrique et Français de l'étranger non lues.
+
+## R-327 — Debout la France [P], « Démocratie », « Intelligence artificielle », « Sciences et souveraineté numérique »
+- **Source** : https://www.debout-la-france.fr/projet/refonder-et-moraliser-notre-democratie/ (15 mesures), …/intelligence-artificielle/ (25), …/sciences-souverainete-industrielle/ (22) ; lues le 2026-12-21.
+
+## R-328 — Site de campagne dupontaignan.fr [C] : accueil, actualités, parrainage, discours, communiqué
+- **Source** : https://www.dupontaignan.fr et pages d'actualité datées du 19 septembre au 15 décembre 2026 (liste dans le relevé) ; lues le 2026-12-21.
+- **Ce que dit le document** : discours de rentrée du 19 septembre 2026 (transcription), communiqué agriculture du 19 novembre 2026, page de parrainage, texte du 27 novembre 2026 sur le Salon des maires (reprise des 25 mesures Équilibre du territoire, avec lien) ; huit pages d'actualité ne sont que des vidéos sans transcription. Relues en texte brut le 21 décembre 2026.
+- **Réserves** : vidéos non visionnées ; actualités limitées à la 1re page.
+
+## R-329 — Presse [C-presse] : candidature, parrainages, Ukraine
+- **Source** : Info.fr (23 avril 2026), La Gazette France / AFP (18 septembre 2026), L'Essentiel de l'éco (9 novembre 2026) ; lues le 2026-12-21.
+
+## Statut de la candidature
+- Candidat déclaré à la présidentielle 2027 : le site de campagne porte « Candidat à l'élection présidentielle 2027 » (R-328). Interview RTL intitulée « Je me présente car mon pays est en danger de mort ! » (27 novembre 2026, vidéo, R-328).
+- Dates : annonce à Yerres le 8 mars 2025 puis confirmation sur X le 23 avril 2026 selon Info.fr [C-presse] (R-329) ; rentrée politique et discours de candidature-type « Libérons la France » le 19 septembre 2026 à Yerres, publié sur le site du candidat [C] (R-328) ; dépêche AFP du 18 septembre 2026 parlant d'une quatrième candidature [C-presse] (R-329). Les sources ne se contredisent pas nécessairement (annonce initiale, confirmation, rentrée) mais aucune ne dit « première annonce » à la place des autres.
+- Parrainages : la page https://www.dupontaignan.fr/parrainage/ donne brochure, bulletin, contacts et l'adresse « AFE NDA 2027 » ; aucun nombre obtenu, aucune échéance (R-328). La presse rappelle que 500 parrainages sont nécessaires, sans décompte (R-329). Meeting de campagne annoncé le 6 février 2027 (R-328).
+- Étiquette [2022] : aucun programme de 2022 ni plus ancien n'a été lu ni présenté comme encore valable ; rien relevé sous cette étiquette.
+
+## Propositions par thème
+
+Chaque ligne porte son étiquette. [P] = page de Debout la France (DLF), non signée du candidat : elle n'est pas une promesse personnelle tant qu'il ne la reprend pas sous son nom. [C] = texte signé du candidat ou publié sur son site (discours du 19 septembre 2026, communiqué du 19 novembre 2026, page du 27 novembre 2026 où il reprend « les 25 mesures de mon projet présidentiel » de la page Équilibre du territoire, qu'il relie à cette page). [C-presse] = presse. Les numéros « n° » sont ceux des listes numérotées de chaque page.
+
+### Thème 01 — Finances publiques et fiscalité
+- [P] Économies de 100 Md€/an à terme au tableau de financement : fraude sociale 20 Md€ et politique migratoire 5 Md€, sortie de l'UE 15 Md€, emprunts à 0 % auprès de la Banque de France 10 Md€, arrêt des aides à l'éolien et au solaire 10 Md€, millefeuille administratif 40 Md€ (R) — R-320, n° 21-26. Les 40 Md€ visent les agences (ADEME, ARS… : 20 Md€/an à 3 ans), les régions, intercommunalités jugées inutiles et le CESE (10 Md€) et les subventions aux associations (10 Md€) (R) — n° 26.
+- [P] Fin des aides à l'Ukraine : 7 Md€/an (R) — R-320, n° 22 ; ce poste n'est pas repris dans le tableau des économies.
+- [P] Recettes nouvelles de 40 Md€ à terme : fraude fiscale et à la TVA 20 Md€, impôt sur le bénéfice consolidé des multinationales au prorata du chiffre d'affaires 10 Md€, taxe antidumping 5 Md€, taxe sur l'exploitation des données personnelles 5 Md€ (R) — R-320, n° 27-28.
+- [P] Financement direct des investissements publics par la Banque de France à taux zéro, 10 Md€/an d'intérêts économisés à terme ; grand emprunt national avec avantage fiscal (M) — R-320, n° 29.
+- [P] Trajectoire du tableau : déficit −5,5 % du PIB (2026), −5,8 % (2027), −4,8 % (2028), −3,7 % (2029), −2,9 % (2030), −2,2 % (2031), −2,0 % (2032) ; dette 119 % (2026), 124 % (2027), 130 % (2030), 129 % (2032) ; dépense publique de 56,9 % (2026) à 51,6 % (2032) — R-320.
+- [P] Baisses d'impôts : impôts de production (3,2 % du PIB), 5 Md€ au tableau (M) — n° 3 ; TVA à 0 % sur 50 produits de première nécessité (M) — n° 13 ; baisse de l'IS de 1 point par tranche de 5 % d'actionnariat salarié (M) — n° 18 ; suppression des droits de succession sur la résidence principale et les 100 premiers hectares agricoles, exonération de 90 % des titres d'entreprise transmis, donations doublées (M) — n° 17, R-321 (retraites n° 9-10) ; résidence principale exclue de l'IFI et plus-values immobilières exonérées après 10 ans — R-325 (logement n° 6-7) ; déduction de 100 % de l'impôt sur les très grandes fortunes pour investir dans des PME innovantes — R-327.
+- [P] Hausses d'impôts ou taxes nouvelles : taxe sur les données, taxe antidumping, impôt sur le bénéfice consolidé des multinationales (ci-dessus) ; TASCOM relevée — R-323 ; « droit de timbre » de 150 à 500 € sur toute condamnation — R-324 ; TICPE étendue au transport maritime — R-323.
+- [P] Dépenses nouvelles chiffrées : 90 Md€ à terme (voir « Chiffrage et financement »).
+- [C] Discours du 19 septembre 2026 : il propose un « projet d'assainissement des comptes publics » pour « rendre aux Français » les milliards qu'il juge gaspillés ; il cite l'Union européenne, l'aide à l'Ukraine (« 40 milliards d'euros » selon lui), l'éolien et les fausses cartes Vitale ; il propose de « baisser les taxes », de supprimer tout droit de succession sur la résidence principale, d'emprunter à zéro pour cent auprès de la Banque de France et de supprimer les régions et les intercommunalités forcées — R-328.
+- [C] Communiqué du 19 novembre 2026 : plan de sauvetage de l'agriculture coûtant 2,1 Md€/an à l'État (prise en charge de 1,8 Md€ d'intérêts sur 60 Md€ de prêts, gazole non routier −10 centimes de taxes pour 300 M€) — R-328.
+- [C][P] Règle budgétaire / 3 % : aucune proposition de règle d'or relevée dans les textes du candidat ni dans les pages du parti ; la sortie de l'UE est présentée par le parti comme une économie de contribution.
+
+### Thème 02 — Emploi et pouvoir d'achat
+- [P] Smic net porté à 1 600 € (+98 €/mois) par baisse dégressive des cotisations salariales, 2,5 millions de salariés concernés, coût 3 Md€ (R) — R-320, n° 12.
+- [P] Heures supplémentaires défiscalisées au-delà de 1 607 h/an, dans la limite de 300 h/an, sur les cotisations salariales (M) — n° 16 ; aucune proposition relevée sur la fin des 35 heures.
+- [C] Discours du 19 septembre 2026 : il propose de défiscaliser les heures supplémentaires — R-328.
+- [P] Exonérations de charges patronales : 1er CDI d'un jeune de moins de 26 ans (3 mois), CDI d'un chômeur de longue durée (2 ans) (M) — n° 15.
+- [P] Objectif de 2 millions d'emplois en 5 ans (1 million relocalisé et 1 million créé) sur la page Économie ; 1 million d'emplois sur « Produire en France » ; la page Retraites cite 2 millions au constat et 1 million dans la mesure (R) — R-320, R-321.
+- [C] Discours du 19 septembre 2026 : « Relocaliser deux millions d'emplois » ; baisse du prix de l'énergie, des impôts de production et des normes, fonds d'aide à la relocalisation ; protectionnisme « sélectif, temporaire, réactif » avec 50 % puis 75 % d'achats publics français ; étiquette de la part « made in France » — R-328.
+- [P] Électricité ÷2 (tarif réglementé de 11 c€/kWh), carburants −40 c, gaz −20 % (R) — n° 1. [C] Discours : baisse de 50 centimes des taxes sur le carburant ; sortie du marché européen de l'électricité pour diviser le prix par deux — R-328.
+- [C] Discours : il propose de renforcer l'intéressement et la participation au capital, et de « plafonner le cumul des aides sociales en dessous du SMIC » — R-328.
+- [P] Réindexation des traitements des fonctionnaires sur l'inflation — n° 14 ; Livret A supérieur à l'inflation — n° 20 ; capital de 10 000 € par nouveau-né (6 Md€/an) — n° 11.
+- [P] Formation qualifiante pour jeunes sans diplôme — n° 19 ; service national pour l'emploi des 18-25 ans — R-322 (n° 54) ; 1 million d'apprentis — R-322 (supérieur n° 17) ; abrogation de la directive « travailleurs détachés » — n° 10 ; immigration économique conditionnée au taux de chômage — R-325 (n° 10).
+- [C][P] Indemnisation du chômage et emploi garanti : aucune proposition relevée.
+
+### Thème 03 — Santé et protection sociale
+- [P] Former 50 % de médecins en plus (de 8 500 à 13 000 diplômés/an) (R) ; médecine générale en 8 ans — R-321 (santé n° 1-2). Maisons de santé par bassin sans offre, bourses contre 5 ans d'installation, carte médicale indicative — n° 7-8.
+- [P] Moratoire d'au moins 5 ans sur les fermetures de lits, services et établissements ; fin de la T2A ; zéro poste durablement vacant — n° 13, 15, 16. Suppression des ARS dans leur forme actuelle ; 30 % de structures administratives hospitalières en moins — n° 26-27.
+- [C] Mesures reprises par le candidat le 27 novembre 2026 (Équilibre du territoire, n° 18-20) : fin des fermetures de maternités, réouverture de lits, hôpital équipé à moins de 45 minutes en voiture, suppression des ARS, bourse aux étudiants en médecine contre 3 ans en zone sous-dotée — R-323, R-328. Le discours du 19 septembre 2026 cite un hôpital « libéré de la bureaucratie » — R-328.
+- [P] Soins palliatifs dans tous les départements ; opposition à l'euthanasie et au suicide assisté — n° 19 ; fin de l'obligation vaccinale des enfants ; arrêt des vaccins ARN sauf conditions — n° 32-33. Médecine scolaire doublée, salaires +15 % — n° 20.
+- [P] Souveraineté pharmaceutique : 50 % des principes actifs stratégiques produits en France, enveloppe jusqu'à 2 Md€/an, 180 jours entre autorisation et remboursement — n° 38-42.
+- [P] AME supprimée et dispensaire d'urgence par département — R-325 (n° 13) ; recentrage de l'AME sur les urgences — santé n° 36 ; aides non contributives supprimées pour les étrangers (RSA, allocations familiales, aides au logement) — R-325 (n° 14) ; aides conditionnées à 5 ans de résidence (le tableau d'économies dit 5 ans de travail légal) — R-320 (n° 24) ; ASPA des étrangers subordonnée à 10 ans de cotisation — R-321 ; allocations familiales conditionnées à l'assiduité scolaire — R-322 ; allocations familiales : plafond de revenu ×2, dès le 1er enfant — R-321.
+- [P] Congé parental à 75 % du Smic net (page Retraites) ; crèches : 250 000 places (page Retraites) ou 100 000 en 5 ans (page Famille) — R-321 ; la page Économie décrit un congé parental de 360 jours pris en charge à environ 50 % du salaire (plafond de 3 000 € nets) — R-320 (financement).
+- [P] Remboursement des soins : seule mesure relevée, la transparence des complémentaires santé — santé n° 37. Dépendance : 4 Md€ au financement ; page « Dépendance et fin de vie » non lue.
+
+### Thème 04 — Retraites
+- [P] Maintien de l'âge minimal et de la durée de cotisation actuels (R-321, retraites n° 4) ; âge de départ « au niveau actuel de 62 ans et 9 mois » (R-320, n° 14).
+- [C] Discours du 19 septembre 2026 : il propose de maintenir l'indexation des pensions sur l'inflation — R-328. [P] Pensions indexées au minimum sur l'inflation (M) — R-321 (n° 1), R-320 (n° 14).
+- [P] Cumul emploi-retraite rétabli entre 62 et 67 ans — R-320 (n° 14) ; réversion : opposition à toute réforme la réduisant, demi-part des veuves rétablie — R-321 ; pénibilité mieux prise en compte — R-321 (n° 7).
+- [P] Financement de la répartition par 1 million d'emplois, politique familiale et cotisations des travailleurs détachés — R-321 (n° 4).
+- [C] Discours : capital de 10 000 € à chaque naissance, financé par la moitié de la contribution nette à l'UE et placé dans un fonds souverain, pour « un minimum retraite par capitalisation à 60 ans » — R-328. [P] Même capital géré par un fonds public de capitalisation (modèle norvégien), 400 €/mois à 60 ans annoncés, « en complément de la retraite par répartition » — R-320 (n° 11).
+- [C][P] Âge de départ : aucune proposition du candidat relevée, hors la reprise par le parti de l'âge actuel ci-dessus.
+
+### Thème 05 — Éducation et recherche
+- [P] Uniforme obligatoire ; signes religieux ostentatoires interdits pour tous ; programmes nationaux précis ; écriture inclusive interdite — R-322 (n° 1, 4, 28, 44).
+- [P] +30 % d'heures de français et de maths en primaire ; méthode syllabique — n° 12-13. Examen de fin de primaire conditionnant l'entrée au collège ; accès au lycée réservé aux titulaires du brevet ; classes de niveau au collège ; redoublement rétabli ; filières S, ES, L rétablies — n° 16, 21, 17, 33, 22.
+- [P] Salaires nets des professeurs +15 % en 4 ans (M) — n° 41 ; la page Économie chiffre 8 Md€/an et décrit une hausse de 20 % puis 20 % de plus contre des heures de soutien (R-320, financement).
+- [P] Bac : contrôle continu réduit, épreuves écrites anonymes ; Parcoursup à réformer — n° 48, 51. Écoles normales d'instituteurs ; prime pour les enseignants expérimentés dans les établissements difficiles — n° 40, 60 ; créations de classes du privé acceptées et inspections — n° 58-59.
+- [P] Enseignement supérieur : accès gratuit réaffirmé, concours unique pour les grandes écoles, tirage au sort interdit, soutien en 1re année ; 1 million d'apprentis — R-322.
+- [P] Recherche : de 2,2 % à plus de 3 % du PIB dès 2029 (R-320, n° 30) ; « dès 2024 » et 2 Md€/an dans la page Sciences, modifiée pour la dernière fois en 2024 (R-327).
+- [C] Discours du 19 septembre 2026 : il propose la reconstruction de l'école publique « des savoirs, de l'effort et du mérite » et d'« investir dans la science » ; aucune mesure précise — R-328.
+
+### Thème 06 — Climat, énergie, environnement
+- [P] Nucléaire : abandon de l'objectif de 50 % en 2035, au moins 70 % de la production électrique, génération IV, thorium (prototype d'ici 2035, horizon 2050), EPR2 et petits réacteurs modulaires accélérés, relance d'Astrid, ITER — R-323, R-320 (n° 30), R-327.
+- [C] Discours du 19 septembre 2026 : il propose de baisser le prix de l'électricité « en s'appuyant sur nos centrales nucléaires », qui produisent selon lui moitié moins cher ; aucune proposition sur la prolongation ou la construction de réacteurs — R-328.
+- [P] Électricité : sortie du marché européen de l'électricité, tarif réglementé 11 c€/kWh, monopole EDF rétabli — R-320 (n° 1), R-326. [C] Sortie du marché européen de l'électricité pour diviser le prix par deux — R-328 (discours, communiqué agriculture).
+- [P] Éolien et solaire : suppression des aides par annulation du décret PPE3 (10 Md€) — R-320 (n° 25).
+- [C] Mesures reprises par le candidat le 27 novembre 2026 : « Stopper les projets éoliens » (n° 25 de la page Équilibre du territoire) ; moratoire sur le ZAN (n° 10) — R-323, R-328. Le discours critique « les lobbys de l'éolien » — R-328.
+- [P] Suppression des ZFE et du seuil minimal de DPE pour louer — R-320 (n° 2) ; interdiction de location fondée sur le DPE abandonnée — R-325.
+- [P] MaPrimeRénov' doublée, de 3 à 6 Md€ ; plan d'isolation — R-323 (n° 7) ; bonus pour véhicules de moins de 3 l/100 km, 10 millions en 10 ans — n° 11. Hydroélectricité : privatisation de 150 barrages annulée ; aires marines protégées à 30 % des eaux françaises dont 15 % en protection forte ; économie circulaire, obsolescence programmée ; 16 mesures de bien-être animal — R-323.
+- [C] Communiqué du 19 novembre 2026 : moratoire sur les normes de l'UE pour l'agriculture ; gazole non routier −10 centimes de taxes — R-328.
+
+### Thème 07 — Sécurité et justice
+- [P] 10 000 policiers et gendarmes nets en 5 ans, 10 000 douaniers et policiers aux frontières, armée aux frontières — R-324 (sécurité n° 1-2). 40 000 places de prison, 20 000 surveillants ; « Île du Diable 2.0 » de 600 places en Guyane — n° 19-20, 27.
+- [P] Fin des aménagements de peine pour multirécidivistes — n° 26 ; abrogation de la loi de 2019 sur les peines de moins d'un an, mandat de dépôt à l'audience comme règle ; peines planchers rétablies et étendues ; sursis limité à deux condamnations — justice n° 1, 5, 6.
+- [P] Perpétuité réelle ; référendum sur la peine de mort pour meurtres d'enfants ; majorité pénale à 16 ans ; ordonnance de 1945 abrogée — justice n° 4, 8. Présomption de légitime défense pour les forces de l'ordre ; PV faisant foi ; Renseignements généraux recréés ; polices municipales élargies — sécurité n° 4-8.
+- [P] Budget de la justice de 10,1 à 15 Md€ ; cours d'assises avec jurés citoyens ; cours criminelles départementales supprimées — justice n° 13, 17.
+- [P] Police de proximité et prévention : aucune mesure relevée sous cette forme ; plan « territoires perdus », couvre-feu pour mineurs, BAC et CRS renforcés — sécurité n° 11, 13, 15-16 ; déradicalisation en détention — n° 29.
+- [C] Discours du 19 septembre 2026 : il propose de « vaincre le crime organisé » et de rétablir l'ordre public ; il cite parmi ce que le droit de l'Union européenne lui interdit selon lui le fait d'incarcérer les personnes sous OQTF tant que leur pays d'origine ne les reprend pas (formulé sous forme de question) ; il affirme que la supériorité du droit national renforcera les forces de police — R-328. Aucune proposition du candidat relevée sur les peines planchers ni sur les prisons.
+
+### Thème 08 — Immigration et intégration
+- [C] Discours du 19 septembre 2026 : il propose de « bloquer l'immigration » ; il affirme que le rétablissement des frontières « limitera l'immigration » ; il cite parmi ce que l'Union européenne lui interdit selon lui le contrôle aux frontières nationales des arrivées d'étrangers — R-328.
+- [P] Sortie de Schengen, 10 000 agents aux frontières ; délit de séjour irrégulier ; éloignement simplifié ; objectif de 100 % de laissez-passer consulaires — R-325 (n° 1-4). L'introduction de la page parle d'une « suspension du regroupement familial », la mesure n° 5 d'un regroupement « strictement limité ».
+- [P] Quotas d'étudiants étrangers par filière et pays ; immigration économique selon le taux de chômage ; suppression de la régularisation pour vie privée et familiale ; aucune régularisation des déboutés — n° 5-8, 10. Asile restreint ; fin du Pacte européen sur la migration et l'asile — n° 8, R-326.
+- [P] Suppression du droit du sol par référendum ; naturalisation : 10 ans de résidence, langue, service civique de 3 mois, plafond annuel voté par le Parlement — n° 17-18. AME supprimée ; aides non contributives supprimées pour les étrangers ; caisse d'assurance sociale financée par les employeurs (modèle de Singapour) — n° 13-15.
+- [P] Double peine automatique ; mineurs isolés renvoyés ; signes religieux visibles interdits dans le service public ; serment pour l'ouverture d'une mosquée ; droit de vote réservé aux nationaux — n° 16, 9, 20, 21, 19. Économie annoncée : 5 Md€ — R-320 (n° 24).
+- [C][P] Régularisation des sans-papiers, droit du sol et nationalité : aucune proposition du candidat relevée (le droit du sol et la naturalisation ne figurent que dans la page du parti).
+
+### Thème 09 — Logement et territoires
+- [P] Objectif de 3 Français sur 4 propriétaires (de 57,4 % à 75 % en 20 ans) ; « au moins 400 000 » logements par an d'ici 2028 (281 100 en 2023) ; PTZ élargi, prêt à l'accession, location-accession ; succession sur la résidence principale supprimée — R-325 (logement n° 1-7, 13).
+- [P] Fin du ZAN ; directive EPBD revue ; Pinel pour le neuf ; conversion de bureaux — n° 13-19. Locatif : garantie universelle des loyers impayés (1 % du loyer payé par les locataires) ; APL indexées ; locations touristiques régulées ; gel ou encadrement des loyers : rien relevé — n° 9-11. Logement social : loi SRU adaptée, communes constructrices sur leurs terrains, départ des locataires devenus propriétaires, DALO réformée — n° 20-26. « Maison à 1 euro » ; très haut débit partout — n° 27-28.
+- [C] Mesures reprises par le candidat le 27 novembre 2026 (« les 25 mesures de mon projet présidentiel » pour l'équilibre des territoires, page reliée à son texte) : commune comme cellule de base avec le département ; suppression des grandes régions et des conseils régionaux ; loi NOTRe revue ; moratoire sur le ZAN ; dotations accrues pour les communes de moins de 5 000 habitants ; réseau ferré traditionnel maintenu ; stop aux projets éoliens ; arrêt des fermetures de maternités — R-323, R-328. La page a été modifiée le 4 décembre 2026, après ce texte.
+- [C] Discours du 19 septembre 2026 : suppression des régions et des intercommunalités forcées, organisation autour de la commune et du département ; « péréquation tarifaire » des services publics — R-328.
+- [C][P] Logement (construction, loyers) : aucune proposition du candidat relevée ; le site du candidat publie un entretien sur « un plan pour sauver l'immobilier » (24 novembre 2026) en vidéo, sans texte.
+
+### Thème 10 — Europe, international, défense
+- [C] Discours du 19 septembre 2026 : il juge « beaucoup plus périlleux de rester dans l'Union européenne » que d'en sortir ; il propose de sortir de l'UE pour bâtir une « Europe des nations libres » de coopérations à la carte, de rétablir les frontières nationales, de sortir du marché européen de l'électricité et de rétablir la supériorité du droit national — R-328. Communiqué du 19 novembre 2026 : « en attendant la sortie de l'UE » — R-328.
+- [C-presse] Dépêche AFP du 18 septembre 2026 : à Yerres, il présente la sortie de l'UE comme son offre propre — R-329. Info.fr du 23 avril 2026 : sortie présentée comme envisagée « en dernier recours » (formulation de l'article) — R-329.
+- [P] Référendum sur l'appartenance à l'UE ; sortie de Schengen ; primauté du droit national ; fin de la contribution nette (25 Md€ versés, 15 reçus dont 9 de PAC, soit 10 nets) ; sortie du marché européen de l'électricité ; dénonciation des traités de libre-échange (refus du Mercosur, rupture avec CETA, Nouvelle-Zélande, Kenya, Chili) — R-326 (Europe).
+- [P] Séquence : pendant la négociation, arrêt des contributions et non-application du droit de l'UE ; moratoire d'un an ; référendum sur la sortie et un nouveau traité de coopération — R-327 (démocratie n° 7) ; « Europe des nations libres » — R-326.
+- [P] Euro (monnaie) : aucune proposition relevée ; l'euro numérique est refusé — R-326. [C] Discours : il parle de « nos monnaies » pour chaque pays et d'une « baisse de notre monnaie » qui doperait les exportations — R-328.
+- [C] OTAN : « sortir de l'OTAN » avec l'accord des États-Unis selon lui — R-328 (discours). [P] Sortie du commandement intégré — R-326 (défense n° 1, affaires étrangères n° 2).
+- [C] Ukraine (discours) : plan de paix avec neutralité et démilitarisation de l'Ukraine, référendum au Donbass, forces de l'ONU autour des centrales, « fin des sanctions contre-productives » ; coopérations « de l'Atlantique à l'Oural » — R-328. [C-presse] Tribune du JDD du 5 mars 2025, rapportée par L'Essentiel de l'éco (9 novembre 2026) : neutralité de l'Ukraine, compromis territorial, levée des sanctions — R-329. [P] « Réussir la paix en Ukraine et relancer un partenariat avec la Russie » ; fin des aides (7 Md€/an) ; gaz russe réautorisé — R-326, R-320.
+- [P] Défense : 2,5 % du PIB sur la page Défense (R) (financement : 2,3 %) ; garde nationale de 100 000 réservistes ; service civique de 3 mois avec option militaire d'un an ; 250 Rafale en 2030 ; 20 frégates, 2 porte-avions ; fin du SCAF ; drone national — R-326.
+
+### Thème 11 — Institutions et démocratie
+- [C] Discours du 19 septembre 2026 : « le RIC à partir d'un million de signatures » ; RIC constituant ; reconnaissance du vote blanc ; référendum de l'article 11 « dans tous les domaines » ; suppression des régions et des intercommunalités forcées ; lutte contre la corruption ; médias organisés en fondations — R-328.
+- [P] RIC à 1 million d'électeurs sur une loi ou une révision constitutionnelle, après 6 mois de débat ; référendum obligatoire pour toute révision de la Constitution — R-327 (démocratie n° 1-2). Septennat avec référendum révocatoire à mi-mandat ; vote blanc compté (si majorité de blancs, scrutin reporté) — n° 3, 5.
+- [P] Députés de 577 à 500, sénateurs de 348 à 300, indemnités −25 % ; CESE supprimé ; régions supprimées ; casier vierge exigé — n° 11-13, 10. Référendum constitutionnel sur la primauté du droit français ; nouveau code de procédure pénale soumis à référendum ; référendum sur la suppression du droit du sol — R-324, R-325.
+- [C][P] Proportionnelle : rien trouvé. VIe République : rien trouvé.
+
+### Thème 12 — Numérique et intelligence artificielle
+- [P] Fonds souverain IA de « plusieurs milliards d'euros » ; cloud souverain ; label « IA Made in France » ; préférence nationale dans les marchés publics IA — R-327 (IA n° 1-10).
+- [P] Agence nationale de l'éthique et de la sécurité des IA, « chargée de superviser ces réglementations » ; la page présente l'AI Act de l'UE comme imposé ; audits systématiques des modèles ; interdiction des « filtres idéologiques » ; statut de « Personne numérique » — IA n° 20-24.
+- [P] Visa « IA et Tech » ; cursus IA dès le collège — n° 16-17 ; terres rares — n° 13. Souveraineté numérique : hébergement en France, sortie de GAIA-X, moratoire sur objets connectés et crédit social, droit à la non-traçabilité dans la Constitution ; pas de numérique à l'école élémentaire — R-327 (sciences n° 8-12) ; euro numérique et Digital Services Act refusés — R-326. Données de santé sur infrastructures souveraines — R-321 (santé n° 46).
+- [C] Discours du 19 septembre 2026 : il cite l'IA, la robotique et le quantique comme domaines où il veut emprunter à 0 % auprès de la Banque de France ; il critique le Digital Services Act ; aucune proposition du candidat sur les règles de l'IA — R-328.
+
+## Les 27 débats
+
+Chaque ligne indique ce qui est dit par le candidat [C] / [C-presse] et, séparément, par le parti [P].
+
+**01 — Réduire le déficit : par où commencer ?** [C] Assainissement des comptes publics (gaspillages), baisse des taxes ; pas de hausse d'impôt sur les hauts patrimoines relevée (R-328). [P] 100 Md€ d'économies, 40 Md€ de recettes nouvelles (fraude fiscale, multinationales, données, antidumping), baisses de droits de succession (R-320, n° 17, 21-28).
+**02 — Règle encadrant le budget ?** [C][P] Règle d'or : rien trouvé. [P] Règle européenne des 3 % : sortie de l'UE proposée (R-326) ; déficit de −2,9 % en 2030 au tableau (R-320).
+**03 — Augmenter les salaires.** [P] Smic à 1 600 € net par baisse dégressive des cotisations salariales (R-320, n° 12) ; heures supplémentaires défiscalisées (n° 16). [C] Aucune proposition sur le Smic ni les cotisations. Hausse du Smic brut par la loi : rien trouvé.
+**04 — Temps de travail.** [C] Défiscaliser les heures supplémentaires (R-328). [P] Au-delà de 1 607 h/an, plafond de 300 h (R-320, n° 16). Abrogation des 35 heures : rien trouvé.
+**05 — Chômage et aides.** [C] « Plafonner le cumul des aides sociales en dessous du SMIC » (R-328). [P] Exonérations pour l'embauche de jeunes et de chômeurs de longue durée (R-320, n° 15) ; aides non contributives conditionnées à 5 ans de résidence pour les étrangers (n° 24) ; allocations familiales conditionnées à l'assiduité scolaire (R-322). Durée d'indemnisation : rien trouvé ; emploi garanti : rien trouvé.
+**06 — Qui rembourse les soins ?** [C][P] Rien trouvé sur l'assurance privée ou le 100 % Sécu ; [P] transparence demandée aux complémentaires santé (R-321, santé n° 37).
+**07 — Aides sociales : conditions ou minima ?** [P] Conditions : résidence de 5 ans, ASPA après 10 ans de cotisation pour les étrangers, aides supprimées pour les étrangers non contributives (R-320, R-321, R-325). [P] Relever les minima : allocations familiales revalorisées (R-321, famille n° 1). [C] Aucune proposition sur les conditions pour les étrangers ni sur les minima ; fusion d'aides : rien trouvé.
+**08 — Âge de départ.** [P] Maintien de l'âge et de la durée actuels, 62 ans et 9 mois (R-321, R-320) ; ni relèvement ni retour à 60 ans. [C] Rien trouvé.
+**09 — Capitalisation.** [C] Capital de 10 000 € par naissance placé dans un fonds souverain pour « un minimum retraite par capitalisation » (R-328). [P] Fonds public de capitalisation, « en complément de la retraite par répartition » (R-320, n° 11). Épargne retraite obligatoire ou collective en complément : rien trouvé.
+**10 — Examens et niveaux à l'école.** [P] Pour : examen de fin de primaire, brevet exigé pour le lycée, classes de niveau, redoublement (R-322, n° 16, 17, 21, 33). [C] Rien trouvé ; contre : rien relevé.
+**11 — Autonomie ou mixité des écoles.** [C][P] Autonomie, libre choix, carte scolaire : rien trouvé ; mixité sociale : rien trouvé. [P] Création de classes du privé acceptée sous inspection (R-322, n° 58-59).
+**12 — Entrée à l'université.** [P] Accès gratuit réaffirmé, tirage au sort interdit, Parcoursup à réformer (R-322). [C] Rien trouvé ; sélection par les universités : rien trouvé.
+**13 — Nucléaire.** [C] Électricité moins chère « en s'appuyant sur nos centrales nucléaires » (R-328). [P] Au moins 70 % de nucléaire, EPR2, SMR, génération IV, thorium (R-323, R-320) ; sortie : non proposée.
+**14 — Solaire et éolien.** [C] « Stopper les projets éoliens » (Équilibre du territoire n° 25, repris le 27 novembre 2026) (R-323, R-328). [P] Suppression des aides par annulation du décret PPE3 (R-320, n° 25). Solaire : seule la suppression des aides ([P]).
+**15 — Interdictions écologiques.** [C] Moratoire sur le ZAN (Équilibre du territoire n° 10) (R-323, R-328). [P] Suppression des ZFE, du seuil de DPE pour louer, fin du ZAN (R-320 n° 2, R-325) ; maintien du calendrier : rien trouvé.
+**16 — Peines plus dures.** [P] Pour : peines planchers, mandat de dépôt à l'audience, fin des aménagements pour multirécidivistes, 40 000 places (R-324). [C] Rien trouvé sur ces mesures ; contre : rien relevé.
+**17 — Police de proximité et prévention.** [P] Plan « territoires perdus », police municipale élargie, BAC et CRS renforcés (R-324) ; police de proximité durable dans un quartier, médiation : rien trouvé. [C] Rien trouvé.
+**18 — Immigration légale.** [C] « Bloquer l'immigration » ; frontières rétablies (R-328). [P] Regroupement familial strictement limité, quotas d'étudiants, immigration économique selon le chômage, sortie de Schengen (R-325). Titres longs et voies légales : rien trouvé.
+**19 — Personnes sans papiers.** [P] Aucune régularisation des déboutés, suppression de la régularisation pour vie privée et familiale, délit de séjour irrégulier (R-325, n° 2, 6, 8). [C] Rien trouvé sur la régularisation ; régulariser : rien trouvé.
+**20 — Aides et nationalité des étrangers.** [P] Conditions : droit du sol supprimé par référendum, 10 ans de résidence pour la naturalisation, aides non contributives supprimées (R-325, n° 14, 17-18). [C] Rien trouvé ; mêmes droits pour tous : rien trouvé.
+**21 — Qui construit ?** [P] Privé et accession : PTZ, PAP, Pinel, fin du ZAN, conversion de bureaux (R-325) ; public : communes constructrices de logement social, loi SRU adaptée (n° 21-23) ; investissement public massif : rien trouvé. [C] Rien trouvé.
+**22 — Loyers.** [P] Gel ou encadrement : rien trouvé ; locations touristiques régulées, garantie des loyers impayés (R-325, n° 9, 11). [C] Rien trouvé.
+**23 — La France et l'Europe.** [C] Sortir de l'UE, du marché européen de l'électricité, de l'OTAN (R-328). [P] Référendum sur l'appartenance, sortie de Schengen, de la contribution nette, de l'OTAN intégré (R-326, R-327) ; aller plus loin : projets volontaires entre pays sortis de l'UE (R-326) ; budget européen accru ou défense commune : rien trouvé.
+**24 — Proportionnelle.** [C][P] Rien trouvé.
+**25 — RIC.** [C] « Le RIC à partir d'un million de signatures » ; RIC constituant (R-328). [P] RIC à 1 million d'électeurs (R-327).
+**26 — Constitution.** [C] RIC constituant, référendum de l'article 11 « dans tous les domaines » (R-328). [P] Septennat, RIC, référendum obligatoire pour toute révision, vote blanc (R-327) ; garder la Ve République ou VIe République : rien trouvé.
+**27 — Règles sur l'IA.** [P] Agence nationale de l'éthique et de la sécurité des IA, audits, statut de « Personne numérique » ; la page critique l'AI Act comme imposé (R-327, n° 20-24). [C] Rien trouvé ; alléger les règles européennes : rien trouvé.
+
+## Chiffrage et financement
+[P] Publié par Debout la France sur la page « Économie et finances » (R-320, page modifiée pour la dernière fois le 15 décembre 2026) : 140 Md€ d'économies et recettes (100 Md€ d'économies annuelles à terme et 40 Md€ de recettes nouvelles), 90 Md€ de dépenses nouvelles et de baisses d'impôts, 50 Md€ de réduction du déficit hors croissance, 50 Md€ de recettes liées à la relance (35 Md€ de cotisations supplémentaires, 15 Md€ de recettes ; hypothèse de 2 millions d'emplois en 5 ans). Dépenses nouvelles à terme : 20 Md€ pour relocaliser et créer des emplois, 25 Md€ pour récompenser le travail (dont 6 Md€ pour le capital de 10 000 € par nouveau-né, 3,5 Md€ pour la TVA à 0 %, 4 Md€ de TVA sur la TICPE, 3 Md€ pour le Smic), 20 Md€ pour l'État régalien (dont défense à 2,3 % du PIB, soit environ 7 Md€ en 2032), 25 Md€ pour les services publics et les territoires (dont 8 Md€ pour les salaires des enseignants, 4 Md€ pour la dépendance, 3 Md€ pour le handicap). Trajectoire du tableau : croissance 0,5 % (2026), 0,8 % (2027), 1,0 %, 1,5 %, 2,0 % (2030-2032) ; déficit −5,5 % (2026) à −2,0 % (2032) ; dette 119 % (2026), 124 %, 127 %, 129 %, 130 % (2030), 129 % ; dépense publique 56,9 % (2026), 57,2 % (2027), puis 51,6 % (2032). La page dit s'appuyer sur deux livres du candidat pour le détail du financement.
+Écarts internes (relus en texte brut le 21 décembre 2026, non tranchés ici) : « 3 % dès 2030 » contre −2,9 % au tableau ; déficit 2026 « proche de 150 Md€ » contre −167 Md€ ; dette « 120 % du PIB » contre 119 % ; taxe sur les données 1 Md€ en 2027 (texte) contre 2 Md€ (tableau) ; défense 2,3 % (financement) contre 2,5 % (page Défense) ; 2 millions d'emplois contre 1 million ; congé parental à 75 % du Smic net (Retraites) contre 50 % du salaire jusqu'à 3 000 € nets (financement) ; salaires des enseignants +15 % en 4 ans (Éducation) contre +20 % puis +20 % (financement) ; aides conditionnées à 5 ans de résidence (texte) contre 5 ans de travail légal (tableau) ; carburants −40 centimes (page) contre −50 centimes (discours) ; regroupement familial « suspension » (introduction Immigration) contre « strictement limité » (mesure).
+[C] Chiffrage du communiqué agriculture (2,1 Md€/an, R-328) et du discours : donnés par le candidat. Aucun chiffrage indépendant lu.
+
+## Écarts avec le dossier existant
+- Économies : le dossier présente « 40 Md€ par an au bout de cinq ans » comme la somme de 15 (UE), 7 (Ukraine), 20 (fraude) et 5 (migration) ; à la source, les 40 Md€ concernent le millefeuille (agences, régions, subventions) et les 15, 20, 5 sont des économies distinctes dans un total de 100 Md€ ; l'aide à l'Ukraine (7 Md€) est citée dans le texte mais ne figure pas au tableau (R-320).
+- Santé : le dossier cite « 12 000 places de médecine par an » et « réanimation doublée à 10 000 lits » ; la page lue donne 13 000 diplômés par an (de 8 500) et ne mentionne pas la réanimation (R-321, relu en texte brut).
+- Retraites : confirmé (âge et durée maintenus, indexation) ; ajout : « 62 ans et 9 mois » et cumul emploi-retraite 62-67 ans (R-320). Congé parental à 75 % du Smic net : confirmé (R-321), avec un autre régime décrit au financement.
+- Logement : « au moins 400 000 d'ici 2028 » et « 57,4 % à 75 % » **sont** dans la page (le recueil du 21 décembre les avait déclarés introuvables par erreur ; correction faite après relecture en texte brut) ; le dossier est exact sur ces deux points.
+- Éducation : le dossier dit soixante mesures ; la page annonce 60 et numérote 58 (n° 26 et 27 absents). Recherche à 3 % dès 2029 : confirmée dans R-320 ; la page Sciences dit « dès 2024 » (page modifiée en 2024).
+- Défense : 2,5 % confirmé sur la page Défense ; 2,3 % dans le tableau de financement.
+- Ukraine : « fin des sanctions » est confirmé par le discours du candidat du 19 septembre 2026 [C] (R-328) et par la presse [C-presse] (R-329) ; les pages du parti disent paix et partenariat avec la Russie, fin des aides et gaz russe autorisé.
+- Candidature : annonce initiale 8 mars 2025 et confirmation 23 avril 2026 (Info.fr) ; discours de rentrée publié le 19 septembre 2026 sur le site du candidat : l'« officialisation du 19 septembre » du dossier correspond à ce discours. Parrainages : aucun nombre publié.
+- Primaire : le site du candidat date l'entretien TF1 « La primaire c'est un dîner de cons ! » du 1er décembre 2026 ; la date du 18 novembre du dossier n'est pas confirmée.
+- Emplois : le dossier signale une page à « un million d'emplois » et une autre à « deux millions » : confirmé, et la page Retraites contient les deux chiffres.
+- Pages datées : balises de modification lues le 21 décembre 2026 : retraites, enseignement supérieur et sciences, 5 février 2024 ; environnement, 29 octobre 2025 ; autres pages, de septembre à décembre 2026 (détail dans la vérification) ; page d'ensemble « notre projet », 8 septembre 2026. Les pages sont donc de dates différentes, comme le dit le dossier.
+- Il existe des mesures non résumées dans le dossier : 25 mesures de bien-être animal, Famille (24 mesures), Justice (18 mesures).
+
+## Non récupéré
+- https://www.debout-la-france.fr/wp-content/uploads/2026/12/Economie-et-finances-2026_12-15_-Livret.pdf et https://www.debout-la-france.fr/wp-content/uploads/2026/12/Defense-Nationale-2026_12-10_Livret.pdf : livrets PDF non téléchargés lors du contrôle (le premier, reçu lors du relevé initial, était composé d'images et illisible avec les outils disponibles) ; ils apporteraient le tableau de financement du livret, la date et le détail défense.
+- PDF Sécurité (…/Securite-2025_10-31_Livret.pdf) et autres livrets : non ouverts.
+- Vidéos d'entretiens du site du candidat (RTL 27/11, BFM TV 26/11 et 16/11, TF1 01/12, franceinfo 22/11, CNews 15/12, présentation du projet en vidéo du 14/12, etc.) : pas de transcription.
+- Pages DLF non lues : Dépendance et fin de vie, Handicap, Agriculture, Outre-mer, Culture, Sport, Mer, Tourisme, Transports, Femmes, Afrique, Français de l'étranger, Bien-être animal (page dédiée).
+- Pages 2 à 4 des actualités du site du candidat ; publications du site du 19 au 21 décembre 2026 (règle des 48 heures) ; livre « 2027 La liberté ou la mort » (Fayard, 22 avril 2026) ; tribune du JDD du 5 mars 2025 ; décompte de parrainages ; HATVP.
+
+## Réserves
+- Le premier relevé avait été fait par un outil qui reformule les pages, parfois en anglais (Justice, Démocratie, Affaires étrangères). Le 21 décembre 2026, les 19 pages thématiques et la page d'ensemble ont été relues en texte brut ; les chiffres de ce recueil sont ceux du texte français. Les formulations restent des résumés, pas des citations.
+- Les pages thématiques ne portent ni date ni signature affichées ; le code de chaque page donne une date de dernière modification, qui n'est pas la date de rédaction. Elles peuvent donc dater de périodes différentes (la page Environnement cite des données de 2019 et de 2020) et ne pas refléter l'« actualisation » annoncée.
+- Les pages [P] ne valent pas promesses du candidat tant qu'il ne les reprend pas sous son nom. Il l'a fait, dans les textes lus, pour la page Équilibre du territoire (27 novembre 2026, avant la dernière modification de la page du 4 décembre) et, dans son discours du 19 septembre 2026, pour des mesures reprises une à une plus haut. Ses publications du 20 décembre 2026 qui parlent de « mon projet présidentiel » (page Automobilistes et motards, page d'ensemble) tombent sous la règle des 48 heures et ne sont pas utilisées.
+- Environ 26 pages web lues en texte brut ; les deux livrets PDF ne sont pas lus ; deux recherches web du relevé initial (extraits non utilisés comme preuves).
+- Contrôle du 21 décembre 2026 : 20 points relus à la source, 17 confirmés, 3 corrigés, 0 non retrouvés ou non vérifiables.
+<<<<< FIN FICHE SRC-0795 · 40-candidats/dupont-aignan/B_PROG_D_CAMPAGNE_Dupont-Aignan_2026-12-21_B_v1_Recueil-Dupont-Aignan-programme-2027-releve-a-la-source.md >>>>>
 
 ---
 

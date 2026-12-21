@@ -1,6 +1,6 @@
 # Candidat : Marine Le Pen
 
-> **Ce document porte sur le fond.** Il réunit 3 fiches : faits, chiffres, textes, positions et propositions, chacun avec sa source et sa date. C'est ce contenu qui sert à répondre aux questions sur l'élection, les candidats, les bilans et les grands sujets. Les en-têtes des fiches (identifiant, orientation, fiabilité) servent à citer et à pondérer les sources ; ils ne sont pas le sujet.
+> **Ce document porte sur le fond.** Il réunit 4 fiches : faits, chiffres, textes, positions et propositions, chacun avec sa source et sa date. C'est ce contenu qui sert à répondre aux questions sur l'élection, les candidats, les bilans et les grands sujets. Les en-têtes des fiches (identifiant, orientation, fiabilité) servent à citer et à pondérer les sources ; ils ne sont pas le sujet.
 
 ## Contenu
 
@@ -8,9 +8,10 @@
 |---|---|---|---|---|---|
 | 1 | SRC-0432 | Dossier — Marine Le Pen | ED | B | 2026-12-12 |
 | 2 | SRC-0741 | Recueil — Marine Le Pen / Rassemblement national : statuts, contre-budget 2026, équipe de campagne, enquêtes du parquet de Paris | ED | B | 2026-12-12 |
-| 3 | SRC-0692 | Recueil — Marine Le Pen : information judiciaire sur le financement de la campagne présidentielle de 2022 | ED | C | 2024-07-09 |
+| 3 | SRC-0797 | Recueil — Marine Le Pen : programme 2027, propositions relevées à la source | ED | B | 2026-12-21 |
+| 4 | SRC-0692 | Recueil — Marine Le Pen : information judiciaire sur le financement de la campagne présidentielle de 2022 | ED | C | 2024-07-09 |
 
-<<<<< DÉBUT FICHE SRC-0432 · fichier du corpus : 40-candidats/le-pen/B_FICHE_ED_CAMPAGNE_Le-Pen_2026-12-12_B_v4_Dossier-Le-Pen.md >>>>>
+<<<<< DÉBUT FICHE SRC-0432 · fichier du corpus : 40-candidats/le-pen/B_FICHE_ED_CAMPAGNE_Le-Pen_2026-12-12_B_v5_Dossier-Le-Pen.md >>>>>
 ---
 id: SRC-0432
 strate: B
@@ -22,21 +23,22 @@ url_origine: https://www.assemblee-nationale.fr/dyn/deputes/PA720614
 auteur_ou_institution: projet Présidentielle 2027 (synthèse)
 orientation: ED (grille des nuances du ministère de l'Intérieur, circulaire du 2 février 2026 (NOR INTP2602966C), annexe 3, lue (SRC-0690) ; la nuance RN appartient au bloc EXD ; Conseil d'État, 11 mars 2024, n° 488378, sur la circulaire de 2023 ; classement contesté par le parti)
 fiabilite: B
-date_des_donnees: 2026-12-12
-date_de_collecte: 2026-12-11
+date_des_donnees: 2026-12-21
+date_de_collecte: 2026-12-21
 statut: synthèse du projet
-sources_utilisees: SRC-0028, SRC-0400, SRC-0401, SRC-0402, SRC-0403, SRC-0421, SRC-0690, SRC-0692, SRC-0741
+sources_utilisees: SRC-0028, SRC-0400, SRC-0401, SRC-0402, SRC-0403, SRC-0421, SRC-0690, SRC-0692, SRC-0741, SRC-0797
 confiance: moyenne
-version: 4
-date_de_mise_a_jour: 2026-12-13
+version: 5
+date_de_mise_a_jour: 2026-12-21
 modifications_v2: "Modifications v2 : thème 10 : l'échéance de la fin de l'aide financière à l'Ukraine est écrite selon les deux formulations relevées, six mois après l'élection [14] et « dans les six mois » [23], avec la dépêche AFP reprise par [24] qui contient les deux ; non tranché faute de déclaration d'origine lue. Sources 23 et 24 et une ligne de lacunes ajoutées."
 modifications_v3: "Procédure 2 : deux sources de presse concordantes sur l'information judiciaire du 2 juillet 2024 et faits visés (SRC-0692). Contre-budget : le PDF disponible date du 23 octobre 2025 ; statuts du 24 octobre 2026 ajoutés (SRC-0741)."
-modifications_v4: "Code d'orientation aligné sur la décision D-16 du responsable du projet : grille des nuances de la circulaire du 2 février 2026 (nuance RN dans le bloc EXD, SRC-0690) à la place de la circulaire du 16 août 2023, qui reste citée avec la décision du Conseil d'État de 2024."
+modifications_v4: "Code d'orientation aligné sur la décision D-16 : grille des nuances de la circulaire du 2 février 2026 (nuance RN dans le bloc EXD, SRC-0690) à la place de la circulaire du 16 août 2023, qui reste citée avec la décision du Conseil d'État de 2024."
+modifications_v5: "Relecture à la source le 21 décembre 2026 (recueil SRC-0797) : rubrique 3 (QPC rejetées le 16 décembre 2026, pourvoi examiné le 4 mars 2027, désaccord des sources sur l'éligibilité non tranché, candidature et rôle de Jordan Bardella reformulés selon LCP) ; rubrique 4 (aucun programme 2027 trouvé) ; rubrique 5 réécrite en douze lignes étiquetées [C-presse], [P] ou [2022], sans compter le texte de 2024 comme position 2027 ; rubriques 6, 8, 12, 14, 16, Sources (25 à 31) et Lacunes mises à jour."
 ---
 
 # Dossier — Marine Le Pen
 
-État au 12 décembre 2026 ; pages lues le 11 décembre 2026. Statuts : confirmé (source officielle ou primaire lue), source secondaire (presse lue), déduit, non confirmé. Les numéros entre crochets renvoient aux sources.
+État au 21 décembre 2026 ; pages lues le 11 décembre 2026, positions de campagne relues à la source le 21 décembre 2026 (SRC-0797). Statuts : confirmé (source officielle ou primaire lue), source secondaire (presse lue), déduit, non confirmé. Étiquettes de la rubrique 5 : [C-presse] = propos de la candidate rapportés par la presse ; [P] = texte du parti ; [2022] = texte ou programme ancien, non compté comme position pour 2027. Les numéros entre crochets renvoient aux sources.
 
 ## 1. Identité et statut
 
@@ -44,7 +46,7 @@ modifications_v4: "Code d'orientation aligné sur la décision D-16 du responsab
 - Parti : Rassemblement national (RN) ; Jordan Bardella en a été réélu président le 24 octobre 2026 [17] (source secondaire).
 - Famille politique : ED. Origine du classement : grille des nuances du ministère de l'Intérieur (circulaire du 2 février 2026, NOR INTP2602966C), qui rattache la nuance RN (Rassemblement national) au bloc EXD, « extrême droite » (circulaire lue, annexes 1 et 3, p. 8 et 11 ; confirmé, SRC-0690). La circulaire de 2023 rattachait déjà la nuance « Rassemblement National » au bloc « Extrême-droite ». Le parti avait contesté ce rattachement ; le Conseil d'État a rejeté son recours contre la circulaire de 2023 le 11 mars 2024 (n° 488378), en relevant que la nuance diffère de l'étiquette politique [6] (confirmé). Opposition du parti à la grille de 2026 : non relevée. Auto-positionnement du parti : non relevé (site non lu).
 - Statut électoral : députée du Pas-de-Calais (11e circonscription), groupe Rassemblement National [2] (confirmé).
-- Candidature : déclarée le 7 juillet 2026 au journal de 20 heures de TF1 [10] (source secondaire ; SRC-0403). Aucun vote d'une instance du parti n'a été relevé (SRC-0403). Jordan Bardella est désigné remplaçant en cas d'empêchement [10].
+- Candidature : déclarée le 7 juillet 2026 au journal de 20 heures de TF1 [10] (source secondaire, relue le 21 décembre 2026 ; SRC-0403). Aucun vote d'une instance du parti n'a été relevé (SRC-0403). LCP écrit que Jordan Bardella était « tout désigné » pour être candidat si elle avait été empêchée et qu'elle a insisté sur un « binôme » avec lui pendant la campagne [10] ; Public Sénat écrit qu'il serait Premier ministre [17].
 - Soutiens de partis : Union des droites pour la République (UDR) ; Identité-Libertés [17] (source secondaire).
 - Seuils du projet : deux critères sur trois remplis, parrainages non vérifiés ; premier tour de 2022 : 23,15 %, soit 8 133 828 voix (SRC-0401).
 
@@ -61,39 +63,40 @@ modifications_v4: "Code d'orientation aligné sur la décision D-16 du responsab
 Toute personne non condamnée définitivement est présumée innocente.
 
 - Décisions définitives : aucune condamnation pénale définitive relevée dans les sources consultées.
-- Procédure 1 — affaire dite des assistants parlementaires du Front national (SRC-0402). Jugement du tribunal judiciaire de Paris du 31 mars 2025 : condamnation, dont cinq ans d'inéligibilité avec exécution provisoire [5]. Arrêt de la cour d'appel de Paris du 7 juillet 2026 : coupable de détournement de fonds publics et de complicité ; « trois ans d'emprisonnement dont deux ans avec sursis », partie ferme aménagée « sous la forme d'une détention à domicile sous surveillance électronique » ; 100 000 euros d'amende ; « une peine d'inéligibilité de 45 mois dont 30 mois avec sursis » (confirmé). Pourvoi en cassation formé ; il est suspensif (source secondaire, deux titres). État au 12 décembre 2026 : condamnation non définitive ; audience de la Cour de cassation fixée au 16 décembre 2026 sur des questions prioritaires de constitutionnalité (source secondaire).
+- Procédure 1 — affaire dite des assistants parlementaires du Front national (SRC-0402). Jugement du tribunal judiciaire de Paris du 31 mars 2025 : condamnation, dont cinq ans d'inéligibilité avec exécution provisoire [5]. Arrêt de la cour d'appel de Paris du 7 juillet 2026 : coupable de détournement de fonds publics et de complicité ; « trois ans d'emprisonnement dont deux ans avec sursis », partie ferme aménagée « sous la forme d'une détention à domicile sous surveillance électronique » ; 100 000 euros d'amende ; « une peine d'inéligibilité de 45 mois dont 30 mois avec sursis » (confirmé). Pourvoi en cassation formé ; il est suspensif (source secondaire, deux titres). Le 16 décembre 2026, la Cour de cassation a rejeté la question prioritaire de constitutionnalité : Public Sénat [25] écrit qu'elle l'a jugée irrecevable ; Le Club des juristes [26] écrit qu'elle a refusé de transmettre onze QPC au Conseil constitutionnel. Les deux articles placent l'examen du pourvoi le 4 mars 2027 ; Public Sénat écrit que la décision est attendue environ quatre semaines plus tard (relus le 21 décembre 2026 ; SRC-0797, R-343). État au 21 décembre 2026 : condamnation non définitive ; Marine Le Pen peut retirer son pourvoi, selon Le Club des juristes [26].
 - Procédure 2 — information judiciaire ouverte le 2 juillet 2024 sur le financement de la campagne présidentielle de 2022 (deux sources de presse concordantes : Le Club des juristes [20] et Le Monde, 9 juillet 2024, SRC-0692) ; faits visés selon Le Monde : prêts de personne morale, détournements de biens, escroquerie au préjudice d'une personne publique, faux ; aucune mise en examen personnelle établie par ces sources ; état en 2026 non trouvé. Présomption d'innocence.
 - Procédure 3 — enquête du parquet de Paris sur des fuites présumées d'informations judiciaires concernant le RN ; perquisition au siège du parti le 9 novembre 2026 ; aucune personne mise en cause selon le parquet ; Marine Le Pen n'est pas présentée comme visée [21] (source secondaire unique).
-- Effet sur l'éligibilité (SRC-0402) : aucune inéligibilité en cours d'exécution ; la partie ferme de la peine (15 mois comptés à partir du 31 mars 2025) s'achève vers le 30 juin 2026 (déduit). Rejet du pourvoi : condamnation définitive. Cassation : renvoi devant une autre cour d'appel. Le Conseil constitutionnel arrête la liste des candidats.
+- Effet sur l'éligibilité (SRC-0402 ; sources relues le 21 décembre 2026, SRC-0797, R-343) : les sources divergent et ce dossier ne tranche pas. LCP [10] écrit que la cour d'appel la laisse éligible et que les quinze mois ferme d'inéligibilité sont purgés, du fait de l'exécution immédiate prononcée en première instance ; Reporterre [19] écrit de même. Public Sénat [25] écrit que la peine est prononcée sans exécution provisoire, ce qui lui permet de se présenter, et rapporte l'avis de Didier Guérin (ancien président de la chambre criminelle, entretien au Monde du 28 octobre 2026) selon lequel elle reste inéligible dans l'attente de la décision sur le pourvoi, et jusqu'au 31 mars 2030 en cas de cassation. Public Sénat écrit aussi qu'en cas de condamnation définitive elle aurait un an ferme sous bracelet électronique à purger. Rejet du pourvoi : condamnation définitive (SRC-0402). Cassation : renvoi devant une autre cour d'appel (SRC-0402). Le Conseil constitutionnel arrête la liste des candidats.
 - HATVP : déclaration d'intérêts et d'activités déposée le 1er septembre 2024, modifiée les 19 juin 2025 et 30 janvier 2026 ; déclaration de patrimoine déposée le 19 juillet 2024, modifiée les 18 juin 2025 et 29 janvier 2026 [4] (confirmé). Déclaration de candidate : à déposer au plus tard le 12 mars 2027 (déduit, SRC-0028).
 
 ## 4. Programme
 
-- Version : aucun document de programme pour 2027 n'a été lu. Le site du parti répond par une page de vérification automatique, non contournée ; le recensement note un programme « en cours de rédaction » (SRC-0400, non vérifié).
-- Dates : contre-budget présenté le 6 octobre 2026 [13] ; réforme des retraites présentée le 17 novembre 2026 [18] ; discours d'Hénin-Beaumont (dépêche du 13 septembre 2026) [12] et d'Orléans (25 octobre 2026) [16] (sources secondaires). Un programme détaillé est annoncé pour les semaines suivant le 25 octobre [17].
+- Version : aucun programme pour 2027 n'a été trouvé ni lu (recherches du 20 et du 21 décembre 2026, SRC-0797). Le site du parti répond par une protection anti-robot ; elle n'a pas été contournée et le site n'a pas été retenté : le contre-budget du 6 octobre 2026, le document sur les retraites du 17 novembre et les communiqués restent non récupérés. Le recensement note un programme « en cours de rédaction » (SRC-0400, non vérifié) ; Public Sénat écrit le 25 octobre 2026 que le programme est en cours de finalisation [17].
+- Dates : débat du Medef du 27 août 2026 [29] ; contre-budget présenté le 6 octobre 2026 [13][28] ; réforme des retraites présentée le 17 novembre 2026 [18] ; discours d'Hénin-Beaumont (dépêche du 13 septembre 2026) [12] et d'Orléans (25 octobre 2026) [17] (sources secondaires, relues le 21 décembre 2026).
+- Texte du parti : le seul texte du parti lu est le contre-budget du 23 octobre 2025 (PDF, projet de loi de finances pour 2026, SRC-0741, étiquette [P]) ; ce n'est pas un programme 2027.
 - Archive : aucune version archivée par le projet.
 - Changements : voir la rubrique 12.
 
 ## 5. Propositions par thème
 
-Faute de programme lu, les positions viennent de déclarations datées rapportées par la presse (source secondaire), sauf mention contraire. (M) = promesse de moyens ; (R) = promesse de résultats.
+Aucun programme n'a été lu : les positions de la candidate viennent de déclarations datées rapportées par la presse (étiquette [C-presse]). Un texte du parti est étiqueté [P] ; un texte ancien, [2022], n'est pas compté comme position pour 2027. (M) = promesse de moyens ; (R) = promesse de résultats. Chaque ligne renvoie au recueil SRC-0797 (R-NNN).
 
-1. Finances publiques, dette, fiscalité : 140 milliards d'euros d'économies d'ici 2032, 30 milliards de baisses d'impôts, dette ramenée à 112 % du PIB en 2032 (R) ; règle d'or budgétaire inscrite dans la Constitution par référendum (M) [13][15], 6-7 octobre 2026.
-2. Pouvoir d'achat, travail, emploi, industrie : hausse de 10 % des salaires, baisse de la TVA sur l'énergie et l'alimentation, baisse de l'impôt sur les sociétés (M) ; modalités non précisées dans la source lue [11], 8 juillet 2026.
-3. Protection sociale, retraites, santé : abrogation de la réforme de 2023 au 1er janvier 2028, départ entre 60 et 62 ans par paliers, 40 à 42 annuités, second pilier obligatoire par capitalisation (M) [18], 17 novembre 2026. Santé : pas de position publiée relevée.
-4. Éducation, jeunesse, recherche : pas de position publiée relevée.
-5. Logement, transports, territoires : logement social et aides au logement réservés aux Français, abrogation de la loi SRU, vente d'une partie des HLM, fin de l'objectif de zéro artificialisation nette (M) [12], 13 septembre 2026.
-6. Écologie, climat, énergie, agriculture : diagnostic de performance énergétique rendu indicatif (M) [12] ; moratoire sur le solaire et opposition au Fonds vert rapportés par un média engagé (M) [19], 9 juillet 2026.
-7. Sécurité intérieure, justice : certitude des poursuites et de l'exécution des peines, expulsion des délinquants étrangers (M) [16], 25 octobre 2026.
-8. Immigration, asile, intégration : priorité nationale pour l'emploi, les services publics et le logement ; demandes d'asile pouvant devoir être déposées « exclusivement en dehors du territoire national » ; nationalité par filiation ou naturalisation (M) [7], texte déposé le 25 janvier 2024 (confirmé). 15 milliards d'euros d'économies en 2027 (R) [13].
-9. Institutions, démocratie, libertés : révision constitutionnelle par référendum (M) [7] ; gouvernement d'union nationale dirigé par Jordan Bardella (M) [17], 25 octobre 2026.
-10. Défense, diplomatie : fin de l'aide financière française à l'Ukraine (M) [14] ; aide matérielle et formation des soldats maintenues [23]. Échéance rapportée de deux façons : six mois après l'élection [14], mi-octobre 2026 ; « dans les six mois » [23], 16 novembre 2026. La dépêche AFP reprise par [24], 8 décembre 2026, contient les deux lectures. Déclaration d'origine non lue ; non tranché. OTAN : pas de position publiée relevée.
-11. Union européenne, commerce : la sortie de l'Union « n'est nullement à l'ordre du jour » [7] (confirmé, 2024) ; contribution française réduite d'environ 9 milliards d'euros (R) [13] ; « double frontière : française et européenne » (M) [16].
-12. Numérique, IA, souveraineté technologique : pas de position publiée relevée.
+1. Finances publiques, dette, fiscalité : [C-presse] Le 6 octobre 2026, Marine Le Pen présente 140 milliards d'euros d'économies nettes d'ici 2032 par rapport à 2026, soit 15 de plus que les 125 milliards annoncés au débat du Medef du 27 août (R) [13][28][29]. [C-presse] Elle annonce un déficit sous 3 % du PIB en 2030 et 30 milliards d'euros de baisses d'impôts, sans détail (R) [28]. [C-presse] La dette passerait à 112 % du PIB en 2032, depuis 121 % en 2027 selon Public Sénat [13] ou 119 % « aujourd'hui » selon l'AFP [28] (R). [C-presse] Une règle d'or serait inscrite dans la Constitution par référendum, possible dans les douze mois, « pas une urgence absolue » selon l'AFP (M) [13][28]. [C-presse] Postes d'économies : immigration 15 milliards en 2027, réorganisation de l'État 20,7, collectivités 8,2, agences 3,4 ; contribution à l'UE : 9 milliards rappelés par Jordan Bardella [13], 8,9 milliards nets selon l'AFP [28] (R). [C-presse] Elle soutient une taxation des superprofits et une limitation des rachats d'actions, sans montant (M) [11]. [P] Le contre-budget du parti du 23 octobre 2025 chiffre 35,6 milliards d'euros de moins au total pour le projet de loi de finances 2026 (SRC-0741) ; ce n'est pas un programme 2027 (SRC-0797, R-341, R-345, R-063). Pas de position relevée sur la fiscalité du patrimoine ni sur l'impôt sur le revenu en 2026.
+2. Pouvoir d'achat, travail, emploi, industrie : [C-presse] La chronique de franceinfo du 8 juillet 2026 écrit qu'elle défend une hausse de 10 % des salaires, sans modalité ni calendrier dans la page lue (R) [11]. [C-presse] Elle a affiché en avril 2026, devant des dirigeants, sa volonté de baisser l'impôt sur les sociétés et de réduire les normes, sans taux (M) [11]. [C-presse] Sur la TVA, franceinfo écrit qu'elle réclamait en 2022 une baisse sur les carburants et l'alimentation ; Reporterre écrit qu'elle promet depuis longtemps une baisse sur le gaz, le fioul et le carburant et rapporte qu'elle a dit fin juin 2026 que l'énergie est un « bien de première nécessité » (M) [11][19]. [C-presse] La moitié des excédents de l'assurance chômage (Unédic) serait affectée au financement des retraites (M) [18]. [P] Le contre-budget du parti du 23 octobre 2025 proposait une baisse de la TVA sur les énergies (10,96 milliards) et la suppression de la TVA sur 100 produits de première nécessité (3,5 milliards) (SRC-0741) (SRC-0797, R-345, R-346, R-340, R-063). Pas de position relevée sur le temps de travail, le Smic ni, pour 2026, la TVA sur l'alimentation.
+3. Protection sociale, retraites, santé : [C-presse] Abrogation de la réforme de 2023 au 1er janvier 2028, avec montée en charge jusqu'en 2032 (M) [18]. [C-presse] Départ en cinq paliers de six mois de 60 à 62 ans ; 40 annuités pour ceux qui ont commencé avant 20 ans, 42 pour ceux qui ont commencé après 23 ans ; taux plein à 67 ans ; huit trimestres par enfant pour les femmes (M) [18]. [C-presse] Décote à 5 % par trimestre manquant, majoration des mères portée à 12 %, majoration des pères supprimée (M) [18]. [C-presse] Second pilier de capitalisation obligatoire et universel pour les actifs jusqu'à 52 ans, objectif d'environ 900 milliards d'euros en une génération (M) [18]. [C-presse] Coût brut annoncé par le parti de 18,6 milliards en 2032, solde de +4,7 milliards, gains de croissance exclus du chiffrage (R) [18]. [C-presse] Suspension de l'APA et de l'Aspa au-delà de 3 000 euros de pension ; revalorisation des pensions et du minimum vieillesse, sans montant (M) [18][11]. [C-presse] Hôpital pédiatrique à Mayotte, sans coût ni calendrier (M) [30] (SRC-0797, R-340, R-342, R-345). Pas de position relevée sur l'organisation des soins ni sur le remboursement des soins.
+4. Éducation, jeunesse, recherche : Pas de position de la candidate relevée ; le parti propose, dans son contre-budget du 23 octobre 2025 (non un programme 2027) : [P] des chèques apprentissage réservés aux étudiants avant la licence, 1,6 milliard d'euros (M) ; [P] une hausse des frais de scolarité des étudiants étrangers hors conventions, 1,1 milliard (M) ; [P] l'affectation de la contribution de vie étudiante et de campus au budget général, 0,17 milliard (M) (SRC-0741 ; SRC-0797, R-063, R-344). Pas de position relevée sur l'école, les examens, l'autonomie des établissements, l'université ni la recherche.
+5. Logement, transports, territoires : [C-presse] Priorité d'accès au logement social et aux aides au logement pour les Français (« priorité nationale ») (M) [12]. [C-presse] Abrogation de la loi SRU, vente d'une partie des HLM, expulsion des familles délinquantes du logement social (M) [12]. [C-presse] Fin de l'objectif de zéro artificialisation nette et diagnostic de performance énergétique rendu « indicatif » (M) [12]. [C-presse] Retour du logement « à la normale en cinq ans » (R) [12]. [C-presse] Suppression des EPCI et des métropoles, évaluée à 0,25 milliard d'euros en 2027 (M) [13] (SRC-0797, R-342, R-341). Pas de position relevée sur les loyers, leur encadrement, ni sur les transports.
+6. Écologie, climat, énergie, agriculture : [C-presse] L'AFP rapporte qu'elle s'engage à « cesser les subventionnements à perte des énergies intermittentes » (solaire, éolien) (M) [28]. [C-presse] Reporterre, média engagé, écrit qu'elle soutient aussi un moratoire sur le solaire, sans date ni source : position à source unique (M) [19]. [C-presse] Neutralité carbone avant 2050 ; prêt à taux zéro éventuellement étendu aux voitures propres (R/M) [28]. [C-presse] Diagnostic de performance énergétique rendu indicatif et fin du zéro artificialisation nette (M) [12]. [C-presse] Sur le Fonds vert, elle dit (France Culture, 24 juin 2026, d'après Reporterre) que « ça me pose un problème » parce qu'il exclut la climatisation ; elle évoque un plan de climatisation des écoles, hôpitaux et Ehpad, ni détaillé ni chiffré (M) [19]. [P] Le contre-budget du parti du 23 octobre 2025 proposait la fin des tarifs de rachat des énergies intermittentes (7,2 milliards) et la suppression du fonds vert hors inondations et feux de forêt (0,46 milliard) (SRC-0741) (SRC-0797, R-341, R-346, R-063). Pas de position relevée sur le nucléaire, les voitures thermiques ni les zones à faibles émissions.
+7. Sécurité intérieure, justice : [C-presse] Clubic rapporte qu'elle partage, avec Bruno Retailleau, l'usage accru de la reconnaissance faciale à des fins de sécurité (M) [27]. [C-presse] Redéploiement de fonctionnaires, avec l'IA, « dans les commissariats » (M) [27]. [C-presse] Expulsion des familles délinquantes du logement social (M) [12]. [P] Le contre-budget du parti du 23 octobre 2025 proposait la suppression de la prise en charge des frais d'enquête par le condamné, 0,002 milliard (SRC-0741). Une page Euronews sur le discours d'Orléans du 25 octobre 2026 [16], qui contiendrait des propos sur la certitude des peines, n'a pas pu être relue le 21 décembre 2026 : non vérifiée, non comptée (SRC-0797, R-342, R-348, R-063). Pas de position relevée sur les peines planchers, les courtes peines, la police de proximité ni la prévention.
+8. Immigration, asile, intégration : [C-presse] Économies de 15 milliards d'euros en 2027 et de 29 milliards en année pleine sur l'immigration (R) [13][28]. [C-presse] Priorité nationale : aides au logement et logement social réservés aux Français (M) [12]. [C-presse] À Mayotte, le 13 décembre 2026, elle affirme que « le problème numéro un de tous les services publics c'est l'immigration » (affirmation) [30]. [P] Le contre-budget du parti du 23 octobre 2025 proposait de réserver les prestations de solidarité aux étrangers ayant cinq ans de travail à temps plein (6,1 milliards), de remplacer l'AME par une aide médicale d'urgence (1,3) et de mettre fin à l'accord de 1968 avec l'Algérie (1,3) (SRC-0741). [2022] Texte ancien de 2024, signé par la candidate, non compté comme position 2027 : proposition de loi constitutionnelle n° 2120, dont l'article 2 prévoit que la loi peut exiger le dépôt des demandes d'asile « exclusivement en dehors du territoire national », avec nationalité par filiation [7] (SRC-0797, R-341, R-342, R-349, R-063). Pas de position relevée sur le regroupement familial, la régularisation des sans-papiers ni les quotas.
+9. Institutions, démocratie, libertés : [C-presse] Elle appelle à un gouvernement d'union nationale, « ouvert et pluraliste », dirigé par Jordan Bardella comme Premier ministre, le 25 octobre 2026 à Orléans (M) [17]. [C-presse] Règle d'or inscrite dans la Constitution par référendum (M) [13]. [C-presse] Référendum sur la réforme des retraites si elle n'a pas de majorité absolue à l'Assemblée (M) [18]. [2022] La proposition de loi constitutionnelle n° 2120 du 25 janvier 2024 prévoit une révision par référendum ; texte ancien, non compté comme position 2027 [7] (SRC-0797, R-342, R-340, R-341, R-349). Pas de position relevée sur la proportionnelle, le référendum d'initiative citoyenne ni la VIe République.
+10. Défense, diplomatie : [C-presse] Fin de l'aide financière française à l'Ukraine « dans les six mois » selon Public Sénat [23] (16 novembre 2026) ou six mois après son élection selon Sud Radio [24] (dépêche du 8 décembre 2026) (M). [C-presse] Elle dit, aux Grands Oraux de Politico (cités par Public Sénat), qu'on peut continuer à former les soldats et à accorder des aides matérielles, notamment militaires, mais plus d'aide financière (M) [23]. [C-presse] Elle s'est entretenue avec l'ambassadeur d'Ukraine en France le 16 novembre 2026 [23]. [C-presse] Un chiffre d'aide d'environ 6 milliards par an et la formule « six mois après la prise de fonctions », attribués à Euronews [14], n'ont pas pu être relus le 21 décembre 2026 : non vérifiés (SRC-0797, R-347). Pas de position relevée sur l'OTAN ni sur l'effort de défense.
+11. Union européenne, commerce : [C-presse] Elle veut baisser significativement la contribution française au budget de l'Union : 9 milliards d'euros rappelés par Jordan Bardella [13], 8,9 milliards nets selon l'AFP [28] (R). [C-presse] Elle demande à la Banque centrale européenne d'agir sur les taux d'emprunt (M) [28]. [C-presse] La chronique de franceinfo du 8 juillet 2026 écrit que, sur l'euro et l'Union, il n'est plus question pour elle d'une sortie [11]. [2022] Le texte de 2024 (n° 2120) écrit que la sortie de l'Union « n'est nullement à l'ordre du jour » ; texte ancien, non compté comme position 2027 [7]. [C-presse] La « double frontière, française et européenne » (Euronews [16]) et l'« Europe des nations » (Toute l'Europe, 17 décembre 2026) n'ont pas pu être relues : non vérifiées (SRC-0797, R-341, R-345, R-347, R-349). Pas de position relevée sur le commerce, les accords de libre-échange ni l'élargissement dans les pages relues.
+12. Numérique, IA, souveraineté technologique : [C-presse] Elle soutient une IA « souveraine » et compare la souveraineté en IA à celle de l'industrie de défense (Rafale) (affirmation) [31]. [C-presse] Elle voit dans l'IA un moyen d'améliorer les politiques publiques et de faire des économies, et dans la robotisation un moyen de remplacer les travaux pénibles (affirmation) [31]. [C-presse] Pour un centre de données de 1 gigawatt construit, un centre de 250 mégawatts serait construit et loué par la Caisse des dépôts (M) [27]. [C-presse] Formation (loi Astier) pour répondre à l'impact de l'IA sur l'emploi ; fonctionnaires gardés et redéployés (M) [27]. [C-presse] Clubic écrit que Bruno Retailleau, « soutenu par Marine Le Pen », veut simplifier l'AI Act et le RGPD ; la dérogation de deux ou trois ans est présentée comme la sienne : attribution indirecte, non comptée comme position de la candidate [27] (SRC-0797, R-348). Pas de position relevée sur les règles nationales d'encadrement de l'IA ni sur l'allègement des règles européennes.
 
 ## 6. Mise en œuvre
 
-- Révision constitutionnelle et référendum : immigration, nationalité, règle d'or [7][13].
+- Révision constitutionnelle et référendum : règle d'or [13] ; le texte de 2024 (n° 2120, [2022]) vise l'immigration et la nationalité [7].
 - Lois ordinaires et lois de finances : budget, fiscalité, retraites ; pour les retraites, le référendum n'est pas exclu faute de majorité absolue à l'Assemblée [18].
 - Décision européenne : contribution au budget de l'Union [13].
 - Majorité nécessaire : non documentée par la candidate dans les sources lues.
@@ -104,7 +107,7 @@ Les mesures relevées dépendent du Parlement (lois, lois de finances), du pouvo
 
 ## 8. Chiffrage
 
-- Candidate : contre-budget du 6 octobre 2026 (140 milliards d'euros d'économies d'ici 2032, 30 milliards de baisses d'impôts, croissance de 1,8 %, déficit sous 3 % du PIB en 2030) [13][15] ; retraites : coût brut de 18,6 milliards en 2032 selon le parti [18]. Documents d'origine non lus.
+- Candidate : contre-budget du 6 octobre 2026 (140 milliards d'euros d'économies nettes d'ici 2032 par rapport à 2026, 30 milliards de baisses d'impôts, déficit sous 3 % du PIB en 2030, dette à 112 % en 2032) [13][28] ; une hypothèse de croissance de 1,8 % figure dans une page Euronews non relue [13] : non vérifiée au 21 décembre 2026 ; le débat du Medef du 27 août 2026 donnait 125 milliards [29] ; retraites : coût brut de 18,6 milliards en 2032 et solde de +4,7 milliards selon le parti [18]. Documents d'origine non lus. [P] Contre-budget du parti du 23 octobre 2025 : 35,6 milliards d'euros de moins au total (SRC-0741).
 - Indépendant A, indépendant B d'orientation opposée : aucun chiffrage indépendant du projet 2027 relevé.
 - Hypothèses, scénarios, effets non comptabilisés : non documentés ; le parti indique ne pas intégrer les gains de croissance au chiffrage des retraites [18].
 
@@ -131,8 +134,9 @@ Scrutins publics de l'Assemblée nationale, 15e législature [8] (confirmé) :
 
 ## 12. Cohérence temporelle
 
-- Retraites : départ à 62 ans avec aménagements (juillet 2026) [11] ; paliers de 60 à 62 ans et pilier par capitalisation (novembre 2026) [18].
-- Immigration : le texte de 2024 se présente comme le volet constitutionnel du projet de référendum de 2022 [7].
+- Retraites : la chronique de franceinfo du 8 juillet 2026 écrit qu'elle ne propose plus un retour à la retraite à 60 ans mais un départ à 62 ans avec aménagements [11] ; au débat du Medef du 27 août 2026, départ à 62 ans [29] ; l'AFP du 13 septembre rapporte qu'elle confirme vouloir revenir à une retraite à 62 voire 60 ans [12] ; le 17 novembre 2026, paliers de 60 à 62 ans et pilier par capitalisation [18].
+- Économies : 125 milliards d'euros au débat du 27 août 2026 [29], 140 milliards le 6 octobre 2026 [13].
+- Immigration : le texte de 2024 se présente comme le volet constitutionnel du projet de référendum de 2022 [7] ; il n'est pas compté comme position 2027.
 - Programme de 2022 : non lu ; comparaison non faite.
 
 ## 13. Sondages
@@ -141,7 +145,7 @@ Premier tour, fenêtre du 11 novembre au 10 décembre 2026 (14 sondages, 8 insti
 
 ## 14. Lacunes documentaires et niveau de confiance
 
-Confiance moyenne : élevée sur l'arrêt d'appel et les mandats (sources officielles), faible sur le programme (aucune source primaire lue). Détail en fin de dossier.
+Confiance moyenne : élevée sur l'arrêt d'appel et les mandats (sources officielles) ; moyenne sur les positions de campagne de 2026 (presse relue en texte brut le 21 décembre 2026, sauf les pages Euronews et Toute l'Europe, non relues) ; faible sur le programme (aucune source primaire lue, site du parti non lu). Détail en fin de dossier.
 
 ## 15. Critiques principales et arguments de soutien
 
@@ -160,7 +164,7 @@ Arguments de soutien :
 
 ## 16. Dernière mise à jour
 
-12 décembre 2026 (collecte du 11 décembre). Révision à prévoir après l'audience du 16 décembre 2026.
+21 décembre 2026 (relecture à la source du 21 décembre ; collecte initiale du 11 décembre). Révision à prévoir après l'examen du pourvoi du 4 mars 2027 et à la publication d'un programme.
 
 ## Ce que ce dossier ne dit pas
 
@@ -170,9 +174,9 @@ Arguments de soutien :
 
 ## Sources
 
-Pages lues le 11 décembre 2026.
+Pages lues le 11 décembre 2026 ; les sources 25 à 31 et la relecture des sources 10 à 13, 15, 17 à 19, 23 et 24 datent du 21 décembre 2026. Les pages Euronews (9, 13 en partie, 14, 16, 21) n'ont pas été relues le 21 décembre 2026 (lecture automatique refusée ou non essayée).
 
-1. Corpus : SRC-0028, SRC-0400, SRC-0401, SRC-0402, SRC-0403, SRC-0421.
+1. Corpus : SRC-0028, SRC-0400, SRC-0401, SRC-0402, SRC-0403, SRC-0421, SRC-0797 (recueil des propositions, contrôlé à la source le 21 décembre 2026).
 2. Assemblée nationale, fiche de députée. https://www.assemblee-nationale.fr/dyn/deputes/PA720614
 3. Parlement européen, historique des mandats (6e à 8e législatures). https://www.europarl.europa.eu/meps/fr/28210/MARINE_LE+PEN/history/8
 4. HATVP, fiche nominative. https://www.hatvp.fr/pages_nominatives/le-pen-marine
@@ -196,19 +200,28 @@ Pages lues le 11 décembre 2026.
 22. Public Sénat, contre-budget d'octobre 2025, 24 octobre 2025. https://www.publicsenat.fr/actualites/economie/contre-budget-du-rn-des-propositions-qui-manquent-de-credibilite-economique-mais-trahissent-une-veritable-coherence-doctrinale
 23. Public Sénat, aide à l'Ukraine et candidats à la présidentielle, 16 novembre 2026 (copie locale du projet, lue le 12 décembre 2026). https://www.publicsenat.fr/actualites/international/aide-a-lukraine-que-proposent-les-candidats-a-la-presidentielle
 24. Sud Radio, dépêche AFP sur les positions des candidats sur l'Ukraine, 8 décembre 2026 (copie locale du projet, lue le 12 décembre 2026). https://www.sudradio.fr/politique/le-pen-melenchon-lisnard-quelle-est-la-position-des-candidats-sur-lukraine
+25. Public Sénat, la Cour de cassation rejette la question prioritaire de constitutionnalité, 16 décembre 2026. https://www.publicsenat.fr/actualites/politique/affaire-des-assistants-parlementaires-du-fn-la-cour-de-cassation-rejette-la-question-prioritaire-de-constitutionnalite
+26. Le Club des juristes, la Cour de cassation rejette les onze QPC de Marine Le Pen, 17 décembre 2026. https://www.leclubdesjuristes.com/en-bref/presidentielle-2027-la-cour-de-cassation-rejette-les-onze-qpc-de-marine-le-pen-19121/
+27. Clubic, quelle IA souveraine veulent les candidats à la présidentielle, 5 décembre 2026. https://www.clubic.com/actualite-642916-quelle-ia-souveraine-veulent-les-candidats-a-la-presidentielle.html
+28. AFP via Le Petit Journal, 140 milliards d'économies, 6 octobre 2026. https://lepetitjournal.com/fil-afp/140-milliards-deconomies-ce-quil-faut-retenir-de-lintervention-de-marine-le-pen-455533
+29. Public Sénat, premier débat des candidats (Medef), 27 août 2026. https://www.publicsenat.fr/actualites/politique/dette-retraites-fiscalite-que-retenir-du-premier-debat-des-candidats-a-lelection-presidentielle
+30. La DH, dépêche sur Mayotte, 13 décembre 2026. https://www.dhnet.be/dernieres-depeches/2026/12/13/hopital-pediatrique-port-de-peche-a-mayotte-le-pen-multiplie-les-promesses-TZFDI7ZS4JCLLKXM5MTZL7BUAE/
+31. AFP via La Gazette France, VivaTech, 19 juin 2026. https://www.lagazettefrance.fr/article/robots-souverainete-et-climatisation-le-pen-et-melenchon-en-tour-de-chauffe-a-vivatech
 
 ## Lacunes et points à revérifier
 
-- Programme 2027, contre-budget et projet de retraites : documents d'origine non lus (site du parti non accessible par programme) ; la rubrique 5, sauf le thème 8, repose sur la presse. Le PDF de contre-budget disponible (SRC-0741) date du 23 octobre 2025 (conférence de presse, projet de loi de finances pour 2026) et non du 6 octobre 2026. Statuts du parti lus (SRC-0741) : modifiés par l'assemblée générale extraordinaire du 24 octobre 2026 (p. 1) ; article 10 (p. 4) : le président est élu par l'assemblée générale ordinaire, les candidatures requièrent le soutien d'au moins 20 % des membres du Conseil national élargi ; la note de collecte datée du 25/11/2026 est en désaccord avec le document ; aucun acte d'investiture trouvé.
-- Solde du projet de retraites en 2032 : 4,7 milliards d'euros, excédent ou déficit selon les comptes rendus.
-- Ukraine, échéance de la fin de l'aide financière : six mois après l'élection [14] ou « dans les six mois » [23] ; déclaration d'origine non lue ; formulations reprises dans SRC-0320 et SRC-0440, à harmoniser quand l'une sera confirmée.
+- Programme 2027, contre-budget et projet de retraites : documents d'origine non lus (site du parti non accessible par programme) ; la rubrique 5 repose sur la presse relue le 21 décembre 2026 (aucun programme 2027 trouvé ; le site du parti n'a pas été retenté). Le PDF de contre-budget disponible (SRC-0741) date du 23 octobre 2025 (conférence de presse, projet de loi de finances pour 2026) et non du 6 octobre 2026. Statuts du parti lus (SRC-0741) : modifiés par l'assemblée générale extraordinaire du 24 octobre 2026 (p. 1) ; article 10 (p. 4) : le président est élu par l'assemblée générale ordinaire, les candidatures requièrent le soutien d'au moins 20 % des membres du Conseil national élargi ; la note de collecte datée du 25/11/2026 est en désaccord avec le document ; aucun acte d'investiture trouvé.
+- Solde du projet de retraites en 2032 : Public Sénat [18] écrit « solde positif de 4,7 milliards d'euros à l'horizon 2032 » (chiffre du parti) ; plus de désaccord entre comptes rendus relevé dans les pages relues le 21 décembre 2026.
+- Ukraine, échéance de la fin de l'aide financière : six mois après l'élection [24, relu] ou « dans les six mois » [23, relu] ; la page Euronews [14] n'a pas pu être relue ; déclaration d'origine non lue ; formulations reprises dans SRC-0320 et SRC-0440, à harmoniser quand l'une sera confirmée.
 - Jugement du 31 mars 2025 et communiqué de la Cour de cassation du 8 juillet 2026 : non lus.
-- Examen du pourvoi au fond : 4 mars 2027 selon un encadré de presse, 16 mars 2027 au plus tard selon SRC-0402.
+- Examen du pourvoi au fond : 4 mars 2027 selon Public Sénat [25] et Le Club des juristes [26] (relus le 21 décembre 2026) ; SRC-0402 indique le 16 mars 2027 au plus tard : à rapprocher, non tranché.
+- Éligibilité : lectures divergentes (rubrique 3), non tranchées ; Public Sénat parle d'une QPC irrecevable, Le Club des juristes de onze QPC dont la transmission est refusée.
+- Pages non relues le 21 décembre 2026 : Euronews (HTTP 406 ou non essayées) et Toute l'Europe (HTTP 429) ; leurs apports (croissance de 1,8 %, « double frontière », « Europe des nations », certitude des peines, aide à l'Ukraine d'environ 6 milliards) restent non vérifiés (SRC-0797).
 - Procédures 2 et 3 : une seule source chacune ; état à confirmer auprès du parquet de Paris.
 - Dates d'élection, fonctions de parti, candidatures antérieures, autres mandats locaux : non lus sur une source officielle.
-- Classement : circulaire du 2 février 2026 lue (SRC-0690), nuance RN dans le bloc EXD ; code ED retenu par la décision D-16 du responsable du projet (grille de 2026 pour tous les dossiers). Position du parti sur la grille de 2026 non relevée.
-- Susceptible de changer avant avril 2027 : décision du 16 décembre 2026, arrêt de la Cour de cassation, publication du programme, parrainages, liste officielle des candidats.
-<<<<< FIN FICHE SRC-0432 · 40-candidats/le-pen/B_FICHE_ED_CAMPAGNE_Le-Pen_2026-12-12_B_v4_Dossier-Le-Pen.md >>>>>
+- Classement : circulaire du 2 février 2026 lue (SRC-0690), nuance RN dans le bloc EXD ; code ED retenu par la décision D-16 (grille de 2026 pour tous les dossiers). Position du parti sur la grille de 2026 non relevée.
+- Susceptible de changer avant avril 2027 : examen du pourvoi du 4 mars 2027, arrêt de la Cour de cassation, publication du programme, parrainages, liste officielle des candidats.
+<<<<< FIN FICHE SRC-0432 · 40-candidats/le-pen/B_FICHE_ED_CAMPAGNE_Le-Pen_2026-12-12_B_v5_Dossier-Le-Pen.md >>>>>
 
 <<<<< DÉBUT FICHE SRC-0741 · fichier du corpus : 40-candidats/le-pen/A_PRIM_ED_CAMPAGNE_Le-Pen_2026-12-12_B_v1_Recueil-Le-Pen-RN-statuts-contre-budget-2026-equipe-de-campagne-et-enquetes-parquet.md >>>>>
 ---
@@ -261,6 +274,355 @@ Ce recueil complète SRC-0692 (recueil de lot D, volet RN de R-192) et la fiche 
 - **Réserves** : presse seule, aucun communiqué du parquet ; l'état actuel de l'information judiciaire de 2024 n'est pas publié ; le résumé du Club des juristes inverse le sens du signalement de 2023 : non retenu. La correspondance avec la numérotation des procédures de SRC-0432 reste à confirmer.
 - **Fiches du corpus concernées** : SRC-0432 ; SRC-0692.
 <<<<< FIN FICHE SRC-0741 · 40-candidats/le-pen/A_PRIM_ED_CAMPAGNE_Le-Pen_2026-12-12_B_v1_Recueil-Le-Pen-RN-statuts-contre-budget-2026-equipe-de-campagne-et-enquetes-parquet.md >>>>>
+
+<<<<< DÉBUT FICHE SRC-0797 · fichier du corpus : 40-candidats/le-pen/B_PROG_ED_CAMPAGNE_Le-Pen_2026-12-21_B_v1_Recueil-Le-Pen-programme-2027-releve-a-la-source.md >>>>>
+---
+id: SRC-0797
+strate: B
+type: PROG
+theme: CAMPAGNE
+candidat_ou_president: Marine Le Pen
+source_primaire: Recueil de 12 documents (détail par section)
+url_origine: aucune adresse de programme 2027 trouvée ; sources principales : R-063 (contre-budget du RN, PDF du 23 octobre 2025, rassemblementnational.fr), R-340 (https://www.publicsenat.fr/actualites/politique/presidentielle-2027-que-contient-la-reforme-des-retraites-presentee-par-marine-le-pen), R-341 (https://www.publicsenat.fr/actualites/politique/140-milliards-deuros-deconomies-dici-2032-leffort-radical-propose-par-marine-le-pen-pour-redresser-les-f)
+auteur_ou_institution: Rassemblement national (document de 2025, assemblée nationale pour la proposition de loi de 2024) ; presse pour tout le reste (aucun programme 2027 publié par la candidate ou le parti n'a été retrouvé)
+orientation: ED (origine du classement : repris du dossier SRC-0432 ; grille des nuances du ministère de l'Intérieur, circulaire du 2 février 2026, nuance RN dans le bloc EXD ; classement contesté par le parti)
+fiabilite: B
+date_des_donnees: 2026-12-21 (date de relecture à la source ; aucune version de programme 2027 n'existe à la source ; page la plus récente lue : 17 décembre 2026)
+date_de_collecte: 2026-12-21
+statut: résumé
+---
+
+# Recueil — Marine Le Pen : programme 2027, propositions relevées à la source
+
+Ce recueil relève, thème par thème, ce que Marine Le Pen et le Rassemblement national proposent pour la présidentielle des 18 avril et 2 mai 2027, d'après les pages lues le 20 décembre 2026 et relues à la source le 21 décembre 2026 ; **aucun programme ou livret 2027 publié n'a été trouvé** : la part « source primaire » se limite à un contre-budget du parti daté de 2025 et à un texte parlementaire de 2024, tout le reste est de la presse (source secondaire).
+
+**Lecture des étiquettes.** [C] = texte de la campagne de la candidate ou signé par elle (aucune ligne de ce recueil n'en relève pour 2027). [C-presse] = propos ou proposition de la candidate rapportés par la presse (source secondaire) : c'est le cas de toutes les lignes de campagne de ce recueil. [P] = texte du parti, non présenté comme promesse de la candidate. [2022] = texte ancien, non présenté comme valable pour 2027, relevé pour mémoire. (M) = promesse de moyens ; (R) = promesse de résultats. Contrôle du 21 décembre 2026 : les pages de presse ont été relues en texte brut (voir `verification.md`) ; les passages marqués « non vérifié à la source le 21 décembre 2026 » viennent de pages que la lecture automatique a refusées.
+
+**Situation de la candidature au 18 décembre 2026 (ce que disent les sources lues).**
+- Marine Le Pen a annoncé sa candidature le 7 juillet 2026 au journal de 20 heures de TF1 (LCP, R-343) ; elle a lancé sa campagne par un meeting à Orléans le 25 octobre 2026 (Euronews, Public Sénat, R-342).
+- Jordan Bardella, président du RN (réélu le 24 octobre 2026, date confirmée par Public Sénat ; le score de 98,98 % selon Euronews n'a pas pu être relu le 21 décembre 2026), est présenté comme son « binôme » et le Premier ministre qu'elle nomme en cas de victoire (LCP, Public Sénat, R-342, R-343). LCP le décrit aussi comme le remplaçant naturel si elle n'avait pas pu se présenter.
+- Les statuts du RN (R-063, relevé du 12 décembre) ne décrivent aucune procédure de désignation du candidat ; « acte d'investiture » : non trouvé. Une page tierce (Repère 2027, R-344) liste Jordan Bardella « également » comme candidat du RN : non retrouvé à la source (non vérifié à la source le 21 décembre 2026).
+- Situation judiciaire : la cour d'appel de Paris a condamné Marine Le Pen le 7 juillet 2026 ; la Cour de cassation a refusé de transmettre ses QPC le 16 décembre 2026 (Public Sénat : « la QPC » jugée irrecevable ; Club des juristes : onze QPC) ; audience sur le pourvoi le 4 mars 2027, décision attendue environ quatre semaines plus tard (dates relues à la source le 21 décembre 2026). Les sources divergent sur l'éligibilité actuelle (voir R-343). Je ne me prononce pas.
+- Programme : « toujours en cours de finalisation » au 25 octobre 2026 (Public Sénat) ; « pas encore publié en entier » le 17 décembre 2026 (Toute l'Europe). Les trois documents chiffrés sont : le contre-budget présenté le 6 octobre 2026 (document non retrouvé, seulement la presse), la réforme des retraites présentée le 17 novembre 2026 (idem, article de presse relu à la source), et le contre-budget du RN du 23 octobre 2025 sur le projet de loi de finances 2026 (PDF lu, [P]).
+
+## R-063 — Rassemblement national : contre-budget de 2025 (PDF) et relevé du site du RN du 12 décembre 2026
+
+- **Source** : (a) Rassemblement national, « Conférence de presse I 23 octobre 2025 », contre-budget sur le projet de loi de finances 2026, PDF de 8 pages (`GRN-CONTRE-BUDGET-2026.pdf`, adresse relevée : https://rassemblementnational.fr/documents/GRN-CONTRE-BUDGET-2026.pdf ; extraction locale du PDF, fichier du projet) ; (b) relevé de collecte, « Site du Rassemblement national », consulté le 12 décembre 2026 depuis un navigateur (fichier local du projet). Lus en entier le 20 décembre 2026 (fichiers locaux) ; chiffres du PDF relus le 21 décembre 2026 : confirmés. Le site lui-même n'a pas pu être relu (voir Non récupéré).
+- **Qui, quand, statut (établi à partir des documents)** : le PDF est un document du **parti** (« Conférence de presse », sans nom de candidate), daté du 23 octobre 2025, avant l'annonce de candidature (7 juillet 2026). Il porte sur le budget 2026 : il n'est **pas présenté comme le programme 2027** de la candidate. Le relevé du 12 décembre dit qu'il figure dans la rubrique « Le projet » du site du parti, à côté des programmes des législatives 2024 et des européennes 2024, et qu'aucun document « projet 2027 », « contre-budget 2027 » ou « retraites » n'y figure. Aucune mention, dans les deux documents, qu'il serait « encore valable » pour 2027 : [P], relevé pour mémoire, avec date.
+- **Ce que dit le document (PDF, tous les postes lus)** :
+  - Constat (p. 2) : déficit 2026 −4,7 % (zone euro 2025 : −2,7 %) ; dette 117,9 % (zone euro : 88,2 %) ; dépenses +28,5 Md€ entre 2025 et 2026 ; coût de la dette 74 Md€.
+  - Baisses de dépenses, 57,3 Md€ (calcul des lignes de la p. 7, « déduit », cohérent avec « −57 Md€ » p. 5) : dépenses inefficaces 32,36 Md€ (baisse de la contribution à l'UE 8,7 ; baisse de 20 % des affectations ou subventions à des agences et organismes 7,7 ; suppression des tarifs de rachat de l'électricité des énergies intermittentes 7,2 ; aide publique au développement 2,3 ; « Ma PrimeRénov' » remplacée par « 100 %Rénov » 3,4 ; fonds vert supprimé hors inondations et feux de forêt 0,46 ; chèques apprentissage réservés aux étudiants avant licence 1,6 ; médicaments délivrés à l'unité 0,55 ; contrôle systématique de l'éligibilité à l'ALD 0,45) ; immigration 11,91 Md€ (prestations de solidarité réservées aux étrangers ayant 5 ans de travail à temps plein en France 6,1 ; AME remplacée par une AMU 1,3 ; suppression du visa pour soins 1,0 ; fin de l'accord de 1968 avec l'Algérie 1,3 ; renvoi des étrangers sans emploi depuis un an et sans ressources 1,11 ; hausse des frais de scolarité des étudiants étrangers hors conventions 1,1) ; dépenses inutiles 4,115 (train de vie de l'État 0,513 ; subventions aux associations hors intérêt général 3,2 ; audiovisuel public 0,154 ; aides à la presse hors avantage postal 0,177 ; CESER 0,04 ; plan vélo 0,031) ; collectivités : baisse de la DGF des régions et EPCI 5,0 ; besoin de financement 3,954 (bons du Trésor à taux fixe et intérêt précompté 2,5 ; baisse du besoin d'emprunt 1,454).
+  - Hausses de recettes, 30,9 Md€ (déduit) : impôt sur la fortune financière (IFF) à la place de la taxe sur les holdings et de l'IFI 4,0 ; suppression de niches (journalistes, conseillers régionaux) 0,1 ; CVEC au budget général 0,17 ; taxe sur les transactions financières intra-journalières 3,0 ; taxe sur les superdividendes 0,75 ; taxe sur les rachats d'actions 8,4 ; lutte contre les fraudes 3,5 ; timbres sur les visas touristiques 0,8 ; rebudgétisation des certificats d'économie d'énergie 6,0 ; redevance d'accès au marché historique électrique et gazier 0,745 ; taxe sur l'utilisation du réseau par les géants du numérique 0,55 ; retours d'IS (baisse des impôts de production) 1,1 et de TVA (baisse des « dépenses contraintes ») 1,82.
+  - Baisses de recettes, 45,4 Md€ (déduit) : pouvoir d'achat 24,9 (indexation du barème de l'IR et de la CSG sur l'inflation 1,9 ; part fiscale pleine dès le 2e enfant 2,86 ; demi-part des veufs 1,0 ; suppression de la taxe petit colis 0,6 ; suppression de l'abattement forfaitaire des retraités, abattement de 10 % conservé, 1,2 ; suppression de la TVA sur 100 produits de première nécessité 3,5 ; baisse de la TVA sur les énergies 10,96 ; musique en streaming, « taxe vapotage », malus auto, trois niches préservées, secteur aérien, octroi de mer : lignes de 0,003 à 0,9) ; coût du travail 1,997 (taxe sur les avantages sociaux, tickets-restaurant notamment, 0,95 ; annulation des réformes ACRE 0,092, JEI 0,025, LODEOM 0,35 ; exonération des apprentis préservée 0,32 ; taxe sur les ruptures conventionnelles 0,26) ; compétitivité 18,49 (suppression de la CFE 8,8, de la CVAE 2,6, de la C3S 4,8 ; taxe sur les mutuelles (OCAM) 1,02 ; Madelin, Dutreil, outre-mer, super-IS des ETI, transporteurs routiers : 0,02 à 0,5) ; frais d'enquête du condamné 0,002.
+  - Hausses de dépenses, 7,27 Md€ (déduit) : « golden share » dans Atos, Arcelor et Opella 0,496 ; mission Outre-mer 0,7 ; suppression de la baisse des crédits Agriculture 0,5 ; « réforme des retraites du RN » : lancement 1,5, indexation des retraites et dégel des prestations 3,61, protection sociale complémentaire des agents de la fonction publique hospitalière 0,46 (total 5,57).
+  - Bilan (p. 5 et 7) : économies 36 Md€ ; total de la p. 7 −35,6 Md€ ; prélèvements obligatoires +19 Md€ pour le budget du gouvernement Lecornu, −1 pour le contre-budget ; déficit 143 / 107 Md€ ; dette 3 609 / 3 573 Md€ ; intérêts 74 / 71 Md€.
+- **Ce que dit le relevé du site** : nominations de l'équipe de campagne (Julien Sanchez directeur de campagne ; 14 septembre, 9 octobre, 19 octobre 2026 : Castillo, santé ; Lavalette, famille et solidarités ; Michelet, éducation et enseignement supérieur ; Garraud, sécurité et immigration ; Piera, justice ; Olivier, aménagement du territoire ; Dussausaye, travail ; Falcon, logement) ; contre-budget du 6 octobre 2026 et projet retraites du 17 novembre : non trouvés sur le site ; essai de `GRN-CONTRE-BUDGET-2027.pdf` : erreur 404.
+- **Chiffres et faits relevés** : voir ci-dessus ; tous les totaux « déduits » sont mes sommes des lignes de la p. 7 (écart ≤ 0,01 avec les totaux imprimés).
+- **Réserves** : texte extrait du PDF, mise en page mêlée (les montants sont rattachés à leur ligne par l'ordre) ; un document de 2025 sur un budget 2026 ; le relevé du site est de seconde main : les nominations de l'équipe de campagne ne sont pas relues à la source (site bloqué), sauf celles de Laurent Castillo (santé) et de Maxime Michelet (éducation), confirmées par Public Sénat (25 octobre).
+
+## R-340 — Public Sénat, « Présidentielle 2027 : que contient la réforme des retraites présentée par Marine Le Pen », 17 novembre 2026
+
+- **Source** : Public Sénat (presse), article sur la présentation du 17 novembre 2026 ; https://www.publicsenat.fr/actualites/politique/presidentielle-2027-que-contient-la-reforme-des-retraites-presentee-par-marine-le-pen ; lu le 20 décembre 2026. Marine Le Pen a présenté la réforme au siège du RN (16e arrondissement de Paris) ; Jordan Bardella en a détaillé les mesures ; Jean-Philippe Tanguy (député RN, responsable du programme économique) est cité sur le financement. Chiffres : estimations du parti.
+- **Ce que dit le document** : voir « Thème 04 » ci-dessous (toutes les mesures). Mise en œuvre : abrogation de la réforme Borne au 1er janvier 2028, montée en charge progressive jusqu'en 2032 ; concertation puis débat parlementaire ; référendum non exclu faute de majorité absolue.
+- **Chiffres et faits relevés** : coût brut 18,6 Md€ en 2032 ; 5,8 Md€ attribués au seuil de 160 trimestres (sans explication dans l'article) ; 2,7 Md€ au renforcement de la décote ; 9,7 Md€ pour APA/Aspa plus excédents Unédic ; solde de +4,7 Md€ en 2032 selon le RN ; gains de croissance non comptés ; pilier de capitalisation visant « presque 900 milliards d'euros en une génération ».
+- **Réserves** : source secondaire, relue en texte brut le 21 décembre 2026 : tous les chiffres de cette section sont confirmés. S'y ajoute une promesse : « diviser par deux le déficit hérité » d'ici la fin du quinquennat (R). Le document du RN présentant la réforme n'a pas été retrouvé. Les conditions des paliers intermédiaires ne sont pas détaillées.
+
+## R-341 — Contre-budget présenté le 6 octobre 2026 (Public Sénat, Euronews, AFP via Le Petit Journal)
+
+- **Source** : (a) Public Sénat, Stéphane Duguet, 6 octobre 2026, 19 h 31, https://www.publicsenat.fr/actualites/politique/140-milliards-deuros-deconomies-dici-2032-leffort-radical-propose-par-marine-le-pen-pour-redresser-les-f ; (b) Euronews, 7 octobre 2026, https://fr.euronews.com/2026/10/07/france-le-gouvernement-tire-a-boulets-rouges-sur-le-contre-budget-de-marine-le-pen ; (c) dépêche AFP, https://lepetitjournal.com/fil-afp/140-milliards-deconomies-ce-quil-faut-retenir-de-lintervention-de-marine-le-pen-455533. Lus le 20 décembre 2026. Conférence de presse au siège du RN : Marine Le Pen a présenté la trajectoire économique sur cinq ans, Jordan Bardella le budget ; Éric Ciotti était présent (Public Sénat).
+- **Ce que dit le document** : voir « Thème 01 », « 04 », « 06 », « 08 », « 10 ». Réactions rapportées : Roland Lescure (hypothèse de croissance supérieure aux prévisions, économies européennes soumises aux autres États, économies sur l'immigration « pour la plupart » inconstitutionnelles) ; David Amiel (« Potemkine ») ; Jean-Philippe Tanguy (défend le plan).
+- **Chiffres et faits relevés** : 140 Md€ d'économies d'ici 2032 (+15 par rapport aux 125 Md€ du débat Medef du 27 août) ; déficit < 3 % en 2030 ; dette 112 % en 2032 (Public Sénat : elle dit passer de 121 % en 2027 à 112 % en 2032 ; AFP : 119 % « aujourd'hui » ; deux dates de référence, relues le 21 décembre 2026 ; le déficit attendu 2026 d'environ 5,4 % selon Euronews n'a pas pu être relu le 21 décembre 2026) ; baisses d'impôts d'environ 30 Md€ ; croissance 1,8 % (Euronews, non vérifié à la source le 21 décembre 2026) ; immigration 15 Md€ en 2027, 29 Md€ en année pleine ; contribution UE 9 Md€ (Public Sénat, où le chiffre est « rappelé » par Jordan Bardella), −8,9 Md€ nets (chiffre de l'AFP, qui écrit que Marine Le Pen a rappelé sa volonté de baisser « significativement » la contribution).
+- **Réserves** : source secondaire. Public Sénat et l'AFP ont été relus en texte brut le 21 décembre 2026 (chiffres confirmés) ; la page d'Euronews a refusé la lecture automatique (HTTP 406) : ce qu'elle seule apporte n'est pas vérifié. Le document du 6 octobre n'a pas été retrouvé ; aucune des pages relues ne détaille les baisses d'impôts, les hypothèses de croissance ni la trajectoire du déficit avant 2030. Le point de départ de la dette est 119 % « aujourd'hui » (AFP) ou 121 % « en 2027 » (Public Sénat).
+
+## R-342 — Discours de campagne : Hénin-Beaumont (13 septembre), Orléans (25 octobre), Mayotte (13 décembre 2026)
+
+- **Source** : (a) AFP via La Gazette France, discours d'Hénin-Beaumont, https://www.lagazettefrance.fr/article/le-pen-a-henin-beaumont-pour-reprendre-le-fil-d-une-campagne-a-deux-visages ; (b) Euronews, Orléans, https://fr.euronews.com/2026/10/25/orleans-marine-le-pen-lance-sa-campagne-au-lendemain-de-lacte-ii-de-la-mobilisation-social ; (c) Public Sénat, Orléans, https://www.publicsenat.fr/actualites/politique/si-elle-gagne-en-2027-marine-le-pen-appelle-a-la-formation-dun-gouvernement-dunion-nationale ; (d) La DH (dépêche), Mayotte, https://www.dhnet.be/dernieres-depeches/2026/12/13/hopital-pediatrique-port-de-peche-a-mayotte-le-pen-multiplie-les-promesses-TZFDI7ZS4JCLLKXM5MTZL7BUAE/. Lus le 20 décembre 2026. Aucun texte intégral de discours n'a été trouvé.
+- **Ce que dit le document** : voir « Thème 09 » (logement), « 07 », « 08 », « 11 », « 03 ». Orléans : environ 8 500 personnes ; Éric Ciotti (UDR) a apporté son soutien et posé ses conditions (loi de programmation sécurité-justice, baisse nette des dépenses, retraites avec « une dose de capitalisation », fin du millefeuille territorial) : propositions de l'allié, non de la candidate. Elle a quitté la présidence du groupe RN à l'Assemblée (Sébastien Chenu lui succède, selon Euronews ; non vérifié à la source le 21 décembre 2026). Public Sénat : programme « toujours en cours de finalisation ».
+- **Chiffres et faits relevés** : logement « à la normale en cinq ans » (seul objectif chiffré) ; Mayotte : 40 % des arrivées aux urgences sont des enfants (propos rapporté) ; infrastructures prévues pour 320 000 habitants (chiffre officiel) servant 500 000 (estimation de Marine Le Pen).
+- **Réserves** : dépêche d'Hénin-Beaumont (AFP), article de Public Sénat sur Orléans et dépêche de Mayotte relus en texte brut le 21 décembre 2026 : confirmés ; la page d'Euronews sur Orléans n'a pas été relue (« double frontière », sécurité, « l'État de droit… » : non vérifiés) ; aucun coût ni calendrier pour les mesures de Mayotte.
+
+## R-343 — Candidature et situation judiciaire (LCP, Public Sénat, Club des juristes)
+
+- **Source** : (a) LCP, 7 juillet 2026, https://lcp.fr/actualites/ce-soir-je-suis-candidate-a-l-election-presidentielle-annonce-marine-le-pen-438886 ; (b) Public Sénat, 16 décembre 2026, https://www.publicsenat.fr/actualites/politique/affaire-des-assistants-parlementaires-du-fn-la-cour-de-cassation-rejette-la-question-prioritaire-de-constitutionnalite ; (c) Le Club des juristes, 16-17 décembre 2026, https://www.leclubdesjuristes.com/en-bref/presidentielle-2027-la-cour-de-cassation-rejette-les-onze-qpc-de-marine-le-pen-19121/. Lus le 20 décembre 2026.
+- **Ce que dit le document** : LCP : annonce le 7 juillet au 20 heures de TF1, quelques heures après l'arrêt de la cour d'appel ; elle dit n'avoir plus de « scénario » où elle ne pourrait se présenter ; « binôme » avec Jordan Bardella ; LCP écrit que la cour d'appel la laisse éligible et que les 15 mois ferme d'inéligibilité sont « désormais purgés » (Reporterre de même) ; pourvoi en cassation annoncé, qu'elle dit suspensif. Public Sénat (16 déc.) : « la QPC » jugée irrecevable ; pourvoi examiné le 4 mars 2027, décision environ quatre semaines après ; l'article écrit que la peine est « sans exécution provisoire, ce qui lui permet de se présenter » ; Marine Le Pen se dit prête à retirer son pourvoi si le doute persiste ; il cite aussi Didier Guérin, ancien président de la chambre criminelle, qui, dans un entretien au Monde du 28 octobre, affirme qu'elle est toujours inéligible en attendant la décision. Club des juristes : onze QPC rejetées le 16 décembre ; elle peut retirer son pourvoi, ce qui annulerait l'audience du 4 mars et rendrait applicable l'arrêt d'appel (trois ans dont un ferme aménageable sous bracelet, 100 000 € d'amende, 45 mois d'inéligibilité dont 15 fermes).
+- **Chiffres et faits relevés** : dates 7 juillet, 16 décembre 2026, 4 mars 2027.
+- **Réserves** : **divergence** : LCP (7 juillet) et Public Sénat (16 déc., en son nom propre) rapportent qu'elle peut se présenter ; Public Sénat cite en plus l'avis d'un ancien magistrat (entretien du 28 octobre) selon lequel elle reste inéligible : non tranché. Dates 7 juillet, 16 décembre 2026 et 4 mars 2027 relues à la source le 21 décembre 2026 (LCP, Public Sénat, Club des juristes). Une recherche signale aussi une déclaration de Jordan Bardella du 17 décembre (« Marine Le Pen sera candidate, quoi qu'il arrive », CNews) : page en erreur 403, non lue.
+
+## R-344 — École (Public Sénat, 31 août 2026) et santé (Repère 2027) : ce que les sources établissent
+
+- **Source** : (a) Public Sénat, Emma Bador-Fritche, 31 août 2026, https://www.publicsenat.fr/actualites/politique/presidentielle-2027-que-proposent-les-candidats-pour-lecole ; (b) Repère 2027 (site tiers), https://repere2027.fr/programmes/sante/ ; lus le 20 décembre 2026.
+- **Ce que dit le document** : (a) Marine Le Pen n'a pas publié de programme complet ; l'article s'appuie sur les propositions du RN aux législatives 2024 (discipline après deux exclusions, carte et frise du « récit national » dans les classes, retour des séries au baccalauréat, rénovation des mathématiques, fin du Pacte enseignant, remplacement obligatoire des absents), sans les attribuer à la candidate pour 2027 et sans chiffres ; rien sur le supérieur ni la recherche. (b) « Position non établie à ce jour » : une table ronde d'une heure sur la santé a eu lieu le 31 janvier 2026 à Creutzwald (Moselle) ; ses thèmes (déserts médicaux, numerus clausus, simplification administrative de l'hôpital) viennent d'un article du Quotidien du Médecin du 2 février 2026 réservé aux abonnés, non lu ; aucune mesure précise retenue.
+- **Réserves** : site tiers : sert à trouver la source, pas à prouver. Les mesures de 2024 ne sont pas présentées par une source lue comme reprises pour 2027 : non relevées comme propositions 2027.
+
+## R-345 — Économie à l'été 2026 : franceinfo (8 juillet) et débat Medef (27 août, Public Sénat)
+
+- **Source** : (a) franceinfo, chronique économique, 8 juillet 2026, https://www.franceinfo.fr/replay-radio/le-decryptage-eco/entre-defense-du-pouvoir-d-achat-et-seduction-des-entreprises-marine-le-pen-entretient-une-ligne-parfois-difficile-a-concilier_8065598.html ; (b) Public Sénat, premier débat des candidats (Medef), https://www.publicsenat.fr/actualites/politique/dette-retraites-fiscalite-que-retenir-du-premier-debat-des-candidats-a-lelection-presidentielle (article publié le 27 août 2026, date relue à la source) ; lus le 20 décembre 2026.
+- **Ce que dit le document** : voir « Thème 02 », « 01 », « 04 ». franceinfo : programme économique « en cours d'élaboration » et contradictoire selon la chronique ; elle aurait abandonné la sortie de l'euro et de l'UE ; elle ne proposerait plus la retraite à 60 ans.
+- **Réserves** : chronique d'opinion (franceinfo), sans citation directe de la candidate ; pages relues en texte brut le 21 décembre 2026 : contenu confirmé. franceinfo écrit seulement que, « dès 2022 », elle réclamait une baisse de la TVA sur les carburants et les produits alimentaires ; la page ne dit rien d'un soutien actuel incertain et ne cite pas de position de 2026 sur la TVA (relu le 21 décembre 2026).
+
+## R-346 — Reporterre, « Clim, fossiles et agro-industrie : l'écologie selon Marine Le Pen », 9 juillet 2026 (mis à jour le 7 août)
+
+- **Source** : https://reporterre.net/Clim-fossiles-et-agro-industrie-l-ecologie-selon-Marine-Le-Pen ; média d'orientation écologiste, analyse critique ; lu le 20 décembre 2026.
+- **Ce que dit le document** : voir « Thème 06 ». Cite une publication sur X de juin 2025, un entretien France Culture du 24 juin 2026 et des votes (loi Duplomb « adoptée par le Parlement le 8 juillet » : l'article n'écrit pas l'année) ; plusieurs éléments rappellent des positions de 2022. Relu en texte brut le 21 décembre 2026 : « Le Fonds vert exclut expressément la climatisation, donc ça me pose un problème » est la citation sur laquelle l'article écrit qu'elle est « opposée au Fonds vert ».
+- **Réserves** : source secondaire engagée ; positions de 2022 (20 réacteurs, démantèlement des éoliennes, hydrocarbures offshore) citées par l'article : non relevées comme positions 2027. L'article ne traite ni les ZFE ni le ZAN. Le moratoire sur le solaire y est écrit sans date ni source (« elle soutient également un moratoire sur le solaire ») : source unique et engagée.
+
+## R-347 — Ukraine, Europe et défense (Euronews 16 oct., Public Sénat 16 nov., Sud Radio 8 déc., Toute l'Europe 17 déc. 2026)
+
+- **Source** : (a) Euronews, https://fr.euronews.com/2026/10/16/marine-le-pen-prete-a-debattre-avec-zelensky-apres-avoir-promis-de-couper-laide-francaise- ; (b) Public Sénat, Romain David, 16 novembre 2026, https://www.publicsenat.fr/actualites/international/aide-a-lukraine-que-proposent-les-candidats-a-la-presidentielle ; (c) Sud Radio, dépêche, 8 décembre 2026, https://www.sudradio.fr/politique/le-pen-melenchon-lisnard-quelle-est-la-position-des-candidats-sur-lukraine ; (d) Toute l'Europe, 17 décembre 2026, https://www.touteleurope.eu/vie-politique-des-etats-membres/programmes-de-la-presidentielle-2027-l-europe-des-nations-de-marine-le-pen/ ; lus le 20 décembre 2026.
+- **Ce que dit le document** : voir « Thème 10 ». Formulations de l'échéance de fin de l'aide financière : « six mois après sa prise de fonctions » (Euronews, propos tenus le 15 octobre sur VRT, d'après l'article) ; « dans les six mois » (Public Sénat, propos aux « Grands Oraux » de Politico, date non donnée) ; « six mois après son élection » et « dans les six mois si elle est élue » (Sud Radio) ; « dans les six mois suivant la prise de fonctions » (Toute l'Europe, d'après des déclarations de début décembre).
+- **Chiffres et faits relevés** : aide financière évaluée à environ 6 Md€ par an (propos du 15 octobre, d'après Euronews, non vérifié à la source le 21 décembre 2026) ; Public Sénat chiffre à 7,91 Md€ l'aide bilatérale française de 2022 à août 2026 (Institut Kiel, relu le 21 décembre 2026) ; prêt européen de 90 Md€ « honoré » (Toute l'Europe (non vérifié à la source le 21 décembre 2026)) ; économie sur la contribution à l'UE 8,9 Md€ plus 2,2 Md€ de droits de douane conservés, soit « plus de 11 Md€ » (Toute l'Europe, qui relève que la France ne peut pas réduire seule sa contribution (non vérifié à la source le 21 décembre 2026)).
+- **Réserves** : quatre sources secondaires, quatre formulations de l'échéance, non tranché (point de départ : élection, prise de fonctions, ou délai « dans les six mois »). Relues le 21 décembre 2026 : Public Sénat (« dans les six mois ») et Sud Radio (« six mois après son élection ») ; Euronews (HTTP 406) et Toute l'Europe (HTTP 429) n'ont pas pu être relues : leurs formulations (« six mois après sa prise de fonctions », « dans les six mois suivant la prise de fonctions ») sont non vérifiées à la source le 21 décembre 2026. Toute l'Europe cite un texte à Bruxelles du 14 octobre 2026 et un discours à Rome du 6 décembre 2026 : non retrouvés à la source. OTAN, euro, Mercosur : non traités par ces pages.
+
+## R-348 — Numérique et IA (VivaTech 19 juin ; Adopt AI 4 décembre 2026)
+
+- **Source** : (a) La Gazette France, 19 juin 2026, https://www.lagazettefrance.fr/article/robots-souverainete-et-climatisation-le-pen-et-melenchon-en-tour-de-chauffe-a-vivatech ; (b) Clubic, Mélina Loupia, 5 décembre 2026, https://www.clubic.com/actualite-642916-quelle-ia-souveraine-veulent-les-candidats-a-la-presidentielle.html (débat BFMTV du 4 décembre, salon Adopt AI) ; (c) Let's Data Science, 6 décembre 2026, https://letsdatascience.com/news/le-pen-calls-for-ai-labelling-rules-the-eu-already-has-11eed05e (agrégateur) ; lus le 20 décembre 2026.
+- **Ce que dit le document** : voir « Thème 12 ».
+- **Réserves** : Clubic distingue des paraphrases de l'article et des citations ; Clubic écrit : « Bruno Retailleau, soutenu par Marine Le Pen, veut « simplifier » les règles européennes du numérique » ; la « dérogation de deux ou trois ans » est présentée comme celle de Retailleau, non comme celle de la candidate (relu le 21 décembre 2026). (c) est un agrégateur de faible fiabilité, qui ajoute (sans source lue) que le parti a proposé de réduire l'AI Act : non relevé, non relu (non vérifié à la source le 21 décembre 2026).
+
+## R-349 — Proposition de loi constitutionnelle n° 2120 « Citoyenneté-Identité-Immigration », 25 janvier 2024 (Assemblée nationale)
+
+- **Source** : Assemblée nationale, https://www.assemblee-nationale.fr/dyn/docs/PIONANR5L16B2120.raw ; texte parlementaire primaire, signé par Marine Le Pen et les membres du groupe RN (XVIe législature) ; relu en entier le 21 décembre 2026 (14 articles). **Texte de 2024 : aucune source lue ne le présente comme valable pour 2027**, il est relevé parce qu'il est signé par la candidate et qu'il est le seul texte primaire d'elle sur l'immigration, la nationalité et les institutions ; il n'est pas compté comme proposition de 2027.
+- **Ce que dit le document** : art. 1 : nouvel article 4-1 de la Constitution (conditions d'entrée fixées librement, régularisation exceptionnelle par décret en Conseil des ministres, priorité nationale dans l'emploi et le logement, regroupement familial limitable) ; art. 2 : la loi « peut prévoir » que les demandes d'asile soient déposées « exclusivement en dehors du territoire national » (art. 53-1) ; art. 3 : droits de l'article 71-1 pour les étrangers admis au séjour ; art. 4 : nationalité par filiation, fin de l'acquisition automatique par le droit du sol, naturalisation sur demande, emplois publics fermables aux binationaux ; art. 5 : droit de vote et éligibilité aux seuls nationaux, exception des municipales (art. 88-3) ; art. 6 : « d'autre communauté reconnue que la communauté nationale » ; art. 7 : ajout des mentions de sexe, d'orientation sexuelle et de handicap aux distinctions interdites (art. 1) ; art. 8 : le français langue de la République ; art. 9-11 : primauté de la Constitution sur les engagements internationaux et le droit européen, « bouclier constitutionnel », nouveaux recours (art. 61-2, 61-3), encadrement des engagements internationaux (art. 53-1, 54, 55 et 34-1) ; art. 12 : les actes de l'Union européenne ne peuvent limiter les mesures de contrôle des entrées, transposition sans excès (art. 88-8) ; art. 13 : adaptations outre-mer ; art. 14 : ces dispositions ne peuvent être révisées que par les procédures des art. 11 et 89 de la Constitution. Exposé des motifs : « Le droit du sol est supprimé », au profit de la nationalité par filiation.
+- **Réserves** : formulation de l'art. 2 relue dans le texte (21 décembre 2026) : « exclusivement en dehors du territoire national », avec le verbe « peut prévoir » ; le dossier existant avait donc raison, le premier résumé était inexact. Texte de 2024, signé par la candidate, jamais présenté comme valable pour 2027 par une source lue.
+
+## Propositions par thème
+
+Les propositions du contre-budget [P] de 2025 (R-063) sont relevées une fois, dans le thème où elles se rangent, avec la mention « [P] 2025 ». Le total de chaque thème sépare [C-presse] (2026) et [P] (2025). Toutes les lignes de campagne sont rapportées par la presse : étiquette [C-presse].
+
+### Thème 01 — Finances publiques et fiscalité
+
+- [C-presse] Économies nettes de 140 Md€ d'ici 2032 par rapport à 2026, dont 15 Md€ de plus que les 125 Md€ annoncés au débat Medef (R) — R-341 ; R-345.
+- [C-presse] Déficit public sous 3 % du PIB en 2030 (R) — R-341 (AFP, relu).
+- [C-presse] Diviser par deux le déficit hérité d'ici la fin du quinquennat (R) — R-340 (Public Sénat, relu).
+- [C-presse] Dette publique de 121 % du PIB en 2027 à 112 % en 2032 (R, propos rapporté par Public Sénat) ; l'AFP donne 119 % « aujourd'hui » comme point de départ — R-341.
+- [C-presse] Règle d'or inscrite dans la Constitution par référendum : plafond de déficit au niveau qui stabilise la dette ; référendum possible dans les douze mois après l'élection ; « pas une urgence absolue » selon l'AFP (M) — R-341 ; R-345.
+- [C-presse] Baisses d'impôts d'environ 30 Md€, sans détail dans les pages lues (R) — R-341.
+- [C-presse] Réorganisation de l'État : 20,7 Md€ en 2027 ; produit de la TVA centralisé, l'État transférant aux collectivités et à la Sécurité sociale les ressources jugées nécessaires par le Parlement ; visa du ministre des Comptes publics pour les reconductions annuelles de dépenses (M) — R-341.
+- [C-presse] Collectivités : 8,2 Md€ en 2027, dont 0,25 Md€ par la suppression des EPCI et des métropoles et 0,8 Md€ par l'ajustement des effectifs après rationalisation des compétences (M) — R-341.
+- [C-presse] Agences de l'État : 3,4 Md€ en 2027 (M) — R-341.
+- [C-presse] Soutien à une taxation des superprofits et à une limitation des rachats d'actions, sans montant (M) — R-345 (franceinfo).
+- [C-presse] « Garder tous les fonctionnaires » et les redéployer, avec l'IA, « devant les patients, dans les commissariats » (M) — R-348 (Clubic).
+- [P] 2025 : budget alternatif sur le PLF 2026 : −57,3 Md€ de dépenses, +30,9 de recettes, −45,4 de baisses d'impôts, +7,3 de dépenses nouvelles ; −35,6 au total ; déficit 107 Md€ au lieu de 143 (R) — R-063 p. 5, 7.
+- [P] 2025 : impôt sur la fortune financière à la place de la taxe sur les holdings et de l'IFI, 4,0 Md€ — R-063 p. 3, 7.
+- [P] 2025 : taxe sur les transactions financières intra-journalières 3,0 ; superdividendes 0,75 ; rachats d'actions 8,4 ; lutte contre les fraudes 3,5 ; timbres sur les visas touristiques 0,8 ; certificats d'économie d'énergie rebudgétisés 6,0 ; redevance sur l'accès au marché énergétique historique 0,745 ; taxe sur l'usage du réseau par les géants du numérique 0,55 (Md€) — R-063 p. 3, 7.
+- [P] 2025 : économies sur le train de vie de l'État 0,513 ; associations hors intérêt général 3,2 ; audiovisuel public 0,154 ; aides à la presse 0,177 ; CESER 0,04 ; plan vélo 0,031 ; DGF des régions et EPCI 5,0 ; bons du Trésor à taux fixe et intérêt précompté 2,5 ; baisse du besoin d'emprunt 1,454 (Md€) — R-063 p. 3, 7.
+- [P] 2025 : baisse de la contribution à l'UE 8,7 ; subventions aux agences (−20 %) 7,7 ; aide publique au développement 2,3 (Md€) — R-063 p. 3, 7.
+- [P] 2025 : indexation du barème de l'IR et de la CSG sur l'inflation 1,9 ; part fiscale pleine dès le 2e enfant 2,86 ; demi-part des veufs 1,0 ; suppression de la taxe petit colis 0,6, de l'abattement forfaitaire des retraités (abattement de 10 % conservé) 1,2, de la taxe sur le streaming musical 0,015, de la « taxe vapotage » 0,024, de la hausse du malus auto 0,003, de la hausse 2025 des taxes sur l'aérien 0,72 (Md€) ; niches préservées (frais de scolarité 0,454 ; indemnités journalières ALD 0,883 ; biocarburant 0,289 ; médaille d'honneur 0,011) ; réforme de l'octroi de mer 0,5 — R-063 p. 4, 7.
+- [P] 2025 : suppression de la TVA sur 100 produits de première nécessité 3,5 ; baisse de la TVA sur les énergies (gaz, électricité, carburants, bois, fioul) 10,96 (Md€) — R-063 p. 4, 7.
+- [P] 2025 : suppression de la CFE 8,8, de la CVAE 2,6, de la C3S 4,8 ; suppression de la taxe sur les mutuelles 1,02 ; super-IS écarté pour les ETI 0,5 ; pacte Dutreil modifié 0,5 ; Madelin 0,02 ; outre-mer 0,1 ; crédit d'impôt transporteurs routiers 0,15 (Md€) — R-063 p. 4, 7.
+- [P] 2025 : suppression de la taxe sur les avantages sociaux (tickets-restaurant) 0,95 ; annulation des réformes ACRE 0,092, JEI 0,025, LODEOM 0,35 ; exonération des apprentis préservée 0,32 ; taxe sur les ruptures conventionnelles 0,26 (Md€) — R-063 p. 4, 7.
+- [P] 2025 : « golden share » dans Atos, Arcelor et Opella 0,496 ; mission Outre-mer +0,7 ; agriculture +0,5 (Md€) — R-063 p. 4, 7.
+
+### Thème 02 — Emploi et pouvoir d'achat
+
+- [C-presse] Hausse de 10 % des salaires, modalités non précisées dans la page lue (R) — R-345 (franceinfo, 8 juillet).
+- [C-presse] Baisse de l'impôt sur les sociétés, taux non donné, déclarée en avril 2026 devant des chefs d'entreprise (M) — R-345.
+- [C-presse] Baisse des normes et réglementations qui pèsent sur les entreprises (M) — R-345 (franceinfo) ; sa critique de la « sur-réglementation » européenne et de la sur-transposition française vient d'une page non relue (R-347) (non vérifié à la source le 21 décembre 2026).
+- [C-presse] Énergie « bien de première nécessité » que l'État doit s'efforcer de ne pas taxer (propos de fin juin 2026 sur France Culture, rapportés par Reporterre, qui écrit qu'elle promet depuis longtemps une baisse de la TVA sur le gaz, le fioul et le carburant) (M) — R-346. franceinfo écrit seulement qu'elle réclamait en 2022 une baisse de la TVA sur les carburants et l'alimentation : aucune position 2026 sur la TVA alimentaire relevée — R-345. TVA à 5,5 % sur l'énergie (Toute l'Europe) : non vérifié à la source le 21 décembre 2026 — R-347.
+- [C-presse] « La solution, c'est la formation » : référence à la loi Astier de 1919 pour un devoir de formation des entreprises aux nouvelles technologies (M) — R-348 (Clubic, 4 décembre).
+- [C-presse] Robotisation pour remplacer les travaux pénibles, non les travailleurs (affirmation) — R-348 (19 juin).
+- [C-presse] Moitié des excédents de l'assurance chômage (Unédic) affectée au financement des retraites (M) — R-340.
+- [P] 2025 : renvoi des étrangers sans emploi depuis un an et sans ressources (1,11 Md€) — R-063 p. 3, 7 (voir thème 08).
+- Temps de travail (35 heures, heures supplémentaires) : rien relevé dans les sources lues. Smic : rien relevé.
+
+### Thème 03 — Santé et protection sociale
+
+- [C-presse] Suspension de l'APA et de l'Aspa pour les bénéficiaires de pensions supérieures à 3 000 € (9,7 Md€ avec les excédents Unédic, selon le RN) (M) — R-340.
+- [C-presse] Hôpital pédiatrique avec urgences pédiatriques à Mayotte, évoqué le 13 décembre ; ni coût ni calendrier (M) — R-342.
+- [C-presse] Plan massif de climatisation d'abord dans les écoles, les hôpitaux et les Ehpad, évoqué le 19 juin ; l'article de Reporterre précise qu'il n'a pas été détaillé ni chiffré (M) — R-348 ; R-346.
+- [P] 2025 : prestations de solidarité réservées aux étrangers ayant au moins 5 ans de travail à temps plein en France 6,1 Md€ — R-063 p. 3, 7.
+- [P] 2025 : AME remplacée par une AMU 1,3 ; suppression du visa pour soins 1,0 (Md€) — R-063 p. 3, 7.
+- [P] 2025 : médicaments délivrés à l'unité 0,55 ; contrôle systématique de l'éligibilité à l'ALD 0,45 ; suppression de la taxe sur les mutuelles 1,02 ; protection sociale complémentaire des agents de la fonction publique hospitalière 0,46 ; dégel des prestations (avec l'indexation des retraites) 3,61 (Md€) — R-063 p. 3, 4, 7.
+- Santé : aucune proposition de santé 2026 de la candidate retrouvée à la source ; table ronde du 31 janvier 2026 sans mesure retenue (R-344). Poste de coordination « santé » : Laurent Castillo (nommé le 9 octobre 2026, R-063).
+
+### Thème 04 — Retraites
+
+Sauf mention contraire, les lignes ci-dessous sont des propositions présentées le 17 novembre 2026 (R-340, presse relue à la source), chiffres du parti ; étiquette [C-presse].
+
+- [C-presse] Abrogation de la réforme de 2023 au 1er janvier 2028, après concertation et débat parlementaire ; montée en charge jusqu'en 2032 (M).
+- [C-presse] Âge de départ en cinq paliers de six mois, de 60 à 62 ans, selon trois critères : âge d'entrée dans la vie active, âge d'ouverture des droits, nombre de trimestres (M).
+- [C-presse] Durée de cotisation : 40 ans pour ceux qui ont commencé avant 20 ans, 42 ans pour ceux qui ont commencé après 23 ans ; conditions des paliers intermédiaires non détaillées (M). Au débat Medef : 40 ans avant 20 ans, progression vers 42 ans pour ceux qui ont commencé avant 24 ans, départ à 62 ans (R-345).
+- [C-presse] Régime « carrières longues » conservé lorsqu'il est plus avantageux (M).
+- [C-presse] Pension à taux plein à 67 ans même sans tous les trimestres ; huit trimestres crédités aux femmes par enfant (M).
+- [C-presse] Effet annoncé : « des centaines de milliers » de personnes partiraient plus tôt, avec deux à trois ans de gain par rapport à la réforme Borne (R, affirmation).
+- [C-presse] Décote portée à 5 % par trimestre manquant, plafonnée à 50 % ; rendement annoncé 2,7 Md€ (M).
+- [C-presse] Validation d'un trimestre : au moins un mi-temps, sans condition de salaire (au lieu de 150 heures au Smic) ; 5,8 Md€ attribués au seuil de 160 trimestres, non expliqués (M).
+- [C-presse] Droits acquis pendant les périodes de chômage réduits (M).
+- [C-presse] Majoration de 10 % pour les pères de trois enfants supprimée progressivement ; majoration des mères portée à 12 % (M).
+- [C-presse] Moitié des excédents Unédic au financement ; suspension de l'APA et de l'Aspa au-delà de 3 000 € de pension ; 9,7 Md€ au total selon le RN (M).
+- [C-presse] Second pilier obligatoire et universel par capitalisation, en plus de la répartition, d'abord pour les actifs jusqu'à 52 ans ; objectif de « presque 900 milliards d'euros en une génération » ; financement par des fonds existants (logement, formation), mécanisme non détaillé ; capital de « plusieurs dizaines de milliers d'euros » minimum pour les jeunes ; travaillé avec l'UDR (M/R).
+- [C-presse] Coût brut 18,6 Md€ en 2032 ; solde annoncé de +4,7 Md€ en 2032 ; gains de croissance et de productivité exclus du chiffrage ; (Public Sénat écrit « solde positif de 4,7 milliards d'euros à l'horizon 2032 » ; le dossier existant le disait incertain) (R).
+- [C-presse] Revalorisation des pensions et du minimum vieillesse, sans montant (franceinfo, 8 juillet) (M) — R-345.
+- [C-presse] Retraites : 15 à 20 Md€ d'économies « à terme » par la correction de « mesures injustes » (6 octobre) — R-341.
+- [C-presse] Référendum sur la réforme si pas de majorité absolue à l'Assemblée (M).
+- [P] 2025 : « réforme des retraites du RN » lancée 1,5 Md€ ; indexation des retraites et dégel des prestations 3,61 Md€ — R-063 p. 4, 7.
+
+### Thème 05 — Éducation et recherche
+
+- [P] 2025 : chèques apprentissage réservés aux étudiants avant licence, 1,6 Md€ — R-063 p. 3, 7.
+- [P] 2025 : hausse des frais de scolarité des étudiants étrangers, hors conventions interétatiques, 1,1 Md€ — R-063 p. 3, 7.
+- [P] 2025 : CVEC affectée au budget général (0,17 Md€) ; niche fiscale sur les frais de scolarité préservée (0,454 Md€) — R-063 p. 3, 4, 7.
+- Aucune proposition de la candidate pour 2027 sur l'école, l'université ou la recherche dans les sources lues (R-344) ; mesures de 2024 citées par Public Sénat : non relevées. Poste de coordination : Maxime Michelet (19 octobre 2026, R-063).
+
+### Thème 06 — Climat, énergie, environnement
+
+- [C-presse] Elle s'engage à « cesser les subventionnements à perte des énergies intermittentes » (solaire, éolien) et annonce une « grande réforme structurelle » de la politique écologique et énergétique, sans détail (M) — R-341 (AFP, relu).
+- [C-presse] Neutralité carbone avant 2050 ; prêt à taux zéro éventuellement étendu aux voitures propres (R/M) — R-341 (AFP).
+- [C-presse] Moratoire sur le solaire (rapporté par Reporterre seul, sans date de propos ni citation) (M) — R-346 (source engagée).
+- [C-presse] Diagnostic de performance énergétique rendu « indicatif » ; fin de l'objectif zéro artificialisation nette (M) — R-342 (13 septembre).
+- [C-presse] Plan de climatisation des écoles, hôpitaux et Ehpad (M) — R-346 ; R-348. Sur le Fonds vert, elle dit (France Culture, 24 juin 2026, d'après Reporterre) qu'il lui « pose un problème » parce qu'il exclut la climatisation ; c'est Reporterre qui écrit qu'elle y est « opposée » — R-346.
+- [C-presse] Prix français de l'électricité fixé au niveau national, renégociation des règles européennes de formation des prix, relance d'Euratom, TVA à 5,5 % sur l'énergie (M) — R-347 (Toute l'Europe ; non vérifié à la source le 21 décembre 2026).
+- [C-presse] Énergie qualifiée de « bien de première nécessité » (propos de fin juin 2026 sur France Culture, selon Reporterre) ; baisse de la TVA sur l'énergie : voir thème 02 et, pour 2025, thème 01 [P] — R-346.
+- [C-presse] Interdiction de l'abattage sans étourdissement ; reconnaissance constitutionnelle du statut juridique des animaux (Reporterre) — R-346.
+- [P] 2025 : fin des tarifs de rachat des énergies intermittentes 7,2 ; « 100 %Rénov » à la place de « Ma PrimeRénov' » 3,4 ; suppression du fonds vert hors inondations et feux de forêt 0,46 (Md€) — R-063 p. 3, 7.
+- Nucléaire : aucune position 2026 relevée dans les pages lues (les positions de 2022 citées par Reporterre ne sont pas relevées). ZFE : rien trouvé.
+
+### Thème 07 — Sécurité et justice
+
+- [C-presse] « Certitude » des poursuites et de l'exécution des peines ; expulsion des délinquants étrangers ; « l'État de droit, ce n'est pas le droit contre l'État » (affirmation) — R-342 (Orléans, d'après Euronews, non vérifié à la source le 21 décembre 2026).
+- [C-presse] Expulsion des « familles délinquantes » du logement social (M) — R-342 (13 septembre).
+- [C-presse] Usage accru de la reconnaissance faciale à des fins de sécurité (paraphrase de Clubic, position partagée avec Bruno Retailleau) — R-348.
+- [C-presse] Redéploiement de fonctionnaires, avec l'IA, « dans les commissariats » (M) — R-348.
+- [P] 2025 : suppression de la prise en charge des frais d'enquête par le condamné (0,002 Md€) — R-063 p. 4, 7.
+- Peines planchers, courtes peines, police de proximité, prévention : rien relevé dans les sources lues. Équipe : Jean-Paul Garraud (sécurité, immigration), Pascale Piera (justice), nommés le 19 octobre 2026 (R-063, site du parti, non vérifié à la source le 21 décembre 2026).
+
+### Thème 08 — Immigration et intégration
+
+- [C-presse] Économies de 15 Md€ en 2027 et 29 Md€ en année pleine sur l'immigration (R) — R-341 ; selon le ministre de l'Économie, ces économies reposent surtout sur des mesures inconstitutionnelles (affirmation du ministre, rapportée par une page non relue le 21 décembre 2026).
+- [C-presse] « Double frontière, française et européenne » (M) — R-342 (Euronews, non vérifié à la source le 21 décembre 2026).
+- [C-presse] Priorité nationale (travail, services publics, logement) ; APL et logement social réservés aux Français (M) — R-342.
+- [C-presse] Immigration présentée comme « problème numéro un de tous les services publics » (Mayotte, 13 décembre) (affirmation) — R-342.
+- [C-presse] Fin de l'aide financière française à l'Ukraine : voir thème 10.
+- [P] 2025 : prestations de solidarité aux étrangers avec 5 ans de travail à temps plein 6,1 ; AME remplacée par AMU 1,3 ; visa pour soins supprimé 1,0 ; fin de l'accord de 1968 avec l'Algérie 1,3 ; renvoi des étrangers sans emploi depuis un an et sans ressources 1,11 ; frais de scolarité des étudiants étrangers 1,1 (Md€) ; timbre sur les visas touristiques 0,8 — R-063 p. 3, 7.
+- [2022] (texte ancien de 2024, signé par la candidate, non présenté comme valable pour 2027) Proposition de loi constitutionnelle n° 2120 : conditions d'entrée fixées librement, régularisation exceptionnelle, priorité nationale emploi-logement, regroupement familial limitable, asile déposé hors du territoire, nationalité par filiation sans droit du sol automatique, vote réservé aux nationaux — R-349, art. 1-6.
+
+### Thème 09 — Logement et territoires
+
+- [C-presse] Priorité d'accès au logement social pour les Français ; APL réservées aux Français (M) — R-342.
+- [C-presse] Abrogation de la loi SRU (M) — R-342.
+- [C-presse] Vente d'une partie des HLM « aux Français » (M) — R-342.
+- [C-presse] Expulsion des familles délinquantes du logement social (M) — R-342.
+- [C-presse] Fin du zéro artificialisation nette ; DPE « simple élément indicatif » (M) — R-342.
+- [C-presse] Retour du logement « à la normale en cinq ans » (R, seul objectif chiffré) — R-342.
+- [C-presse] Suppression des EPCI et métropoles (voir thème 01) ; Julien Sanchez et Frédéric Falcon : pôle logement (R-063, site du parti, non vérifié à la source le 21 décembre 2026).
+- [P] 2025 : mission Outre-mer +0,7 Md€ ; réforme de l'octroi de mer 0,5 ; préserver les aides à l'investissement productif outre-mer — R-063 p. 4, 7.
+- Loyers (blocage, encadrement, locations touristiques) : rien relevé dans les sources lues.
+
+### Thème 10 — Europe, international, défense
+
+- [C-presse] Fin de l'aide financière française à l'Ukraine « dans les six mois » (Public Sénat) ou « six mois après son élection » (Sud Radio) (formulations divergentes) ; maintien de la formation des soldats et d'aides matérielles, notamment militaires (Public Sénat, citation des Grands Oraux de Politico) (M) — R-347. Non vérifiés à la source le 21 décembre 2026 : « environ 6 Md€ par an », « six mois après la prise de fonctions », aide humanitaire, armes défensives, prêt européen de 90 Md€ (Euronews, Toute l'Europe).
+- [C-presse] S'est entretenue avec l'ambassadeur d'Ukraine en France le 16 novembre et espère rencontrer le président ukrainien à Bruxelles (Public Sénat, relu) ; « prête à débattre » avec lui le 16 octobre (Euronews, non vérifié à la source le 21 décembre 2026) — R-347.
+- [C-presse] Volonté de baisser « significativement » la contribution française au budget de l'UE : 9 Md€ (chiffre rappelé par Jordan Bardella, Public Sénat), −8,9 Md€ nets (chiffre de l'AFP) (R) — R-341 ; « plus de 11 Md€ » avec les droits de douane, selon Toute l'Europe (non vérifié à la source le 21 décembre 2026) — R-347.
+- [C-presse] Demande à la Banque centrale européenne d'agir sur les taux d'emprunt (M) — R-341 (AFP).
+- [C-presse] « Europe des nations » : pouvoirs rendus aux États, rôle limité de la Commission, pas d'élargissement, pas de sortie de l'UE, coalition de gouvernements nationalistes et conservateurs, fin du partenariat franco-allemand (selon Toute l'Europe, d'après un discours à Rome du 6 décembre non retrouvé) (M) — R-347 (non vérifié à la source le 21 décembre 2026).
+- [C-presse] Préférence territoriale dans les marchés publics (entreprises produisant ou employant en France) ; préférence européenne non ouverte aux pays ayant un accord de libre-échange (M) — R-347 (Toute l'Europe, débat du 4 décembre ; non vérifié à la source le 21 décembre 2026). Clubic (relu) rapporte que deux concurrents défendent une « préférence européenne » dans les marchés publics et lui reprochent son manque de soutien à la construction européenne.
+- [C-presse] Pas de jeunes envoyés mourir dans des guerres « qui ne sont pas les nôtres » (affirmation, sans nommer l'Ukraine) — R-342 (Euronews, non vérifié à la source le 21 décembre 2026).
+- [C-presse] Sortie de l'euro et de l'UE : « il n'est plus question » de les demander selon la chronique de franceinfo (8 juillet) — R-345.
+- [P] 2025 : baisse de la contribution à l'UE 8,7 Md€ — R-063.
+- OTAN : rien trouvé dans les pages lues.
+
+### Thème 11 — Institutions et démocratie
+
+- [C-presse] « Gouvernement d'union nationale », « ouvert et pluraliste », dirigé par Jordan Bardella comme Premier ministre (M) — R-342 (Orléans, 25 octobre).
+- [C-presse] Règle d'or par référendum (voir thème 01) ; référendum sur les retraites si pas de majorité absolue (M) — R-340 ; R-341.
+- [C-presse] Alternance présentée comme normale en démocratie (affirmation) — R-342 (Euronews, non vérifié à la source le 21 décembre 2026).
+- [2022] (texte ancien de 2024, signé par la candidate, non présenté comme valable pour 2027) Proposition de loi constitutionnelle n° 2120 : révision de la Constitution par référendum (nationalité, priorité nationale, primauté de la Constitution sur le droit international et européen) — R-349.
+- Proportionnelle, RIC, VIe République : rien trouvé dans les sources lues.
+
+### Thème 12 — Numérique et intelligence artificielle
+
+- [C-presse] Soutien à une IA « souveraine » ; la France peut rester souveraine en IA « comme dans l'industrie de défense » (comparaison avec le Rafale) (affirmation) — R-348.
+- [C-presse] Usage de l'IA pour améliorer les politiques publiques et faire des économies (affirmation) — R-348 (19 juin).
+- [C-presse] Centres de données en France ; pour un centre de 1 gigawatt construit, obligation d'en construire un de 250 mégawatts, loué par la Caisse des dépôts aux collectivités, chercheurs ou entreprises (paraphrase de Clubic) (M) — R-348.
+- [C-presse] Clubic écrit que Bruno Retailleau, « soutenu par Marine Le Pen », veut simplifier l'AI Act et le RGPD ; la dérogation de deux ou trois ans est présentée comme celle de Retailleau : attribution indirecte, pas un propos de la candidate — R-348.
+- [C-presse] Étiquetage des images générées par IA (rapporté par un agrégateur, source faible, non relu le 21 décembre 2026) (M) — R-348.
+- [C-presse] Formation comme réponse à l'impact de l'IA sur l'emploi (voir thème 02) — R-348.
+- [P] 2025 : taxe sur l'utilisation du réseau par les géants du numérique 0,55 Md€ — R-063 p. 3, 7.
+
+## Les 27 débats
+
+Thème 01
+1. **Réduire le déficit : par où commencer ?** — Côté « baisser les dépenses sans hausse d'impôts » : 140 Md€ d'économies, immigration, UE, agences, collectivités, État (R-341). Côté « faire payer plus » : soutien à la taxation des superprofits et à la limite des rachats d'actions (R-345) ; [P] 2025 : IFF, taxe sur les rachats d'actions, superdividendes (R-063). Elle propose aussi 30 Md€ de baisses d'impôts (R-341).
+2. **Règle encadrant le budget** — Règle d'or constitutionnelle par référendum (R-341, R-345). Suspendre ou renégocier la règle européenne des 3 % : rien trouvé ; cible de déficit sous 3 % en 2030 (R-341).
+Thème 02
+3. **Augmenter les salaires** — Hausse de 10 % des salaires, modalités non précisées (R-345). Baisse des cotisations : [P] 2025 baisse du coût du travail, impôts de production (R-063) ; rien de [C-presse] sur les cotisations salariales.
+4. **Temps de travail** — rien trouvé.
+5. **Chômage et aides** — Moitié des excédents Unédic aux retraites (R-340) ; [P] 2025 : prestations réservées aux étrangers avec 5 ans de travail (R-063). Garantie d'emploi : rien trouvé.
+Thème 03
+6. **Qui rembourse les soins ?** — rien trouvé sur le remboursement ; [P] 2025 : suppression de la taxe sur les mutuelles, médicaments à l'unité, contrôle des ALD (R-063).
+7. **Aides sociales : conditions ou relèvement des minima** — Conditions : APA et Aspa suspendues au-delà de 3 000 € de pension (R-340) ; [P] 2025 : aides réservées aux étrangers avec 5 ans de travail, AME en AMU (R-063). Relèvement : revalorisation du minimum vieillesse sans montant (R-345) ; [P] dégel des prestations 3,61 Md€ (R-063).
+Thème 04
+8. **Âge de départ** — Paliers de 60 à 62 ans avec 40 à 42 annuités selon l'âge d'entrée dans la vie active (R-340) ; pas de relèvement vers 65 ans.
+9. **Capitalisation** — Pour : second pilier obligatoire par capitalisation (R-340, R-341). Contre : rien trouvé.
+Thème 05
+10. **Examens pour passer d'un niveau à l'autre** — rien trouvé.
+11. **Autonomie ou mixité** — rien trouvé.
+12. **Entrée à l'université** — rien trouvé ; [P] 2025 : frais de scolarité majorés pour les étrangers (R-063).
+Thème 06
+13. **Nucléaire** — rien trouvé pour 2026-2027.
+14. **Solaire et éolien** — Fin des aides aux énergies intermittentes (R-341) ; moratoire sur le solaire selon Reporterre (R-346) ; [P] 2025 : fin des tarifs de rachat (R-063).
+15. **Interdictions écologiques** — DPE indicatif, fin du ZAN (R-342) ; opposition au Fonds vert (R-346) ; [P] 2025 : fonds vert supprimé, « 100 %Rénov » (R-063). Calendrier des voitures et des ZFE : rien trouvé ; neutralité carbone avant 2050 (R-341).
+Thème 07
+16. **Peines plus dures** — Certitude de l'exécution des peines (R-342, Euronews ; non vérifié à la source le 21 décembre 2026) ; peines planchers : rien trouvé.
+17. **Police de proximité et prévention** — rien trouvé.
+Thème 08
+18. **Immigration légale** — Économies de 15 Md€ en 2027 (R-341), double frontière (R-342, Euronews ; non vérifié à la source le 21 décembre 2026) ; [P] 2025 : fin de l'accord de 1968, prestations conditionnées (R-063) ; texte de 2024 : regroupement familial limitable (R-349). Voies d'entrée légales : rien trouvé.
+19. **Sans-papiers** — [P] 2025 : renvoi des étrangers sans emploi depuis un an (R-063) ; texte de 2024 : régularisation exceptionnelle par décret (R-349). Régularisation des travailleurs : rien trouvé.
+20. **Aides sociales et nationalité** — Priorité nationale, APL et logement social aux Français (R-342) ; texte de 2024 : fin de l'acquisition automatique par le droit du sol (R-349). Droit du sol maintenu : rien trouvé.
+Thème 09
+21. **Construire plus : qui ?** — Fin du ZAN, vente de HLM, abrogation de la loi SRU (R-342) ; investissement public : rien trouvé.
+22. **Loyers** — rien trouvé.
+Thème 10
+23. **La France et l'Europe** — Contribution réduite (R-341), fin des aides financières à l'Ukraine (R-347) ; plus de sortie de l'euro ni de l'UE selon la chronique de franceinfo (R-345). « Europe des nations » et préférence territoriale : non vérifiés à la source le 21 décembre 2026 (R-347). Défense commune, budget européen plus gros, OTAN : rien trouvé.
+Thème 11
+24. **Proportionnelle** — rien trouvé.
+25. **RIC** — rien trouvé ; référendums annoncés par le RN sur la règle d'or et les retraites (R-341, R-340).
+26. **Constitution** — Révisions par référendum (règle d'or ; texte de 2024) ; pas de VIe République (rien trouvé) (R-341, R-349).
+Thème 12
+27. **Règles sur l'IA** — Alléger les règles européennes : soutien à la simplification de l'AI Act et du RGPD, dérogation de deux à trois ans (R-348). Règles nationales : étiquetage des images générées par IA (R-348, source faible, non vérifié à la source le 21 décembre 2026).
+
+## Chiffrage et financement
+
+- **Chiffrage d'ensemble de la candidate** : non publié sous forme de document lu. Le 6 octobre 2026, la candidate a présenté, selon la presse : 140 Md€ d'économies d'ici 2032 (net, par rapport à 2026), environ 30 Md€ de baisses d'impôts, déficit sous 3 % en 2030, dette à 112 % en 2032, croissance de 1,8 % (R-341 ; ce dernier chiffre vient d'Euronews, non vérifié à la source le 21 décembre 2026). Détails des 140 Md€ (Public Sénat) : immigration 15 Md€ en 2027 (29 en année pleine), retraites 15 à 20 Md€, contribution à l'UE 9 Md€, réorganisation de l'État 20,7 Md€ en 2027, collectivités 8,2 Md€, agences 3,4 Md€ ; ces postes n'additionnent pas 140 dans l'article.
+- **Retraites** : coût brut 18,6 Md€ en 2032 ; mesures de financement 2,7 + 9,7 Md€ ; solde annoncé +4,7 Md€ ; effets de croissance exclus (R-340).
+- **Dépenses nouvelles** : montants non donnés pour la plupart des propositions [C-presse] (hôpital de Mayotte, climatisation, salaires +10 %, TVA).
+- **Chiffrage indépendant** : non lu. Critiques rapportées : ministres (R-341) ; Medef sur le financement de la capitalisation (environ 12 Md€ par an de cotisations patronales, d'après une recherche, page non lue).
+- **[P] 2025** : économies de 36 Md€ sur le PLF 2026 (R-063).
+
+## Écarts avec le dossier existant
+
+Dossier : `corpus-drive/40-candidats/le-pen/B_FICHE…v4_Dossier-Le-Pen.md` (SRC-0432).
+- **Les six positions « presse seule »** (contre-budget du 6 octobre, retraites du 17 novembre, Hénin-Beaumont, Orléans, Ukraine, salaires +10 %) : **non retrouvées à la source** (site du RN inaccessible aux outils, document non retrouvé) ; relues en texte brut dans la presse le 21 décembre 2026 (sauf les pages d'Euronews et de Toute l'Europe, refusées par la lecture automatique). Les trois « déclarations » : le dépôt de la proposition de loi n° 2120 est confirmé à l'Assemblée (R-349) ; deux autres (candidature du 7 juillet, Ukraine) n'ont toujours qu'une source secondaire.
+- **Thème 3 (« pas de position »)** : le dossier a raison pour la santé au sens de mesures de santé de la candidate ; en protection sociale, des mesures existent (APA/Aspa, R-340 ; [P] 2025, R-063). **Thème 5** : vide côté candidate ; [P] 2025 relevées (R-063). **Thème 12** : des positions existent (R-348), le dossier écrit « pas de position ».
+- **Thème 1** : dette : le dossier écrit « 112 % en 2032 » (confirmé) ; point de départ 121 % en 2027 (Public Sénat) ou 119 % (Euronews, AFP). Déficit < 3 % en 2030 et croissance 1,8 % : confirmés (Euronews). Règle d'or : « dans les douze mois » (Public Sénat), pas ajouté au dossier.
+- **Thème 2** : le dossier écrit « baisse de la TVA sur l'énergie et l'alimentation » ; franceinfo écrit seulement qu'elle réclamait cette baisse « dès 2022 » et ne dit rien d'un soutien actuel incertain ; aucune position 2026 sur la TVA alimentaire n'est relevée ; Reporterre rapporte une promesse ancienne sur le gaz, le fioul et le carburant et des propos de fin juin 2026 sur l'énergie ; le PDF 2025 parle de l'énergie et de 100 produits de première nécessité. Dossier : « baisse de l'impôt sur les sociétés » : confirmé par franceinfo (taux non donné).
+- **Thème 4** : « 40 à 42 annuités, paliers de 60 à 62 » confirmé ; ajoutés : décote 5 %, trimestre à mi-temps, majorations, 9,7 Md€, 900 Md€ de capitalisation. Solde 2032 : +4,7 Md€ (R-340), alors que le dossier le dit incertain.
+- **Thème 6** : « moratoire sur le solaire » : Reporterre le dit sans date ; Euronews/AFP rapportent la fin des aides aux énergies intermittentes le 6 octobre (non dans le dossier).
+- **Thème 8** : article 2 de la proposition de loi : relu dans le texte, « peut prévoir qu'elles doivent être déposées exclusivement en dehors du territoire national » ; le dossier avait raison sur « exclusivement ».
+- **Thème 10** : l'échéance de la fin de l'aide à l'Ukraine existe sous quatre formulations (R-347) ; le dossier en note deux ; « prise de fonctions » apparaît dans Euronews et Toute l'Europe (pages non relues le 21 décembre 2026), alors que le dossier lit « après l'élection » (formulation de Sud Radio, relue).
+- **Candidature et procédure** : le dossier attribue à la procédure 1 une audience de cassation du 16 décembre ; elle a eu lieu (QPC rejetées) ; examen du pourvoi le 4 mars 2027 (Public Sénat, Club des juristes), décision environ quatre semaines après ; le dossier cite deux dates (4 ou 16 mars) : le 4 mars est confirmé. Éligibilité : désaccord entre sources (R-343).
+
+## Non récupéré
+
+- Site du Rassemblement national (https://rassemblementnational.fr, toutes pages, dont `/communiques`, `/documents/…`) : réponse HTTP 307 d'un service de protection (Sucuri) à toute requête automatique, y compris l'accueil ; `robots.txt` lu (tout autorisé) mais la page de vérification n'est pas contournée. Ce que l'on y chercherait : le contre-budget du 6 octobre 2026, le document des retraites du 17 novembre, tout « projet 2027 », les communiqués, `202406-programme.pdf` (législatives 2024, listé dans « Le projet »).
+- Site de campagne de Marine Le Pen : adresse non trouvée.
+- CNews, 17 décembre 2026 (https://www.cnews.fr/france/2026-12-17/presidentielle-2027-marine-le-pen-sera-candidate-quoi-quil-arrive-assure-jordan) : erreur 403. Apporterait la déclaration de Jordan Bardella sur la candidature.
+- Actu-Juridique, calendrier judiciaire (https://actu-juridique.fr/justice/justice-justice/situation-judiciaire-de-marine-le-pen-le-calendrier-judiciaire-et-electoral-se-precise) : erreur 403. Apporterait les dates de l'éligibilité et du calendrier.
+- Le Quotidien du Médecin, 2 février 2026 (https://www.lequotidiendumedecin.fr/sante-societe/politique-de-sante/deserts-medicaux-numerus-clausus-debureaucratisation-de-lhopital-marine-le-pen-sempare-de-la-sante) : réservé aux abonnés, non tenté ; apporterait les thèmes de la table ronde santé.
+- Discours de Rome du 6 décembre 2026 et texte de Bruxelles du 14 octobre 2026 (cités par Toute l'Europe), débat du 27 août (date non lue dans la page), Politico Grands Oraux, VRT 15 octobre : non retrouvés.
+- Euronews (https://fr.euronews.com/2026/10/07/france-le-gouvernement-tire-a-boulets-rouges-sur-le-contre-budget-de-marine-le-pen ; https://fr.euronews.com/2026/10/16/marine-le-pen-prete-a-debattre-avec-zelensky-apres-avoir-promis-de-couper-laide-francaise- ; page d'Orléans du 25 octobre) : HTTP 406 à la lecture automatique (7 et 16 octobre essayées), non contourné ; apporterait la croissance de 1,8 %, l'aide à l'Ukraine d'environ 6 Md€ par an, la sécurité et la « double frontière » à Orléans, la présidence du groupe RN.
+- Toute l'Europe, 17 décembre 2026 (https://www.touteleurope.eu/vie-politique-des-etats-membres/programmes-de-la-presidentielle-2027-l-europe-des-nations-de-marine-le-pen/) : HTTP 429 (limite de requêtes), un seul nouvel essai, même réponse ; apporterait les 11 Md€ sur l'UE, la TVA à 5,5 % sur l'énergie, la préférence territoriale et l'« Europe des nations ».
+
+## Réserves
+
+- **Contrôle à la source (21 décembre 2026)** : au premier passage (20 décembre) les pages web n'avaient été lues que sous forme de résumés d'outil. Le 21 décembre, les pages de Public Sénat, de l'AFP (Le Petit Journal et La Gazette France), de LCP, de franceinfo, du Club des juristes, de Reporterre, de Clubic, de Sud Radio, de La DH et le texte de la proposition de loi n° 2120 ont été relus en texte brut ; les pages d'Euronews et de Toute l'Europe n'ont pas pu l'être. Les passages qui n'en dépendent que sont marqués « non vérifié à la source le 21 décembre 2026 ».
+- **Pas de programme 2027** : tout ce qui est [C-presse] est une déclaration rapportée par la presse, pas un texte de campagne ; plusieurs thèmes (3, 5, 12) sont presque vides ; une partie des propositions viennent d'un document du parti de 2025 sur un autre budget, et d'un texte parlementaire de 2024.
+- Des recherches ont aussi renvoyé des sites agrégateurs de programmes (votons-2027.fr, programmes-2027.fr, ÉlyséeScope, etc.) : non lus, non cités comme preuve. Leurs chiffres divergeaient entre eux (98 ou 115 mesures ; 200 000 ou 223 000 suppressions de postes) : « source secondaire, non retrouvé à la source ». Aucune de ces mesures n'est reprise.
+- Des résultats de recherche sur 2017 et 2022 (programmes, « plan Marie Curie », moratoires éoliens) ne sont pas relevés : rien n'indique qu'ils soient présentés comme valables en 2027. Les réactions à la PPE3 de février 2026 (estimation par le RN d'un coût d'au moins 300 Md€, recours devant le Conseil d'État annoncé le 13 février 2026) ne viennent que de résumés de recherche, non lus.
+- Les propos d'adversaires (ministres, concurrents, Medef) sont des affirmations rapportées, non des faits.
+- Règle des 48 heures : aucune page lue n'est postérieure au 17 décembre 2026.
+- Contrôle du 21 décembre 2026 : 25 points relus à la source, 17 confirmés, 7 corrigés, 1 non retrouvé ou non vérifiable.
+<<<<< FIN FICHE SRC-0797 · 40-candidats/le-pen/B_PROG_ED_CAMPAGNE_Le-Pen_2026-12-21_B_v1_Recueil-Le-Pen-programme-2027-releve-a-la-source.md >>>>>
 
 <<<<< DÉBUT FICHE SRC-0692 · fichier du corpus : 40-candidats/le-pen/D_PRES_ED_CAMPAGNE_Le-Pen_2024-07-09_C_v2_Recueil-Le-Pen-information-judiciaire-campagne-2022.md >>>>>
 ---
