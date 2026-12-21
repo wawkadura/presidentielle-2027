@@ -388,6 +388,15 @@ Statuts : `ouvert` · `résolu à la source primaire` · `conservé` (les deux l
 
 Une entrée par session de travail, la plus récente en haut. Une correction d'erreur indique : version précédente, erreur, source ayant permis la correction, version nouvelle, fiches touchées.
 
+## 2026-12-21 (matin) — Trois formulations validées par le responsable du projet
+
+- **Validé par le responsable du projet le 21 décembre 2026** :
+  - Quiz, Jean-Luc Mélenchon, part de capitalisation aux retraites : « plutôt contre » (auparavant « contre »), avec la nuance affichée : son programme ne propose aucune part de capitalisation et veut retirer les avantages fiscaux de l'épargne retraite, sans écrire qu'il en refuse une.
+  - Quiz, Jean-Luc Mélenchon, temps de travail : « contre » gardé (il propose de rétablir les 35 heures légales), avec une réserve affichée : placé d'après la mesure inverse qu'il propose.
+  - Dossier de Marine Le Pen, effet de la condamnation sur l'éligibilité : texte de la version 5 gardé tel quel ; il attribue chaque lecture à sa source et ne tranche pas.
+- Aucune fiche du corpus n'est modifiée ; seuls les placements du quiz du site changent.
+- Contrôle : quiz_final.py (0 erreur), site reconstruit et vérifié dans le navigateur le 21 décembre 2026.
+
 ## 2026-12-21 (fin de nuit) — Fiches thématiques mises à jour, règle du quiz (choix D-24)
 
 - **Demande du responsable du projet** : mettre à jour tout le reste d'après les programmes relevés ; un quiz dont les questions sont claires, couvrent le plus de personnes possible et les départagent.

@@ -75,7 +75,7 @@ Ces documents rassemblent une base de faits pour comprendre l'élection préside
 |---|---|---|---|
 | `A1_Annexe-methode-unifiee.md` | Annexe méthode : méthodologie unifiée du projet | 1 | 80 ko |
 | `A2_Annexe-regles-choix-et-protocoles.md` | Annexe méthode : règles, registre des choix, charte, guides et protocoles | 15 | 136 ko |
-| `A3_Annexe-registres-contradictions-corrections.md` | Annexe méthode : contradictions entre sources, points à revérifier, état des documents, journal des corrections | 8 | 320 ko |
+| `A3_Annexe-registres-contradictions-corrections.md` | Annexe méthode : contradictions entre sources, points à revérifier, état des documents, journal des corrections | 8 | 321 ko |
 | `A4_Annexe-liste-des-sources.md` | Annexe méthode : liste de toutes les sources du corpus (registre des sources) | 1 | 185 ko |
 
 ## Note technique : correspondance fiche du corpus → document
