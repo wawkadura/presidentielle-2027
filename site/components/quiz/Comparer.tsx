@@ -33,6 +33,7 @@ export function Curseurs({ d }: { d: DonneesQuiz }) {
               <p className="persp-theme"><Picto num={q.theme} taille={16} /> <a href={`/themes/${q.theme}/`}>{t.nom}</a></p>
               <h3>{q.titre}</h3>
               {q.enonce && <p className="aide">{q.enonce}</p>}
+              {!q.quiz && <p className="hors-quiz">Pas dans le quiz : {q.horsQuiz}.</p>}
               <Axe q={q} d={d} />
               <details><summary>Comprendre ce débat : la situation actuelle, les mots, les arguments</summary><Comprendre q={q} date={d.miseAJour} /></details>
             </article>
@@ -219,7 +220,7 @@ export default function Comparer({ d }: { d: DonneesQuiz }) {
 
       <section id="curseurs" className="comparer-bloc">
         <h2>Les curseurs</h2>
-        <p className="aide">{d.questions.length} débats tirés des fiches. Pour chacun, deux directions, et les candidats placés du côté que disent les documents. Une personne absente d&apos;un côté n&apos;y est pas « contre » : sa position n&apos;est pas documentée.</p>
+        <p className="aide">{d.questions.length} débats tirés des fiches. Pour chacun, deux directions, et les candidats placés du côté que disent les documents. Une personne absente d&apos;un côté n&apos;y est pas « contre » : sa position n&apos;est pas documentée. Le <a href="/quiz/">quiz</a> ne reprend que les {d.questions.filter((q) => q.quiz).length} débats où au moins {d.reglages.minPlaces} personnes sont placées, et pas toutes du même côté.</p>
         <Curseurs d={d} />
       </section>
 

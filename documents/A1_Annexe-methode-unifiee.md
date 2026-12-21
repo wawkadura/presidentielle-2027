@@ -336,6 +336,8 @@ Chaque thème est audité case par case : définition du problème ; situation a
 
 Chaque candidat en dossier complet a une position documentée sur chaque thème, ou la mention « aucune position publique ». Cette exhaustivité empêche de ne parler que des thèmes favorables à un camp.
 
+Chaque case dit d'où vient la position, par un statut parmi cinq : « programme publié » (document de la personne ou de sa campagne), « déclaration », « presse seule », « texte du parti » (le parti a publié, pas la personne) et « aucune position relevée ». Un texte du parti n'est jamais présenté comme une promesse du candidat (registre des choix, D-22 et D-23). Les fiches thématiques suivent la même règle : dans la rubrique « Qui la défend », une personne n'est nommée que si sa position relevée dit ce que dit l'option ; un texte de parti est cité à part.
+
 ---
 
 ## 7. « Qu'est-ce qui fait un bon président ? »

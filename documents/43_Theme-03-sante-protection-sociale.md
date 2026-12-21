@@ -10,7 +10,7 @@
 | 2 | SRC-0677 | Recueil — Thème 03 — Soins de premier recours et numerus clausus | NA | A | 2024-05-13 |
 | 3 | SRC-0612 | Recueil — Thème 03 : la page Vie publique sur le rapport du HCAAM (« grande Sécu ») | NA | A | 2026-12-12 |
 
-<<<<< DÉBUT FICHE SRC-0313 · fichier du corpus : 30-themes/A_FICHE_NA_SANTE_NA_2026-12-12_B_v4_Fiche-thematique-03-sante-protection-sociale.md >>>>>
+<<<<< DÉBUT FICHE SRC-0313 · fichier du corpus : 30-themes/A_FICHE_NA_SANTE_NA_2026-12-12_B_v5_Fiche-thematique-03-sante-protection-sociale.md >>>>>
 ---
 id: SRC-0313
 titre: "Fiche thématique 03 — Santé et protection sociale"
@@ -25,14 +25,15 @@ auteur_ou_institution: "Projet présidentielle 2027 (synthèse)"
 date_des_donnees: "1995 à 2026 (dernier point : 1er janvier 2026 pour les médecins ; projet de loi de financement pour 2027 pour les prévisions)"
 date_de_collecte: 2026-12-12
 fiabilite: B
-version: 4
+version: 5
 statut: synthèse du projet
-sources_utilisees: [SRC-0001, SRC-0003, SRC-0004, SRC-0020, SRC-0043, SRC-0044, SRC-0104, SRC-0111, SRC-0112, SRC-0134, SRC-0151, SRC-0152, SRC-0153, SRC-0154, SRC-0160, SRC-0162, SRC-0163, SRC-0169, SRC-0300, SRC-0302, SRC-0430, SRC-0431, SRC-0432, SRC-0433, SRC-0434, SRC-0435, SRC-0436, SRC-0437, SRC-0438, SRC-0439, SRC-0612, SRC-0637, SRC-0677, SRC-0781]
+sources_utilisees: [SRC-0001, SRC-0003, SRC-0004, SRC-0020, SRC-0043, SRC-0044, SRC-0104, SRC-0111, SRC-0112, SRC-0134, SRC-0151, SRC-0152, SRC-0153, SRC-0154, SRC-0160, SRC-0162, SRC-0163, SRC-0169, SRC-0300, SRC-0302, SRC-0430, SRC-0431, SRC-0432, SRC-0433, SRC-0434, SRC-0435, SRC-0436, SRC-0437, SRC-0438, SRC-0439, SRC-0440, SRC-0612, SRC-0637, SRC-0677, SRC-0781, SRC-0793, SRC-0794, SRC-0795, SRC-0796, SRC-0797, SRC-0798, SRC-0799, SRC-0800, SRC-0801, SRC-0802, SRC-0803, SRC-0804, SRC-0805]
 confiance: "élevée pour les comptes sociaux (SRC-0160) ; moyenne pour les séries de la DREES (collecte à régulariser, ruptures, comptes de la santé disponibles depuis 2010 seulement) ; moyenne pour les positions des personnes suivies (programmes incomplets, plusieurs sources de presse)"
-date_de_mise_a_jour: 2026-12-13
+date_de_mise_a_jour: 2026-12-21
 modifications_v2: "Nomme les quatre scénarios du HCAAM et chiffre la couverture complémentaire (SRC-0612) ; chiffres de la Cour des comptes lus dans le rapport complet (délais, médecin traitant, aides à l'offre de premier recours) et état du numerus clausus depuis la loi n° 2019-774 (SRC-0677)."
 modifications_v3: "Ligne du 27 juin 2025 (loi n° 2025-580, version en vigueur de l'article L. 631-1 du code de l'éducation) ajoutée à la chronologie ; vocabulaire des textes (« capacités d'accueil ») précisé (SRC-0763, R-268)."
 modifications_v4: "Complète la ligne des médecins : répertoire Adeli de 1999 à 2011 pour les médecins et pour d'autres professions de santé (infirmiers, masseurs-kinésithérapeutes, dentistes), rupture infirmière de 2007, séries non raccordables à 2012 (SRC-0781, SRC-0637)."
+modifications_v5: "« Qui la défend » (section 6) refait pour chaque option à partir de la matrice des positions version 6 (SRC-0440) et des relevés de programmes SRC-0793 à SRC-0805 : une personne n'est nommée que si sa position relevée dit ce que dit l'option (phrase de la matrice ou ligne de son relevé de programme) ; un texte du parti seul est signalé à part et ne fait pas de la personne un défenseur de l'option (choix D-22 et D-23). Tableau de la section 7 refait pour les douze personnes, avec la provenance de chaque position."
 ---
 
 # Fiche thématique 03 — Santé et protection sociale
@@ -148,7 +149,7 @@ Les cinq options sont présentées dans un ordre sans signification. Elles se co
 ### Option A — Former et recruter davantage de soignants
 
 - **Ce que c'est** : augmenter le nombre d'étudiants en médecine et de soignants recrutés, confier des tâches à d'autres professions.
-- **Qui la défend** : Édouard Philippe (14 000 médecins formés par an, [H13]) ; David Lisnard (étudiants en médecine doublés d'ici 2030, [H9]) ; Éric Zemmour (fin du numerus clausus, appel aux médecins retraités, [H10] ; la loi n° 2019-774 a déjà remplacé le quota national par des capacités fixées par les universités, sur avis conforme des agences régionales de santé, à compter de la rentrée 2020 ; l'admission reste sélective, SRC-0677) ; Jean-Luc Mélenchon (plan pluriannuel de recrutement, [H12]) ; Fabien Roussel (100 000 emplois à l'hôpital public, [H14]).
+- **Qui la défend** : Nathalie Arthaud (recensement avec les personnels des hôpitaux et des Ehpad de leurs besoins d'embauche, « des centaines de milliers d'emplois » selon elle, SRC-0793) ; Gabriel Attal (20 000 assistants médicaux et 3 000 docteurs juniors, SRC-0794) ; David Lisnard (doubler le nombre d'étudiants en médecine d'ici 2030, SRC-0798) ; Jean-Luc Mélenchon (plan pluriannuel de recrutement des professionnels du soin et du médico-social, SRC-0799) ; Édouard Philippe (14 000 médecins formés par an, 20 000 assistants médicaux, 10 000 infirmiers en pratique avancée, SRC-0800) ; Fabien Roussel (plan de développement de l'hôpital public avec 100 000 emplois, SRC-0802) ; Éric Zemmour (suppression du numerus clausus, médecins retraités sollicités avec un revenu exonéré d'impôt sur le revenu, SRC-0804 ; la loi n° 2019-774 a déjà remplacé le quota national par des capacités fixées par les universités, sur avis conforme des agences régionales de santé, à compter de la rentrée 2020 ; l'admission reste sélective, SRC-0677). Texte de parti, pas du candidat : Debout la France, que préside Nicolas Dupont-Aignan (médecins diplômés portés de 8 500 à 13 000 par an, SRC-0795).
 - **Arguments pour** : la part des 75 ans et plus passe de 6,0 % en 1995 à 11,1 % en 2026 (SRC-0111) ; les délais de rendez-vous s'allongent (délai médian de 4 jours chez un généraliste, contre 2 en 2018, selon une étude de l'Institut des politiques publiques citée par la Cour) ; au 30 septembre 2022, 6,7 millions de patients n'ont pas de médecin traitant, soit 12 % de la population, dont 714 000 en affection de longue durée (SRC-0677).
 - **Objections** : l'effet n'apparaît qu'à la sortie des études ; les hôpitaux universitaires ne peuvent accueillir seuls les étudiants supplémentaires, relève Édouard Philippe ([H13]) ; les recrutements pèsent sur l'ONDAM.
 - **Évaluations publiées** : la Cour des comptes (novembre 2025) estime que le manque global de médecins durera plusieurs années, quelles que soient les mesures de court terme ([H3]).
@@ -157,7 +158,7 @@ Les cinq options sont présentées dans un ordre sans signification. Elles se co
 ### Option B — Répartir les médecins : réguler l'installation ou inciter
 
 - **Ce que c'est** : conditionner l'installation en zone bien dotée, imposer un temps d'exercice en zone sous-dotée, ou moduler aides et remboursements selon la zone.
-- **Qui la défend** : Jean-Luc Mélenchon (régulation de l'installation, centres de santé publics, [H12]) ; Édouard Philippe (une semaine par an en zone sous-dotée, régulation si la négociation échoue après un an, [H13]) ; David Lisnard, pour l'incitation (conventionnement différencié, maisons de santé dans chaque canton, suppression des agences régionales de santé, [H9]).
+- **Qui la défend** : Nicolas Dupont-Aignan (bourse aux étudiants en médecine contre 3 ans en zone sous-dotée, SRC-0795) ; Jean-Luc Mélenchon (régulation de l'installation des médecins, centres de santé publics avec des médecins salariés, SRC-0799) ; Édouard Philippe (obligation de solidarité d'une semaine par an pour chaque médecin en zone sous-dotée, SRC-0800) ; Bruno Retailleau (régulation de l'installation des médecins et soutien aux maisons de santé, dans la FAQ du site, SRC-0801). Texte de parti, pas du candidat : Nouvelle Énergie, que préside David Lisnard (remboursement meilleur en zone sous-dotée, maisons de santé dans chaque canton, liberté d'installation maintenue, SRC-0798).
 - **Arguments pour** : la Cour des comptes (mai 2024) juge indispensables des interventions plus volontaristes et propose une obligation d'exercice partiel en zone sous-dotée, en contrepartie de l'installation en zone mieux dotée ([H4]).
 - **Objections** : une obligation peut détourner des médecins de l'exercice libéral (effet non mesuré) ; tant que le manque est global, répartir réduit les écarts sans accroître l'offre ([H3]).
 - **Évaluations publiées** : la Cour des comptes (novembre 2025) juge marginal l'effet des aides financières à l'installation, sauf en exercice collectif ; environ 205 M€ versés en 2023 à 15 000 médecins ([H3]). En mai 2024, la Cour chiffrait les aides publiques annuelles à l'offre de premier recours à 1 055 M€ : 100 M€ d'aides démographiques (données 2020 de l'Assurance maladie), 530 M€ pour les structures d'exercice coordonné, 425 M€ pour les emplois de soutien (SRC-0677) ; le périmètre et l'année diffèrent du chiffre de 2025. Sa recommandation n° 5 propose de conditionner toute nouvelle installation en zone bien dotée à un engagement d'exercice partiel en zone peu dotée (SRC-0677).
@@ -166,7 +167,7 @@ Les cinq options sont présentées dans un ordre sans signification. Elles se co
 ### Option C — Tout rembourser par la Sécurité sociale, ou ouvrir l'assurance de base au privé
 
 - **Ce que c'est** : soit supprimer tickets modérateurs, franchises et forfaits, la Sécurité sociale reprenant l'essentiel du rôle des complémentaires ; soit permettre de s'assurer auprès d'un assureur privé dès le premier euro, la garantie de soins étant maintenue.
-- **Qui la défend** : Jean-Luc Mélenchon (« 100 % Sécu », [H12]) ; Fabien Roussel (soins prescrits remboursés à 100 %, [H14]) ; David Lisnard (assureur privé au choix, modèle néerlandais, [H8]).
+- **Qui la défend** : Jean-Luc Mélenchon (« 100 % Sécu » : soins prescrits remboursés à 100 %, complémentaires santé intégrées à la Sécurité sociale, zéro reste à charge, SRC-0799) ; Fabien Roussel (Sécurité sociale qui rembourse 100 % des soins prescrits, financée par les cotisations, SRC-0802) ; David Lisnard (choix entre l'Assurance maladie et un assureur privé « dès le premier euro », la garantie des soins maintenue dans les deux cas, SRC-0798).
 - **Arguments pour** : 100 % : un seul payeur, des frais de gestion évités. Choix privé : concurrence entre assureurs, selon son défenseur ([H8]).
 - **Objections** : 100 % : plus de dépense publique et de prélèvements. Choix privé : risque de sélection des assurés selon leur santé, non évalué dans le corpus.
 - **Évaluations publiées** : le Haut Conseil pour l'avenir de l'assurance maladie (janvier 2022) chiffre le 100 % à près de 19 Md€ de remboursements publics supplémentaires et 5,4 Md€ de frais de gestion évités ; il documente quatre scénarios sans en recommander un : améliorer le système actuel sans changer son architecture ; instaurer une complémentaire obligatoire, universelle et mutualisée ; augmenter les remboursements de la Sécurité sociale (par exemple en supprimant les tickets modérateurs) ; séparer les domaines de la Sécurité sociale et des assureurs privés ([H2], SRC-0612). Le deuxième scénario n'apparaît dans aucune position de candidat de l'option C. Plus de 95 % de la population a une complémentaire, 4 % n'en ont pas, 13 % chez les chômeurs ; les frais de gestion sont au deuxième rang de l'OCDE ; en 2020, primes et restes à charge pèsent 6,6 % du revenu des ménages dont le membre le plus âgé a plus de 80 ans (résumé du rapport du HCAAM par Vie publique, 18 janvier 2022, SRC-0612).
@@ -175,7 +176,7 @@ Les cinq options sont présentées dans un ordre sans signification. Elles se co
 ### Option D — Rétablir l'équilibre de l'assurance maladie par la maîtrise des dépenses
 
 - **Ce que c'est** : ralentir la dépense (arrêts de travail, produits de santé, participations des patients) dans un ONDAM pluriannuel.
-- **Qui la défend** : Gabriel Attal (équilibre en 2032, règles de financement fixées pour cinq ans, SRC-0430) ; Bruno Retailleau (4 Md€ sur les arrêts maladie, [H6]) ; Édouard Philippe (trois jours de carence pour tous, recettes d'autres branches réaffectées, sans nouvel impôt, [H13]).
+- **Qui la défend** : Gabriel Attal (équilibre des comptes de la Sécurité sociale en 2032, sanction des patients qui ne se présentent pas à leur rendez-vous, SRC-0794) ; Édouard Philippe (trois jours de carence pour tous les arrêts maladie, dans le privé comme dans le public, contrôles renforcés, SRC-0800).
 - **Arguments pour** : la branche maladie porte 15,9 Md€ de déficit en 2025 et la dette sociale restant à amortir atteint 121,7 Md€ (SRC-0160).
 - **Objections** : un reste à charge possiblement accru ; Jean-Luc Mélenchon propose à l'inverse un objectif fondé sur les besoins à la place de l'ONDAM ([H12]).
 - **Évaluations publiées** : la Cour des comptes (novembre 2026) chiffre pour 2027 : 1,7 à 1,9 Md€ sur les arrêts de travail, 1,2 Md€ sur les tickets modérateurs, 0,3 Md€ sur les franchises, 1,9 Md€ sur les produits de santé ; elle recommande un ONDAM pluriannuel ([H1]).
@@ -184,7 +185,7 @@ Les cinq options sont présentées dans un ordre sans signification. Elles se co
 ### Option E — Prestations non contributives : conditionner, fusionner ou relever
 
 - **Ce que c'est** : réserver ou conditionner certaines aides (nationalité, durée de résidence, activité), fusionner des allocations, ou au contraire relever les minima.
-- **Qui la défend** : Éric Zemmour (aides non contributives réservées aux Français, [H11]) ; David Lisnard (après cinq ans de résidence, SRC-0433) ; Bruno Retailleau (revenu familial remplaçant douze aides, compte social unique, [H7]) ; Édouard Philippe (30 % d'allocataires du RSA en moins par un suivi renforcé, [H13]) ; à l'inverse, Jean-Luc Mélenchon (revenu porté au seuil de pauvreté, AAH au niveau du SMIC, [H12]).
+- **Qui la défend** : Marine Le Pen (suspension de l'APA et de l'Aspa au-delà de 3 000 euros de pension, SRC-0797) ; David Lisnard (prestations non contributives conditionnées à dix ans de résidence régulière, SRC-0798) ; Édouard Philippe (allocation familiale unique de 350 € par mois dès le premier enfant, par fusion des aides existantes, aides versées aux étrangers alignées sur la moyenne européenne, SRC-0800) ; Bruno Retailleau (accès des étrangers aux prestations conditionné à cinq ans de séjour régulier et de travail, Revenu familial de 240 € par enfant remplaçant douze dispositifs, Compte social unique, SRC-0801) ; Éric Zemmour (aides non contributives et allocations familiales réservées aux Français, SRC-0804) ; à l'inverse, Nathalie Arthaud (augmentation massive des allocations et des pensions, indexée sur les prix, SRC-0793), Marine Le Pen (revalorisation des pensions et du minimum vieillesse, sans montant, SRC-0797) et Jean-Luc Mélenchon (garantie d'autonomie portant le revenu mensuel au seuil de pauvreté, 1 337 euros pour une personne seule, relèvement des minima sociaux, SRC-0799). Texte de parti, pas du candidat : Debout la France, que préside Nicolas Dupont-Aignan (suppression de l'aide médicale d'État et des aides non contributives pour les étrangers, SRC-0795).
 - **Arguments pour** : simplification et incitation à l'activité, selon leurs défenseurs ; ou recul de la pauvreté, qui touche 15,4 % de la population en 2024 (SRC-0112).
 - **Objections** : les conditions de durée de résidence se heurtent à la décision constitutionnelle de 2024 ([H5]) ; le relèvement des minima a un coût non chiffré dans le corpus.
 - **Évaluations publiées** : aucune évaluation des fusions annoncées relevée ; la Cour des comptes propose de ne pas revaloriser les prestations en 2027, hors minima sociaux (4,8 Md€, [H1]).
@@ -192,20 +193,22 @@ Les cinq options sont présentées dans un ordre sans signification. Elles se co
 
 ## 7. Positions des personnes suivies
 
-La plupart des programmes pour 2027 ne sont pas publiés au 12 décembre 2026. Le tableau ne déduit rien de l'étiquette partisane. Les chiffrages sont ceux des intéressés.
+État au 21 décembre 2026, tiré de la matrice des positions (SRC-0440, version 6), elle-même tirée des relevés de programmes faits à la source les 20 et 21 décembre 2026 (SRC-0793 à SRC-0805). Le tableau donne la mesure mise en avant par chaque personne ; la position complète est dans la matrice et dans le dossier de la personne. Il ne déduit rien de l'étiquette partisane. Les chiffrages sont ceux des intéressés. « Texte du parti » : le texte est publié par le parti, ce n'est pas un engagement du candidat.
 
-| Personne | Position (1 à 2 lignes) | Source primaire | Date |
-|---|---|---|---|
-| Attal | Réponse médicale en 48 heures ; comptes sociaux à l'équilibre en 2032 | Programme en ligne (SRC-0430) | lu le 11 décembre 2026 |
-| Glucksmann | Pas de position publiée relevée au 12 décembre 2026 | Sans objet (SRC-0431) | — |
-| Le Pen | Pas de position publiée relevée au 12 décembre 2026 | Sans objet (SRC-0432) | — |
-| Lisnard | Suppression des agences régionales de santé ; étudiants en médecine doublés d'ici 2030 ; assureur privé au choix | Site du parti ([H9]) ; presse ([H8], SRC-0433) | 10 décembre 2026 (presse) |
-| Mélenchon | « 100 % Sécu » ; ONDAM remplacé par un objectif des besoins ; régulation de l'installation ; revenu au seuil de pauvreté | « L'Avenir en commun » ([H12], SRC-0434) | édition 2027 |
-| Philippe | 14 000 médecins formés par an ; une semaine par an en zone sous-dotée ; équilibre sans nouvel impôt ; trois jours de carence | Site de campagne ([H13]) | mis à jour le 30 novembre 2026 |
-| Retailleau | 4 Md€ d'économies sur les arrêts maladie ; revenu familial remplaçant douze aides | Presse ([H6]) ; site du parti ([H7]) | 12 octobre 2026 |
-| Roussel | Soins prescrits remboursés à 100 % ; 100 000 emplois à l'hôpital public | « En 20 mesures » ([H14]) | non daté |
-| Villepin | Accès rapide à un professionnel de santé ; 100 000 places d'EHPAD et de logements intermédiaires ; charte des droits sociaux dans la Constitution | « Réussir à nouveau » ([H15]) | non daté |
-| Zemmour | Aides non contributives réservées aux Français ; suppression de l'aide médicale de l'État ; fin du numerus clausus | Site de campagne ([H11]) ; radio ([H10]) | 12 novembre 2026 (radio) |
+| Personne | Mesure mise en avant | D'où on la connaît | Source | Date |
+|---|---|---|---|---|
+| Nathalie Arthaud | Financer les hôpitaux par la confiscation des profits des « profiteurs de guerre » | déclaration publique | SRC-0793 | 2026-06-26 ; 2026-09-26 |
+| Gabriel Attal | Réponse médicale sous 48 heures | programme publié | SRC-0794 ; SRC-0805 | 2026-12-02 (livret) ; pages du site publiées du 2026-05-23 au 2026-12-02 |
+| Nicolas Dupont-Aignan | Fin des fermetures de maternités et suppression des ARS (mesures reprises le 27 novembre 2026) | déclaration publique | SRC-0795 | 2026-11-27 ; 2026-09-19 ; 2026-12-18 (page du parti) |
+| Raphaël Glucksmann | Pas de mesure du candidat relevée | texte du parti, pas du candidat | SRC-0796 ; SRC-0431 | 2025-06 (texte du parti) ; 2026-08-25 |
+| Marine Le Pen | Suspension de l'APA et de l'Aspa au-delà de 3 000 euros de pension | presse seule | SRC-0797 ; SRC-0432 | 2026-11-17 |
+| David Lisnard | Choix entre l'Assurance maladie et un assureur privé « dès le premier euro » | déclaration publique | SRC-0798 ; SRC-0433 | 2026-12-10 ; 2026-12-15 |
+| Jean-Luc Mélenchon | « 100 % Sécu » | programme publié | SRC-0799, SRC-0434 | édition 2027 (parue le 2026-11-06) ; 2026-10 (document budgétaire) |
+| Édouard Philippe | Obligation de solidarité des médecins et 14 000 médecins formés par an | programme publié | SRC-0800 ; SRC-0792 | 2026-11-16 (PDF du livret) ; 2026-11-18 ; 2026-11-30 (page santé) |
+| Bruno Retailleau | Revenu familial de 240 € par enfant remplaçant douze dispositifs, et plafond des aides à 70 % du Smic net | programme publié | SRC-0801 | 2026-09-11 ; 2026-11-30 |
+| Fabien Roussel | Soins remboursés à 100 % par la Sécurité sociale | programme publié | SRC-0802 ; SRC-0437 | non daté (lu le 2026-12-21) ; 2026-12-07 |
+| Dominique de Villepin | Charte des droits sociaux dans la Constitution | programme publié | SRC-0803 ; SRC-0438 | non daté (lu le 2026-12-21) |
+| Éric Zemmour | Aides non contributives réservées aux Français | programme publié | SRC-0804 ; SRC-0439 | non daté (lu le 2026-12-21) ; 2026-11-12 |
 
 ## 8. Questions à se poser pour comparer des propositions
 
@@ -235,6 +238,8 @@ La plupart des programmes pour 2027 ne sont pas publiés au 12 décembre 2026. L
 ## 10. Sources
 
 Corpus : SRC-0001, SRC-0003, SRC-0004, SRC-0020, SRC-0043, SRC-0044 (socle) ; SRC-0160 (comptes de la sécurité sociale), SRC-0162 (santé), SRC-0163 (minima sociaux et prestations), SRC-0169 (fiche de lecture), SRC-0104 (dépenses par fonction), SRC-0111 (démographie), SRC-0112 (pauvreté), SRC-0134 (protection sociale, Eurostat) ; SRC-0151 à SRC-0154 (bilans, section 4) ; SRC-0300, SRC-0302 (préoccupations) ; SRC-0612 (Vie publique, rapport du HCAAM), SRC-0677 (Cour des comptes, soins de premier recours, loi n° 2019-774) ; SRC-0430 à SRC-0439 (dossiers de personnes).
+
+Relevés de programmes faits à la source les 20 et 21 décembre 2026, utilisés pour « Qui la défend » (section 6) et pour la section 7 : SRC-0793 à SRC-0805 ; matrice des positions, version 6 (SRC-0440). Les renvois [H…] ci-dessous qui visaient d'anciennes pages de campagne ne sont plus cités dans la section 6.
 
 Hors corpus, lues le 12 décembre 2026 sauf mention :
 
@@ -270,7 +275,7 @@ Le programme en ligne de Gabriel Attal (https://attalpresident.fr/programme) est
 
 - Fichiers de la DREES (comptes de la santé, minima sociaux, démographie médicale), à télécharger manuellement si les séries sont conservées : https://data.drees.solidarites-sante.gouv.fr/
 - Positions santé de Marine Le Pen, Raphaël Glucksmann et Éric Zemmour dès publication d'un programme.
-<<<<< FIN FICHE SRC-0313 · 30-themes/A_FICHE_NA_SANTE_NA_2026-12-12_B_v4_Fiche-thematique-03-sante-protection-sociale.md >>>>>
+<<<<< FIN FICHE SRC-0313 · 30-themes/A_FICHE_NA_SANTE_NA_2026-12-12_B_v5_Fiche-thematique-03-sante-protection-sociale.md >>>>>
 
 <<<<< DÉBUT FICHE SRC-0677 · fichier du corpus : 30-themes/A_INST_NA_SOCIAL_NA_2024-05-13_A_v1_Recueil-theme-03-soins-de-premier-recours-et-numerus-clausus.md >>>>>
 ---

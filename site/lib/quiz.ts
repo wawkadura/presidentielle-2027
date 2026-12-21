@@ -29,6 +29,8 @@ export type Question = {
   gauche: string; droite: string; enonce?: string;
   optGauche?: string; optDroite?: string;
   options: OptionTexte[]; positions: Position[]; explication: Explication;
+  quiz: boolean;      // la question compte dans le quiz (assez de personnes placées, et pas toutes du même côté)
+  horsQuiz?: string;  // sinon, pourquoi, en une phrase
 };
 export type Ligne = { position: string; phare: string; chiffrage: string; source: string; date: string; statut: string; docs: string[] };
 export type Chiffre = { valeur: string; unite: string; libelle: string; annee: number };
@@ -138,7 +140,16 @@ function construire(): DonneesQuiz {
     };
     for (const c of explication.cotes) if (!Array.isArray(c.pour) || !Array.isArray(c.contre)) erreur(q.id, "explication en clair incomplète (arguments)");
 
+    // Le quiz ne garde que les questions qui départagent : au moins REGLAGES.minPlaces
+    // personnes placées, et pas toutes du même côté. La règle s'applique seule.
+    const assez = positions.length >= REGLAGES.minPlaces;
+    const deuxCotes = positions.some((p) => p.v < 0) && positions.some((p) => p.v > 0);
+    const horsQuiz = !assez
+      ? `${positions.length} personne${positions.length > 1 ? "s" : ""} sur ${personnes.length} y ${positions.length > 1 ? "sont placées" : "est placée"}, il en faut au moins ${REGLAGES.minPlaces}`
+      : !deuxCotes ? "toutes les personnes placées sont du même côté" : undefined;
+
     return {
+      quiz: !horsQuiz, horsQuiz,
       id: q.id, theme: q.theme, type: q.type, titre: q.titre,
       gauche: q.type === "duel" ? q.a.texte : "Pas d'accord",
       droite: q.type === "duel" ? q.b.texte : "D'accord",

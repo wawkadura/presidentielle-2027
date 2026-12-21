@@ -149,7 +149,9 @@ export function Options({ md }: { md: string }) {
           const c = champs(o.md);
           const [lettre, ...reste] = o.titre.replace(/^Option\s*/, "").split(/\s+[—-]\s+/);
           const qui = c["Qui la défend"] ?? "";
-          const visages = personnes.filter((p) => qui.includes(p.prenomNom) || new RegExp(`\\b${p.cle}\\b`).test(qui));
+          // Un texte de parti n'engage pas le candidat : on ne montre que les personnes nommées avant cette mention.
+          const [quiPersonnes, quiPartis] = qui.split("Texte de parti, pas du candidat");
+          const visages = personnes.filter((p) => quiPersonnes.includes(p.prenomNom) || new RegExp(`\\b${p.cle}\\b`).test(quiPersonnes));
           return (
             <article key={o.titre} className="option">
               <header>
@@ -158,7 +160,7 @@ export function Options({ md }: { md: string }) {
               </header>
               {visages.length > 0 && (
                 <div className="option-qui">
-                  <span className="option-qui-titre"><Icone nom="groupe" taille={18} /> Qui la défend</span>
+                  <span className="option-qui-titre"><Icone nom="groupe" taille={18} /> Qui prend position</span>
                   <ul className="visages">
                     {visages.map((p) => (
                       <li key={p.slug}>
@@ -170,6 +172,7 @@ export function Options({ md }: { md: string }) {
                       </li>
                     ))}
                   </ul>
+                  {quiPartis && <p className="option-qui-partis">Des textes de parti sont cités à part, dans le détail : ils n&apos;engagent pas le candidat.</p>}
                   <details><summary>Détail des positions</summary><p><H md={qui} /></p></details>
                 </div>
               )}

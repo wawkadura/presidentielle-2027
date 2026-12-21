@@ -388,6 +388,20 @@ Statuts : `ouvert` · `résolu à la source primaire` · `conservé` (les deux l
 
 Une entrée par session de travail, la plus récente en haut. Une correction d'erreur indique : version précédente, erreur, source ayant permis la correction, version nouvelle, fiches touchées.
 
+## 2026-12-21 (fin de nuit) — Fiches thématiques mises à jour, règle du quiz (choix D-24)
+
+- **Demande du responsable du projet** : mettre à jour tout le reste d'après les programmes relevés ; un quiz dont les questions sont claires, couvrent le plus de personnes possible et les départagent.
+- **Fiches thématiques** : les douze fiches passent à la version suivante (01 v5, 02 v4, 03 v5, 04 v4, 05 v5, 06 v8, 07 v6, 08 v6, 09 v4, 10 v4, 11 v3, 12 v4) ; anciennes versions dans `99-archive/`.
+  - Rubrique « Qui la défend » refaite pour les 61 options, à partir de la matrice version 6 (SRC-0440) et des relevés de programmes (SRC-0793 à SRC-0805). Une personne n'est nommée que si sa position relevée dit ce que dit l'option ; chaque mention porte l'identifiant du relevé. Un texte du parti est cité à part (« Texte de parti, pas du candidat »), 38 fois.
+  - Positions retirées : celles qui ne se retrouvent dans aucune ligne [C] ou [C-presse] des relevés (lignes de presse non confirmées, campagnes passées, textes du parti attribués à la personne). Positions gardées bien qu'absentes du résumé de la matrice : celles qui sont écrites dans le relevé de la personne (21 rubriques relues à la main, extrait du relevé à l'appui).
+  - Section 7 refaite : un tableau pour les douze personnes (dix auparavant), avec la mesure mise en avant, la provenance, la source et la date, tiré de la matrice.
+  - Fiche 10 : nouvelle option F, « Budget de la défense : l'augmenter, ou le geler », tirée des chiffres de la section 3 (SRC-0252, SRC-0104) et des positions relevées.
+- **Choix D-24** : le quiz du site ne garde que les questions où au moins six des douze personnes sont placées, des deux côtés ; un pourcentage d'accord n'est donné qu'à partir de six questions communes, avec leur nombre affiché.
+- **Quiz du site** : 26 questions préparées, 21 dans le quiz. Trois questions regroupées ou nouvelles : sélection à l'école et à l'université (à la place de deux questions), délinquance « punir plus dur ou prévenir d'abord » (à la place de deux questions), budget de l'armée (nouvelle, option F de la fiche 10). Cinq questions restent consultables hors quiz, avec la raison.
+- **Textes** : méthodologie unifiée § 6.5 (les cinq statuts de la matrice, règle de « Qui la défend »), registre des choix (D-24), TODO, README.
+- **Outils** : `98-outils/poser_themes.py` (fabrique les fiches à partir de relevés vérifiés : chaque extrait cité doit se trouver mot pour mot dans la matrice ou dans le relevé de la personne).
+- Contrôle : relecture par agent pour chaque fiche, puis contrôle par l'agent principal de chaque retrait dans les relevés, le 21 décembre 2026 ; contrôle automatique des extraits (0 alerte, trois renvois signalés et vérifiés à la main) ; coherence.py et assemblage relancés.
+
 ## 2026-12-21 (nuit) — Programmes relevés à la source, matrice refaite (choix D-23)
 
 - **Demande du responsable du projet** : ajouter le plus de données possible sur chaque personne suivie, sans résumer.

@@ -11,7 +11,7 @@
 | 3 | SRC-0682 | Recueil — Thème 10 — Ressources propres de l'Union : décision (UE, Euratom) 2020/2053 | NA | A | 2020-12-14 |
 | 4 | SRC-0650 | Recueil — Thème 10 : Institut Kiel, aide à l'Ukraine par pays donateur (Ukraine Support Tracker, version 32) | NA | B | 2026-10-31 |
 
-<<<<< DÉBUT FICHE SRC-0320 · fichier du corpus : 30-themes/A_FICHE_NA_EUROPE_NA_2026-12-12_B_v3_Fiche-thematique-10-europe-international-defense.md >>>>>
+<<<<< DÉBUT FICHE SRC-0320 · fichier du corpus : 30-themes/A_FICHE_NA_EUROPE_NA_2026-12-12_B_v4_Fiche-thematique-10-europe-international-defense.md >>>>>
 ---
 id: SRC-0320
 titre: "Fiche thématique 10 — Europe et international, défense"
@@ -26,13 +26,14 @@ auteur_ou_institution: "Projet présidentielle 2027 (synthèse)"
 date_des_donnees: "1995 à 2026 (dernier point : projet de loi de finances pour 2027 ; estimations de l'OTAN pour 2026)"
 date_de_collecte: 2026-12-12
 fiabilite: B
-version: 3
+version: 4
 statut: synthèse du projet
-sources_utilisees: [SRC-0001, SRC-0003, SRC-0004, SRC-0020, SRC-0040, SRC-0043, SRC-0104, SRC-0109, SRC-0135, SRC-0151, SRC-0152, SRC-0153, SRC-0154, SRC-0252, SRC-0253, SRC-0259, SRC-0300, SRC-0302, SRC-0430, SRC-0431, SRC-0432, SRC-0433, SRC-0434, SRC-0435, SRC-0436, SRC-0437, SRC-0438, SRC-0439, SRC-0604, SRC-0613, SRC-0619, SRC-0620, SRC-0621, SRC-0622, SRC-0644, SRC-0645, SRC-0650, SRC-0682, SRC-0702, SRC-0792]
+sources_utilisees: [SRC-0001, SRC-0003, SRC-0004, SRC-0020, SRC-0040, SRC-0043, SRC-0104, SRC-0109, SRC-0135, SRC-0151, SRC-0152, SRC-0153, SRC-0154, SRC-0252, SRC-0253, SRC-0259, SRC-0300, SRC-0302, SRC-0430, SRC-0431, SRC-0432, SRC-0433, SRC-0434, SRC-0435, SRC-0436, SRC-0437, SRC-0438, SRC-0439, SRC-0440, SRC-0604, SRC-0613, SRC-0619, SRC-0620, SRC-0621, SRC-0622, SRC-0644, SRC-0645, SRC-0650, SRC-0682, SRC-0702, SRC-0792, SRC-0793, SRC-0794, SRC-0795, SRC-0796, SRC-0797, SRC-0798, SRC-0799, SRC-0800, SRC-0801, SRC-0802, SRC-0803, SRC-0804, SRC-0805]
 confiance: "élevée pour les crédits de défense et les flux avec l'Union ; moyenne pour les comparaisons de l'OTAN (estimations 2025-2026) et pour les positions des personnes suivies (plusieurs sources de presse) ; moyenne pour la procédure de retrait de l'Union et de l'OTAN (résumé officiel et texte du traité lus) ; faible pour la procédure de révision des traités (non relue)"
-date_de_mise_a_jour: 2026-12-13
+date_de_mise_a_jour: 2026-12-21
 modifications_v2: "Corrige l'aide à l'Ukraine : l'Allemagne (31,9 Md€) et le Royaume-Uni (23,9 Md€) sont comparés à la même mesure que la France, les 25 et 16 Md€ de la presse étant leurs seules aides militaires (Institut Kiel, SRC-0650). Emprunt de 500 Md€ de Glucksmann daté de février 2025 (SRC-0619). Ajoute les règles de retrait de l'UE et de l'OTAN et de calcul de la contribution (SRC-0613, SRC-0702, SRC-0682), les positions de Philippe, Lisnard et Retailleau (SRC-0620 à SRC-0622)."
 modifications_v3: "Ligne d'Édouard Philippe de la section 7 reprise du livret du volume 1 lu dans SRC-0792 (armées, réservistes et préférence européenne), à la place du site de campagne et de la presse."
+modifications_v4: "« Qui la défend » (section 6) refait pour chaque option à partir de la matrice des positions version 6 (SRC-0440) et des relevés de programmes SRC-0793 à SRC-0805 : une personne n'est nommée que si sa position relevée dit ce que dit l'option (phrase de la matrice ou ligne de son relevé de programme) ; un texte du parti seul est signalé à part et ne fait pas de la personne un défenseur de l'option (choix D-22 et D-23). Tableau de la section 7 refait pour les douze personnes, avec la provenance de chaque position. Nouvelle option F sur le budget de la défense (augmenter ou geler), tirée des chiffres de la section 3 et des positions relevées."
 ---
 
 # Fiche thématique 10 — Europe et international, défense
@@ -133,12 +134,12 @@ Un traité met environ trois ans entre signature et ratification (SRC-0043). Tro
 
 ## 6. Les grandes options en débat
 
-Les cinq options sont présentées dans un ordre sans signification. Elles se combinent dans la plupart des projets.
+Les six options sont présentées dans un ordre sans signification. Elles se combinent dans la plupart des projets.
 
 ### Option A — Approfondir l'intégration européenne, y compris pour la défense
 
 - **Ce que c'est** : transférer des compétences ou avancer entre États volontaires : budget européen accru, emprunt commun, défense antimissile commune, préférence européenne pour l'armement.
-- **Qui la défend** : Gabriel Attal (« États-Unis d'Europe », « dôme de fer » européen, dissuasion étendue, SRC-0430) ; Raphaël Glucksmann (« États-Unis d'Europe », emprunt européen de 500 Md€ pour la défense, proposé dans une tribune du 22 février 2025, non confirmé pour 2027, SRC-0431, SRC-0619, [H4]) ; Édouard Philippe (1 % du PIB de l'Union en armements européens, [H8]) ; Dominique de Villepin (pacte de souveraineté, Conseil de sécurité européen, [H11]).
+- **Qui la défend** : Gabriel Attal (États-Unis d'Europe : noyau de pays volontaires, budget commun, Trésor européen qui emprunte ; « dôme de fer » européen, extension de la dissuasion nucléaire française à l'Europe, préférence européenne dans les achats de défense, SRC-0794) ; Raphaël Glucksmann (extension du « parapluie nucléaire français » aux partenaires européens, hausse substantielle du budget de l'Union avec de nouvelles ressources propres, grand emprunt européen pour la transition écologique ; un emprunt commun de 500 Md€ pour la défense, proposé dans une tribune de février 2025, reste à confirmer pour 2027, SRC-0796) ; Édouard Philippe (au moins 1 % de la richesse nationale des pays de l'Union consacré à des armements fabriqués en Europe, avec une préférence européenne, SRC-0800) ; Dominique de Villepin (pacte de souveraineté européen, conseil de sécurité européen à cinq États, DARPA européenne, « Buy European Act », SRC-0803).
 - **Arguments pour** : les efforts de défense vont de 2,10 % du PIB en Italie à 4,68 % en Pologne (SRC-0252) ; selon les partisans, des achats communs réduisent les coûts unitaires.
 - **Objections** : la sécurité nationale reste de la responsabilité de chaque État (SRC-0004) ; un nouveau traité exige l'accord de tous les États, des ratifications et parfois une révision (SRC-0043, SRC-0020) ; un projet de traité a été rejeté par référendum en 2005 (SRC-0040).
 - **Évaluations publiées** : aucune évaluation des propositions n'a été lue.
@@ -147,7 +148,7 @@ Les cinq options sont présentées dans un ordre sans signification. Elles se co
 ### Option B — Garder les traités actuels et agir dans leur cadre
 
 - **Ce que c'est** : ne pas modifier les traités ; utiliser les compétences existantes (clauses miroirs, vote sur les accords commerciaux) ; poursuivre la programmation militaire et rester dans l'OTAN.
-- **Qui la défend** : aucune personne suivie ne s'en réclame en ces termes ; s'en rapprochent Édouard Philippe (achèvement du marché unique, SRC-0435), Gabriel Attal (refus de l'accord avec le Mercosur, clauses miroirs, [H9]), Bruno Retailleau (capacités nationales et accords bilatéraux de sécurité plutôt qu'une défense commune, [H3]) et Dominique de Villepin (programmation militaire pérennisée, SRC-0438).
+- **Qui la défend** : aucune personne suivie ne s'en réclame en ces termes ; s'en rapprochent Gabriel Attal (refus de l'accord avec le Mercosur, SRC-0794), David Lisnard (refus d'une sortie de l'Union européenne, présence de la France dans les décisions de l'OTAN, y compris au commandement intégré, SRC-0798) et Édouard Philippe (marché unique achevé en priorité, SRC-0800). Les positions sur le budget de la défense sont à l'option F.
 - **Arguments pour** : aucun délai de ratification (SRC-0043) ; les crédits sont programmés jusqu'en 2030 (SRC-0252).
 - **Objections** : la politique commerciale relève de l'Union, où la France n'est pas seule à voter (SRC-0003) ; les règles budgétaires européennes continuent de s'appliquer (fiche 01).
 - **Évaluations publiées** : la Cour des comptes (avril 2026) et le Sénat suivent l'exécution de la programmation (SRC-0252).
@@ -156,7 +157,7 @@ Les cinq options sont présentées dans un ordre sans signification. Elles se co
 ### Option C — Renégocier les traités
 
 - **Ce que c'est** : négocier un nouveau traité sur les compétences, les institutions ou les règles budgétaires de l'Union, soumis au référendum ; réformer l'OTAN.
-- **Qui la défend** : David Lisnard (« traité de démocratisation », compétences de l'Union redéfinies selon la subsidiarité, coopérations par projets entre États volontaires dans le spatial, les données, l'énergie et la recherche médicale, [H12] ; selon Toute l'Europe, 10 décembre 2026, ces changements supposeraient des révisions des traités, SRC-0620) ; Jean-Luc Mélenchon (changement des traités négocié, référendum en cas d'accord, [H7]) ; Dominique de Villepin (réforme de l'OTAN, [H11]).
+- **Qui la défend** : David Lisnard (« traité de démocratisation de l'Europe », Commission limitée à l'exécution et à la proposition, subsidiarité au cœur du fonctionnement de l'Union, SRC-0798) ; Jean-Luc Mélenchon (nouveaux traités à proposer, référendum « en cas d'accord », SRC-0799) ; Dominique de Villepin (réformer l'OTAN, avec un pilier de défense européen membre immédiat et un état-major européen, SRC-0803).
 - **Arguments pour** : le projet de traité de 2005 a été rejeté par 54,67 % de non (SRC-0040) ; un référendum sur le nouveau texte associerait les électeurs à son contenu.
 - **Objections** : l'accord de tous les États membres puis leurs ratifications sont indispensables, ce qui prend plusieurs années (SRC-0043) ; une clause contraire à la Constitution impose une révision (SRC-0020).
 - **Évaluations publiées** : aucune lue ; le corpus signale que la renégociation n'est pas couverte par ses sources (SRC-0043).
@@ -165,7 +166,7 @@ Les cinq options sont présentées dans un ordre sans signification. Elles se co
 ### Option D — « Plan B » : appliquer le programme national malgré certaines règles européennes
 
 - **Ce que c'est** : ne pas appliquer des règles jugées bloquantes pendant une négociation, ou faire primer le droit national par la Constitution ou par référendum, sans quitter l'Union.
-- **Qui la défend** : Jean-Luc Mélenchon (non-application des « règles bloquantes » en parallèle de la négociation, sans sortie de l'Union ni de l'euro, [H7]) ; Bruno Retailleau (« bouclier constitutionnel » : contrôle par le Conseil constitutionnel des actes contraires à la Constitution ou excédant les compétences de l'Union ; le droit de l'Union garde sa primauté sur les lois ordinaires, d'après Toute l'Europe du 4 décembre 2026, SRC-0622 ; SRC-0436) ; David Lisnard (référendum en cas de blocage par des règles supranationales, hiérarchie des normes revue en partie, [H12] ; coopérations entre États volontaires, SRC-0620).
+- **Qui la défend** : Jean-Luc Mélenchon (appliquer son programme même si les traités ne le permettent pas, désobéir aux règles bloquantes tant qu'un accord n'est pas acquis, moratoire sur certaines règles européennes, suspension de la règle des 3 %, sans sortie de l'Union ni de l'euro, SRC-0799) ; Bruno Retailleau (interdire d'appliquer les règlements, directives et jurisprudences de la Cour de justice de l'Union contraires à la Constitution ou hors des compétences des traités, clause de sauvegarde nationale faisant primer la loi française sur une interprétation jurisprudentielle d'un traité, ni Frexit ni sortie du droit européen, SRC-0801). Texte de parti, pas du candidat : Nouvelle Énergie, que préside David Lisnard (référendum possible en cas de blocage d'un État par une règle supranationale, SRC-0798).
 - **Arguments pour** : selon leurs partisans, un rapport de force accélère la négociation, et le référendum donne le dernier mot aux électeurs.
 - **Objections** : la Constitution place les traités au-dessus des lois (article 55, SRC-0020) ; les procédures de l'Union contre un État qui n'applique pas son droit n'ont pas été relues.
 - **Évaluations publiées** : aucune évaluation lue des effets juridiques ou financiers.
@@ -174,28 +175,39 @@ Les cinq options sont présentées dans un ordre sans signification. Elles se co
 ### Option E — Sortir de certains mécanismes européens ou atlantiques
 
 - **Ce que c'est** : réduire unilatéralement la contribution au budget de l'Union, quitter le marché européen de l'électricité (fiche 06), le commandement intégré de l'OTAN ou l'OTAN, sans quitter l'Union.
-- **Qui la défend** : Marine Le Pen (contribution réduite d'environ 9 Md€ ; sortie de l'Union « nullement à l'ordre du jour », SRC-0432) ; Éric Zemmour (contribution ramenée à son niveau d'avant 2020, SRC-0439 ; la décision de 2020 a remplacé celle de 2014, ajoute la ressource sur le plastique et autorise un emprunt de 750 Md€ aux prix de 2018, dont 390 Md€ de dépenses remboursées par le budget de l'Union d'ici 2058 au plus tard, SRC-0682) ; Fabien Roussel (sortie du marché européen de l'électricité et de l'OTAN, [H10]) ; Jean-Luc Mélenchon (retrait du commandement intégré, puis de l'organisation, [H7]).
+- **Qui la défend** : Nicolas Dupont-Aignan (sortir de l'OTAN et du marché européen de l'électricité, ainsi que de l'Union européenne, SRC-0795) ; Marine Le Pen (baisser significativement la contribution française au budget de l'Union, environ 9 Md€ selon Jordan Bardella et 8,9 Md€ nets selon l'AFP ; ne demande plus de sortie de l'euro ni de l'Union, SRC-0797) ; Jean-Luc Mélenchon (retrait immédiat du commandement intégré de l'OTAN puis, par étapes, de l'organisation ; sortie coordonnée du marché européen de l'énergie ; contribution française au budget européen conditionnée, SRC-0799) ; Fabien Roussel (sortie de l'OTAN et du marché européen de l'électricité, SRC-0802). Texte de parti, pas du candidat : Reconquête, parti d'Éric Zemmour (contribution au budget européen ramenée à son niveau d'avant Covid, 18 Md€, SRC-0804). La décision de 2020 a remplacé celle de 2014, ajoute la ressource sur le plastique et autorise un emprunt de 750 Md€ aux prix de 2018, dont 390 Md€ de dépenses remboursées par le budget de l'Union d'ici 2058 au plus tard (SRC-0682).
 - **Arguments pour** : solde net de −9,5 Md€ en 2025 selon la méthode française (SRC-0253) ; selon leurs partisans, des marges budgétaires et diplomatiques.
 - **Objections** : le solde net ignore les effets du marché unique (SRC-0259) ; la contribution suit la décision (UE, Euratom) 2020/2053, applicable depuis le 1er janvier 2021 : droits de douane, dont l'État retient 25 % au titre des frais de perception ; 0,30 % d'une assiette de TVA plafonnée à 50 % du revenu national brut ; 0,80 € par kilogramme d'emballages en plastique non recyclés ; une ressource fondée sur le revenu national brut, dont le taux est fixé chaque année pour équilibrer le budget. La décision ne prévoit pas de réduction décidée par un seul État (SRC-0682).
 - **Évaluations publiées** : aucune évaluation lue du coût ou du gain d'une sortie partielle.
 - **Ce qu'on ne sait pas** : les conséquences d'un retrait de l'OTAN en droit interne, que la pièce lue ne donne pas ; les mesures de rétorsion possibles ; le montant de chaque composante de la contribution française, que la décision ne donne pas (SRC-0682).
 
+### Option F — Budget de la défense : l'augmenter, ou le geler
+
+- **Ce que c'est** : porter l'effort de défense à 3 % ou 3,5 % du PIB dans les dix ans, au-delà de la programmation votée ; ou, à l'inverse, geler les budgets militaires ou refuser les hausses déjà votées.
+- **Qui la défend** : hausse pour Gabriel Attal (3 % de la richesse nationale en 2032 puis 3,5 % en 2035, SRC-0794), David Lisnard (3 % du PIB en trois ans, SRC-0798), Édouard Philippe (loi de programmation militaire « de massification », sans montant, SRC-0800) et Dominique de Villepin (loi de programmation 2031-2036 visant 3,5 % du PIB, sous conditions, SRC-0803) ; gel ou refus pour Nathalie Arthaud (« pas un euro de plus pour la guerre », refus de la rallonge de 36 Md€ votée pour l'armée, SRC-0793), Jean-Luc Mélenchon (rejet du « tribut » de 5 % du PIB, sans position relevée sur le budget de défense en pourcentage du PIB, SRC-0799) et Fabien Roussel (gel des budgets militaires, sans montant, SRC-0802). Texte de parti, pas du candidat : Debout la France, que préside Nicolas Dupont-Aignan (défense à 2,5 % du PIB, 2,3 % au tableau de financement, SRC-0795) ; Reconquête, parti d'Éric Zemmour (16 Md€ de dépenses nouvelles pour la défense, SRC-0804).
+- **Arguments pour** : pour la hausse, les Alliés, France comprise, se sont engagés en juin 2025 à consacrer 5 % du PIB à la défense et à la sécurité d'ici 2035, dont au moins 3,5 % pour la défense au sens de l'OTAN ([H2]), et la France est à 2,22 % en 2026, contre 2,69 % en Allemagne, 2,56 % au Royaume-Uni et 4,68 % en Pologne (SRC-0252) ; pour le gel, le déficit public est de 5,1 % du PIB en 2025 (SRC-0104) et, selon Nathalie Arthaud, les 10 Md€ du nouveau porte-avions manqueront pour les hôpitaux et les écoles (SRC-0793).
+- **Objections** : à la hausse, les crédits passent déjà de 51,1 Md€ en 2025 à 63,4 Md€ prévus en 2027 (SRC-0252), avec un déficit public de 5,1 % du PIB (SRC-0104) ; au gel, la programmation votée prévoit 75,7 Md€ en 2030 (loi du 16 août 2026, SRC-0252) et l'objectif de 2035 a été adopté par les Alliés, France comprise ([H2]).
+- **Évaluations publiées** : la Cour des comptes (avril 2026) et le Sénat suivent l'exécution de la programmation (SRC-0252) ; aucune évaluation lue des propositions de hausse ou de gel.
+- **Ce qu'on ne sait pas** : le financement d'un effort à 3 % ou 3,5 % du PIB ; ce que recouvre un « gel » (en euros ou en part du PIB) ; le montant en euros de la plupart des propositions.
+
 ## 7. Positions des personnes suivies
 
-La plupart des programmes pour 2027 ne sont pas publiés au 12 décembre 2026. Le tableau ne déduit rien de l'étiquette partisane. Les chiffrages sont ceux des intéressés.
+État au 21 décembre 2026, tiré de la matrice des positions (SRC-0440, version 6), elle-même tirée des relevés de programmes faits à la source les 20 et 21 décembre 2026 (SRC-0793 à SRC-0805). Le tableau donne la mesure mise en avant par chaque personne ; la position complète est dans la matrice et dans le dossier de la personne. Il ne déduit rien de l'étiquette partisane. Les chiffrages sont ceux des intéressés. « Texte du parti » : le texte est publié par le parti, ce n'est pas un engagement du candidat.
 
-| Personne | Position (1 à 2 lignes) | Source primaire | Date |
-|---|---|---|---|
-| Attal | « États-Unis d'Europe » par coalitions de volontaires ; Livre blanc de la défense en 2027 ; budget des armées sanctuarisé | Programme en ligne, « en construction » ([H9], SRC-0430) | lu le 11 décembre 2026 |
-| Glucksmann | « États-Unis d'Europe » ; budget de l'Union accru ; emprunt européen de 500 Md€ pour la défense, proposé dans une tribune du 22 février 2025, non confirmé pour 2027 | SRC-0431 ; SRC-0619 ; presse ([H4]) | 22 février 2025 (rapporté le 8 décembre 2026) |
-| Le Pen | Contribution européenne réduite d'environ 9 Md€ ; sortie de l'Union « nullement à l'ordre du jour » | Contre-budget ; proposition de loi constitutionnelle (SRC-0432) | 6 octobre 2026 ; 2024 |
-| Lisnard | « Traité de démocratisation » de l'Union ; référendum en cas de blocage ; dépenses réorientées vers le régalien | Site de Nouvelle Énergie ([H12], SRC-0433) ; Toute l'Europe, 10 décembre 2026 (SRC-0620) : subsidiarité, coopérations entre États volontaires | lu le 12 décembre 2026 |
-| Mélenchon | Traités renégociés, « règles bloquantes » écartées en parallèle, référendum ; ni sortie de l'Union ni de l'euro | « L'Avenir en commun » ([H7], SRC-0434) | édition 2027 |
-| Philippe | Loi de « massification » des armées ; service national obligatoire ; 250 000 réservistes ; dissuasion modernisée ; 1 % de la richesse nationale en armements fabriqués en Europe | Livret « Croire en nous », volume 1 (SRC-0792, N°43, N°44, N°45, N°46) | PDF du 16 novembre 2026 ; présenté le 18 novembre 2026 |
-| Retailleau | « Bouclier constitutionnel » faisant primer, dans certains cas, le droit français sur le droit européen | SRC-0436, d'après la presse | 3 septembre 2026 |
-| Roussel | Gel des budgets militaires ; sortie de l'OTAN ; sortie du marché européen de l'électricité | Site de campagne ([H10], SRC-0437) | lu le 12 décembre 2026 |
-| Villepin | Pacte de souveraineté européen ; Conseil de sécurité européen ; programmation militaire pérennisée | « Réussir à nouveau » ([H11], SRC-0438) | non daté |
-| Zemmour | 16 Md€ de plus pour la défense ; contribution européenne ramenée au niveau d'avant 2020 | Plan budgétaire (SRC-0439) | lu le 12 décembre 2026 |
+| Personne | Mesure mise en avant | D'où on la connaît | Source | Date |
+|---|---|---|---|---|
+| Nathalie Arthaud | Refuser la rallonge de 36 Md€ pour l'armée | déclaration publique | SRC-0793 | 2026-06-26 ; 2026-09-26 ; 2026-02-14 ; 2026-12-11 |
+| Gabriel Attal | États-Unis d'Europe | programme publié | SRC-0794 ; SRC-0805 | 2026-12-02 (livret) ; pages du site publiées du 2026-05-23 au 2026-12-02 |
+| Nicolas Dupont-Aignan | Sortir de l'Union européenne pour bâtir une « Europe des nations libres » | déclaration publique | SRC-0795 | 2026-09-19 ; 2025-03-05 (tribune rapportée par la presse) ; 2026-11-25 (page du parti) ; 2026-12-15 (page du parti) |
+| Raphaël Glucksmann | Extension du parapluie nucléaire français aux partenaires européens | presse seule | SRC-0796 ; SRC-0619 ; SRC-0431 | 2026-12-08 ; 2026-11-09 |
+| Marine Le Pen | Baisser la contribution française au budget de l'Union européenne | presse seule | SRC-0797 ; SRC-0432 | 2026-10-06 |
+| David Lisnard | Effort de défense à 3 % du PIB en trois ans | déclaration publique | SRC-0798 ; SRC-0433 | 2026-12-13 ; 2026-12-02 |
+| Jean-Luc Mélenchon | Retrait du commandement intégré de l'OTAN | programme publié | SRC-0799, SRC-0434 | édition 2027 (parue le 2026-11-06) |
+| Édouard Philippe | Service national obligatoire et universel | programme publié | SRC-0800 ; SRC-0792 | 2026-11-16 (PDF du livret) ; 2026-11-18 (site) |
+| Bruno Retailleau | Droit de l'Union placé sous la Constitution, sans sortie de l'Union | programme publié | SRC-0801 | 2026-09-11 ; 2026-09-22 |
+| Fabien Roussel | Sortie de l'OTAN | programme publié | SRC-0802 ; SRC-0437 | non daté (lu le 2026-12-21) |
+| Dominique de Villepin | Pacte de souveraineté européen et conseil de sécurité européen | programme publié | SRC-0803 ; SRC-0438 | non daté (lu le 2026-12-21) |
+| Éric Zemmour | Pas de position du candidat relevée ; un texte du parti existe (voir la matrice) | texte du parti, pas du candidat | SRC-0804 ; SRC-0439 | non daté (lu le 2026-12-21) |
 
 **Ukraine et Russie, Israël-Palestine, OTAN.** Dans ce tableau, « — » signifie : pas de position publiée relevée au 12 décembre 2026.
 
@@ -211,6 +223,8 @@ La plupart des programmes pour 2027 ne sont pas publiés au 12 décembre 2026. L
 | Roussel | « Cessez-le-feu rapide » | — | Sortie de l'OTAN | [H10], 11 septembre 2026 et site |
 | Villepin | — | Condamnation de la guerre à Gaza, rapportée par l'AFP | Réforme de l'OTAN | [H13], 20 novembre 2026 ; [H11] |
 | Zemmour | Fin de toute forme de soutien ; priorité aux efforts diplomatiques | — | — | [H3], 16 novembre 2026 |
+
+Ce second tableau est resté dans son état du 12 décembre 2026 : Nathalie Arthaud et Nicolas Dupont-Aignan, suivis depuis, n'y figurent pas. Leurs positions sont dans la matrice (SRC-0440).
 
 ## 8. Questions à se poser pour comparer des propositions
 
@@ -242,6 +256,8 @@ La plupart des programmes pour 2027 ne sont pas publiés au 12 décembre 2026. L
 
 Corpus : SRC-0001, SRC-0003, SRC-0004, SRC-0020, SRC-0043 (socle) ; SRC-0252 (défense), SRC-0253 (Europe), SRC-0259 (fiche de lecture), SRC-0109 (commerce extérieur), SRC-0135 (comparaison européenne), SRC-0104 (dépenses par fonction), SRC-0040 (chronologie) ; SRC-0151 à SRC-0154 (bilans, section 4) ; SRC-0300, SRC-0302 (préoccupations) ; SRC-0430 à SRC-0439 (dossiers de personnes) ; SRC-0604 (Vie publique, domaine réservé), SRC-0613 (Vie publique, retrait de l'Union), SRC-0619 à SRC-0622 (Glucksmann, Lisnard, Philippe, Retailleau), SRC-0644 (OTAN 2009), SRC-0645 (solde net 2003), SRC-0650 (Institut Kiel), SRC-0682 (ressources propres), SRC-0702 (traité de l'Atlantique Nord). Compétence présidentielle : tableau des thèmes de la méthodologie du projet (`00-methodologie`).
 
+Relevés de programmes faits à la source les 20 et 21 décembre 2026, utilisés pour « Qui la défend » (section 6) et pour la section 7 : SRC-0793 à SRC-0805 ; matrice des positions, version 6 (SRC-0440). Les renvois [H…] ci-dessous qui visaient d'anciennes pages de campagne ne sont plus cités dans la section 6.
+
 Hors corpus, lues le 12 décembre 2026 sauf mention :
 
 - [H1] Conseil constitutionnel, texte intégral de la Constitution du 4 octobre 1958 en vigueur, article 35. https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur
@@ -269,7 +285,7 @@ Hors corpus, lues le 12 décembre 2026 sauf mention :
 ### À récupérer à la main
 
 - EUR-Lex, traité sur l'Union européenne, article 48 (réponse 202, vérification automatique non contournée) : https://eur-lex.europa.eu/legal-content/FR/TXT/HTML/?uri=CELEX:12016M048 — noter la procédure de révision, les majorités et les délais (fiche 10, options C et E).
-<<<<< FIN FICHE SRC-0320 · 30-themes/A_FICHE_NA_EUROPE_NA_2026-12-12_B_v3_Fiche-thematique-10-europe-international-defense.md >>>>>
+<<<<< FIN FICHE SRC-0320 · 30-themes/A_FICHE_NA_EUROPE_NA_2026-12-12_B_v4_Fiche-thematique-10-europe-international-defense.md >>>>>
 
 <<<<< DÉBUT FICHE SRC-0702 · fichier du corpus : 30-themes/A_PRIM_NA_DEFENSE_NA_1949-04-04_A_v1_Recueil-theme-10-Traite-de-l-Atlantique-Nord-retrait.md >>>>>
 ---

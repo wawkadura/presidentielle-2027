@@ -9,7 +9,7 @@
 | 1 | SRC-0317 | Fiche thématique 07 — Sécurité et justice | NA | B | 2026-12-12 |
 | 2 | SRC-0680 | Recueil — Thème 07 — Quartiers de reconquête républicaine, arrêts de la CEDH sur la détention, plan 15 000 places et tableau de bord européen de la justice | NA | A | 2026-06-01 |
 
-<<<<< DÉBUT FICHE SRC-0317 · fichier du corpus : 30-themes/A_FICHE_NA_SECURITE_NA_2026-12-12_B_v5_Fiche-thematique-07-securite-justice.md >>>>>
+<<<<< DÉBUT FICHE SRC-0317 · fichier du corpus : 30-themes/A_FICHE_NA_SECURITE_NA_2026-12-12_B_v6_Fiche-thematique-07-securite-justice.md >>>>>
 ---
 id: SRC-0317
 titre: "Fiche thématique 07 — Sécurité et justice"
@@ -24,15 +24,16 @@ auteur_ou_institution: "Projet présidentielle 2027 (synthèse)"
 date_des_donnees: "1995 à 2026 (dernier point : 1er septembre 2026 pour la population détenue)"
 date_de_collecte: 2026-12-12
 fiabilite: B
-version: 5
+version: 6
 statut: synthèse du projet
-sources_utilisees: [SRC-0001, SRC-0003, SRC-0004, SRC-0020, SRC-0043, SRC-0044, SRC-0104, SRC-0151, SRC-0152, SRC-0153, SRC-0154, SRC-0190, SRC-0191, SRC-0192, SRC-0199, SRC-0300, SRC-0302, SRC-0430, SRC-0431, SRC-0432, SRC-0433, SRC-0434, SRC-0633, SRC-0634, SRC-0680, SRC-0792]
+sources_utilisees: [SRC-0001, SRC-0003, SRC-0004, SRC-0020, SRC-0043, SRC-0044, SRC-0104, SRC-0151, SRC-0152, SRC-0153, SRC-0154, SRC-0190, SRC-0191, SRC-0192, SRC-0199, SRC-0300, SRC-0302, SRC-0430, SRC-0431, SRC-0432, SRC-0433, SRC-0434, SRC-0440, SRC-0633, SRC-0634, SRC-0680, SRC-0792, SRC-0793, SRC-0794, SRC-0795, SRC-0796, SRC-0797, SRC-0798, SRC-0799, SRC-0800, SRC-0801, SRC-0802, SRC-0803, SRC-0804, SRC-0805]
 confiance: "élevée pour les séries pénitentiaires et budgétaires ; moyenne pour la délinquance (ruptures de séries, pas de comparaison européenne) ; moyenne pour les positions des personnes suivies (plusieurs sources secondaires)"
-date_de_mise_a_jour: 2026-12-13
+date_de_mise_a_jour: 2026-12-21
 modifications_v2: "Modifications v2 : compétence présidentielle de la section 2 sourcée à la méthodologie du projet (tableau des thèmes) au lieu de SRC-0302 ; ligne Lisnard de la section 7 reprise du dossier SRC-0433 (programme en ligne de Nouvelle Énergie, non daté, lu le 12 décembre 2026) ; lacune Lisnard sur les prisons complétée (absentes du programme) ; SRC-0433 ajouté aux sources ; site de Nouvelle Énergie marqué sans objet dans « À récupérer à la main »."
 modifications_v3: "Tentatives d'homicide : 4 477 (bilan définitif de juillet 2026) et non 4 501 provisoire (SRC-0633). Sentiment d'insécurité 2025 (SRC-0634). Ajoute les arrêts de la Cour européenne des droits de l'homme, les rapports de la Cour des comptes sur le plan de 15 000 places et les quartiers de reconquête, le tableau de bord européen de la justice (SRC-0680)."
 modifications_v4: "Délais de première instance, budget et effectifs de la justice (CEPEJ 2026, données provisoires) et relevé des arrêts de la CEDH sur les conditions de détention ajoutés (SRC-0763, R-221, R-271)."
 modifications_v5: "Ligne d'Édouard Philippe de la section 7 reprise du livret du volume 1 lu dans SRC-0792 (peines planchers, prisons et « état d'urgence narco »), à la place du site de campagne et de la presse."
+modifications_v6: "« Qui la défend » (section 6) refait pour chaque option à partir de la matrice des positions version 6 (SRC-0440) et des relevés de programmes SRC-0793 à SRC-0805 : une personne n'est nommée que si sa position relevée dit ce que dit l'option (phrase de la matrice ou ligne de son relevé de programme) ; un texte du parti seul est signalé à part et ne fait pas de la personne un défenseur de l'option (choix D-22 et D-23). Tableau de la section 7 refait pour les douze personnes, avec la provenance de chaque position."
 ---
 
 # Fiche thématique 07 — Sécurité et justice
@@ -150,7 +151,7 @@ Les cinq options sont présentées dans un ordre sans signification. Elles se co
 ### Option A — Durcir la réponse pénale
 
 - **Ce que c'est** : peines minimales (« peines planchers »), courtes peines de prison dès la première infraction, limitation ou suppression des aménagements de peine.
-- **Qui la défend** : Édouard Philippe (peines planchers, peines courtes, suppression du juge de l'application des peines, [H13]) ; Éric Zemmour (peines planchers, cumul des peines, [H10]) ; Bruno Retailleau et Gabriel Attal (suppression du juge de l'application des peines, [H6], SRC-0430) ; Marine Le Pen (certitude de l'exécution, [H9]).
+- **Qui la défend** : Gabriel Attal (supprimer les remises et aménagements de peine pour les multirécidivistes, réduire à quatre les types de peines avec des seuils minimaux, SRC-0794) ; David Lisnard (rétablir les peines planchers pour les récidivistes et les agresseurs des forces de l'ordre, SRC-0798) ; Édouard Philippe (peines planchers rétablies, peines de prison courtes exécutées dès la première infraction, juge de l'application des peines supprimé, SRC-0800) ; Bruno Retailleau (inscrire le droit à la sécurité dans la Constitution, ce qui rendrait possibles des peines minimales que les juges devront prononcer pour les infractions les plus graves, SRC-0801) ; Dominique de Villepin (« plus de peine sans exécution », incarcérations courtes systématisées, SRC-0803) ; Éric Zemmour (peines planchers, fin des aménagements de peine, SRC-0804). Texte de parti, pas du candidat : Debout la France, que préside Nicolas Dupont-Aignan (peines planchers rétablies, SRC-0795).
 - **Arguments pour** : 62 % des sortants de prison récidivent dans les cinq ans ; l'usage des aménagements pour gérer les flux réduit la portée de la sanction ([H1]).
 - **Objections** : la mesure accroît une population détenue qui dépasse déjà les capacités de 42 % ; elle réduit la marge du juge pour adapter la peine.
 - **Évaluations publiées** : Institut des politiques publiques (mars 2024), sur la loi de 2007 : peines fermes supérieures de 50 % pour les récidivistes, pas d'effet dissuasif à court terme, récidive inférieure de 10 % à moyen terme pour les seules infractions visées ([H2]).
@@ -159,7 +160,7 @@ Les cinq options sont présentées dans un ordre sans signification. Elles se co
 ### Option B — Agir sur la capacité des prisons : construire davantage, ou réguler les entrées et les sorties
 
 - **Ce que c'est** : ajouter des places ; ou fixer par la loi un mécanisme qui ajuste le nombre de détenus aux places, avec davantage de peines exécutées hors de prison.
-- **Qui la défend** : construction pour Édouard Philippe (30 000 places, [H13]), Éric Zemmour (100 000 places en préfabriqué, [H10]) et Dominique de Villepin (15 000 places pour primo-délinquants, [H15]). La régulation est recommandée par la Cour des comptes ([H1]) ; aucune personne suivie ne la défend dans les sources lues.
+- **Qui la défend** : construction pour Gabriel Attal (loi d'urgence pour construire des prisons et des centres de rétention, SRC-0794), David Lisnard (20 000 à 30 000 places de prison supplémentaires, SRC-0798), Édouard Philippe (30 000 places de prison pour les peines courtes, SRC-0800), Dominique de Villepin (15 000 places en structures éducatives fermées pour primo-délinquants, SRC-0803) et Éric Zemmour (100 000 places de prison en 24 mois, SRC-0804) ; régulation pour Jean-Luc Mélenchon (sortir du tout carcéral, avec un mécanisme contraignant de régulation carcérale, SRC-0799). La régulation est recommandée par la Cour des comptes ([H1]). Texte de parti, pas du candidat : Debout la France, que préside Nicolas Dupont-Aignan (40 000 places de prison, SRC-0795).
 - **Arguments pour** : des places permettent d'exécuter les peines prononcées ; la régulation rétablit un fonctionnement normal des établissements à moindre coût.
 - **Objections** : les chantiers sont longs et coûteux ; la régulation est perçue par ses opposants comme un renoncement à la peine.
 - **Évaluations publiées** : Cour des comptes (décembre 2026) : 130 € par journée de détention ; une détention à domicile sous surveillance électronique de 180 jours coûte autant que 21 jours de prison ([H1]). Son audit flash de décembre 2025 sur le plan de 15 000 places relève 5 411 places livrées en septembre 2025, soit 35 % du volume prévu, et un coût passé de 3,9 Md€ en 2019 à 5,7 Md€ en juin 2025 ; la soutenabilité financière du plan « n'est pas établie » et, à court terme, sa réorientation « ne permettra donc pas de résorber la surpopulation carcérale » (SRC-0680).
@@ -168,7 +169,7 @@ Les cinq options sont présentées dans un ordre sans signification. Elles se co
 ### Option C — Développer la police de proximité et la prévention
 
 - **Ce que c'est** : affecter durablement des policiers et gendarmes à un quartier, renforcer la médiation et l'insertion des jeunes.
-- **Qui la défend** : Jean-Luc Mélenchon (police de proximité rétablie, [H12]) ; Fabien Roussel (recrutements de policiers, gendarmes et douaniers de proximité, [H14]) ; Dominique de Villepin (sécurité de proximité, doublement des médiateurs sociaux, [H15]).
+- **Qui la défend** : Jean-Luc Mélenchon (rétablir la police de proximité, plus d'éducateurs spécialisés, d'éducateurs de rue et de médiateurs, SRC-0799) ; Fabien Roussel (rétablir la police de proximité avec des recrutements de policiers, gendarmes et douaniers de proximité et une direction dédiée, SRC-0802) ; Dominique de Villepin (doubler le nombre de médiateurs sociaux dans les quartiers prioritaires, SRC-0803). Texte de parti, pas du candidat : Place publique, parti de Raphaël Glucksmann (une police de proximité moderne centrée sur la prévention et la médiation, SRC-0796).
 - **Arguments pour** : une présence stable améliore le renseignement local et la relation avec les habitants ; 23 % des personnes interrogées déclarent un sentiment d'insécurité dans leur quartier en 2025 (22 % en 2024, SRC-0634).
 - **Objections** : les effectifs affectés à la proximité ne le sont pas à l'enquête ou à l'intervention ; les résultats sont difficiles à mesurer.
 - **Évaluations publiées** : Cour des comptes (26 avril 2023), sur les 62 quartiers de reconquête républicaine : les moyens renforcés ont été déployés ; les résultats de la police de sécurité du quotidien restent difficiles à évaluer, faute d'outils de mesure ([H4]). En juin 2022, 1 089 postes de policiers avaient été créés pour les 56 quartiers de zone police (1 300 prévus pour 60 quartiers) et 60 gendarmes pour les 6 quartiers de zone gendarmerie. Le taux d'élucidation de l'ensemble des quartiers est de 39,82 % en 2020, contre 32,43 % en France ; l'écart existait avant leur création (35,64 % contre 30,85 % en 2016). La Cour recommande une méthode de mesure des résultats fondée sur la satisfaction des habitants (SRC-0680).
@@ -177,7 +178,7 @@ Les cinq options sont présentées dans un ordre sans signification. Elles se co
 ### Option D — Renforcer les moyens de la justice et revoir son organisation
 
 - **Ce que c'est** : recruter magistrats et greffiers, simplifier la procédure pénale ; pour certains, modifier le statut ou la responsabilité des magistrats.
-- **Qui la défend** : recrutements pour Gabriel Attal (3 000 magistrats et greffiers, SRC-0430), Jean-Luc Mélenchon ([H12]) et Dominique de Villepin ([H15]) ; réforme du statut pour Édouard Philippe (interdiction de se syndiquer, instructions individuelles aux procureurs, [H13]), Bruno Retailleau (cour disciplinaire, [H6]) et Éric Zemmour ([H10]).
+- **Qui la défend** : recrutements pour Gabriel Attal (3 000 magistrats et greffiers, SRC-0794), David Lisnard (doubler les effectifs des juridictions correctionnelles, SRC-0798), Jean-Luc Mélenchon (recrutements de magistrats et de greffiers, sans nombre de postes, SRC-0799) et Dominique de Villepin (rattraper en dix ans la moyenne européenne de magistrats par habitant, SRC-0803) ; réforme du statut pour Édouard Philippe (interdiction de se syndiquer pour les magistrats, instructions individuelles écrites du garde des sceaux au parquet, SRC-0800) et Éric Zemmour (« responsabilisation des magistrats », d'après la presse, SRC-0804).
 - **Arguments pour** : la France consacre 0,20 % de son PIB à la justice contre une médiane européenne de 0,28 %, et compte 3,2 procureurs pour 100 000 habitants contre 11,2 ([H5]).
 - **Objections** : le budget est déjà passé de 9,2 à 12,4 Md€ entre 2020 et 2025 (SRC-0192) ; toucher au statut pose la question de l'indépendance garantie par l'article 64.
 - **Évaluations publiées** : rapport 2024 de la Commission européenne pour l'efficacité de la justice, données 2022, lu par le communiqué du ministère ([H5]). Selon la fiche de synthèse du tableau de bord européen de la justice 2026 (Commission européenne), 56 % du grand public et 53 % des entreprises jugent « très bonne » ou « plutôt bonne » l'indépendance des tribunaux et des juges en France, aux 14e et 16e rangs sur 27 (SRC-0680).
@@ -186,7 +187,7 @@ Les cinq options sont présentées dans un ordre sans signification. Elles se co
 ### Option E — Stupéfiants : renforcer le régime répressif, ou légaliser et encadrer le cannabis
 
 - **Ce que c'est** : moyens d'enquête et régime de détention spécifiques contre les trafics ; ou vente légale du cannabis sous contrôle public.
-- **Qui la défend** : régime renforcé pour Édouard Philippe (« état d'urgence narco », [H13]) et Dominique de Villepin (agence de renseignement dédiée, [H15]). La légalisation encadrée est défendue par les auteurs d'une note du Conseil d'analyse économique ([H3]) ; aucune position des personnes suivies n'a été relevée dans les sources lues.
+- **Qui la défend** : régime renforcé pour Édouard Philippe (« État d'urgence narco » dans les zones les plus touchées, SRC-0800) et Dominique de Villepin (agence de renseignement contre le narcotrafic, SRC-0803) ; légalisation encadrée pour Jean-Luc Mélenchon (légaliser le cannabis sous monopole d'État, SRC-0799) et par les auteurs d'une note du Conseil d'analyse économique ([H3]). Texte de parti, pas du candidat : Place publique, parti de Raphaël Glucksmann (une convention citoyenne sur les drogues dont la légalisation du cannabis, SRC-0796).
 - **Arguments pour** : les mis en cause pour trafic sont passés de 40 700 à 57 100 entre 2016 et 2025 (SRC-0190) ; pour la légalisation, priver les réseaux d'un marché.
 - **Objections** : un régime d'exception restreint des libertés ; la légalisation peut accroître la consommation et laisse subsister les autres trafics.
 - **Évaluations publiées** : Conseil d'analyse économique (juin 2019) : environ 2 Md€ de recettes fiscales pour 500 tonnes vendues à 9 € le gramme ([H3]). La loi du 13 juin 2025 n'a pas d'évaluation relevée.
@@ -194,20 +195,22 @@ Les cinq options sont présentées dans un ordre sans signification. Elles se co
 
 ## 7. Positions des personnes suivies
 
-La plupart des programmes pour 2027 ne sont pas publiés au 12 décembre 2026. Le tableau ne déduit rien de l'étiquette partisane. Les chiffrages sont ceux des intéressés.
+État au 21 décembre 2026, tiré de la matrice des positions (SRC-0440, version 6), elle-même tirée des relevés de programmes faits à la source les 20 et 21 décembre 2026 (SRC-0793 à SRC-0805). Le tableau donne la mesure mise en avant par chaque personne ; la position complète est dans la matrice et dans le dossier de la personne. Il ne déduit rien de l'étiquette partisane. Les chiffrages sont ceux des intéressés. « Texte du parti » : le texte est publié par le parti, ce n'est pas un engagement du candidat.
 
-| Personne | Position (1 à 2 lignes) | Source primaire | Date |
-|---|---|---|---|
-| Attal | 3 000 magistrats et greffiers ; comparution immédiate pour les mineurs ; suppression du juge de l'application des peines | Programme en ligne, « en construction » (SRC-0430) | lu le 11 décembre 2026 |
-| Glucksmann | Pas de position publiée relevée au 12 décembre 2026 | Sans objet (SRC-0431) | — |
-| Le Pen | Certitude des poursuites et de l'exécution des peines ; expulsion des délinquants étrangers | Pas de programme 2027 lu ; presse ([H9], SRC-0432) | 25 octobre 2026 |
-| Lisnard | Plan de dix ans pour la police ; polices municipales armées dans les communes volontaires ; majorité pénale à 16 ans ; fin des réductions de peine automatiques ; procureurs deux fois plus nombreux | Programme en ligne de Nouvelle Énergie (SRC-0433) | non daté ; lu le 12 décembre 2026 |
-| Mélenchon | Police de proximité rétablie ; autorité indépendante à la place des inspections générales ; recrutement de magistrats | « L'Avenir en commun » ([H12], SRC-0434) | édition 2027 |
-| Philippe | Peines planchers ; peines courtes dès la première infraction ; 30 000 places de prison ; « état d'urgence narco » ; suppression du juge de l'application des peines | Livret « Croire en nous », volume 1 (SRC-0792, N°6, N°13, N°14, N°15, N°16) | PDF du 16 novembre 2026 ; présenté le 18 novembre 2026 |
-| Retailleau | Suppression du juge de l'application des peines ; cour disciplinaire pour les magistrats | Pas de programme daté ; presse parlementaire ([H6]) | 20 juin 2026 |
-| Roussel | Rétablissement de la police de proximité ; pas de mesure sur la justice | « En 20 mesures » ([H14]) | non daté |
-| Villepin | Recrutement de magistrats ; 75 brigades spécialisées de terrain ; agence de renseignement contre le narcotrafic ; 15 000 places pour primo-délinquants | « Réussir à nouveau » ([H15]) | non daté |
-| Zemmour | Peines planchers ; 100 000 places de prison ; 40 000 surveillants ; expulsion des détenus étrangers | Pas de programme 2027 ; déclarations ([H10], [H7]) | septembre et novembre 2026 |
+| Personne | Mesure mise en avant | D'où on la connaît | Source | Date |
+|---|---|---|---|---|
+| Nathalie Arthaud | — | aucune position relevée | SRC-0793 | état du recueil au 2026-12-21 |
+| Gabriel Attal | 3 000 magistrats et greffiers | programme publié | SRC-0794 ; SRC-0805 | 2026-12-02 (livret) ; pages du site publiées du 2026-05-23 au 2026-12-02 |
+| Nicolas Dupont-Aignan | Vaincre le crime organisé et rétablir l'ordre public (discours du 19 septembre 2026) | déclaration publique | SRC-0795 | 2026-09-19 ; 2026-12-04 (page du parti) ; 2026-12-15 (page du parti) |
+| Raphaël Glucksmann | Pas de mesure du candidat relevée | texte du parti, pas du candidat | SRC-0796 ; SRC-0431 | 2025-06 (texte du parti) ; 2026-05-26 |
+| Marine Le Pen | Expulsion des familles délinquantes du logement social | presse seule | SRC-0797 ; SRC-0432 | 2026-12-05 |
+| David Lisnard | 20 000 à 30 000 places de prison et peines planchers pour les récidivistes | déclaration publique | SRC-0798 ; SRC-0433 | 2026-12-13 ; 2026-12-10 |
+| Jean-Luc Mélenchon | Police de proximité rétablie | programme publié | SRC-0799, SRC-0434 | édition 2027 (parue le 2026-11-06) |
+| Édouard Philippe | « État d'urgence narco » et peines planchers | programme publié | SRC-0800 ; SRC-0792 | 2026-11-16 (PDF du livret) ; 2026-11-18 (site) |
+| Bruno Retailleau | Droit à la sécurité dans la Constitution, rendant possibles les peines minimales obligatoires | programme publié | SRC-0801 | 2026-09-24 ; 2026-11-30 ; 2026-12-15 |
+| Fabien Roussel | Rétablissement de la police de proximité | programme publié | SRC-0802 ; SRC-0437 | non daté (lu le 2026-12-21) ; 2026-11-12 ; 2026-12-01 ; 2026-09-06 |
+| Dominique de Villepin | « Plus de peine sans exécution » | programme publié | SRC-0803 ; SRC-0438 | non daté (lu le 2026-12-21) |
+| Éric Zemmour | Peines planchers | programme publié | SRC-0804 ; SRC-0439 | non daté (lu le 2026-12-21) ; 2026-11-12 |
 
 ## 8. Questions à se poser pour comparer des propositions
 
@@ -238,6 +241,8 @@ La plupart des programmes pour 2027 ne sont pas publiés au 12 décembre 2026. L
 ## 10. Sources
 
 Corpus : SRC-0001, SRC-0003, SRC-0004, SRC-0020, SRC-0043, SRC-0044 (socle) ; SRC-0190 (délinquance enregistrée), SRC-0191 (enquêtes de victimation), SRC-0192 (forces de sécurité, justice, prisons), SRC-0199 (fiche de lecture sécurité), SRC-0633 (bilan 2025 du SSMSI), SRC-0634 (enquêtes VRS 2022-2025), SRC-0680 (Cour des comptes, CEDH, tableau de bord européen de la justice), SRC-0104 (dépenses par fonction) ; SRC-0151 à SRC-0154 (bilans, section 4) ; SRC-0300, SRC-0302 (préoccupations) ; SRC-0430, SRC-0431, SRC-0432, SRC-0433, SRC-0434 (dossiers de personnes).
+
+Relevés de programmes faits à la source les 20 et 21 décembre 2026, utilisés pour « Qui la défend » (section 6) et pour la section 7 : SRC-0793 à SRC-0805 ; matrice des positions, version 6 (SRC-0440). Les renvois [H…] ci-dessous qui visaient d'anciennes pages de campagne ne sont plus cités dans la section 6.
 
 Hors corpus, lues le 12 décembre 2026 sauf mention :
 
@@ -275,7 +280,7 @@ Le programme en ligne de Gabriel Attal (https://attalpresident.fr/programme) est
 - Site de David Lisnard (nom de domaine introuvable) : https://www.nouvelle-energie.fr/ — sans objet depuis la v2 : le site de son parti, https://www.unenouvelleenergie.fr, a été lu le 12 décembre 2026 (SRC-0433).
 - Rapport complet de la Commission européenne pour l'efficacité de la justice (fiches pays).
 - Programme de Marine Le Pen et d'Éric Zemmour dès leur publication.
-<<<<< FIN FICHE SRC-0317 · 30-themes/A_FICHE_NA_SECURITE_NA_2026-12-12_B_v5_Fiche-thematique-07-securite-justice.md >>>>>
+<<<<< FIN FICHE SRC-0317 · 30-themes/A_FICHE_NA_SECURITE_NA_2026-12-12_B_v6_Fiche-thematique-07-securite-justice.md >>>>>
 
 <<<<< DÉBUT FICHE SRC-0680 · fichier du corpus : 30-themes/A_INST_NA_SECURITE_NA_2026-06-01_A_v1_Recueil-theme-07-quartiers-de-reconquete-CEDH-prisons-justice.md >>>>>
 ---

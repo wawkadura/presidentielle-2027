@@ -85,58 +85,46 @@ export const EXPLICATIONS_2 = {
     },
   },
 
-  "peines": {
-    question: "Faut-il punir plus durement : peines minimales, courtes peines de prison dès la première infraction, moins d'aménagements de peine ?",
-    exemple: "Si oui, le juge doit prononcer au moins une peine fixée à l'avance, et moins de condamnés finissent leur peine hors de prison. Si non, le juge garde plus de liberté pour choisir la peine et la façon de l'exécuter.",
+  "securite": {
+    question: "Face à la délinquance, faut-il d'abord punir plus dur, ou d'abord prévenir, avec une police de proximité, des éducateurs et des médiateurs ?",
+    exemple: "Punir plus dur : le juge doit prononcer au moins une peine fixée à l'avance, et la prison s'applique dès la première infraction. Prévenir d'abord : les mêmes policiers restent dans un quartier, et des éducateurs et des médiateurs aident à régler les conflits. Les deux peuvent se combiner : le curseur dit ce qui passe en premier pour vous.",
     mots: [
       ["peines planchers", "Peines minimales : le juge ne peut pas prononcer moins que ce minimum fixé par la loi."],
       ["récidive", "Nouvelle condamnation pour des faits semblables, dans les conditions fixées par la loi."],
       ["aménagement de peine", "Peine de prison exécutée autrement qu'en cellule, par exemple avec un bracelet électronique ou en semi-liberté."],
-      ["juge de l'application des peines", "Juge qui suit l'exécution d'une peine, et peut l'aménager."],
-      ["densité carcérale", "Nombre de détenus rapporté au nombre de places en prison."],
-      ["détenu", "Personne enfermée en prison."],
-    ],
-    aujourdhui: [
-      { texte: "Une loi de 2007 sur la lutte contre la récidive porte sur les peines planchers.", preuve: "Lutte contre la récidive (peines planchers)" },
-      { texte: "Une loi de 2014 porte sur l'individualisation des peines : adapter la peine à chaque personne.", preuve: "Individualisation des peines" },
-      { texte: "Au 1er janvier 2026, les prisons comptent 86 140 détenus pour 63 411 places, soit 135,8 % des places.", preuve: "86 140 pour 63 411 places (135,8 %)" },
-      { texte: "Une loi du 23 juillet 2026 porte sur la justice criminelle et le respect des victimes.", preuve: "Justice criminelle et respect des victimes" },
-    ],
-    pour: [
-      "62 % des sortants de prison commettent de nouveau une infraction dans les cinq ans.",
-      "Utiliser les aménagements pour gérer le nombre de détenus réduit la portée de la sanction.",
-    ],
-    contre: [
-      "Il y aurait encore plus de détenus, alors que les prisons dépassent déjà de 42 % leurs places.",
-      "Le juge a moins de marge pour adapter la peine.",
-    ],
-  },
-
-  "police-proximite": {
-    question: "Faut-il mettre des policiers et des gendarmes durablement dans un quartier, avec plus de médiation et d'aide aux jeunes ?",
-    exemple: "Si oui, les mêmes policiers connaissent un quartier et ses habitants, et des médiateurs aident à régler les conflits. Si non, ces effectifs servent plutôt aux enquêtes et aux interventions.",
-    mots: [
       ["police de proximité", "Policiers affectés longtemps au même quartier, pour connaître les habitants."],
-      ["gendarme", "Militaire chargé de la sécurité, surtout dans les petites villes et les campagnes."],
       ["médiation", "Aide d'une personne neutre pour régler un conflit sans passer par la justice."],
       ["prévention", "Actions pour éviter que des infractions soient commises."],
-      ["insertion des jeunes", "Aide pour que les jeunes trouvent une formation, un emploi ou leur place dans la société."],
       ["quartier de reconquête républicaine", "Quartier où des moyens de police renforcés ont été déployés."],
     ],
     aujourdhui: [
+      { texte: "Au 1er janvier 2026, les prisons comptent 86 140 détenus pour 63 411 places, soit 135,8 % des places.", preuve: "86 140 pour 63 411 places (135,8 %)" },
+      { texte: "Une loi de 2007 sur la lutte contre la récidive porte sur les peines planchers.", preuve: "Lutte contre la récidive (peines planchers)" },
       { texte: "La France compte 62 quartiers de reconquête républicaine, avec des moyens de police renforcés. Leurs résultats sont difficiles à mesurer.", preuve: "sur les 62 quartiers de reconquête républicaine : les moyens renforcés ont été déployés ; les résultats de la police de sécurité du quotidien restent difficiles à évaluer" },
       { texte: "En 2025, 23 % des personnes interrogées disent ressentir de l'insécurité dans leur quartier (22 % en 2024).", preuve: "23 % des personnes interrogées déclarent un sentiment d'insécurité dans leur quartier en 2025 (22 % en 2024, SRC-0634)" },
-      { texte: "En 2024, la police et la gendarmerie comptent 254 899 personnes en équivalents temps plein.", preuve: "254 899 équivalents temps plein" },
     ],
-    pour: [
-      "Une présence stable améliore le renseignement local et la relation avec les habitants.",
-      "23 % des personnes interrogées disent ressentir de l'insécurité dans leur quartier en 2025.",
-    ],
-    contre: [
-      "Les policiers affectés à la proximité ne servent plus aux enquêtes ou aux interventions.",
-      "Les résultats sont difficiles à mesurer.",
-    ],
+    a: {
+      pour: [
+        "62 % des sortants de prison commettent de nouveau une infraction dans les cinq ans.",
+        "Utiliser les aménagements pour gérer le nombre de détenus réduit la portée de la sanction.",
+      ],
+      contre: [
+        "Il y aurait encore plus de détenus, alors que les prisons comptent déjà plus de détenus que de places.",
+        "Le juge a moins de marge pour adapter la peine.",
+      ],
+    },
+    b: {
+      pour: [
+        "Une présence stable améliore le renseignement local et la relation avec les habitants.",
+        "23 % des personnes interrogées disent ressentir de l'insécurité dans leur quartier en 2025.",
+      ],
+      contre: [
+        "Les policiers affectés à la proximité ne servent plus aux enquêtes ou aux interventions.",
+        "Les résultats de la police de proximité sont difficiles à mesurer.",
+      ],
+    },
   },
+
 
   "immigration-legale": {
     question: "Faut-il réduire l'immigration légale avec des plafonds ou des quotas, ou garantir des titres de séjour longs et des voies d'entrée légales ?",
@@ -330,6 +318,32 @@ export const EXPLICATIONS_2 = {
         "La décision européenne sur les ressources de l'Union ne prévoit pas de réduction décidée par un seul État.",
       ],
     },
+  },
+
+  "defense": {
+    question: "Faut-il augmenter le budget de l'armée dans les années qui viennent ?",
+    exemple: "Si oui, la France dépenserait chaque année plus pour ses soldats, ses armes et ses munitions, et il faudrait trouver cet argent ailleurs ou emprunter. Si non, le budget resterait à son niveau actuel, et cet argent pourrait aller à autre chose.",
+    mots: [
+      ["budget de la défense", "L'argent que l'État dépense chaque année pour l'armée."],
+      ["richesse nationale (PIB)", "La valeur de tout ce que le pays produit en un an. On compare souvent une dépense à ce total."],
+      ["loi de programmation militaire", "Une loi qui fixe le budget de l'armée pour plusieurs années."],
+      ["OTAN", "Alliance militaire de pays d'Europe et d'Amérique du Nord, qui se défendent ensemble."],
+      ["geler un budget", "Le garder au même niveau, sans l'augmenter."],
+    ],
+    aujourdhui: [
+      { texte: "En 2025, le budget de la défense, hors pensions, est de 51,1 milliards d'euros ; 63,4 milliards sont prévus en 2027.", preuve: "51,1 Md€ ; 63,4 Md€ prévus en 2027" },
+      { texte: "Selon l'OTAN, la France consacre environ 2,22 % de sa richesse nationale à la défense en 2026 (estimation).", preuve: "2,22 % du PIB (estimation)" },
+      { texte: "La loi de programmation actuelle vise au moins 2,5 % en 2030.", preuve: "La programmation actualisée vise un effort national d'au moins 2,5 % du PIB en 2030" },
+      { texte: "En juin 2025, les pays de l'OTAN, France comprise, se sont engagés à atteindre 5 % en 2035, dont au moins 3,5 % pour la défense proprement dite.", preuve: "les Alliés se sont engagés à consacrer 5 % du PIB à la défense et à la sécurité d'ici 2035, dont au moins 3,5 % pour la défense au sens de l'OTAN" },
+    ],
+    pour: [
+      "Les pays de l'OTAN, France comprise, se sont engagés en 2025 à dépenser plus pour leur défense d'ici 2035.",
+      "La France est à environ 2,2 % de sa richesse nationale, moins que l'Allemagne (2,69 %), le Royaume-Uni (2,56 %) ou la Pologne (4,68 %).",
+    ],
+    contre: [
+      "Le déficit public est déjà de 5,1 % de la richesse nationale en 2025.",
+      "Selon Nathalie Arthaud, l'argent d'un nouveau porte-avions manquera aux hôpitaux et aux écoles.",
+    ],
   },
 
   "proportionnelle": {

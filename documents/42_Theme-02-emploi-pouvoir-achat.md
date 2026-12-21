@@ -9,7 +9,7 @@
 | 1 | SRC-0312 | Fiche thématique 02 — Emploi et pouvoir d'achat | NA | B | 2026-12-12 |
 | 2 | SRC-0675 | Recueil — Thème 02 — Assurance chômage, exonérations de cotisations et Smic | NA | A | 2026-11-27 |
 
-<<<<< DÉBUT FICHE SRC-0312 · fichier du corpus : 30-themes/A_FICHE_NA_EMPLOI_NA_2026-12-12_B_v3_Fiche-thematique-02-emploi-pouvoir-achat.md >>>>>
+<<<<< DÉBUT FICHE SRC-0312 · fichier du corpus : 30-themes/A_FICHE_NA_EMPLOI_NA_2026-12-12_B_v4_Fiche-thematique-02-emploi-pouvoir-achat.md >>>>>
 ---
 id: SRC-0312
 titre: "Fiche thématique 02 — Emploi et pouvoir d'achat"
@@ -24,13 +24,14 @@ auteur_ou_institution: "Projet présidentielle 2027 (synthèse)"
 date_des_donnees: "1995 à 2026 (derniers points : troisième trimestre 2026 pour le chômage et le pouvoir d'achat, novembre 2026 pour l'inflation, décembre 2026 pour le Smic)"
 date_de_collecte: 2026-12-12
 fiabilite: B
-version: 3
+version: 4
 statut: synthèse du projet
-sources_utilisees: [SRC-0001, SRC-0003, SRC-0004, SRC-0020, SRC-0040, SRC-0043, SRC-0044, SRC-0106, SRC-0107, SRC-0108, SRC-0110, SRC-0112, SRC-0132, SRC-0133, SRC-0150, SRC-0151, SRC-0152, SRC-0153, SRC-0154, SRC-0164, SRC-0169, SRC-0300, SRC-0302, SRC-0430, SRC-0431, SRC-0432, SRC-0433, SRC-0434, SRC-0435, SRC-0436, SRC-0437, SRC-0438, SRC-0439, SRC-0608, SRC-0674, SRC-0675, SRC-0792]
+sources_utilisees: [SRC-0001, SRC-0003, SRC-0004, SRC-0020, SRC-0040, SRC-0043, SRC-0044, SRC-0106, SRC-0107, SRC-0108, SRC-0110, SRC-0112, SRC-0132, SRC-0133, SRC-0150, SRC-0151, SRC-0152, SRC-0153, SRC-0154, SRC-0164, SRC-0169, SRC-0300, SRC-0302, SRC-0430, SRC-0431, SRC-0432, SRC-0433, SRC-0434, SRC-0435, SRC-0436, SRC-0437, SRC-0438, SRC-0439, SRC-0440, SRC-0608, SRC-0674, SRC-0675, SRC-0792, SRC-0793, SRC-0794, SRC-0795, SRC-0796, SRC-0797, SRC-0798, SRC-0799, SRC-0800, SRC-0801, SRC-0802, SRC-0803, SRC-0804, SRC-0805]
 confiance: "élevée pour les séries de l'Insee et d'Eurostat ; moyenne pour les positions des personnes suivies (programmes partiels, plusieurs sources secondaires) ; faible pour les chiffrages annoncés par les candidats (non évalués par un organisme indépendant)"
-date_de_mise_a_jour: 2026-12-13
+date_de_mise_a_jour: 2026-12-21
 modifications_v2: "Smic sourcé aux textes officiels (décret du 25 novembre 2026, arrêté du 22 mai 2026, SRC-0608) : 1 867 € était la valeur du 1er juin au 30 novembre 2026, 1 897,35 € depuis le 1er décembre. Ajoute l'évaluation de l'assurance chômage et le rapport Bozio-Wasmer lus à la source (SRC-0675) et les allègements de la Cour des comptes (SRC-0674)."
 modifications_v3: "Ligne d'Édouard Philippe de la section 7 reprise du livret du volume 1 lu dans SRC-0792 (35 heures, heures supplémentaires et assurance chômage), à la place du site de campagne et de la presse."
+modifications_v4: "« Qui la défend » (section 6) refait pour chaque option à partir de la matrice des positions version 6 (SRC-0440) et des relevés de programmes SRC-0793 à SRC-0805 : une personne n'est nommée que si sa position relevée dit ce que dit l'option (phrase de la matrice ou ligne de son relevé de programme) ; un texte du parti seul est signalé à part et ne fait pas de la personne un défenseur de l'option (choix D-22 et D-23). Tableau de la section 7 refait pour les douze personnes, avec la provenance de chaque position."
 ---
 
 # Fiche thématique 02 — Emploi et pouvoir d'achat
@@ -144,7 +145,7 @@ Les cinq options sont présentées dans un ordre sans signification. Elles se co
 ### Option A — Augmenter les salaires par la loi : Smic, indexation, hausse générale
 
 - **Ce que c'est** : relever le Smic au-delà de sa revalorisation, indexer les salaires sur les prix, ou annoncer une hausse générale.
-- **Qui la défend** : Jean-Luc Mélenchon (Smic à 1 700 € net, indexation, [H10]) ; Fabien Roussel (Smic à 2 200 € brut, échelle mobile des salaires, [H9]) ; Marine Le Pen (+10 %, SRC-0432) et Raphaël Glucksmann (85 à 150 € nets sous 4 000 €, SRC-0431), modalités non publiées.
+- **Qui la défend** : Nathalie Arthaud (Smic à 2 200 € net, augmentation massive des salaires, des allocations et des pensions, indexation sur les prix, SRC-0793) ; Raphaël Glucksmann (Smic à 1 700 € net par mois, par hausse du salaire brut et baisse de la CSG, SRC-0796) ; Marine Le Pen (hausse de 10 % des salaires, sans modalité ni calendrier relevés, SRC-0797) ; Jean-Luc Mélenchon (Smic à 1 700 € net immédiatement, indexation des salaires sur l'inflation dans le privé et le public, SRC-0799) ; Fabien Roussel (Smic à 2 200 € brut, indexation des salaires sur les prix, SRC-0802).
 - **Arguments pour** : le salaire net moyen du privé, en euros constants, n'a gagné que 2,5 % de 2017 à 2025 (SRC-0108, déduit) ; les études sur le salaire minimum trouvent en médiane des effets modestes sur l'emploi ([H2]).
 - **Objections** : ces effets sont plus marqués pour les jeunes, les peu qualifiés, et quand le salaire minimum est élevé ; les allègements étant calés sur le Smic, leur coût augmente avec lui ([H2]).
 - **Évaluations publiées** : une méta-analyse de 78 études, citée par le CAE, donne une élasticité médiane de l'emploi au salaire de −0,13 ([H2]). Aucun chiffrage indépendant des propositions relevé.
@@ -153,7 +154,7 @@ Les cinq options sont présentées dans un ordre sans signification. Elles se co
 ### Option B — Augmenter le salaire net en baissant cotisations ou CSG
 
 - **Ce que c'est** : réduire l'écart entre salaire brut et net sans coût pour l'employeur, en supprimant la CSG sur les revenus d'activité ou en baissant les cotisations salariales.
-- **Qui la défend** : Gabriel Attal (« droit au brut », SRC-0430) ; Éric Zemmour (suppression de la CSG, [H11], SRC-0439) ; David Lisnard (baisse des cotisations des actifs, SRC-0433) ; Édouard Philippe (hausse du net financée par des économies sociales, [H8]).
+- **Qui la défend** : Gabriel Attal (CSG supprimée sur les 3 000 premiers euros bruts de chaque salaire, jusqu'à 270 € nets par mois, SRC-0794) ; Raphaël Glucksmann (CSG progressive jusqu'à 4 000 € net par mois, SRC-0796) ; David Lisnard (baisse des cotisations patronales et salariales, 120 Md€ rendus en salaire net, SRC-0798) ; Édouard Philippe (salaire net augmenté par une partie des économies sur les retraites, le chômage et les arrêts maladie, sans montant, SRC-0800) ; Bruno Retailleau (baisse des cotisations de 30 Md€ par an, la moitié pour les salariés, SRC-0801) ; Dominique de Villepin (plus de 200 Md€ de cotisations basculés vers la CSG sur dix ans, +200 € nets par mois en moyenne, SRC-0803) ; Éric Zemmour (10 % de hausse de revenus pour les actifs par la suppression de la CSG, SRC-0804). Texte de parti, pas du candidat : Debout la France, que préside Nicolas Dupont-Aignan (Smic net à 1 600 € par baisse dégressive des cotisations salariales, SRC-0795).
 - **Arguments pour** : le gain ne renchérit pas le travail. Selon le CAE, entre le Smic et le salaire médian, 100 € de revenu disponible en plus coûtent 300 à 400 € à l'employeur ([H2]).
 - **Objections** : la CSG et les cotisations financent la sécurité sociale ; une mesure uniforme ne cible pas les bas salaires ; leur remplacement relève de la fiche 01.
 - **Évaluations publiées** : aucune évaluation indépendante des propositions relevée. Le CAE recommande plutôt de détacher les allègements du Smic et de recentrer la prime d'activité ([H2]).
@@ -162,7 +163,7 @@ Les cinq options sont présentées dans un ordre sans signification. Elles se co
 ### Option C — Allonger ou assouplir le temps de travail
 
 - **Ce que c'est** : laisser chaque entreprise fixer sa durée du travail, relever la durée annuelle de référence (1 607 heures) ou exonérer les heures supplémentaires.
-- **Qui la défend** : Édouard Philippe (35 heures non obligatoires ; au-delà, heures exonérées d'impôt et de cotisations salariales, sans cotisation patronale après la 37e, [H8]) ; Bruno Retailleau (1 623 heures par an, « zéro cotisation » au-delà de 1 607, [H5], [H7]) ; Gabriel Attal (fin du plafond d'heures supplémentaires, SRC-0430).
+- **Qui la défend** : Gabriel Attal (fin du plafond légal d'heures supplémentaires, semaine de quatre jours si on le souhaite, SRC-0794) ; Nicolas Dupont-Aignan (heures supplémentaires défiscalisées, SRC-0795) ; David Lisnard (sortie du cadre des 35 heures, accords d'entreprise pour « libérer le temps de travail », SRC-0798) ; Édouard Philippe (35 heures non obligatoires ; au-delà, heures exonérées d'impôt et de cotisations salariales, cotisations patronales supprimées après la 37e heure, SRC-0800) ; Bruno Retailleau (seuil « zéro cotisation » à partir de 1 623 heures par an au lieu de 1 607, SRC-0801).
 - **Arguments pour** : les promoteurs avancent plus de 1 000 € par an pour deux heures de plus au Smic ([H8]) et 230 € par mois pour un salarié à 2 115 € net ([H5]).
 - **Objections** : les exonérations réduisent les recettes sociales ; le gain dépend de la décision de l'employeur d'allonger la durée ; l'effet sur l'emploi total n'est pas établi dans les sources lues.
 - **Évaluations publiées** : aucune évaluation des exonérations d'heures supplémentaires (2007 et suivantes) n'a été lue pour cette fiche.
@@ -171,7 +172,7 @@ Les cinq options sont présentées dans un ordre sans signification. Elles se co
 ### Option D — Modifier l'indemnisation et les aides pour favoriser la reprise d'emploi
 
 - **Ce que c'est** : raccourcir l'indemnisation du chômage, conditionner ou plafonner les aides ; à l'inverse, garantir un emploi aux chômeurs de longue durée.
-- **Qui la défend** : Édouard Philippe (12 mois au plus avant 50 ans, contre 18, [H8]) ; Bruno Retailleau (revenu d'incitation à l'activité contre 15 heures, aides plafonnées à 70 % du Smic, [H5]) ; Gabriel Attal (réforme d'environ 5 Md€, SRC-0430). Garantie d'emploi : Jean-Luc Mélenchon ([H10]).
+- **Qui la défend** : Gabriel Attal (reprise de la réforme de l'assurance chômage : 15 mois d'indemnisation au plus, 8 mois de cotisation au moins, SRC-0794) ; Nicolas Dupont-Aignan (cumul des aides sociales plafonné en dessous du Smic, SRC-0795) ; David Lisnard (allocation sociale unique plafonnée, SRC-0798) ; Édouard Philippe (indemnisation du chômage limitée à 12 mois au lieu de 18, baisse de 30 % du nombre d'allocataires du RSA, SRC-0800) ; Bruno Retailleau (aides sociales plafonnées à 70 % du Smic net par adulte, revenu d'incitation à l'activité de 300 € par mois, indemnisation du chômage réduite et plafonnée, SRC-0801). Garantie d'emploi : Jean-Luc Mélenchon (tout chômeur de longue durée pourra se voir proposer un emploi au moins au SMIC revalorisé, SRC-0799).
 - **Arguments pour** : selon le comité d'évaluation de la réforme engagée en 2019, une baisse de 10 % du salaire journalier de référence réduit de 1,4 à 5 % la durée sans emploi ; la dégressivité des allocations les plus élevées accélère le retour à l'emploi salarié (SRC-0675).
 - **Objections** : selon le même comité, après la réforme du salaire de référence, la reprise d'emploi passe « essentiellement par des contrats de moins de 6 mois » ; l'allongement de la condition d'affiliation mène pour moitié à un emploi peu durable ; le bonus-malus n'allonge les contrats que d'environ un jour en moyenne (SRC-0675). Le coût d'une garantie d'emploi n'est pas chiffré dans la source lue.
 - **Évaluations publiées** : rapport du comité d'évaluation, avril 2025, et rapport intermédiaire, février 2024 (SRC-0675) ; la Cour chiffre à 1,8 Md€ un recentrage des politiques de l'emploi en 2027 ([H1]).
@@ -180,7 +181,7 @@ Les cinq options sont présentées dans un ordre sans signification. Elles se co
 ### Option E — Soutenir l'industrie et protéger la production
 
 - **Ce que c'est** : fonds publics d'investissement, planification, protection commerciale, prix de l'énergie et impôts de production abaissés pour l'industrie.
-- **Qui la défend** : Fabien Roussel (production industrielle doublée, interdiction de délocaliser pour les entreprises aidées, [H9]) ; Raphaël Glucksmann (« état d'urgence industriel », SRC-0431) ; Gabriel Attal (taxes sur les produits chinois vendus à perte, SRC-0430) ; Les Républicains (électricité, « Fonds France Production », [H7]) ; Dominique de Villepin (« Fonds France », SRC-0438).
+- **Qui la défend** : Gabriel Attal (taxer les produits chinois vendus à perte, titre d'une mesure de son site, SRC-0794) ; Nicolas Dupont-Aignan (relocaliser deux millions d'emplois : énergie, impôts de production et normes en baisse, fonds d'aide à la relocalisation, protectionnisme « sélectif, temporaire, réactif », SRC-0795) ; Raphaël Glucksmann (« état d'urgence industriel », sans détail, SRC-0796) ; Fabien Roussel (doublement de la production industrielle, interdiction de délocaliser pour les entreprises aidées, SRC-0802) ; Dominique de Villepin (« Fonds France » : 100 Md€ supplémentaires pour l'économie réelle, investissements orientés d'abord vers la réindustrialisation, SRC-0803) ; Les Républicains (électricité, « Fonds France Production », [H7]).
 - **Arguments pour** : l'industrie a perdu environ 810 000 emplois salariés depuis 1995 (déduit) ; sa part manufacturière dans la valeur ajoutée est passée de 16,4 % à 11,2 % (SRC-0107).
 - **Objections** : la politique commerciale relève de l'Union (SRC-0003) ; des aides supplémentaires pèsent sur un budget en déficit (fiche 01).
 - **Évaluations publiées** : aucune évaluation indépendante des propositions relevée. L'emploi industriel passe de 2,80 millions en 2017 à 2,93 millions en 2025 (SRC-0107), sans attribution à une politique.
@@ -188,20 +189,22 @@ Les cinq options sont présentées dans un ordre sans signification. Elles se co
 
 ## 7. Positions des personnes suivies
 
-La plupart des programmes pour 2027 ne sont pas publiés au 12 décembre 2026. Le tableau ne déduit rien de l'étiquette partisane. Les chiffrages sont ceux des intéressés.
+État au 21 décembre 2026, tiré de la matrice des positions (SRC-0440, version 6), elle-même tirée des relevés de programmes faits à la source les 20 et 21 décembre 2026 (SRC-0793 à SRC-0805). Le tableau donne la mesure mise en avant par chaque personne ; la position complète est dans la matrice et dans le dossier de la personne. Il ne déduit rien de l'étiquette partisane. Les chiffrages sont ceux des intéressés. « Texte du parti » : le texte est publié par le parti, ce n'est pas un engagement du candidat.
 
-| Personne | Position (1 à 2 lignes) | Source primaire | Date |
-|---|---|---|---|
-| Attal | Suppression de la CSG sur les revenus d'activité ; fin du plafond d'heures supplémentaires ; « Constitution du travail » | Programme en ligne, « en construction » (SRC-0430) | lu le 11 décembre 2026 |
-| Glucksmann | Hausse de 85 à 150 € des salaires nets inférieurs à 4 000 € ; « état d'urgence industriel » | Pas de source primaire ; presse parlementaire (SRC-0431) | 6 décembre 2026 |
-| Le Pen | Hausse de 10 % des salaires ; baisse de la TVA sur l'énergie et l'alimentation ; modalités non précisées | Pas de programme 2027 lu ; presse (SRC-0432) | 8 juillet 2026 |
-| Lisnard | Baisse des cotisations des actifs ; contrat de travail unique fusionnant CDI et CDD | Programme en ligne ; presse (SRC-0433) | page non datée ; 10 décembre 2026 |
-| Mélenchon | Smic à 1 700 € net ; indexation des salaires sur l'inflation ; garantie d'emploi pour les chômeurs de longue durée | « L'Avenir en commun » ([H10], SRC-0434) | édition 2027 |
-| Philippe | Fin des 35 heures obligatoires ; heures au-delà de 35 exonérées d'impôt et de cotisations salariales ; chômage indemnisé 12 mois au lieu de 18, sauf pour les seniors | Livret « Croire en nous », volume 1 (SRC-0792, N°78, N°79, N°55) | PDF du 16 novembre 2026 ; présenté le 18 novembre 2026 |
-| Retailleau | 1 623 heures par an et « zéro cotisation » au-delà de 1 607 ; revenu d'incitation à l'activité ; aides plafonnées à 70 % du Smic | Page du parti ([H7]) ; presse ([H5], SRC-0436) | 7 janvier 2026 |
-| Roussel | Smic à 2 200 € brut ; échelle mobile des salaires ; carburant plafonné à 1,60 € ; production industrielle doublée | « En 20 mesures » ([H9], SRC-0437) | non daté |
-| Villepin | Redistribution des actionnaires vers les salariés ; « Fonds France » ; aucun accident du travail mortel en 2032 | « Réussir à nouveau » (SRC-0438) | non daté |
-| Zemmour | Suppression de la CSG pour les actifs, présentée comme 10 % de revenu en plus ; taxes sur les carburants baissées de 40 centimes | Site de campagne, page « Priorités » ([H11], SRC-0439) | non datée |
+| Personne | Mesure mise en avant | D'où on la connaît | Source | Date |
+|---|---|---|---|---|
+| Nathalie Arthaud | Smic à 2 200 € net, indexé sur les prix | déclaration publique | SRC-0793 | 2026-11-03 ; 2026-06-26 ; 2026-09-26 ; 2026-12-11 |
+| Gabriel Attal | « Droit au brut » : suppression de la CSG sur les revenus d'activité | programme publié | SRC-0794 ; SRC-0805 | 2026-12-02 (livret) ; pages du site publiées du 2026-05-23 au 2026-12-02 |
+| Nicolas Dupont-Aignan | Relocaliser deux millions d'emplois | déclaration publique | SRC-0795 | 2026-09-19 ; 2026-12-15 (page du parti) ; 2026-12-14 (page du parti) |
+| Raphaël Glucksmann | Smic à 1 700 € net et CSG progressive jusqu'à 4 000 € net | programme publié | SRC-0796 ; SRC-0745 ; SRC-0431 | 2026-11-09 ; 2026-12-06 |
+| Marine Le Pen | Hausse de 10 % des salaires | presse seule | SRC-0797 ; SRC-0432 | 2026-07-08 |
+| David Lisnard | Baisse des cotisations : 120 Md€ rendus en salaire net | déclaration publique | SRC-0798 ; SRC-0433 | 2026-12-13 ; 2026-08-29 |
+| Jean-Luc Mélenchon | SMIC à 1 700 € net | programme publié | SRC-0799, SRC-0434 | édition 2027 (parue le 2026-11-06) ; 2026-10 (document budgétaire) |
+| Édouard Philippe | Fin des 35 heures obligatoires | programme publié | SRC-0800 ; SRC-0792 | 2026-11-16 (PDF du livret) ; 2026-11-18 (site) |
+| Bruno Retailleau | Seuil « zéro cotisation » à 1 623 heures par an et baisse des cotisations de 30 Md€ | programme publié | SRC-0801 | 2026-09-11 ; 2026-09-24 |
+| Fabien Roussel | SMIC à 2 200 € brut | programme publié | SRC-0802 ; SRC-0437 | non daté (lu le 2026-12-21) ; 2026-12-06 ; 2026-12-07 ; 2026-12-14 |
+| Dominique de Villepin | Bascule de plus de 200 Md€ de cotisations vers la CSG | programme publié | SRC-0803 ; SRC-0438 | non daté (lu le 2026-12-21) |
+| Éric Zemmour | 10 % de hausse de revenus pour les actifs par la suppression de la CSG | programme publié | SRC-0804 ; SRC-0439 | non daté (lu le 2026-12-21) ; 2026-09-18 |
 
 ## 8. Questions à se poser pour comparer des propositions
 
@@ -233,6 +236,8 @@ La plupart des programmes pour 2027 ne sont pas publiés au 12 décembre 2026. L
 
 Corpus : SRC-0001, SRC-0003, SRC-0004, SRC-0020, SRC-0040, SRC-0043, SRC-0044 (socle) ; SRC-0106 (chômage, emploi), SRC-0107 (industrie, productivité), SRC-0108 (inflation, pouvoir d'achat, Smic, salaires), SRC-0110 (taux de marge), SRC-0112 (niveau de vie), SRC-0132 et SRC-0133 (Eurostat), SRC-0150 (tableau de bord), SRC-0164 (demandeurs d'emploi), SRC-0169 (fiche de lecture sociale) ; SRC-0151 à SRC-0154 (bilans, section 4) ; SRC-0300, SRC-0302 (préoccupations) ; SRC-0430 à SRC-0439 (dossiers de personnes) ; SRC-0608 (textes de revalorisation du Smic) ; SRC-0674 (Cour des comptes) ; SRC-0675 (comité d'évaluation de l'assurance chômage, rapport Bozio-Wasmer).
 
+Relevés de programmes faits à la source les 20 et 21 décembre 2026, utilisés pour « Qui la défend » (section 6) et pour la section 7 : SRC-0793 à SRC-0805 ; matrice des positions, version 6 (SRC-0440). Les renvois [H…] ci-dessous qui visaient d'anciennes pages de campagne ne sont plus cités dans la section 6.
+
 Hors corpus, lues le 12 décembre 2026 sauf mention :
 
 - [H1] Cour des comptes, « Contribution au rétablissement des finances publiques », synthèse, novembre 2026 (copie locale du projet). https://www.ccomptes.fr/sites/default/files/2026-11/20261109-synthese-Contribution-retablissement-finances-publiques.pdf
@@ -261,7 +266,7 @@ Les programmes de Gabriel Attal, Raphaël Glucksmann, Marine Le Pen, David Lisna
 ### À récupérer à la main
 
 - Rapport 2026 du groupe d'experts sur le Smic, site de la direction générale du Trésor (sans réponse ; adresse exacte non vérifiée) ; relever la part des salariés au Smic.
-<<<<< FIN FICHE SRC-0312 · 30-themes/A_FICHE_NA_EMPLOI_NA_2026-12-12_B_v3_Fiche-thematique-02-emploi-pouvoir-achat.md >>>>>
+<<<<< FIN FICHE SRC-0312 · 30-themes/A_FICHE_NA_EMPLOI_NA_2026-12-12_B_v4_Fiche-thematique-02-emploi-pouvoir-achat.md >>>>>
 
 <<<<< DÉBUT FICHE SRC-0675 · fichier du corpus : 30-themes/A_INST_NA_EMPLOI_NA_2026-11-27_A_v1_Recueil-theme-02-assurance-chomage-exonerations-Smic.md >>>>>
 ---

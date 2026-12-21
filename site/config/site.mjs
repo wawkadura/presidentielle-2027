@@ -8,7 +8,7 @@ export const SITE = {
   lienDepot: "https://github.com/wawkadura/presidentielle-2027",
   // Adresse du serveur MCP (dossier ../mcp, Cloudflare Workers). Vide : la section ne s'affiche pas.
   lienMcp: "https://election-2027-mcp.election-2027-mcp.workers.dev/mcp",
-  miseAJour: "14 décembre 2026",
+  miseAJour: "21 décembre 2026",
 };
 
 // Les présidences, affichées de la même façon sur tous les graphes.

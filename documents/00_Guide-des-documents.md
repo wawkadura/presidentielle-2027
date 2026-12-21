@@ -34,18 +34,18 @@ Ces documents rassemblent une base de faits pour comprendre l'élection préside
 | `38_Series-education-recherche.md` | Séries : école, enseignement supérieur, recherche, PISA | 7 | 104 ko |
 | `39_Series-defense-Europe-numerique.md` | Séries : défense, budget européen, numérique | 9 | 134 ko |
 | `40_Preoccupations-des-Francais.md` | Préoccupations des Français : enquêtes 2022-2026 et couverture par les douze thèmes | 10 | 481 ko |
-| `41_Theme-01-finances-publiques-fiscalite.md` | Thème 01 : finances publiques et fiscalité | 2 | 46 ko |
-| `42_Theme-02-emploi-pouvoir-achat.md` | Thème 02 : emploi et pouvoir d'achat | 2 | 43 ko |
-| `43_Theme-03-sante-protection-sociale.md` | Thème 03 : santé et protection sociale | 3 | 51 ko |
-| `44_Theme-04-retraites.md` | Thème 04 : retraites | 2 | 37 ko |
-| `45_Theme-05-education-recherche.md` | Thème 05 : éducation et recherche | 2 | 45 ko |
-| `46_Theme-06-climat-energie-environnement.md` | Thème 06 : climat, énergie, environnement | 2 | 52 ko |
-| `47_Theme-07-securite-justice.md` | Thème 07 : sécurité et justice | 2 | 50 ko |
-| `48_Theme-08-immigration-integration.md` | Thème 08 : immigration et intégration | 4 | 61 ko |
-| `49_Theme-09-logement-territoires.md` | Thème 09 : logement et territoires | 3 | 51 ko |
-| `50_Theme-10-europe-international-defense.md` | Thème 10 : Europe, international, défense | 4 | 51 ko |
-| `51_Theme-11-institutions-democratie.md` | Thème 11 : institutions et démocratie | 1 | 30 ko |
-| `52_Theme-12-numerique-ia.md` | Thème 12 : numérique et intelligence artificielle | 2 | 48 ko |
+| `41_Theme-01-finances-publiques-fiscalite.md` | Thème 01 : finances publiques et fiscalité | 2 | 49 ko |
+| `42_Theme-02-emploi-pouvoir-achat.md` | Thème 02 : emploi et pouvoir d'achat | 2 | 47 ko |
+| `43_Theme-03-sante-protection-sociale.md` | Thème 03 : santé et protection sociale | 3 | 55 ko |
+| `44_Theme-04-retraites.md` | Thème 04 : retraites | 2 | 41 ko |
+| `45_Theme-05-education-recherche.md` | Thème 05 : éducation et recherche | 2 | 50 ko |
+| `46_Theme-06-climat-energie-environnement.md` | Thème 06 : climat, énergie, environnement | 2 | 57 ko |
+| `47_Theme-07-securite-justice.md` | Thème 07 : sécurité et justice | 2 | 54 ko |
+| `48_Theme-08-immigration-integration.md` | Thème 08 : immigration et intégration | 4 | 66 ko |
+| `49_Theme-09-logement-territoires.md` | Thème 09 : logement et territoires | 3 | 55 ko |
+| `50_Theme-10-europe-international-defense.md` | Thème 10 : Europe, international, défense | 4 | 56 ko |
+| `51_Theme-11-institutions-democratie.md` | Thème 11 : institutions et démocratie | 1 | 34 ko |
+| `52_Theme-12-numerique-ia.md` | Thème 12 : numérique et intelligence artificielle | 2 | 51 ko |
 | `53_Themes-recueils-communs.md` | Thèmes : recueils communs à plusieurs thèmes | 2 | 20 ko |
 | `60_Candidats-recensement-eligibilite.md` | Candidats : recensement, éligibilité, primaires, résultats de référence | 10 | 263 ko |
 | `61_Candidats-matrice-themes.md` | Candidats : matrice candidats × thèmes | 2 | 338 ko |
@@ -73,9 +73,9 @@ Ces documents rassemblent une base de faits pour comprendre l'élection préside
 
 | Document | Contenu | Fiches | Taille |
 |---|---|---|---|
-| `A1_Annexe-methode-unifiee.md` | Annexe méthode : méthodologie unifiée du projet | 1 | 79 ko |
-| `A2_Annexe-regles-choix-et-protocoles.md` | Annexe méthode : règles, registre des choix, charte, guides et protocoles | 15 | 135 ko |
-| `A3_Annexe-registres-contradictions-corrections.md` | Annexe méthode : contradictions entre sources, points à revérifier, état des documents, journal des corrections | 8 | 317 ko |
+| `A1_Annexe-methode-unifiee.md` | Annexe méthode : méthodologie unifiée du projet | 1 | 80 ko |
+| `A2_Annexe-regles-choix-et-protocoles.md` | Annexe méthode : règles, registre des choix, charte, guides et protocoles | 15 | 136 ko |
+| `A3_Annexe-registres-contradictions-corrections.md` | Annexe méthode : contradictions entre sources, points à revérifier, état des documents, journal des corrections | 8 | 320 ko |
 | `A4_Annexe-liste-des-sources.md` | Annexe méthode : liste de toutes les sources du corpus (registre des sources) | 1 | 185 ko |
 
 ## Note technique : correspondance fiche du corpus → document
@@ -267,34 +267,34 @@ Ces documents rassemblent une base de faits pour comprendre l'élection préside
 | `30-themes/D_SOND_NA_TRANSVERSAL_NA_2026-11-12_B_v4_Tableau-enquetes-preoccupations-2022-2026.csv` | `40_Preoccupations-des-Francais.md` |
 | `30-themes/D_SOND_NA_TRANSVERSAL_NA_2026-11-12_B_v5_Tableau-enquetes-preoccupations-2022-2026.md` | `40_Preoccupations-des-Francais.md` |
 | `30-themes/D_SOND_NA_TRANSVERSAL_NA_2026-12-13_B_v2_Recueil-preoccupations-Eurobarometre-ADEME-Priorites-francaises-Ipsos-complements.md` | `40_Preoccupations-des-Francais.md` |
-| `30-themes/A_FICHE_NA_FINANCES_NA_2026-12-12_B_v4_Fiche-thematique-01-finances-publiques-fiscalite.md` | `41_Theme-01-finances-publiques-fiscalite.md` |
+| `30-themes/A_FICHE_NA_FINANCES_NA_2026-12-12_B_v5_Fiche-thematique-01-finances-publiques-fiscalite.md` | `41_Theme-01-finances-publiques-fiscalite.md` |
 | `30-themes/A_INST_NA_FINANCES_NA_2026-11-04_A_v1_Recueil-theme-01-Cour-des-comptes-2026-et-depenses-fiscales.md` | `41_Theme-01-finances-publiques-fiscalite.md` |
-| `30-themes/A_FICHE_NA_EMPLOI_NA_2026-12-12_B_v3_Fiche-thematique-02-emploi-pouvoir-achat.md` | `42_Theme-02-emploi-pouvoir-achat.md` |
+| `30-themes/A_FICHE_NA_EMPLOI_NA_2026-12-12_B_v4_Fiche-thematique-02-emploi-pouvoir-achat.md` | `42_Theme-02-emploi-pouvoir-achat.md` |
 | `30-themes/A_INST_NA_EMPLOI_NA_2026-11-27_A_v1_Recueil-theme-02-assurance-chomage-exonerations-Smic.md` | `42_Theme-02-emploi-pouvoir-achat.md` |
-| `30-themes/A_FICHE_NA_SANTE_NA_2026-12-12_B_v4_Fiche-thematique-03-sante-protection-sociale.md` | `43_Theme-03-sante-protection-sociale.md` |
+| `30-themes/A_FICHE_NA_SANTE_NA_2026-12-12_B_v5_Fiche-thematique-03-sante-protection-sociale.md` | `43_Theme-03-sante-protection-sociale.md` |
 | `30-themes/A_INST_NA_SOCIAL_NA_2024-05-13_A_v1_Recueil-theme-03-soins-de-premier-recours-et-numerus-clausus.md` | `43_Theme-03-sante-protection-sociale.md` |
 | `30-themes/A_INST_NA_SOCIAL_NA_2026-12-12_A_v1_Recueil-theme-03-Vie-publique-grande-Secu.md` | `43_Theme-03-sante-protection-sociale.md` |
-| `30-themes/A_FICHE_NA_RETRAITES_NA_2026-12-12_B_v3_Fiche-thematique-04-retraites.md` | `44_Theme-04-retraites.md` |
+| `30-themes/A_FICHE_NA_RETRAITES_NA_2026-12-12_B_v4_Fiche-thematique-04-retraites.md` | `44_Theme-04-retraites.md` |
 | `30-themes/A_INST_NA_SOCIAL_NA_2026-06-01_A_v1_Recueil-theme-04-COR-rapport-annuel-2026.md` | `44_Theme-04-retraites.md` |
-| `30-themes/A_FICHE_NA_EDUCATION_NA_2026-12-12_B_v4_Fiche-thematique-05-education-recherche.md` | `45_Theme-05-education-recherche.md` |
+| `30-themes/A_FICHE_NA_EDUCATION_NA_2026-12-12_B_v5_Fiche-thematique-05-education-recherche.md` | `45_Theme-05-education-recherche.md` |
 | `30-themes/A_INST_NA_EDUCATION_NA_2026-10-01_A_v1_Recueil-theme-05-dedoublement-des-classes-et-credit-impot-recherche.md` | `45_Theme-05-education-recherche.md` |
-| `30-themes/A_FICHE_NA_CLIMAT_NA_2026-12-12_B_v7_Fiche-thematique-06-climat-energie-environnement.md` | `46_Theme-06-climat-energie-environnement.md` |
+| `30-themes/A_FICHE_NA_CLIMAT_NA_2026-12-12_B_v8_Fiche-thematique-06-climat-energie-environnement.md` | `46_Theme-06-climat-energie-environnement.md` |
 | `30-themes/A_INST_NA_ECOLOGIE_NA_2026-11-23_A_v1_Recueil-theme-06-transition-ecologique-EPR2-vehicules-2035.md` | `46_Theme-06-climat-energie-environnement.md` |
-| `30-themes/A_FICHE_NA_SECURITE_NA_2026-12-12_B_v5_Fiche-thematique-07-securite-justice.md` | `47_Theme-07-securite-justice.md` |
+| `30-themes/A_FICHE_NA_SECURITE_NA_2026-12-12_B_v6_Fiche-thematique-07-securite-justice.md` | `47_Theme-07-securite-justice.md` |
 | `30-themes/A_INST_NA_SECURITE_NA_2026-06-01_A_v1_Recueil-theme-07-quartiers-de-reconquete-CEDH-prisons-justice.md` | `47_Theme-07-securite-justice.md` |
-| `30-themes/A_FICHE_NA_IMMIGRATION_NA_2026-12-12_B_v5_Fiche-thematique-08-immigration-integration.md` | `48_Theme-08-immigration-integration.md` |
+| `30-themes/A_FICHE_NA_IMMIGRATION_NA_2026-12-12_B_v6_Fiche-thematique-08-immigration-integration.md` | `48_Theme-08-immigration-integration.md` |
 | `30-themes/A_PRIM_NA_IMMIGRATION_NA_2026-10-01_A_v1_Recueil-theme-08-retention-administrative-et-reglement-retours.md` | `48_Theme-08-immigration-integration.md` |
 | `30-themes/C_CHIF_NA_IMMIGRATION_NA_2020-07-23_C_v1_Recueil-theme-08-OID-estimation-cout-immigration.md` | `48_Theme-08-immigration-integration.md` |
 | `30-themes/C_INST_NA_IMMIGRATION_NA_2021-10-01_A_v1_Recueil-theme-08-OCDE-impact-budgetaire-immigration.md` | `48_Theme-08-immigration-integration.md` |
-| `30-themes/A_FICHE_NA_LOGEMENT_NA_2026-12-12_B_v3_Fiche-thematique-09-logement-territoires.md` | `49_Theme-09-logement-territoires.md` |
+| `30-themes/A_FICHE_NA_LOGEMENT_NA_2026-12-12_B_v4_Fiche-thematique-09-logement-territoires.md` | `49_Theme-09-logement-territoires.md` |
 | `30-themes/A_INST_NA_LOGEMENT_NA_2026-10-14_A_v1_Recueil-theme-09-Cour-des-comptes-logement-social-encadrement-loyers.md` | `49_Theme-09-logement-territoires.md` |
 | `30-themes/C_ACAD_NA_LOGEMENT_NA_2026-05-01_B_v1_Recueil-theme-09-IPP-encadrement-des-loyers.md` | `49_Theme-09-logement-territoires.md` |
-| `30-themes/A_FICHE_NA_EUROPE_NA_2026-12-12_B_v3_Fiche-thematique-10-europe-international-defense.md` | `50_Theme-10-europe-international-defense.md` |
+| `30-themes/A_FICHE_NA_EUROPE_NA_2026-12-12_B_v4_Fiche-thematique-10-europe-international-defense.md` | `50_Theme-10-europe-international-defense.md` |
 | `30-themes/A_PRIM_NA_DEFENSE_NA_1949-04-04_A_v1_Recueil-theme-10-Traite-de-l-Atlantique-Nord-retrait.md` | `50_Theme-10-europe-international-defense.md` |
 | `30-themes/A_PRIM_NA_UE_NA_2020-12-14_A_v1_Recueil-theme-10-ressources-propres-de-l-Union.md` | `50_Theme-10-europe-international-defense.md` |
 | `30-themes/C_ACAD_NA_DEFENSE_NA_2026-10-31_B_v1_Recueil-theme-10-Institut-Kiel-aide-a-l-Ukraine.md` | `50_Theme-10-europe-international-defense.md` |
-| `30-themes/A_FICHE_NA_INSTITUTIONS_NA_2026-12-12_B_v2_Fiche-thematique-11-institutions-democratie.md` | `51_Theme-11-institutions-democratie.md` |
-| `30-themes/A_FICHE_NA_NUMERIQUE_NA_2026-12-12_B_v3_Fiche-thematique-12-numerique-ia.md` | `52_Theme-12-numerique-ia.md` |
+| `30-themes/A_FICHE_NA_INSTITUTIONS_NA_2026-12-12_B_v3_Fiche-thematique-11-institutions-democratie.md` | `51_Theme-11-institutions-democratie.md` |
+| `30-themes/A_FICHE_NA_NUMERIQUE_NA_2026-12-12_B_v4_Fiche-thematique-12-numerique-ia.md` | `52_Theme-12-numerique-ia.md` |
 | `30-themes/A_INST_NA_NUMERIQUE_NA_2026-12-12_A_v1_Recueil-theme-12-Tresor-ANSSI-Cour-des-comptes-IA-et-loi-2026-813.md` | `52_Theme-12-numerique-ia.md` |
 | `30-themes/A_INST_NA_TRANSVERSAL_NA_2026-12-13_A_v1_Recueil-themes-01-03-06-07-08-justice-numerus-clausus-energie-prisons-asile.md` | `53_Themes-recueils-communs.md` |
 | `30-themes/A_INST_NA_UE_NA_2026-12-12_A_v1_Recueil-themes-10-et-09-Vie-publique-retrait-UE-logement-social.md` | `53_Themes-recueils-communs.md` |

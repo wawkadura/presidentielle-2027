@@ -301,7 +301,7 @@ function LeResultat({ d, etat, questions, modifier, priorites, effacer }: {
                 <img src={`/candidats/${p.slug}.jpg`} alt="" width={44} height={44} />
                 <span className="tous-nom"><strong>{p.prenomNom}</strong><small>{p.parti}</small></span>
                 <span className="tous-barre"><i style={{ width: `${pourcent(r.proximite!)}%` }} /></span>
-                <span className="tous-score"><strong>{pourcent(r.proximite!)} %</strong><small>{r.communes.length} curseurs</small></span>
+                <span className="tous-score"><strong>{pourcent(r.proximite!)} %</strong><small>sur {r.communes.length} curseurs</small></span>
                 <button type="button" className="lien" aria-expanded={ouvert === r.cle} onClick={() => voir(r.cle)}>Sa perspective</button>
               </li>
             );
@@ -360,7 +360,8 @@ function LeResultat({ d, etat, questions, modifier, priorites, effacer }: {
             <p>Pour chaque curseur, on mesure l&apos;écart entre votre place et celle de la personne : même place = 100 % d&apos;accord, bouts opposés = 0 %. Le résultat est la moyenne de ces accords.</p>
             <p>Seuls comptent les curseurs où vous avez répondu <strong>et</strong> où un document dit de quel côté est la personne. Un curseur passé, ou une position non documentée, ne compte ni pour ni contre.</p>
             <p>Vos sujets prioritaires pèsent plus : {d.reglages.poidsMax} fois plus pour le premier, puis de moins en moins, jusqu&apos;à 1 pour les sujets non classés.</p>
-            <p>En dessous de {d.reglages.minCommunes} curseurs en commun, aucun pourcentage n&apos;est affiché.</p>
+            <p>En dessous de {d.reglages.minCommunes} curseurs en commun, aucun pourcentage n&apos;est affiché. Le nombre de curseurs en commun est écrit à côté de chaque pourcentage.</p>
+            <p>Le quiz ne garde que les questions qui départagent : au moins {d.reglages.minPlaces} des {d.personnes.length} personnes y sont placées, et pas toutes du même côté. Les autres débats restent visibles sur la page <a href="/comparer/#curseurs">Comparer</a>, sans compter ici.</p>
             <p>Limites : {d.questions.length} curseurs ne résument pas un programme. Les candidats qui ont publié un programme détaillé sont placés sur plus de curseurs que les autres. <a href="/methodologie/#quiz">La méthode complète</a></p>
           </div>
         </details>

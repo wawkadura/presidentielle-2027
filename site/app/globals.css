@@ -234,6 +234,8 @@ details[open] > summary::after { content: "–"; }
 .bulletin h3 a:hover { color: var(--c); }
 .bulletin-parti { font-family: var(--f-titre); color: var(--gris); font-size: 0.9rem; margin: 2px 0 0; }
 .bulletin dl, .position dl { margin: 0; }
+.bulletin dd, .position dd { overflow-wrap: anywhere; }
+.option-qui-partis { margin: 6px 0 0; font-family: var(--f-titre); font-size: 0.82rem; color: var(--gris); }
 .bulletin dl > div, .position dl > div { padding: 10px 0; border-bottom: 1px solid #eef1f6; }
 dt { font-size: 0.8rem; font-weight: 700; color: var(--c, var(--gris)); }
 dd { margin: 2px 0 0; font-size: 0.98rem; line-height: 1.5; }
@@ -842,6 +844,8 @@ a.visage:hover img { transform: scale(1.12); }
 .filtre-themes button span { max-width: 15ch; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 .curseurs-liste { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; margin-top: 16px; }
 .curseur-carte { padding: 18px; border: 1.5px solid var(--trait); border-radius: 18px; background: var(--papier); }
+/* Débat montré sur « Comparer » mais pas repris dans le quiz (moins de 6 personnes placées, ou toutes du même côté). */
+.hors-quiz { display: inline-block; margin: 2px 0 8px; padding: 4px 10px; border: 1px dashed var(--trait); border-radius: 8px; font-family: var(--f-titre); font-size: 0.85rem; color: var(--gris); }
 
 .carte-defile { overflow-x: auto; margin: 10px 0; -webkit-overflow-scrolling: touch; }
 .carte-positions { border-collapse: separate; border-spacing: 4px; font-family: var(--f-titre); min-width: 100%; }

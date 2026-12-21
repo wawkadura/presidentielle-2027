@@ -31,6 +31,10 @@
 // Une personne absente d'un curseur n'y est « pas documentée » : ce n'est ni
 // un accord ni un désaccord, et la question ne compte pas pour elle.
 //
+// Toutes les questions sont montrées sur la page « Comparer ». Le quiz ne
+// garde que celles où au moins REGLAGES.minPlaces personnes sont placées, et
+// pas toutes du même côté (calcul fait dans lib/quiz.ts, jamais à la main).
+//
 // `lib/quiz.ts` vérifie chaque preuve à la construction du site : si le nom ou
 // l'extrait a disparu des documents, la construction s'arrête. Il faut alors
 // relire le document et corriger ce fichier, jamais le document.
@@ -182,14 +186,18 @@ export const QUESTIONS = [
 
   // 05 — Éducation et recherche
   {
-    id: "examens", theme: "05", type: "accord", opt: "C",
-    titre: "École : faut-il des examens pour passer d'un niveau à l'autre ?",
-    enonce: "Examen de fin de primaire ou d'entrée au lycée, redoublement, groupes de niveau, fin du collège unique",
+    id: "selection", theme: "05", type: "duel",
+    titre: "École et université : faut-il plus de sélection ?",
+    a: { opt: "C", texte: "Plus de sélection : un examen pour entrer au collège ou au lycée, des universités qui choisissent leurs étudiants" },
+    b: { opt: "E", texte: "Moins de sélection : pas d'examen de passage, université ouverte à tous les bacheliers" },
     positions: [
-      ["Attal", "pour", { fiche: "Il propose un certificat d'études pour entrer au collège et un brevet obligatoire pour entrer au lycée" }],
-      ["Lisnard", "pour", { fiche: "Il propose d'instaurer un examen de passage en sixième (Valeurs actuelles, 18 décembre 2026)" }],
-      ["Retailleau", "pour", { fiche: "Il propose un examen d'entrée en sixième qui détermine l'affectation en groupes de niveau, revus régulièrement, et de tourner la page du collège unique" }],
-      ["Zemmour", "pour", { fiche: "Il propose la fin du collège unique et des examens exigeants à chaque cycle" }],
+      ["Retailleau", "a", { fiche: "Il propose un examen d'entrée en sixième qui détermine l'affectation en groupes de niveau, revus régulièrement, et de tourner la page du collège unique" }],
+      ["Attal", "plutot-a", { fiche: "Il propose un certificat d'études pour entrer au collège et un brevet obligatoire pour entrer au lycée" }, { nuance: "Il veut des examens pour entrer au collège et au lycée ; rien n'est relevé de lui sur la sélection à l'université.", extrait: "Pas de position relevée sur la sélection à l'université ni sur la gratuité des études" }],
+      ["Lisnard", "plutot-a", { fiche: "Il propose d'instaurer un examen de passage en sixième (Valeurs actuelles, 18 décembre 2026)" }, { nuance: "Il veut un examen pour entrer en sixième ; rien n'est relevé de lui sur l'université, hors médecine.", extrait: "pas de position relevée sur l'université hors médecine, le redoublement ou la recherche hors santé" }],
+      ["Philippe", "plutot-a", { fiche: "Sélection à l'université laissée aux universités, avec fermeture des formations à faible taux de diplomation et d'insertion" }, { nuance: "Il laisse les universités choisir leurs étudiants ; rien n'est relevé de lui sur un examen de passage à l'école.", extrait: "Pas de position relevée sur un examen de passage, le redoublement, les groupes de niveau, le libre choix de l'école, la carte scolaire ni la recherche" }],
+      ["Zemmour", "plutot-a", { fiche: "Il propose la fin du collège unique et des examens exigeants à chaque cycle" }, { nuance: "Il veut des examens à chaque cycle ; rien n'est relevé de lui sur l'entrée à l'université.", extrait: "pas de position du candidat relevée sur la recherche, l'entrée à l'université ni le choix de l'école" }],
+      ["Mélenchon", "plutot-b", { fiche: "il propose l'accès sans sélection de tous les bacheliers, le démantèlement de Parcoursup et la gratuité de l'enseignement supérieur de la licence au doctorat" }, { nuance: "Il veut l'université ouverte à tous les bacheliers ; rien n'est relevé de lui sur les examens de passage à l'école.", extrait: "pas de position relevée sur des examens de passage, le redoublement ou les groupes de niveau" }],
+      ["Roussel", "plutot-b", { fiche: "il propose d'abroger Parcoursup et MonMaster : tout bachelier pourrait s'inscrire dans la filière de son choix et tout titulaire d'une licence accéder à un master" }, { nuance: "Il veut que tout bachelier s'inscrive dans la filière de son choix ; rien n'est relevé de lui sur les examens de passage à l'école.", extrait: "sur les examens, le redoublement, la carte scolaire, le libre choix de l'école et la gratuité des études, pas de position du candidat relevée" }],
     ],
   },
   {
@@ -205,18 +213,6 @@ export const QUESTIONS = [
       ["Glucksmann", "plutot-b", { fiche: "il plaide pour appliquer un principe de mixité sociale au privé" }, { nuance: "Il est cité seulement pour la mixité sociale appliquée au privé, pas pour la révision de la carte scolaire.", extrait: "pas de position du candidat relevée sur la carte scolaire" }],
       ["Villepin", "plutot-b", { fiche: "Il écrit que le privé largement financé sur fonds publics doit prendre sa part de la mixité sociale" }, { nuance: "Il veut que le privé prenne sa part de la mixité sociale ; rien n'est relevé sur la carte scolaire.", extrait: "Il écrit que le privé largement financé sur fonds publics doit prendre sa part de la mixité sociale" }],
       ["Mélenchon", "b", { fiche: "il propose d'abroger le « choc des savoirs », une nouvelle carte scolaire contre la ségrégation socio-scolaire et un malus de financement public pour les établissements privés sous contrat qui y contribuent" }],
-    ],
-  },
-  {
-    id: "universite", theme: "05", type: "duel",
-    titre: "L'entrée à l'université",
-    a: { opt: "E", texte: "Sans sélection, études gratuites, fin de Parcoursup" },
-    b: { opt: "E", texte: "Une sélection, laissée aux universités" },
-    positions: [
-      ["Mélenchon", "a", { fiche: "il propose l'accès sans sélection de tous les bacheliers, le démantèlement de Parcoursup et la gratuité de l'enseignement supérieur de la licence au doctorat" }],
-      ["Roussel", "a", { fiche: "il propose d'abroger Parcoursup et MonMaster : tout bachelier pourrait s'inscrire dans la filière de son choix et tout titulaire d'une licence accéder à un master" }],
-      ["Philippe", "b", { fiche: "Sélection à l'université laissée aux universités, avec fermeture des formations à faible taux de diplomation et d'insertion" }],
-      ["Retailleau", "b", { fiche: "Il propose que les universités puissent choisir leurs étudiants sur des critères transparents, par un Parcoursup refondé, et des droits d'inscription d'environ 1 000 € en licence et 2 500 € en master" }],
     ],
   },
 
@@ -273,27 +269,19 @@ export const QUESTIONS = [
 
   // 07 — Sécurité et justice
   {
-    id: "peines", theme: "07", type: "accord", opt: "A",
-    titre: "Faut-il des peines plus dures ?",
-    enonce: "Peines minimales (« peines planchers »), courtes peines de prison dès la première infraction, moins d'aménagements de peine",
+    id: "securite", theme: "07", type: "duel",
+    titre: "Délinquance : punir plus dur, ou prévenir d'abord ?",
+    a: { opt: "A", texte: "Punir plus dur : peines minimales, prison dès la première infraction, moins d'aménagements de peine" },
+    b: { opt: "C", texte: "Prévenir d'abord : police de proximité, éducateurs et médiateurs dans les quartiers" },
     positions: [
-      ["Attal", "pour", { fiche: "Il veut supprimer les remises de peine et les aménagements de peine pour les multirécidivistes, réduire à quatre les types de peines avec des seuils minimaux et instaurer la perpétuité réelle pour les auteurs de viols en série" }],
-      ["Lisnard", "pour", { fiche: "il propose de rétablir les peines planchers pour les récidivistes et les agresseurs des forces de l'ordre (Lyon, 13 décembre 2026)" }],
-      ["Philippe", "pour", { fiche: "Peines planchers rétablies (atteintes aux dépositaires de l'autorité publique, professeurs), peines de prison courtes exécutées dès la première infraction, juge de l'application des peines supprimé" }],
-      ["Retailleau", "pour", { fiche: "Il propose d'inscrire le droit à la sécurité dans la Constitution, ce qui rendrait possibles des peines minimales que les juges devront obligatoirement prononcer pour les infractions les plus graves, l'abaissement de la majorité pénale à quinze ans et la rétention de sûreté pour les terroristes en fin de peine" }],
-      ["Zemmour", "pour", { fiche: "Il propose des peines planchers, une loi anti-casseurs, la fin des aménagements de peine et de l'excuse de minorité" }],
-      ["Villepin", "plutot-pour", { fiche: "Il propose « plus de peine sans exécution », avec des incarcérations courtes systématisées dans des centres à sécurité réduite" }, { nuance: "Il propose aussi des aménagements : semi-liberté et bracelet électronique en complément ; les peines planchers ne sont pas relevées.", extrait: "il propose aussi des places de semi-liberté et le bracelet électronique en complément" }],
-    ],
-  },
-  {
-    id: "police-proximite", theme: "07", type: "accord", opt: "C",
-    titre: "Faut-il développer la police de proximité et la prévention ?",
-    enonce: "Des policiers et gendarmes affectés durablement à un quartier, plus de médiation et d'insertion des jeunes",
-    positions: [
-      ["Mélenchon", "pour", { fiche: "Il propose de rétablir la police de proximité et de démanteler les brigades anticriminalité et les BRAV-M" }],
-      ["Roussel", "pour", { fiche: "Il propose de rétablir la police de proximité, supprimée en 2003, avec des recrutements de policiers, gendarmes et douaniers de proximité et une direction dédiée" }],
-      ["Villepin", "pour", { fiche: "il propose de doubler le nombre de médiateurs sociaux dans les quartiers prioritaires" }],
-      ["Attal", "plutot-pour", { fiche: "Il veut une police municipale armée et formée dans chaque ville de plus de 10 000 habitants" }, { nuance: "Il propose une police municipale armée et des réservistes sur la voie publique, mais aucune position n'est relevée sur la prévention.", extrait: "Pas de position relevée sur la prévention ni sur une affectation durable des policiers dans les quartiers" }],
+      ["Attal", "a", { fiche: "Il veut supprimer les remises de peine et les aménagements de peine pour les multirécidivistes, réduire à quatre les types de peines avec des seuils minimaux et instaurer la perpétuité réelle pour les auteurs de viols en série" }],
+      ["Lisnard", "a", { fiche: "il propose de rétablir les peines planchers pour les récidivistes et les agresseurs des forces de l'ordre (Lyon, 13 décembre 2026)" }],
+      ["Philippe", "a", { fiche: "Peines planchers rétablies (atteintes aux dépositaires de l'autorité publique, professeurs), peines de prison courtes exécutées dès la première infraction, juge de l'application des peines supprimé" }],
+      ["Retailleau", "a", { fiche: "Il propose d'inscrire le droit à la sécurité dans la Constitution, ce qui rendrait possibles des peines minimales que les juges devront obligatoirement prononcer pour les infractions les plus graves, l'abaissement de la majorité pénale à quinze ans et la rétention de sûreté pour les terroristes en fin de peine" }],
+      ["Zemmour", "a", { fiche: "Il propose des peines planchers, une loi anti-casseurs, la fin des aménagements de peine et de l'excuse de minorité" }],
+      ["Villepin", "m", { fiche: "Il propose « plus de peine sans exécution », avec des incarcérations courtes systématisées dans des centres à sécurité réduite" }, { nuance: "Il défend les deux côtés : des peines de prison courtes toujours exécutées, et deux fois plus de médiateurs dans les quartiers.", extrait: "il propose de doubler le nombre de médiateurs sociaux dans les quartiers prioritaires" }],
+      ["Mélenchon", "b", { fiche: "Il propose de rétablir la police de proximité et de démanteler les brigades anticriminalité et les BRAV-M" }],
+      ["Roussel", "b", { fiche: "Il propose de rétablir la police de proximité, supprimée en 2003, avec des recrutements de policiers, gendarmes et douaniers de proximité et une direction dédiée" }],
     ],
   },
 
@@ -389,6 +377,20 @@ export const QUESTIONS = [
       ["Roussel", "b", { fiche: "Il propose que la France sorte de l'OTAN, qu'il juge caduque, et qu'elle arrête de s'aligner sur les États-Unis" }],
     ],
   },
+  {
+    id: "defense", theme: "10", type: "accord", opt: "F",
+    titre: "Faut-il augmenter le budget de l'armée ?",
+    enonce: "Porter les dépenses de défense à 3 % ou 3,5 % de la richesse nationale dans les dix ans, au lieu de les geler",
+    positions: [
+      ["Attal", "pour", { fiche: "Il propose de porter l'effort de défense à 3 % de la richesse nationale en 2032 puis 3,5 % en 2035, et un nouveau Livre blanc de la défense dès 2027" }],
+      ["Lisnard", "pour", { fiche: "Il annonce porter l'effort de défense à 3 % du PIB en trois ans (Lyon, 13 décembre 2026)" }],
+      ["Philippe", "plutot-pour", { fiche: "Loi de programmation militaire « de massification » (soldats, drones tactiques, munitions à l'échelle de 700 000 obus par an) et dissuasion nucléaire préservée et modernisée" }, { nuance: "Il veut une armée plus nombreuse et mieux équipée, mais ne donne ni montant ni part de la richesse nationale.", extrait: "Loi de programmation militaire « de massification »" }],
+      ["Villepin", "plutot-pour", { fiche: "il propose une loi de programmation militaire 2031-2036 visant 3,5 % du PIB pour la défense, sous conditions" }, { nuance: "Il vise 3,5 % de la richesse nationale, mais « sous conditions » et dans une loi qui commence en 2031.", extrait: "visant 3,5 % du PIB pour la défense, sous conditions" }],
+      ["Mélenchon", "plutot-contre", { fiche: "il propose de se retirer immédiatement du commandement intégré de l'OTAN puis, par étapes, de l'organisation, et de rejeter le « tribut » de 5 % du PIB en dépenses de défense" }, { nuance: "Il refuse l'objectif de 5 % fixé par l'OTAN, mais ne dit pas quel budget il veut pour l'armée.", extrait: "pas de position relevée sur le montant de cette contribution ni sur le budget de défense en pourcentage du PIB" }],
+      ["Arthaud", "contre", { fiche: "Elle affirme « pas un euro de plus pour la guerre » et refuse la rallonge de 36 milliards d'euros votée pour l'armée" }],
+      ["Roussel", "contre", { fiche: "il propose de geler les budgets militaires, face à l'objectif de 5 % du PIB de l'OTAN, sans donner de montant" }],
+    ],
+  },
 
   // 11 — Institutions et démocratie
   {
@@ -445,12 +447,17 @@ export const QUESTIONS = [
   },
 ];
 
-// Réglages du calcul de proximité (expliqués sur la page du quiz et sur la page Méthode).
+// Réglages du quiz (expliqués sur la page du quiz et sur la page Méthode).
 export const REGLAGES = {
   // Poids d'un thème : 3 pour la première priorité, 1 pour la dernière et pour les thèmes non classés.
   poidsMax: 3,
+  // Une question n'entre dans le quiz que si au moins 6 des 12 personnes y sont
+  // placées, et pas toutes du même côté. Sinon elle reste sur la page
+  // « Comparer », mais ne compte pas dans le résultat. La règle s'applique
+  // toute seule, à chaque mise à jour des documents.
+  minPlaces: 6,
   // Nombre de questions en commun en dessous duquel on n'affiche pas de proximité.
-  minCommunes: 5,
+  minCommunes: 6,
   // Nombre de réponses à partir duquel le résultat est proposé.
   minReponses: 8,
 };

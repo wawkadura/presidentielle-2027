@@ -9,7 +9,7 @@
 | 1 | SRC-0322 | Fiche thématique 12 — Numérique et intelligence artificielle | NA | B | 2026-12-12 |
 | 2 | SRC-0701 | Recueil — Thème 12 — Numérique et intelligence artificielle : note du Trésor, Panorama de l'ANSSI, rapport de la Cour des comptes, loi n° 2026-813 | NA | A | 2026-12-12 |
 
-<<<<< DÉBUT FICHE SRC-0322 · fichier du corpus : 30-themes/A_FICHE_NA_NUMERIQUE_NA_2026-12-12_B_v3_Fiche-thematique-12-numerique-ia.md >>>>>
+<<<<< DÉBUT FICHE SRC-0322 · fichier du corpus : 30-themes/A_FICHE_NA_NUMERIQUE_NA_2026-12-12_B_v4_Fiche-thematique-12-numerique-ia.md >>>>>
 ---
 id: SRC-0322
 titre: "Fiche thématique 12 — Numérique et intelligence artificielle"
@@ -24,13 +24,14 @@ auteur_ou_institution: "Projet présidentielle 2027 (synthèse)"
 date_des_donnees: "1995 à 2026 (dernier point : 30 septembre 2026 pour la fibre ; 10 décembre 2026 pour la loi de transposition de NIS2)"
 date_de_collecte: 2026-12-12
 fiabilite: B
-version: 3
+version: 4
 statut: synthèse du projet
-sources_utilisees: [SRC-0003, SRC-0004, SRC-0012, SRC-0044, SRC-0053, SRC-0151, SRC-0152, SRC-0153, SRC-0154, SRC-0251, SRC-0253, SRC-0302, SRC-0619, SRC-0701, SRC-0430, SRC-0431, SRC-0432, SRC-0433, SRC-0434, SRC-0435, SRC-0436, SRC-0437, SRC-0438, SRC-0439, SRC-0792]
+sources_utilisees: [SRC-0003, SRC-0004, SRC-0012, SRC-0044, SRC-0053, SRC-0151, SRC-0152, SRC-0153, SRC-0154, SRC-0251, SRC-0253, SRC-0302, SRC-0430, SRC-0431, SRC-0432, SRC-0433, SRC-0434, SRC-0435, SRC-0436, SRC-0437, SRC-0438, SRC-0439, SRC-0440, SRC-0619, SRC-0701, SRC-0792, SRC-0793, SRC-0794, SRC-0795, SRC-0796, SRC-0797, SRC-0798, SRC-0799, SRC-0800, SRC-0801, SRC-0802, SRC-0803, SRC-0804, SRC-0805]
 confiance: "élevée pour le calendrier des textes européens et les séries d'équipement et d'usage ; moyenne pour les chiffres de cybersécurité (lus dans le Panorama de l'ANSSI, qui ne couvre que les événements connus de l'Agence) et les positions des personnes suivies (programmes incomplets) ; faible pour les effets de l'IA sur l'emploi (aucune mesure dans le corpus)"
-date_de_mise_a_jour: 2026-12-13
+date_de_mise_a_jour: 2026-12-21
 modifications_v2: "Corrige le taux de 35 % des crédits de la stratégie IA : 35 % des crédits engagés (289 sur 830 M€), non 35 % de 1,1 Md€ (Cour des comptes, p. 36, SRC-0701). Chiffres ANSSI et loi n° 2026-813 relus à la source (SRC-0701) ; position de Glucksmann corrigée (Horizon Europe : proposition du parti, SRC-0619) ; source de Lisnard : site du parti (SRC-0620)."
 modifications_v3: "Ligne d'Édouard Philippe de la section 7 reprise du livret du volume 1 lu dans SRC-0792 (IA, calcul et réseaux sociaux), à la place du site de campagne et de la presse."
+modifications_v4: "« Qui la défend » (section 6) refait pour chaque option à partir de la matrice des positions version 6 (SRC-0440) et des relevés de programmes SRC-0793 à SRC-0805 : une personne n'est nommée que si sa position relevée dit ce que dit l'option (phrase de la matrice ou ligne de son relevé de programme) ; un texte du parti seul est signalé à part et ne fait pas de la personne un défenseur de l'option (choix D-22 et D-23). Tableau de la section 7 refait pour les douze personnes, avec la provenance de chaque position."
 ---
 
 # Fiche thématique 12 — Numérique et intelligence artificielle
@@ -137,7 +138,7 @@ Les cinq options sont présentées dans un ordre sans signification. Elles se co
 ### Option A — Investir massivement dans l'IA et la puissance de calcul
 
 - **Ce que c'est** : financer la recherche, les centres de calcul et les entreprises de l'IA, à l'échelle nationale ou européenne ; ou garder la trajectoire actuelle.
-- **Qui la défend** : plan « France 2040 » de 200 Md€, moitié public, et puissance de calcul européenne multipliée par sept pour Gabriel Attal (SRC-0430) ; mise en commun d'équipes de recherche et de capacités de calcul européennes, avec des investissements coordonnés, pour Raphaël Glucksmann (Toute l'Europe, 8 décembre 2026, SRC-0619 ; le doublement d'Horizon Europe pour l'IA vient de la feuille de route « Acte I » de Place publique, juin 2025, et n'est pas repris comme engagement du candidat) ; « zones d'accélération de l'IA » pour Édouard Philippe ([H20]) ; consortium européen de modèles pour Dominique de Villepin ([H23]) ; mission nationale de maîtrise de l'IA pour Jean-Luc Mélenchon ([H22]) ; champions français et européens pour Les Républicains ([H24]).
+- **Qui la défend** : Gabriel Attal (plan « France 2040 » de 200 Md€ pour l'IA d'ici 2040, à parité entre public et privé ; puissance de calcul européenne multipliée par sept, SRC-0794) ; Raphaël Glucksmann (plan européen pour l'IA, des puces au cloud, de l'énergie aux compétences, avec une « Ceca de la tech et de l'IA », SRC-0796) ; Marine Le Pen (IA « souveraine » ; centre de données de 250 mégawatts loué par la Caisse des dépôts, SRC-0797) ; Édouard Philippe (« zones d'accélération de l'IA », plan « Horizon 2050 » succédant à France 2030, SRC-0800) ; Dominique de Villepin (consortium européen de modèles d'IA, 1 Md€ par membre, SRC-0803) ; champions français et européens pour Les Républicains ([H24]). Texte de parti, pas du candidat : Debout la France, que préside Nicolas Dupont-Aignan (fonds souverain d'IA de « plusieurs milliards d'euros », SRC-0795).
 - **Arguments pour** : 18 % des entreprises françaises utilisent l'IA, contre 26 % en Allemagne ([H8]) ; dépense de recherche sous la moyenne de l'UE (SRC-0251).
 - **Objections** : coût public sans chiffrage indépendant ; au 30 juin 2025, 289 M€ payés, soit 35 % des crédits engagés (830 M€) et environ 27 % du budget programmé (Cour des comptes, p. 36, SRC-0701 ; le taux de 27 % est un calcul du recueil).
 - **Évaluations publiées** : Cour des comptes, 19 novembre 2025, rapport lu (SRC-0701) : avancées en recherche, diffusion jugée insuffisante dans l'économie et les services publics ; création proposée d'un secrétariat général à l'IA. Première phase 2018-2022 : environ 1,3 Md€ de moyens de l'État, suivi lacunaire (montant reconstitué par la Cour) ; deuxième phase 2023-2025 : 1,1 Md€ (1 055 M€) programmés, un tiers de moins que l'annonce de novembre 2021 (2,1 Md€ au total, dont 1,5 Md€ de l'État).
@@ -146,7 +147,7 @@ Les cinq options sont présentées dans un ordre sans signification. Elles se co
 ### Option B — Réglementer l'IA : appliquer, renforcer ou alléger le règlement européen
 
 - **Ce que c'est** : le règlement européen classe les usages par risque et s'applique par étapes jusqu'au 2 août 2028 ([H1]). Options : y ajouter des règles nationales, demander son allègement à l'Union, ou l'appliquer tel quel.
-- **Qui la défend** : autorité nationale autorisant les systèmes à haut risque et interdiction des IA simulant une relation affective pour Jean-Luc Mélenchon ([H22]) ; autorité de sûreté de l'IA pour Dominique de Villepin ([H23]) ; simplification du cadre européen pour Édouard Philippe ([H20]) ; levée des « verrous réglementaires » pour Les Républicains ([H24]) ; agence internationale et règles communes pour Gabriel Attal (SRC-0430).
+- **Qui la défend** : autorité nationale et interdiction de certains usages pour Jean-Luc Mélenchon (autorité nationale de l'IA délivrant une autorisation de mise sur le marché aux systèmes à haut risque ; interdiction de l'identification biométrique, de la police prédictive et de la notation pour crédits et assurances, SRC-0799) ; autorité de sûreté de l'IA pour Dominique de Villepin (évaluation indépendante avant déploiement, signalement des incidents graves, règles de responsabilité, SRC-0803) ; révision du règlement européen pour Gabriel Attal (réviser en profondeur l'AI Act pour libérer les innovateurs ; régulation internationale et agence internationale de l'IA, SRC-0794) ; simplification du cadre européen pour Édouard Philippe (simplifier le cadre juridique européen de l'IA, sans renoncer à une régulation éthique et protectrice des enfants, SRC-0800) ; dérogation expérimentale pour Bruno Retailleau (la France n'imposera jamais plus que ce que l'Europe exige, régime de dérogation de trois ans au RGPD et à l'AI Act pour des projets stratégiques, SRC-0801) ; levée des « verrous réglementaires » pour Les Républicains ([H24]). Texte de parti, pas du candidat : Debout la France, que préside Nicolas Dupont-Aignan (agence nationale de l'éthique et de la sécurité des IA, SRC-0795).
 - **Arguments pour** : protection des droits, pour renforcer ; compétitivité des entreprises, pour alléger.
 - **Objections** : un règlement limite les ajouts nationaux ; l'allègement exige une majorité au Conseil et au Parlement européen.
 - **Évaluations publiées** : aucune évaluation des effets du règlement relevée. L'omnibus de 2026 a reporté les obligations à haut risque au 2 décembre 2027 et ajouté une neuvième interdiction, applicable le 2 décembre 2026 ([H1]).
@@ -155,7 +156,7 @@ Les cinq options sont présentées dans un ordre sans signification. Elles se co
 ### Option C — Souveraineté : cloud, préférence européenne, concurrence et cybersécurité
 
 - **Ce que c'est** : réserver une part de la commande publique ou des données publiques à des fournisseurs européens ou publics ; appliquer le DMA aux contrôleurs d'accès ; renforcer la cybersécurité ; ou laisser les acheteurs choisir.
-- **Qui la défend** : « Buy European First » dans la commande publique pour Les Républicains ([H24]) ; « Buy European Tech Act » et « Bouclier Cyber » pour Édouard Philippe ([H20]) ; cloud public, droit au chiffrement dans la Constitution et moratoire sur les centres de données non souverains pour Jean-Luc Mélenchon ([H22]) ; commande publique plutôt que subventions pour Gabriel Attal (SRC-0430) ; euro numérique et préférence aux producteurs européens dans certains marchés publics, notamment numériques, pour Raphaël Glucksmann (SRC-0619, SRC-0431).
+- **Qui la défend** : « Buy European First » dans la commande publique pour Les Républicains ([H24]) ; « Buy European First » pour l'IA et le numérique, fonctions régaliennes et couches critiques, pour Bruno Retailleau (SRC-0801) ; préférence aux producteurs européens dans la commande publique pour Raphaël Glucksmann (soutien à l'euro numérique, SRC-0796) ; cloud public pour Jean-Luc Mélenchon (moratoire sur les centres de données non souverains, cloud public, SRC-0799) ; commande publique pour Gabriel Attal (six filières stratégiques, dont l'IA et le quantique, planifiées sur dix ans par la commande publique, SRC-0794) ; cybersécurité pour Édouard Philippe (« Bouclier Cyber » contre les cyberattaques et la désinformation, SRC-0800). Texte de parti, pas du candidat : Debout la France, que préside Nicolas Dupont-Aignan (cloud souverain, SRC-0795) ; Parti communiste français, parti de Fabien Roussel (pôle public du numérique fondé sur le logiciel libre, SRC-0802).
 - **Arguments pour** : dépendance à des fournisseurs extérieurs ; 1 366 incidents traités par l'ANSSI en 2025 (chiffre non représentatif de l'ensemble des attaques en France, selon l'ANSSI ; SRC-0701).
 - **Objections** : coût pour les acheteurs publics ; règles du marché intérieur et de la commande publique, non relues.
 - **Évaluations publiées** : aucune relevée. La transposition de NIS2 arrive avec plus de deux ans de retard ([H5]).
@@ -164,7 +165,7 @@ Les cinq options sont présentées dans un ordre sans signification. Elles se co
 ### Option D — Protéger les mineurs en ligne : interdiction nationale, vérification de l'âge ou cadre européen
 
 - **Ce que c'est** : interdire les réseaux sociaux avant un âge donné, imposer une vérification de l'âge, ou s'en remettre au cadre européen, qui couvre déjà la protection des mineurs ([H2]).
-- **Qui la défend** : interdiction avant 15 ans par référendum, âge vérifié par des tiers, pour Gabriel Attal (SRC-0430) ; réécriture de la loi de 2026 par un groupe transpartisan et téléphone interdit de l'école au lycée pour Édouard Philippe ([H21]) ; pouvoir de suspension de contenus pour l'Arcom et exposition « graduée » des enfants à l'IA pour Dominique de Villepin ([H23]). Éric Zemmour s'oppose à une « censure » des réseaux sociaux ([H27]).
+- **Qui la défend** : interdiction nationale pour Gabriel Attal (interdire les réseaux sociaux aux moins de quinze ans par référendum, couvre-feu numérique de 15 à 18 ans, SRC-0794) ; limites d'âge pour Édouard Philippe (« loi Évin des écrans » : téléphone sans réseaux sociaux dès 13 ans, réseaux « sûrs » dès 15 ans ; téléphone portable interdit de l'école primaire au lycée, SRC-0800) ; pouvoirs du régulateur pour Dominique de Villepin (compétences de l'Arcom étendues à la suspension de contenus de plateformes, exposition graduée des enfants à l'IA, SRC-0803). Aucune personne suivie ne se réclame, dans les textes relevés, du seul cadre européen.
 - **Arguments pour** : la santé des enfants, motif de la loi de 2026 ([H19]).
 - **Objections** : loi de 2023 non appliquée ([H13]) ; interdiction de 2026 censurée ([H15]).
 - **Évaluations publiées** : décision 2026-911 DC ([H15]) ; selon l'AFP, un comité d'experts européen recommande un seuil de 13 ans, les États restant libres d'aller plus loin ([H19]).
@@ -173,7 +174,7 @@ Les cinq options sont présentées dans un ordre sans signification. Elles se co
 ### Option E — Emploi, compétences et IA dans l'État
 
 - **Ce que c'est** : former actifs et agents publics, accompagner les métiers exposés, utiliser l'IA pour réduire les coûts de l'administration, ou taxer certains usages.
-- **Qui la défend** : « droit à la reconversion » et 100 000 ingénieurs formés par an pour Édouard Philippe ([H20]), qui compte aussi sur l'IA pour supprimer 250 000 postes de fonctionnaires ([H28]) ; tous les salariés formés à l'IA pour Gabriel Attal (SRC-0430) ; 5 Md€ de gains de productivité de l'État pour Éric Zemmour ([H26]) ; formation des fonctionnaires et CSG sur les consommations d'IA des entreprises pour Dominique de Villepin ([H23]) ; IA qui assiste sans remplacer, avec les syndicats, pour Jean-Luc Mélenchon ([H22]).
+- **Qui la défend** : formation et accompagnement des métiers exposés pour Nathalie Arthaud (réduire les horaires de tous sans licencier et en maintenant les salaires si l'IA fait une partie des tâches, SRC-0793), Gabriel Attal (former 20 millions de salariés à l'IA, SRC-0794), Jean-Luc Mélenchon (concertation pour des modèles qui assistent plutôt que surveillent ou remplacent les travailleurs, SRC-0799) et Édouard Philippe (100 000 ingénieurs formés par an, SRC-0800) ; IA dans l'administration pour Marine Le Pen (IA pour améliorer les politiques publiques et faire des économies, formation par la loi Astier face à l'impact de l'IA sur l'emploi, SRC-0797), David Lisnard (IA pour réduire les tâches bureaucratiques et redéployer les agents publics, SRC-0798) et Bruno Retailleau (assistant IA sécurisé pour chaque agent public, équivalent de 300 000 emplois à temps plein rendus aux services publics d'ici 2032, environ 15 Md€ par an à terme, SRC-0801) ; taxe sur certains usages pour Dominique de Villepin (allocation universelle de tokens imposée aux fournisseurs de modèles, CSG sur les consommations de tokens des entreprises, SRC-0803). Texte de parti, pas du candidat : Reconquête, parti d'Éric Zemmour (5 Md€ de gains de productivité de l'État grâce à l'IA, SRC-0804).
 - **Arguments pour** : gains de temps dans l'administration ; 34 % des personnes sans compétences numériques de base (SRC-0253).
 - **Objections** : gains différés ; craintes pour l'emploi.
 - **Évaluations publiées** : inspections générales des finances, des affaires sociales et de l'administration, avril 2026 : un agent public sur cinq « sensiblement exposé » en théorie, soit 1 à 1,2 million d'agents selon la presse ([H11]) ; gains après une phase d'apprentissage ([H10]).
@@ -181,20 +182,22 @@ Les cinq options sont présentées dans un ordre sans signification. Elles se co
 
 ## 7. Positions des personnes suivies
 
-La plupart des programmes pour 2027 ne sont pas publiés au 12 décembre 2026. Le tableau ne déduit rien de l'étiquette partisane. Les chiffrages sont ceux des intéressés.
+État au 21 décembre 2026, tiré de la matrice des positions (SRC-0440, version 6), elle-même tirée des relevés de programmes faits à la source les 20 et 21 décembre 2026 (SRC-0793 à SRC-0805). Le tableau donne la mesure mise en avant par chaque personne ; la position complète est dans la matrice et dans le dossier de la personne. Il ne déduit rien de l'étiquette partisane. Les chiffrages sont ceux des intéressés. « Texte du parti » : le texte est publié par le parti, ce n'est pas un engagement du candidat.
 
-| Personne | Position (1 à 2 lignes) | Source primaire | Date |
-|---|---|---|---|
-| Attal | Plan « France 2040 » de 200 Md€ pour l'IA ; réseaux sociaux interdits avant 15 ans par référendum ; formation de tous les salariés | Programme en ligne (SRC-0430) | lu le 11 décembre 2026 |
-| Glucksmann | Équipes de recherche et capacités de calcul européennes mises en commun, investissements coordonnés, lancement possible par un groupe d'États ; euro numérique contre la dépendance aux réseaux de paiement américains ; préférence européenne dans certains marchés publics numériques. Le doublement d'Horizon Europe pour l'IA est dans la feuille de route « Acte I » de Place publique (juin 2025), non repris comme engagement du candidat | Pas de programme complet publié ; Toute l'Europe, 8 décembre 2026 (SRC-0619) | 8 décembre 2026 |
-| Le Pen | Pas de position publiée relevée au 12 décembre 2026 | Sans objet (SRC-0432) | — |
-| Lisnard | Architecture numérique de l'action publique ; filières en IA et cybersécurité | Site de Nouvelle Énergie, le parti qu'il préside ([H25]) ; le site de campagne est en page d'attente (SRC-0433) | non daté |
-| Mélenchon | Cloud public ; droit au chiffrement constitutionnel ; autorité nationale d'autorisation des IA à haut risque ; moratoire sur les centres de données non souverains | « L'Avenir en commun » ([H22], SRC-0434) | édition 2027 |
-| Philippe | Zones d'accélération de l'IA ; 100 000 ingénieurs par an ; plan « Horizon 2050 » ; pacte européen de puissance numérique ; loi sur les réseaux sociaux réécrite ; cadre européen de l'IA simplifié (site de campagne [H20]) | Livret « Croire en nous », volume 1 (SRC-0792, N°29, N°114, N°115, N°118, p. 5) | PDF du 16 novembre 2026 ; présenté le 18 novembre 2026 |
-| Retailleau | « Buy European First », données souveraines, IA dans l'État et la défense | Site des Républicains, qu'il préside ([H24], SRC-0436) | non daté |
-| Roussel | Pas de position publiée relevée au 12 décembre 2026 | « En 20 mesures » (SRC-0437) | non daté |
-| Villepin | Consortium européen de modèles ; autorité de sûreté de l'IA ; CSG sur les consommations d'IA ; exposition graduée des enfants à l'IA | « Réussir à nouveau » ([H23]) | non daté |
-| Zemmour | 5 Md€ de gains de productivité par l'IA dans l'État ; opposition à une « censure » des réseaux sociaux | Site budgétaire ([H26]) ; message reproduit sur le site du parti ([H27]) | site non daté ; message du 8 décembre 2026 |
+| Personne | Mesure mise en avant | D'où on la connaît | Source | Date |
+|---|---|---|---|---|
+| Nathalie Arthaud | — | déclaration publique | SRC-0793 | 2026-09-26 |
+| Gabriel Attal | Plan « France 2040 » pour l'IA | programme publié | SRC-0794 ; SRC-0805 | 2026-12-02 (livret) ; pages du site publiées du 2026-05-23 au 2026-12-02 |
+| Nicolas Dupont-Aignan | — | texte du parti, pas du candidat | SRC-0795 | 2026-11-25 (page du parti) ; 2026-09-19 |
+| Raphaël Glucksmann | Plan européen pour l'intelligence artificielle | presse seule | SRC-0796 ; SRC-0619 ; SRC-0431 | 2026-12-08 ; 2026-11-09 |
+| Marine Le Pen | Centres de données : un centre de 250 MW loué pour 1 GW construit | presse seule | SRC-0797 ; SRC-0432 | 2026-12-04 |
+| David Lisnard | Intelligence artificielle et robotique au cœur du projet | déclaration publique | SRC-0798 ; SRC-0433 | 2026-12-13 ; 2026-12-02 |
+| Jean-Luc Mélenchon | Autorité nationale de l'IA | programme publié | SRC-0799, SRC-0434 | édition 2027 (parue le 2026-11-06) |
+| Édouard Philippe | Zones d'accélération de l'IA | programme publié | SRC-0800 ; SRC-0792 | 2026-11-16 (PDF du livret) ; 2026-11-18 (site) |
+| Bruno Retailleau | Dérogation expérimentale de trois ans au RGPD et à l'AI Act, et 300 000 emplois publics rendus par l'IA | programme publié | SRC-0801 | 2026-10-15 ; 2026-11-23 |
+| Fabien Roussel | Aucune mesure du candidat relevée (parti : pôle public du numérique) | texte du parti, pas du candidat | SRC-0802 | 2026-07 (texte du parti) ; 2026-12-14 |
+| Dominique de Villepin | Autorité de sûreté de l'IA | programme publié | SRC-0803 ; SRC-0438 | non daté (lu le 2026-12-21) |
+| Éric Zemmour | Pas de position du candidat relevée ; un texte du parti existe (voir la matrice) | texte du parti, pas du candidat | SRC-0804 ; SRC-0439 | non daté (lu le 2026-12-21) |
 
 ## 8. Questions à se poser pour comparer des propositions
 
@@ -224,6 +227,8 @@ La plupart des programmes pour 2027 ne sont pas publiés au 12 décembre 2026. L
 ## 10. Sources
 
 Corpus : SRC-0003, SRC-0004 (compétences) ; SRC-0012 (Arcom, plateformes, règlement sur l'IA) ; SRC-0044 (censures) ; SRC-0053 (assistants d'IA et vote) ; SRC-0151 à SRC-0154 (bilans, section 4) ; SRC-0251 (recherche) ; SRC-0253 (Europe et numérique) ; SRC-0302 (préoccupations) ; SRC-0701 (recueil : Cour des comptes sur la stratégie IA, ANSSI, loi n° 2026-813, relevé de la note du Trésor) ; SRC-0619 (Toute l'Europe, Glucksmann) ; SRC-0430 à SRC-0439 (dossiers de personnes).
+
+Relevés de programmes faits à la source les 20 et 21 décembre 2026, utilisés pour « Qui la défend » (section 6) et pour la section 7 : SRC-0793 à SRC-0805 ; matrice des positions, version 6 (SRC-0440). Les renvois [H…] ci-dessous qui visaient d'anciennes pages de campagne ne sont plus cités dans la section 6.
 
 Hors corpus, lues le 12 décembre 2026 sauf mention :
 
@@ -272,7 +277,7 @@ Le programme en ligne de Gabriel Attal (https://attalpresident.fr/programme) est
 
 - Trésor-Éco, « L'intelligence artificielle : quels effets sur l'emploi ? », 30 juin 2026 : https://www.tresor.economie.gouv.fr/Articles/2026/06/30/l-intelligence-artificielle-quels-effets-sur-l-emploi — part des emplois exposés, effet net estimé.
 - Légifrance, loi n° 2026-813 du 24 août 2026 : lue (SRC-0701) ; le contenu de l'article 1 censuré n'y est pas reproduit (décision n° 2026-911 DC à lire).
-<<<<< FIN FICHE SRC-0322 · 30-themes/A_FICHE_NA_NUMERIQUE_NA_2026-12-12_B_v3_Fiche-thematique-12-numerique-ia.md >>>>>
+<<<<< FIN FICHE SRC-0322 · 30-themes/A_FICHE_NA_NUMERIQUE_NA_2026-12-12_B_v4_Fiche-thematique-12-numerique-ia.md >>>>>
 
 <<<<< DÉBUT FICHE SRC-0701 · fichier du corpus : 30-themes/A_INST_NA_NUMERIQUE_NA_2026-12-12_A_v1_Recueil-theme-12-Tresor-ANSSI-Cour-des-comptes-IA-et-loi-2026-813.md >>>>>
 ---

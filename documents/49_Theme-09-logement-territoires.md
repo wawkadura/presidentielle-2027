@@ -10,7 +10,7 @@
 | 2 | SRC-0648 | Recueil — Thème 09 : Cour des comptes, attributions de logements sociaux (rapport public annuel 2026) et encadrement des loyers (octobre 2026) | NA | A | 2026-10-14 |
 | 3 | SRC-0649 | Recueil — Thème 09 : Institut des politiques publiques, effets de l'encadrement des loyers (note n° 125, mai 2026) | NA | B | 2026-05-01 |
 
-<<<<< DÉBUT FICHE SRC-0319 · fichier du corpus : 30-themes/A_FICHE_NA_LOGEMENT_NA_2026-12-12_B_v3_Fiche-thematique-09-logement-territoires.md >>>>>
+<<<<< DÉBUT FICHE SRC-0319 · fichier du corpus : 30-themes/A_FICHE_NA_LOGEMENT_NA_2026-12-12_B_v4_Fiche-thematique-09-logement-territoires.md >>>>>
 ---
 id: SRC-0319
 titre: "Fiche thématique 09 — Logement et territoires"
@@ -25,13 +25,14 @@ auteur_ou_institution: "Projet présidentielle 2027 (synthèse)"
 date_des_donnees: "1995 à 2026 (dernier point : octobre 2026 pour les logements commencés et autorisés)"
 date_de_collecte: 2026-12-12
 fiabilite: B
-version: 3
+version: 4
 statut: synthèse du projet
-sources_utilisees: [SRC-0001, SRC-0003, SRC-0004, SRC-0020, SRC-0043, SRC-0104, SRC-0113, SRC-0151, SRC-0152, SRC-0153, SRC-0154, SRC-0222, SRC-0300, SRC-0302, SRC-0613, SRC-0641, SRC-0648, SRC-0649, SRC-0430, SRC-0431, SRC-0432, SRC-0433, SRC-0434, SRC-0435, SRC-0436, SRC-0437, SRC-0438, SRC-0439, SRC-0792]
+sources_utilisees: [SRC-0001, SRC-0003, SRC-0004, SRC-0020, SRC-0043, SRC-0104, SRC-0113, SRC-0151, SRC-0152, SRC-0153, SRC-0154, SRC-0222, SRC-0300, SRC-0302, SRC-0430, SRC-0431, SRC-0432, SRC-0433, SRC-0434, SRC-0435, SRC-0436, SRC-0437, SRC-0438, SRC-0439, SRC-0440, SRC-0613, SRC-0641, SRC-0648, SRC-0649, SRC-0792, SRC-0793, SRC-0794, SRC-0795, SRC-0796, SRC-0797, SRC-0798, SRC-0799, SRC-0800, SRC-0801, SRC-0802, SRC-0803, SRC-0804, SRC-0805]
 confiance: "élevée pour la construction, les prix et les loyers ; moyenne pour le logement social (séries non lues après 2022) et le sans-abrisme (champs différents) ; faible pour les territoires (aucun indicateur d'accès aux services publics dans le corpus) ; moyenne pour les positions des personnes suivies"
-date_de_mise_a_jour: 2026-12-13
+date_de_mise_a_jour: 2026-12-21
 modifications_v2: "Corrige deux erreurs : à Paris, l'essentiel des gains de l'encadrement des loyers va aux déciles 7 à 10, et non aux 30 % les plus aisés (SRC-0649) ; coût de 181 M€ par an et non 200 M€. Ajoute les séries de demandes de logement social et de parc (SRC-0641, SRC-0648), le rapport IGF-Igedd (SRC-0613) et l'évaluation de la Cour des comptes (SRC-0648)."
 modifications_v3: "Ligne d'Édouard Philippe de la section 7 reprise du livret du volume 1 lu dans SRC-0792 (objectif de construction, frais de notaire et moratoire normatif), à la place du site de campagne et de la presse."
+modifications_v4: "« Qui la défend » (section 6) refait pour chaque option à partir de la matrice des positions version 6 (SRC-0440) et des relevés de programmes SRC-0793 à SRC-0805 : une personne n'est nommée que si sa position relevée dit ce que dit l'option (phrase de la matrice ou ligne de son relevé de programme) ; un texte du parti seul est signalé à part et ne fait pas de la personne un défenseur de l'option (choix D-22 et D-23). Tableau de la section 7 refait pour les douze personnes, avec la provenance de chaque position."
 ---
 
 # Fiche thématique 09 — Logement et territoires
@@ -142,7 +143,7 @@ Les cinq options sont présentées dans un ordre sans signification. Elles se co
 ### Option A — Construire davantage par l'investissement public et le logement social
 
 - **Ce que c'est** : programmes pluriannuels de construction financés ou garantis par l'État, hausse des aides à la pierre, organisme public de financement.
-- **Qui la défend** : Jean-Luc Mélenchon (200 000 logements publics par an, SRC-0434) ; Fabien Roussel (2 millions de logements en cinq ans, dont 200 000 sociaux par an, 15 Md€ d'aides par an, [H9]) ; Dominique de Villepin (Banque publique du logement, [H10]) ; Gabriel Attal (loi de programmation du logement sur cinq ans, [H15]).
+- **Qui la défend** : Gabriel Attal (Banque nationale pour le logement où l'État achète une partie du logement avec l'acquéreur, loi de programmation du logement sur cinq ans, SRC-0794) ; Jean-Luc Mélenchon (200 000 logements publics par an et 30 000 logements pour jeunes pendant cinq ans, SRC-0799) ; Fabien Roussel (2 millions de logements en cinq ans, dont 200 000 sociaux par an, retour de 15 Md€ par an d'aides de l'État à la construction, « loi SRU 2 », SRC-0802) ; Dominique de Villepin (500 000 logements par an, dont 100 000 sociaux, Banque publique du logement, foncières publiques régionales de 10 Md€, SRC-0803).
 - **Arguments pour** : 2,8 millions de demandes de logement social fin 2024 (SRC-0648) ; taux de rotation des locataires du parc social de 7 % en 2024, contre 12,5 % en 1999 (SRC-0648) ; logements sociaux financés passés de 143 342 en 2010 à 106 112 en 2022 (SRC-0222).
 - **Objections** : le coût s'ajoute à un déficit de 5,1 % du PIB (SRC-0104) ; le foncier, les délais d'urbanisme et la capacité des entreprises limitent le rythme de construction.
 - **Évaluations publiées** : la Cour des comptes (rapport public annuel 2026, SRC-0648) décrit une offre sociale « limitée et segmentée » et une faible rotation des occupants. Le rapport IGF-Igedd du 4 août 2026, résumé par Vie publique le 11 août 2026 (SRC-0613), juge les dépenses publiques en faveur du logement social peu efficaces : 14,8 Md€ par an (8,9 Md€ de l'État, 3,7 Md€ des collectivités), dont 7 Md€ d'aides personnalisées au logement et 7,1 Md€ d'aide à l'investissement ; il chiffre trois scénarios d'économies à 0,9, 1,85 et 3 Md€.
@@ -151,7 +152,7 @@ Les cinq options sont présentées dans un ordre sans signification. Elles se co
 ### Option B — Stimuler l'offre privée et l'accession à la propriété
 
 - **Ce que c'est** : alléger les normes, créer un statut fiscal du bailleur privé, réduire les droits payés à l'achat, intéresser les communes à la construction.
-- **Qui la défend** : Édouard Philippe (4 millions de logements en dix ans, frais de notaire supprimés pour un premier achat avant 35 ans, moratoire de cinq ans sur les normes, TVA des logements neufs affectée aux maires, [H8]) ; Bruno Retailleau (statut du bailleur privé, [H13]) ; Dominique de Villepin (production du parc privé, [H10]).
+- **Qui la défend** : Gabriel Attal (réformer le statut du bailleur privé, simplifier les normes de construction, supprimer pendant deux ans l'impôt sur la plus-value à la vente d'un logement, SRC-0794) ; David Lisnard (accès à la propriété présenté comme un axe de son projet pour les nouvelles générations, SRC-0798) ; Édouard Philippe (4 millions de logements en dix ans, droits de mutation supprimés pour le premier achat des moins de 35 ans, moratoire de cinq ans sur les normes de construction, TVA des logements neufs affectée à la commune qui construit, SRC-0800) ; Bruno Retailleau (9 000 € de TVA par logement neuf versés aux communes, statut du bailleur privé avec amortissement de 4 % par an, gel des normes de construction pendant dix ans, SRC-0801) ; Fabien Roussel (un million de logements dans le privé, avec des prêts à taux zéro, SRC-0802) ; Dominique de Villepin (statut unique du bailleur privé avec amortissement fiscal des travaux, garantie locative universelle, SRC-0803). Texte de parti, pas du candidat : Debout la France, que préside Nicolas Dupont-Aignan (trois Français sur quatre propriétaires en 20 ans, prêt à taux zéro élargi, SRC-0795).
 - **Arguments pour** : l'investissement en logements neufs recule de 14,4 % en 2025 ([H2]) ; les autorisations sont passées de 602 400 en 2006 à 328 500 en 2024 (SRC-0222).
 - **Objections** : les avantages fiscaux réduisent les recettes et peuvent profiter à des achats qui auraient eu lieu sans eux ; un moratoire sur les normes touche aussi la sécurité et l'accessibilité.
 - **Évaluations publiées** : aucune évaluation des dispositifs annoncés n'a été lue ; les évaluations des anciennes aides à l'investissement locatif ne figurent pas dans le corpus.
@@ -160,7 +161,7 @@ Les cinq options sont présentées dans un ordre sans signification. Elles se co
 ### Option C — Réguler les loyers et l'usage du parc existant
 
 - **Ce que c'est** : plafonner ou geler les loyers, réquisitionner des logements vides, limiter les locations touristiques de courte durée.
-- **Qui la défend** : Jean-Luc Mélenchon (gel puis encadrement des loyers, SRC-0434) ; Fabien Roussel (encadrement, réquisition, 1 million de logements vacants remis sur le marché, compensation des locations touristiques, [H9]).
+- **Qui la défend** : Jean-Luc Mélenchon (gel des loyers puis encadrement partout, à la baisse dans les grandes villes, réquisition des logements vides, taxe sur les logements vacants, meublés touristiques limités à 60 jours par an, SRC-0799) ; Fabien Roussel (1 million de logements inoccupés remis sur le marché, loi de réquisition des logements vides, encadrement des locations touristiques, encadrement des loyers dans les zones tendues, SRC-0802). Texte de parti, pas du candidat : Place publique, parti de Raphaël Glucksmann (encadrement des loyers dans les zones en grande tension, régulation des meublés touristiques, SRC-0796).
 - **Arguments pour** : selon l'Institut des politiques publiques, l'encadrement a modéré les loyers de 2 à 4 %, jusqu'à 5 % en fin de période, soit 612 M€ par an pour les locataires (SRC-0649) ; 7,6 % des logements sont vacants ([H2]).
 - **Objections** : à Paris, l'essentiel des gains va aux locataires situés entre le 7e et le 10e décile de la distribution nationale des revenus ; les 10 % les plus modestes économisent 22 M€ par an, les 10 % les plus aisés 70 M€ ; à Paris, 35,6 % des baux signés de 2020 à 2024 dépassent le plafond majoré, plus de 40 % à Bordeaux, Est Ensemble et Plaine Commune (SRC-0649) ; les bailleurs peuvent retirer des logements de la location.
 - **Évaluations publiées** : Institut des politiques publiques, note n° 125 (mai 2026, SRC-0649) ; Cour des comptes, communication à la commission des finances de l'Assemblée nationale (octobre 2026, SRC-0648) : le dispositif concerne 1,2 million de locataires sur 7,7 millions ; les loyers de référence sont fixés de façon « imparfaite et fragile » ; trois évaluations citées : 2 à 4 % (Fack-Chapelle), 5 % à Paris de juillet 2019 à juin 2025 (atelier parisien d'urbanisme, [H4]), effet non durable hors Paris (Clameur) ; deux scénarios : prolonger avec une réforme profonde, ou revenir à l'encadrement de l'évolution des loyers par l'indice de référence.
@@ -169,7 +170,7 @@ Les cinq options sont présentées dans un ordre sans signification. Elles se co
 ### Option D — Changer les règles d'accès et de répartition du logement social
 
 - **Ce que c'est** : réserver le logement social et les aides aux Français, ou les recentrer sur les actifs ; abroger, assouplir ou renforcer la loi SRU ; vendre des HLM.
-- **Qui la défend** : Marine Le Pen (priorité aux Français, aides personnelles réservées, abrogation de la loi SRU, vente de HLM, [H7]) ; Éric Zemmour (logement social réservé aux Français, [H14]) ; Bruno Retailleau (loi SRU adaptée, logement social recentré sur ceux qui travaillent, [H13]) ; David Lisnard (suppression de l'article 55 de la loi SRU, [H17]) ; à l'inverse, Fabien Roussel (« loi SRU 2 », [H9]).
+- **Qui la défend** : Marine Le Pen (accès prioritaire au logement social et aux aides au logement réservé aux Français, abrogation de la loi SRU, vente d'une partie des HLM, SRC-0797) ; Édouard Philippe (vente de logements sociaux aux occupants, SRC-0800) ; Bruno Retailleau (vente de 10 % des pavillons HLM à leurs locataires, fin des quotas SRU, SRC-0801) ; Éric Zemmour (logement social réservé aux Français, SRC-0804) ; à l'inverse, Fabien Roussel (« loi SRU 2 », SRC-0802). Texte de parti, pas du candidat : Nouvelle Énergie, que préside David Lisnard (suppression de l'article 55 de la loi SRU, SRC-0798).
 - **Arguments pour** : selon la Cour des comptes, la demande dépasse l'offre partout, surtout dans les métropoles, et l'attribution ne garantit pas l'égalité entre demandeurs : « Le mécanisme des attributions de logements, pourtant lourd et complexe, ne permet d'assurer ni l'égalité entre les usagers ni la transparence des modalités de choix des bénéficiaires » (SRC-0648).
 - **Objections** : une condition de durée de résidence a été jugée contraire à la Constitution en 2024 ([H6]) ; un critère de nationalité supposerait une révision (fiche 08). Abroger la loi SRU retire une obligation de répartition.
 - **Évaluations publiées** : Cour des comptes (rapport public annuel 2026) sur les attributions (SRC-0648) ; aucune évaluation de la loi SRU lue.
@@ -178,7 +179,7 @@ Les cinq options sont présentées dans un ordre sans signification. Elles se co
 ### Option E — Réorganiser les collectivités et leurs ressources
 
 - **Ce que c'est** : supprimer un échelon, fusionner départements et régions en provinces, donner plus de pouvoirs aux maires, revoir la fiscalité locale et les financements pluriannuels.
-- **Qui la défend** : David Lisnard (État, 40 à 50 provinces et bloc communal, après référendum constitutionnel, [H11]) ; Gabriel Attal (suppression d'un échelon, maire « élu le plus puissant », [H15]) ; Raphaël Glucksmann (loi pluriannuelle des finances locales, [H12]) ; Dominique de Villepin (autonomie fiscale, délégué de l'État par commune, conseil mensuel des maires, [H10]).
+- **Qui la défend** : Gabriel Attal (supprimer un échelon de collectivité, pouvoirs accrus aux maires, SRC-0794) ; Nicolas Dupont-Aignan (supprimer les régions et les intercommunalités forcées, tout réorganiser autour de la commune et du département, SRC-0795) ; Raphaël Glucksmann (loi pluriannuelle des finances locales, SRC-0796) ; Marine Le Pen (supprimer les EPCI et les métropoles, SRC-0797) ; David Lisnard (provinces en remplacement des départements et des régions, SRC-0798) ; Dominique de Villepin (autonomie fiscale des collectivités, conseil des communes mensuel, SRC-0803).
 - **Arguments pour** : pour Gabriel Attal, un échelon en moins réduit les doublons administratifs ([H15]) ; les réformes de 2010 et 2015 n'ont supprimé aucun des niveaux nommés à l'article 72 (SRC-0152, SRC-0153, SRC-0020).
 - **Objections** : supprimer départements ou régions demande une révision constitutionnelle (SRC-0020) ; une réorganisation absorbe du temps administratif avant de produire des économies.
 - **Évaluations publiées** : aucune évaluation des fusions de régions de 2015 n'a été lue ; les économies annoncées ne sont pas chiffrées dans les sources lues.
@@ -186,20 +187,22 @@ Les cinq options sont présentées dans un ordre sans signification. Elles se co
 
 ## 7. Positions des personnes suivies
 
-La plupart des programmes pour 2027 ne sont pas publiés au 12 décembre 2026. Le tableau ne déduit rien de l'étiquette partisane. Les chiffrages sont ceux des intéressés.
+État au 21 décembre 2026, tiré de la matrice des positions (SRC-0440, version 6), elle-même tirée des relevés de programmes faits à la source les 20 et 21 décembre 2026 (SRC-0793 à SRC-0805). Le tableau donne la mesure mise en avant par chaque personne ; la position complète est dans la matrice et dans le dossier de la personne. Il ne déduit rien de l'étiquette partisane. Les chiffrages sont ceux des intéressés. « Texte du parti » : le texte est publié par le parti, ce n'est pas un engagement du candidat.
 
-| Personne | Position (1 à 2 lignes) | Source primaire | Date |
-|---|---|---|---|
-| Attal | Loi de programmation du logement sur cinq ans ; suppression d'un échelon de collectivité ; pouvoirs accrus des maires | Programme en ligne, « en construction » ([H15], SRC-0430) | lu le 11 décembre 2026 |
-| Glucksmann | Loi pluriannuelle des finances locales ; logement : pas de position publiée relevée | Réunion publique de Paris ([H12], SRC-0431) | 6 décembre 2026 |
-| Le Pen | Priorité aux Français pour le logement social et les aides ; abrogation de la loi SRU ; vente de HLM | Pas de programme 2027 lu ; discours ([H7], SRC-0432) | 13 septembre 2026 |
-| Lisnard | Provinces à la place des départements et des régions, après référendum ; suppression de l'article 55 de la loi SRU | Presse spécialisée ([H11]) ; site de Nouvelle Énergie ([H17], SRC-0433) | 29 octobre 2026 |
-| Mélenchon | 200 000 logements publics par an pendant cinq ans ; gel puis encadrement des loyers | « L'Avenir en commun », partie 5 ([H16], SRC-0434) | édition 2027 |
-| Philippe | 4 millions de logements en dix ans ; frais de notaire supprimés pour le premier achat avant 35 ans ; moratoire normatif de cinq ans, avec suspension de paliers de la RE2020 | Livret « Croire en nous », volume 1 (SRC-0792, N°92, N°93, N°100) | PDF du 16 novembre 2026 ; présenté le 18 novembre 2026 |
-| Retailleau | Statut du bailleur privé ; loi SRU adaptée ; fin des interdictions de louer liées au diagnostic énergétique | Site des Républicains ([H13], SRC-0436) | lu le 12 décembre 2026 |
-| Roussel | 2 millions de logements en cinq ans, dont 200 000 sociaux par an ; réquisition ; encadrement des loyers | Site de campagne ([H9], SRC-0437) | 8 décembre 2026 |
-| Villepin | Banque publique du logement ; garantie locative universelle ; 30 000 places d'hébergement | « Réussir à nouveau » ([H10], SRC-0438) | non daté |
-| Zemmour | Logement social réservé aux Français ; territoires : pas de position publiée relevée | Site de campagne ([H14], SRC-0439) | lu le 12 décembre 2026 |
+| Personne | Mesure mise en avant | D'où on la connaît | Source | Date |
+|---|---|---|---|---|
+| Nathalie Arthaud | Consacrer les profits confisqués aux logements à construire | déclaration publique | SRC-0793 | 2026-09-26 ; 2026-06-26 |
+| Gabriel Attal | Loi de programmation du logement sur cinq ans | programme publié | SRC-0794 ; SRC-0805 | 2026-12-02 (livret) ; pages du site publiées du 2026-05-23 au 2026-12-02 |
+| Nicolas Dupont-Aignan | Supprimer les grandes régions et les conseils régionaux, commune et département renforcés | déclaration publique | SRC-0795 | 2026-11-27 ; 2026-09-19 ; 2026-12-17 (page du parti) |
+| Raphaël Glucksmann | Objectif de 420 000 logements par an | presse seule | SRC-0796 ; SRC-0431 | 2026-11-19 ; 2026-12-06 ; 2025-06 (texte du parti) |
+| Marine Le Pen | Abrogation de la loi SRU ; fin du zéro artificialisation nette | presse seule | SRC-0797 ; SRC-0432 | 2026-09-13 |
+| David Lisnard | Provinces en remplacement des départements et des régions | déclaration publique | SRC-0798 ; SRC-0433 | 2026-12-13 |
+| Jean-Luc Mélenchon | 200 000 logements publics par an | programme publié | SRC-0799, SRC-0434 | édition 2027 (parue le 2026-11-06) ; 2026-10 (document budgétaire) |
+| Édouard Philippe | 4 millions de logements en dix ans | programme publié | SRC-0800 ; SRC-0792 | 2026-11-16 (PDF du livret) ; 2026-11-20 (site) |
+| Bruno Retailleau | Statut du bailleur privé, vente de 10 % des pavillons HLM et fin de l'encadrement des loyers | programme publié | SRC-0801 | 2026-09-11 ; 2026-09-24 |
+| Fabien Roussel | 200 000 logements sociaux par an | programme publié | SRC-0802 ; SRC-0437 | non daté (lu le 2026-12-21) ; 2026-11-19 ; 2026-12-08 |
+| Dominique de Villepin | 500 000 logements par an | programme publié | SRC-0803 ; SRC-0438 | non daté (lu le 2026-12-21) |
+| Éric Zemmour | Logement social réservé aux Français | programme publié | SRC-0804 ; SRC-0439 | non daté (lu le 2026-12-21) |
 
 ## 8. Questions à se poser pour comparer des propositions
 
@@ -230,6 +233,8 @@ La plupart des programmes pour 2027 ne sont pas publiés au 12 décembre 2026. L
 ## 10. Sources
 
 Corpus : SRC-0001, SRC-0003, SRC-0004, SRC-0020, SRC-0043 (socle) ; SRC-0113 (logement et ménages), SRC-0222 (compléments logement), SRC-0104 (dépenses par fonction) ; SRC-0151 à SRC-0154 (bilans, section 4) ; SRC-0300, SRC-0302 (préoccupations) ; SRC-0430 à SRC-0439 (dossiers de personnes) ; SRC-0613 (Vie publique, rapport IGF-Igedd) ; SRC-0641 (SDES : parc et demandes) ; SRC-0648 (Cour des comptes : logement social, encadrement des loyers) ; SRC-0649 (IPP : encadrement des loyers). Compétence présidentielle : tableau des thèmes de la méthodologie du projet (`00-methodologie`).
+
+Relevés de programmes faits à la source les 20 et 21 décembre 2026, utilisés pour « Qui la défend » (section 6) et pour la section 7 : SRC-0793 à SRC-0805 ; matrice des positions, version 6 (SRC-0440). Les renvois [H…] ci-dessous qui visaient d'anciennes pages de campagne ne sont plus cités dans la section 6.
 
 Hors corpus, lues le 12 décembre 2026 sauf mention :
 
@@ -263,7 +268,7 @@ Hors corpus, lues le 12 décembre 2026 sauf mention :
 ### À récupérer à la main
 
 - Demandes de logement social avant 2018 : série annuelle 1995-2017 non lue.
-<<<<< FIN FICHE SRC-0319 · 30-themes/A_FICHE_NA_LOGEMENT_NA_2026-12-12_B_v3_Fiche-thematique-09-logement-territoires.md >>>>>
+<<<<< FIN FICHE SRC-0319 · 30-themes/A_FICHE_NA_LOGEMENT_NA_2026-12-12_B_v4_Fiche-thematique-09-logement-territoires.md >>>>>
 
 <<<<< DÉBUT FICHE SRC-0648 · fichier du corpus : 30-themes/A_INST_NA_LOGEMENT_NA_2026-10-14_A_v1_Recueil-theme-09-Cour-des-comptes-logement-social-encadrement-loyers.md >>>>>
 ---

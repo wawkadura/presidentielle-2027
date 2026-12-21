@@ -280,26 +280,41 @@ export const EXPLICATIONS_1 = {
   },
 
   // ───────────── 05 — Éducation et recherche ─────────────
-  "examens": {
-    question: "À l'école, faut-il réussir un examen pour passer d'un niveau à l'autre, et prévoir le redoublement, des groupes de niveau ou la fin du collège unique ?",
-    exemple: "Si on dit oui, un élève devrait réussir un examen à la fin de l'école primaire pour entrer au collège, et pourrait redoubler en cas d'échec. Si on dit non, les élèves continueraient de passer au niveau suivant avec leur classe d'âge.",
+  "selection": {
+    question: "Faut-il plus de sélection à l'école et à l'université : un examen pour entrer au collège ou au lycée, et des universités qui choisissent leurs étudiants ?",
+    exemple: "Avec plus de sélection, un élève devrait réussir un examen pour entrer au collège ou au lycée, et chaque université choisirait ses étudiants. Avec moins de sélection, les élèves passeraient au niveau suivant avec leur classe d'âge, et tout bachelier pourrait s'inscrire dans la filière de son choix.",
     mots: [
       ["examen de passage", "Un examen à réussir pour entrer dans le cycle d'études suivant."],
       ["redoublement", "Refaire une année de classe parce qu'on n'a pas le niveau pour passer à la suivante."],
       ["groupes de niveau", "Des groupes d'élèves de même niveau dans une matière, au lieu d'une classe mélangée."],
       ["collège unique", "Le principe d'un même collège et d'un même parcours pour tous les élèves après l'école primaire."],
-      ["primaire", "L'école avant le collège, de la maternelle au CM2."],
+      ["Parcoursup", "La plateforme nationale où les lycéens font leurs vœux pour les études supérieures."],
+      ["sélection à l'université", "Le fait, pour une université, de choisir les étudiants admis selon leur dossier ou leur niveau."],
+      ["bachelier", "Une personne qui a réussi le baccalauréat."],
     ],
     aujourdhui: [
       { texte: "La loi fixe les principes de l'enseignement ; le reste de l'organisation de la scolarité peut être fixé par décret, sans vote.", preuve: "Principes fondamentaux de l'enseignement (loi) ; crédits de l'éducation et de la recherche ; organisation de la scolarité par décret et arrêté" },
-      { texte: "En mathématiques, le score des élèves de quatrième à un test international passe de 530 en 1995 à 479 en 2023, sous la moyenne européenne.", preuve: "le score TIMSS en mathématiques passe de 530 en 1995 à 479 en 2023, sous la moyenne de l'UE et de l'OCDE (507)" },
+      { texte: "L'entrée dans le supérieur passe par Parcoursup, une procédure nationale créée par une loi de 2018.", preuve: "Parcoursup : procédure nationale d'accès à l'enseignement supérieur, issue de la loi de 2018" },
+      { texte: "En 2020, la Cour des comptes a jugé que Parcoursup fonctionne, mais qu'il manque de transparence.", preuve: "la Cour des comptes (2020) juge Parcoursup fonctionnel mais peu transparent" },
+      { texte: "En 2025, plus de 3 millions d'étudiants sont inscrits dans le supérieur, dont 786 800 dans le privé.", preuve: "3 049 600, dont 786 800 dans le privé" },
     ],
-    pour: [
-      "En quatrième, le score en mathématiques à un test international est passé de 530 en 1995 à 479 en 2023, sous la moyenne européenne (507).",
-    ],
-    contre: [
-      "Un examen qui sélectionne demande de prévoir une solution pour les élèves qui échouent.",
-    ],
+    a: {
+      pour: [
+        "En quatrième, le score en mathématiques à un test international est passé de 530 en 1995 à 479 en 2023, sous la moyenne européenne (507).",
+      ],
+      contre: [
+        "Un examen qui sélectionne demande de prévoir une solution pour les élèves qui échouent.",
+        "La sélection à l'université écarte une partie des bacheliers.",
+      ],
+    },
+    b: {
+      pour: [
+        "Selon une étude publique d'août 2026, le redoublement n'apporte pas en moyenne de bénéfice important ou durable, et il augmente le décrochage.",
+      ],
+      contre: [
+        "L'accès sans sélection et la gratuité des études auraient un coût, qui n'est pas chiffré dans les sources lues.",
+      ],
+    },
   },
 
   "ecole-autonomie": {
@@ -327,28 +342,4 @@ export const EXPLICATIONS_1 = {
     },
   },
 
-  "universite": {
-    question: "Pour entrer à l'université, faut-il que tous les bacheliers puissent s'inscrire gratuitement, sans sélection, ou que les universités choisissent leurs étudiants ?",
-    exemple: "Sans sélection, un bachelier pourrait s'inscrire dans la filière de son choix, mais il faudrait financer plus de places. Avec une sélection, chaque université choisirait ses étudiants, et certains bacheliers n'obtiendraient pas la filière voulue.",
-    mots: [
-      ["Parcoursup", "La plateforme nationale où les lycéens font leurs vœux pour les études supérieures."],
-      ["sélection", "Le fait de choisir les étudiants admis, selon leur dossier ou leur niveau."],
-      ["gratuité des études", "Des études sans frais d'inscription pour l'étudiant."],
-      ["bachelier", "Une personne qui a réussi le baccalauréat."],
-      ["université", "Un établissement public d'études supérieures, où l'on prépare des licences, des masters et des doctorats."],
-    ],
-    aujourdhui: [
-      { texte: "L'entrée dans le supérieur passe par Parcoursup, une procédure nationale créée par une loi de 2018.", preuve: "Parcoursup : procédure nationale d'accès à l'enseignement supérieur, issue de la loi de 2018" },
-      { texte: "En 2020, la Cour des comptes a jugé que Parcoursup fonctionne, mais qu'il manque de transparence.", preuve: "la Cour des comptes (2020) juge Parcoursup fonctionnel mais peu transparent" },
-      { texte: "En 2025, plus de 3 millions d'étudiants sont inscrits dans le supérieur, dont 786 800 dans le privé.", preuve: "3 049 600, dont 786 800 dans le privé" },
-    ],
-    a: {
-      pour: [],
-      contre: ["La gratuité et l'accès sans sélection auraient un coût, qui n'est pas chiffré dans les sources lues."],
-    },
-    b: {
-      pour: [],
-      contre: ["La sélection écarte une partie des bacheliers."],
-    },
-  },
 };

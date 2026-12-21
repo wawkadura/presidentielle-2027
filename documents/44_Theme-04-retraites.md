@@ -9,7 +9,7 @@
 | 1 | SRC-0314 | Fiche thématique 04 — Retraites | NA | B | 2026-12-12 |
 | 2 | SRC-0676 | Recueil — Thème 04 — Rapport annuel 2026 du Conseil d'orientation des retraites | NA | A | 2026-06-01 |
 
-<<<<< DÉBUT FICHE SRC-0314 · fichier du corpus : 30-themes/A_FICHE_NA_RETRAITES_NA_2026-12-12_B_v3_Fiche-thematique-04-retraites.md >>>>>
+<<<<< DÉBUT FICHE SRC-0314 · fichier du corpus : 30-themes/A_FICHE_NA_RETRAITES_NA_2026-12-12_B_v4_Fiche-thematique-04-retraites.md >>>>>
 ---
 id: SRC-0314
 titre: "Fiche thématique 04 — Retraites"
@@ -24,13 +24,14 @@ auteur_ou_institution: "Projet présidentielle 2027 (synthèse)"
 date_des_donnees: "1995 à 2026 (derniers points : 2025 pour les dépenses, le solde et l'âge de départ ; projections du COR jusqu'en 2070)"
 date_de_collecte: 2026-12-12
 fiabilite: B
-version: 3
+version: 4
 statut: synthèse du projet
-sources_utilisees: [SRC-0001, SRC-0003, SRC-0004, SRC-0020, SRC-0040, SRC-0041, SRC-0042, SRC-0043, SRC-0044, SRC-0106, SRC-0107, SRC-0111, SRC-0151, SRC-0152, SRC-0153, SRC-0154, SRC-0160, SRC-0161, SRC-0163, SRC-0169, SRC-0300, SRC-0302, SRC-0430, SRC-0431, SRC-0432, SRC-0433, SRC-0434, SRC-0435, SRC-0436, SRC-0437, SRC-0438, SRC-0439, SRC-0676, SRC-0691, SRC-0792]
+sources_utilisees: [SRC-0001, SRC-0003, SRC-0004, SRC-0020, SRC-0040, SRC-0041, SRC-0042, SRC-0043, SRC-0044, SRC-0106, SRC-0107, SRC-0111, SRC-0151, SRC-0152, SRC-0153, SRC-0154, SRC-0160, SRC-0161, SRC-0163, SRC-0169, SRC-0300, SRC-0302, SRC-0430, SRC-0431, SRC-0432, SRC-0433, SRC-0434, SRC-0435, SRC-0436, SRC-0437, SRC-0438, SRC-0439, SRC-0440, SRC-0676, SRC-0691, SRC-0792, SRC-0793, SRC-0794, SRC-0795, SRC-0796, SRC-0797, SRC-0798, SRC-0799, SRC-0800, SRC-0801, SRC-0802, SRC-0803, SRC-0804, SRC-0805]
 confiance: "élevée pour les séries de la DREES, de la Sécurité sociale et de l'Insee ; moyenne pour les projections, qui dépendent d'hypothèses exposées en section 3 ; faible pour les chiffrages annoncés par les candidats (non évalués par un organisme indépendant)"
-date_de_mise_a_jour: 2026-12-13
+date_de_mise_a_jour: 2026-12-21
 modifications_v2: "Niveau de vie relatif : 100,2 % (observé 2023) et 103,2 % (projeté 2025) ne se contredisent pas ; productivité du COR définie comme horaire ; soldes par régime (SRC-0676). Chiffrage de LFI précisé : 9 Md€ pour l'abrogation de la réforme de 2023, retour à 60 ans non chiffré (SRC-0691)."
 modifications_v3: "Ligne d'Édouard Philippe de la section 7 reprise du livret du volume 1 lu dans SRC-0792 (âge de départ, durée de cotisation et capitalisation), à la place du site de campagne et de la presse."
+modifications_v4: "« Qui la défend » (section 6) refait pour chaque option à partir de la matrice des positions version 6 (SRC-0440) et des relevés de programmes SRC-0793 à SRC-0805 : une personne n'est nommée que si sa position relevée dit ce que dit l'option (phrase de la matrice ou ligne de son relevé de programme) ; un texte du parti seul est signalé à part et ne fait pas de la personne un défenseur de l'option (choix D-22 et D-23). Tableau de la section 7 refait pour les douze personnes, avec la provenance de chaque position."
 ---
 
 # Fiche thématique 04 — Retraites
@@ -144,7 +145,7 @@ Les cinq options sont présentées dans un ordre sans signification. Elles se co
 ### Option A — Relever l'âge de départ ou la durée de cotisation
 
 - **Ce que c'est** : porter l'âge légal au-delà de 64 ans, allonger la durée requise ou créer une décote entre deux âges.
-- **Qui la défend** : Édouard Philippe (65 ans et 45 ans de cotisation, sauf handicap, incapacité ou invalidité, [H7]) ; David Lisnard (65 ans, SRC-0433) ; Bruno Retailleau (décote entre 63 et 65 ans, [H6]).
+- **Qui la défend** : David Lisnard (augmenter l'âge de départ est « incontournable », par une dernière réforme paramétrique, SRC-0798) ; Édouard Philippe (âge de départ porté progressivement à 65 ans et durée de cotisation à 45 ans en moins de dix ans, âges actuels maintenus pour le handicap, l'incapacité permanente et l'invalidité, SRC-0800) ; Bruno Retailleau (droit de partir dès 63 ans, taux plein garanti à 65 ans, pension réduite d'environ 7 % par année de départ avant 65 ans, SRC-0801). Texte de parti, pas du candidat : le parti que préside David Lisnard (âge légal de 65 ans, SRC-0798).
 - **Arguments pour** : selon la Cour, 65 ans pour les générations 1968 à 1972 améliorerait le solde d'un peu moins de 5 Md€ en 2035, 10 Md€ pour toutes les administrations ([H2]) ; selon les modèles cités par le COR, un an de plus crée 200 000 à 240 000 emplois à vingt ans ([H1]).
 - **Objections** : le COR relève une hausse temporaire du chômage, des reports vers d'autres dépenses et moins de temps libre ([H1]) ; les départs anticipés limitent l'effet ([H2]).
 - **Évaluations publiées** : un an d'âge rapporte 0,1 Md€ à un an, 4 Md€ à dix ans, 6,5 Md€ à vingt ans ; un an de durée, 6 Md€ à six ans ([H2]).
@@ -153,7 +154,7 @@ Les cinq options sont présentées dans un ordre sans signification. Elles se co
 ### Option B — Abaisser l'âge de départ ou abroger la réforme de 2023
 
 - **Ce que c'est** : revenir à 62 ans, puis à 60 ans, avec 40 à 42 annuités selon les projets.
-- **Qui la défend** : Jean-Luc Mélenchon (62 ans puis 60 ans à taux plein pour 40 annuités, [H5], [H10]) ; Fabien Roussel (60 ans à taux plein, [H9]) ; Marine Le Pen (60 à 62 ans selon l'âge de début, abrogation en 2028, [H4]).
+- **Qui la défend** : Marine Le Pen (abrogation de la réforme de 2023 au 1er janvier 2028, départ en cinq paliers de six mois de 60 à 62 ans, 40 annuités pour ceux qui ont commencé avant 20 ans et 42 après 23 ans, SRC-0797) ; Jean-Luc Mélenchon (abrogation de la réforme qui porte l'âge à 64 ans, puis retour à 60 ans à taux plein pour 40 annuités, SRC-0799) ; Fabien Roussel (abrogation totale de la réforme de 2023 et retour à 60 ans à taux plein, sans durée de cotisation, SRC-0802).
 - **Arguments pour** : Fabien Roussel invoque l'espérance de vie plus courte des ouvriers et des métiers pénibles, et un financement par l'emploi, les revenus financiers et la fin des exonérations ([H9]). Le RN annonce un solde de +4,7 Md€ en 2032 ([H4]).
 - **Objections** : selon le COR, financer par des cotisations ou en modérant les pensions pèse sur l'activité ([H1]) ; Édouard Philippe qualifie de « charlatans » les partisans de 60 ans ([H8]).
 - **Évaluations publiées** : aucune évaluation indépendante relevée. Chiffrages des intéressés : LFI chiffre à 9 Md€ l'abrogation de la réforme de 2023 qui a porté l'âge à 64 ans ; le retour à 60 ans avec 40 annuités est un « objectif sur un mandat », non chiffré dans le document (document de campagne, p. 11, SRC-0691) ; coût brut de 18,6 Md€ en 2032, sans gains de croissance (RN, [H4]).
@@ -162,7 +163,7 @@ Les cinq options sont présentées dans un ordre sans signification. Elles se co
 ### Option C — Remplacer l'âge par la durée ou moduler selon les carrières
 
 - **Ce que c'est** : faire dépendre le départ de la durée cotisée plutôt que d'un âge légal, ou l'avancer pour les carrières longues, hachées ou pénibles.
-- **Qui la défend** : Gabriel Attal (durée de cotisation à la place de l'âge légal, SRC-0430) ; Raphaël Glucksmann (plus tôt pour les carrières hachées et métiers difficiles, plus tard pour les autres, SRC-0431) ; Marine Le Pen (âge et durée selon l'âge de début, [H4]).
+- **Qui la défend** : Gabriel Attal (suppression de l'âge légal, seule la durée de cotisation est conservée, avec décote et surcote, sans durée chiffrée, SRC-0794) ; Raphaël Glucksmann (départ plus tôt pour les carrières hachées et les métiers difficiles, plus tard pour ceux dont l'espérance de vie en bonne santé est plus longue, SRC-0796) ; Marine Le Pen (âge et durée selon l'âge de début de carrière, SRC-0797) ; Dominique de Villepin (chacun part à l'âge qu'il souhaite, selon une formule par points et l'espérance de vie du métier, SRC-0803).
 - **Arguments pour** : dans le projet du RN, l'âge dépendrait de la durée réellement travaillée ([H4]) ; les carrières longues font déjà 18 % des départs de 2025 ([H2]).
 - **Objections** : Édouard Philippe juge un système sans âge « financièrement intenable » et défavorable aux carrières hachées, notamment des femmes ([H8]). Selon la Cour, les dérogations ont limité l'effet des réformes ([H2]).
 - **Évaluations publiées** : aucune évaluation des propositions relevée ; la retraite progressive passe de 8 900 liquidations en 2016 à 35 900 en 2025 ([H2]).
@@ -171,7 +172,7 @@ Les cinq options sont présentées dans un ordre sans signification. Elles se co
 ### Option D — Introduire ou étendre la capitalisation
 
 - **Ce que c'est** : compléter la répartition par une épargne placée, obligatoire ou collective.
-- **Qui la défend** : Édouard Philippe (capitalisation collective, 500 € versés par l'État au premier emploi, [H7]) ; David Lisnard (environ 40 % des pensions, SRC-0433) ; Marine Le Pen (pilier obligatoire pour les 52 ans ou moins, fonds visé de 900 Md€, [H4]) ; Gabriel Attal (SRC-0430) ; Bruno Retailleau ([H6]) ; Dominique de Villepin (retraite à trois étages, SRC-0438).
+- **Qui la défend** : Gabriel Attal (pilier de capitalisation à côté de la répartition, plan d'épargne retraite de 1 000 € ouvert par l'État à chaque naissance, SRC-0794) ; Nicolas Dupont-Aignan (capital de 10 000 € à chaque naissance placé dans un fonds souverain, pour « un minimum retraite par capitalisation à 60 ans », sans précision sur l'articulation avec la répartition, SRC-0795) ; Marine Le Pen (second pilier par capitalisation, obligatoire et universel, pour les actifs jusqu'à 52 ans, SRC-0797) ; David Lisnard (capitalisation obligatoire : 24 points de cotisation en répartition et 3 en capitalisation, SRC-0798) ; Édouard Philippe (capitalisation collective étendue à tous les salariés, plan d'épargne retraite abondé de 500 € par l'État dès le premier emploi, SRC-0800) ; Bruno Retailleau (compte de capital individuel alimenté par une cotisation de 1 % du salaire, objectif de 25 à 30 % de capitalisation pour les jeunes entrants, SRC-0801) ; Dominique de Villepin (capitalisation publique à rendement fixe, 15 Md€ par an versés sur des comptes individuels, SRC-0803).
 - **Arguments pour** : les promoteurs la présentent comme un complément aux pensions de répartition ([H4], [H7]) ; Bruno Retailleau en attend une partie des 42 Md€ d'économies visées ([H6]).
 - **Objections** : des cotisations dirigées vers la capitalisation manqueraient à la répartition pendant la transition (déduit) ; aucune source lue n'en chiffre le coût.
 - **Évaluations publiées** : la note de la Cour exclut la capitalisation de son champ ; l'épargne retraite représente 2,2 % des prestations en 2023 ([H2]).
@@ -180,7 +181,7 @@ Les cinq options sont présentées dans un ordre sans signification. Elles se co
 ### Option E — Agir sur les ressources ou le niveau des pensions
 
 - **Ce que c'est** : relever les cotisations ou créer des recettes ; modifier l'indexation ; instaurer un mécanisme automatique.
-- **Qui la défend** : Fabien Roussel (pensions indexées sur les prix, refus du gel, [H9]) ; Jean-Luc Mélenchon (pension d'une carrière complète au moins au Smic, [H10]) ; la Cour (coefficient de soutenabilité sur les retraites de base, [H3]). Édouard Philippe exclut hausse des cotisations et baisse des pensions ([H7]).
+- **Qui la défend** : Nathalie Arthaud (revalorisation des retraites et des pensions, 2 200 € net au minimum pour les retraités, SRC-0793) ; Nicolas Dupont-Aignan (maintien de l'indexation des pensions sur l'inflation, SRC-0795) ; David Lisnard (désindexation partielle et provisoire des pensions au-dessus de 2 200 €, SRC-0798) ; Jean-Luc Mélenchon (pensions de carrière complète portées au niveau du SMIC revalorisé, suppression de la décote, SRC-0799) ; Fabien Roussel (pensions indexées sur les prix, refus de tout gel, contribution des revenus financiers des entreprises, fin des exonérations de cotisations, SRC-0802) ; la Cour (coefficient de soutenabilité sur les retraites de base, [H3]). Édouard Philippe exclut hausse des cotisations et baisse des pensions (SRC-0800).
 - **Arguments pour** : un point de cotisation rapporte 5 à 8 Md€ bruts ; une sous-indexation d'un point, environ 3 Md€ ([H2]). Plusieurs pays lient pensions et démographie ([H2]).
 - **Objections** : la Cour ne privilégie pas la hausse des cotisations, pour ses effets sur l'emploi et la compétitivité ([H2]). Dans les modèles cités par le COR, 6 Md€ de cotisations employeurs coûtent 15 000 à 80 000 emplois à vingt ans ; 6 Md€ de modération des pensions, 5 000 à 10 000 ([H1]).
 - **Évaluations publiées** : tableau de sensibilité de la Cour ([H2]) ; simulations du Trésor et de l'OFCE notamment ([H1]).
@@ -188,20 +189,22 @@ Les cinq options sont présentées dans un ordre sans signification. Elles se co
 
 ## 7. Positions des personnes suivies
 
-La plupart des programmes pour 2027 ne sont pas publiés au 12 décembre 2026. Le tableau ne déduit rien de l'étiquette partisane. Les chiffrages sont ceux des intéressés.
+État au 21 décembre 2026, tiré de la matrice des positions (SRC-0440, version 6), elle-même tirée des relevés de programmes faits à la source les 20 et 21 décembre 2026 (SRC-0793 à SRC-0805). Le tableau donne la mesure mise en avant par chaque personne ; la position complète est dans la matrice et dans le dossier de la personne. Il ne déduit rien de l'étiquette partisane. Les chiffrages sont ceux des intéressés. « Texte du parti » : le texte est publié par le parti, ce n'est pas un engagement du candidat.
 
-| Personne | Position (1 à 2 lignes) | Source primaire | Date |
-|---|---|---|---|
-| Attal | Durée de cotisation à la place de l'âge légal ; part de capitalisation | Programme en ligne, « en construction » (SRC-0430) | lu le 11 décembre 2026 |
-| Glucksmann | Pas de retour à 60 ans ; départ plus tôt pour carrières hachées et métiers difficiles, plus tard pour les autres | Pas de source primaire ; presse parlementaire (SRC-0431) | 2026, jour non précisé |
-| Le Pen | Abrogation de la réforme de 2023 au 1er janvier 2028 ; départ entre 60 et 62 ans ; capitalisation obligatoire ; coût brut de 18,6 Md€ en 2032 selon le RN | Presse ([H4], SRC-0432) | 17 novembre 2026 |
-| Lisnard | 65 ans ; capitalisation pour environ 40 % des pensions (écrit) ou trois points de cotisation (oral) ; réforme annoncée pour début 2027 | Programme en ligne ; presse (SRC-0433) | page non datée ; décembre 2026 |
-| Mélenchon | Retour à 62 ans (9 Md€ selon LFI pour l'abrogation de la réforme de 2023), puis 60 ans à taux plein pour 40 annuités, objectif sur un mandat non chiffré (SRC-0691) | « L'Avenir en commun » ([H10], SRC-0434) ; presse ([H5]) | édition 2027 ; 14 octobre 2026 |
-| Philippe | 65 ans et 45 ans de cotisation en moins de dix ans, sans hausse des cotisations ni baisse des pensions ; capitalisation avec 500 € de l'État au premier emploi ; un Français sur trois pourrait partir avant 65 ans | Livret « Croire en nous », volume 1 (SRC-0792, N°50, N°51, N°52) | PDF du 16 novembre 2026 ; presse, 29 septembre 2026 ([H8]) |
-| Retailleau | Environ 42 Md€ d'économies sur les retraites, dont 12 Md€ par une décote entre 63 et 65 ans ; part de capitalisation | Presse ([H6], SRC-0436) | 12 octobre 2026 |
-| Roussel | Abrogation de la réforme de 2023 ; 60 ans à taux plein ; pensions indexées sur les prix | « En 20 mesures » ([H9], SRC-0437) | non daté |
-| Villepin | Retraite à trois étages obligatoires, après un an de recherche de consensus | « Réussir à nouveau » (SRC-0438) | non daté |
-| Zemmour | Pas de position publiée relevée au 12 décembre 2026 | Site de campagne, page « Priorités » (SRC-0439) | non datée |
+| Personne | Mesure mise en avant | D'où on la connaît | Source | Date |
+|---|---|---|---|---|
+| Nathalie Arthaud | — | déclaration publique | SRC-0793 | 2026-11-03 ; 2026-06-26 |
+| Gabriel Attal | Durée de cotisation à la place de l'âge légal | programme publié | SRC-0794 ; SRC-0805 | 2026-12-02 (livret) ; pages du site publiées du 2026-05-23 au 2026-12-02 |
+| Nicolas Dupont-Aignan | Capital de 10 000 € à chaque naissance placé dans un fonds souverain | déclaration publique | SRC-0795 | 2026-09-19 ; 2024-02-05 (dernière modification de la page du parti) ; 2026-12-15 (page du parti) |
+| Raphaël Glucksmann | Départ plus tôt pour les carrières hachées et les métiers difficiles, plus tard pour ceux dont l'espérance de vie en bonne santé est plus longue | presse seule | SRC-0796 ; SRC-0431 | 2026-05-26 ; 2026-08-24 |
+| Marine Le Pen | Abrogation de la réforme de 2023 au 1er janvier 2028 ; départ de 60 à 62 ans par paliers | presse seule | SRC-0797 ; SRC-0432 | 2026-11-17 |
+| David Lisnard | Capitalisation obligatoire : 3 points de cotisation sur 27 ou 28 | déclaration publique | SRC-0798 ; SRC-0433 | 2026-12-13 ; 2026-11-22 |
+| Jean-Luc Mélenchon | Abrogation de la retraite à 64 ans, puis retraite à 60 ans pour 40 annuités | programme publié | SRC-0799, SRC-0434 | édition 2027 (parue le 2026-11-06) ; 2026-10 (document budgétaire) |
+| Édouard Philippe | Âge de départ à 65 ans et 45 ans de cotisation en moins de dix ans | programme publié | SRC-0800 ; SRC-0792 | 2026-11-16 (PDF du livret) ; 2026-11-18 (site) ; 2026-09-29 (vidéo, LCP) |
+| Bruno Retailleau | Départ dès 63 ans, taux plein garanti à 65 ans, et compte de capital individuel financé par 1 % du salaire | programme publié | SRC-0801 | 2026-10-15 |
+| Fabien Roussel | Retraite à 60 ans à taux plein | programme publié | SRC-0802 ; SRC-0437 | non daté (lu le 2026-12-21) ; 2026-12-13 |
+| Dominique de Villepin | Retraite à trois étages obligatoires avec capitalisation publique | programme publié | SRC-0803 ; SRC-0438 | non daté (lu le 2026-12-21) |
+| Éric Zemmour | Pas de position du candidat relevée ; un texte du parti existe (voir la matrice) | texte du parti, pas du candidat | SRC-0804 ; SRC-0439 | non daté (lu le 2026-12-21) |
 
 ## 8. Questions à se poser pour comparer des propositions
 
@@ -233,6 +236,8 @@ La plupart des programmes pour 2027 ne sont pas publiés au 12 décembre 2026. L
 
 Corpus : SRC-0001, SRC-0003, SRC-0004, SRC-0020, SRC-0040, SRC-0041, SRC-0042, SRC-0043, SRC-0044 (socle) ; SRC-0106 (chômage), SRC-0107 (productivité), SRC-0111 (démographie), SRC-0160 (comptes de la Sécurité sociale), SRC-0161 (retraites), SRC-0163 (minima sociaux), SRC-0169 (fiche de lecture sociale) ; SRC-0151 à SRC-0154 (bilans, section 4) ; SRC-0300, SRC-0302 (préoccupations) ; SRC-0430 à SRC-0439 (dossiers de personnes) ; SRC-0676 (COR, rapport annuel 2026 complet) ; SRC-0691 (document de chiffrage de La France insoumise).
 
+Relevés de programmes faits à la source les 20 et 21 décembre 2026, utilisés pour « Qui la défend » (section 6) et pour la section 7 : SRC-0793 à SRC-0805 ; matrice des positions, version 6 (SRC-0440). Les renvois [H…] ci-dessous qui visaient d'anciennes pages de campagne ne sont plus cités dans la section 6.
+
 Hors corpus, lues le 12 décembre 2026 sauf mention :
 
 - [H1] Conseil d'orientation des retraites, rapport annuel de juin 2026, synthèse (11 juin 2026) ; rapport complet (260 pages) et classeur de données : SRC-0676. https://www.cor-retraites.fr/sites/default/files/2026-06/Synth%C3%A8se_RA_2026_0.pdf
@@ -261,7 +266,7 @@ Les positions de Gabriel Attal, Raphaël Glucksmann, David Lisnard, Dominique de
 
 - Document de chiffrage de LFI lu (SRC-0691). Document de chiffrage du RN (17 novembre 2026) : non trouvé en source primaire.
 - Programmes de David Lisnard (retraites), Marine Le Pen et Éric Zemmour dès leur publication.
-<<<<< FIN FICHE SRC-0314 · 30-themes/A_FICHE_NA_RETRAITES_NA_2026-12-12_B_v3_Fiche-thematique-04-retraites.md >>>>>
+<<<<< FIN FICHE SRC-0314 · 30-themes/A_FICHE_NA_RETRAITES_NA_2026-12-12_B_v4_Fiche-thematique-04-retraites.md >>>>>
 
 <<<<< DÉBUT FICHE SRC-0676 · fichier du corpus : 30-themes/A_INST_NA_SOCIAL_NA_2026-06-01_A_v1_Recueil-theme-04-COR-rapport-annuel-2026.md >>>>>
 ---
