@@ -337,7 +337,7 @@ Ce recueil complète SRC-0700 (recueil de lot D) et la fiche SRC-0439.
 - **Fiches du corpus concernées** : SRC-0439 (ligne « chômage et éloignement ») ; SRC-0402.
 <<<<< FIN FICHE SRC-0749 · 40-candidats/zemmour/A_PRIM_ED_CAMPAGNE_Zemmour_2026-12-12_B_v1_Recueil-Zemmour-decisions-de-cassation-2026-et-entretiens-BFMTV.md >>>>>
 
-<<<<< DÉBUT FICHE SRC-0804 · fichier du corpus : 40-candidats/zemmour/B_PROG_ED_CAMPAGNE_Zemmour_2026-12-21_B_v1_Recueil-Zemmour-programme-2027-releve-a-la-source.md >>>>>
+<<<<< DÉBUT FICHE SRC-0804 · fichier du corpus : 40-candidats/zemmour/B_PROG_ED_CAMPAGNE_Zemmour_2026-12-21_B_v2_Recueil-Zemmour-programme-2027-releve-a-la-source.md >>>>>
 ---
 id: SRC-0804
 strate: B
@@ -352,6 +352,9 @@ fiabilite: B
 date_des_donnees: 2026-12-21 (date de lecture ; aucune page lue ne porte de date de version du programme)
 date_de_collecte: 2026-12-21
 statut: résumé
+version: 2
+date_de_mise_a_jour: 2026-12-21
+modifications_v2: "Section « Compléments relus le 21 décembre 2026 » ajoutée : lignes trouvées dans les documents tentés après le premier relevé, chacune retrouvée sur le texte de la source."
 ---
 
 # Recueil — Éric Zemmour : programme 2027, propositions relevées à la source
@@ -910,6 +913,24 @@ Débats documentés (au moins un côté, sources 2027) : 12 sur 27 ; rien trouv�
 - Retraites en 2022 : le texte écrit 64 ans en 2030, d'un trimestre par an dès 2023 (p. 51), et un an de cotisation en plus (p. 73) : le dossier n'en disait rien.
 - Dates de candidature : 17 septembre (BFMTV) et 10 novembre (TF1) confirmées par R-433 et R-434 ; Public Sénat précise que le 17 septembre n'est pas la déclaration officielle.
 
+## Compléments relus le 21 décembre 2026
+
+Documents tentés après le premier relevé (liste : `02-registres/a-recuperer-programmes_2026-12-21.md`), puis chaque ligne recontrôlée sur le texte de la source ; seules les lignes retrouvées mot pour mot sont reprises ici ; l'extrait de contrôle n'est pas recopié (règle D-21). Ce qui n'a pas pu être lu ou retrouvé est dans `02-registres/complements-programmes_2026-12-21.md`.
+
+### Candidature (situation)
+- [C-presse] Annonce officielle de candidature au 20 heures de TF1 le mardi 10 novembre 2026 ; il avait déjà annoncé son intention en septembre sur BFMTV sans formaliser (le jour exact, ‹ 17 septembre ›, n'est pas donné par cette page) — i24NEWS, https://www.i24news.tv/fr/actu/france/artc-eric-zemmour-officialise-sa-candidature-a-l-election-presidentielle-2027, corps de l'article (publié le 10/11/2026), lu le 21/12/2026
+
+### Lus dans la même page (hors de la liste de départ)
+- [C-presse] Immigration : réduire de deux millions le nombre d'immigrés en France sur le quinquennat ; expulsion des étrangers condamnés, en situation irrégulière et au chômage depuis plus de six mois ; référendum sur l'immigration — même page
+- [C-presse] Économie : réduction des dépenses publiques et baisse des impôts, ampleur chiffrée à 280 Md€ — même page
+
+### Corrections signalées pour ce recueil
+
+- Plateforme leprogrammepourlafrance.fr (R-432) : le premier relevé des compléments l'appelle ‹ plateforme du parti ›. Elle est éditée par Sarah Knafo, pas par Reconquête — https://leprogrammepourlafrance.fr/mentions-legales, extrait : « Site édité par Sarah Knafo » ; pied de page de l'accueil : « © 2026 Sarah Knafo ». Dernière mise à jour des mentions : mars 2026. Elle n'est donc ni une position du candidat ni une source [P] du parti.
+- La page n'‹ annonce cinq propositions mais n'en affiche qu'une › : elle dit « 5 propositions, votre profil citoyen à la fin » (parcours de vote) et affiche une contribution, d'une citoyenne, « Claire R., Île-de-France » — https://leprogrammepourlafrance.fr/, lu le 21/12/2026, extrait : « Créer un livret d'épargne dédié au financement de l'industrie française, avec un […] » À ne pas verser au recueil comme position.
+- Confirmé : « Les contributions apparaîtront ici une fois validées » ; aucune synthèse publiée, aucune échéance (« Ce travail devient la matière première du programme de 2027 »).
+- R-430 / R-432 (éditeur du site du candidat) : ericzemmour.fr est bien édité par Reconquête — https://www.ericzemmour.fr/mentions-legales, extrait : « Éditeur du site RECONQUÊTE 6 avenue Constant Coquelin 75007 Paris » ; directeur de la publication : « Le président de l’association RECONQUÊTE. » ; hébergeur Amazon Web Services EMEA SARL (Luxembourg), données dans l'Union européenne.
+
 ## Non récupéré
 
 - https://www.europe1.fr/politique/en-direct-immigration-pouvoir-dachat-narcotrafic-ce-quil-faut-retenir-de-linterview-deric-zemmour-dans-la-france-en-face-936419 : réponse 403 Forbidden à la lecture automatique ; non contourné. Apporterait les propos du candidat (immigration, pouvoir d'achat) dans un entretien de la presse.
@@ -929,7 +950,7 @@ Débats documentés (au moins un côté, sources 2027) : 12 sur 27 ; rien trouv�
 - Les sites agrégateurs (ÉlyséeScope, votons-2027, monvote2027, trouvetoncandidat, etc.) sont apparus dans les recherches ; ils n'ont pas été utilisés comme preuve.
 - Environ 22 pages web lues sur une quarantaine permises ; aucun CAPTCHA rencontré.
 - Contrôle du 21 décembre 2026 : 25 points relus à la source, 20 confirmés, 3 corrigés, 2 non retrouvés ou non vérifiables.
-<<<<< FIN FICHE SRC-0804 · 40-candidats/zemmour/B_PROG_ED_CAMPAGNE_Zemmour_2026-12-21_B_v1_Recueil-Zemmour-programme-2027-releve-a-la-source.md >>>>>
+<<<<< FIN FICHE SRC-0804 · 40-candidats/zemmour/B_PROG_ED_CAMPAGNE_Zemmour_2026-12-21_B_v2_Recueil-Zemmour-programme-2027-releve-a-la-source.md >>>>>
 
 ---
 

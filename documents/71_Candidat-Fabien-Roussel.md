@@ -366,7 +366,7 @@ Ce recueil relève trois documents sur Fabien Roussel : les mentions légales du
 - **Fiches du corpus concernées** : SRC-0437 (rubrique 15, arguments de soutien ; lacunes).
 <<<<< FIN FICHE SRC-0623 · 40-candidats/roussel/B_PRES_G_CAMPAGNE_Roussel_2026-12-12_B_v1_Recueil-Roussel-mandataire-PPL-432-soutien-Renaud.md >>>>>
 
-<<<<< DÉBUT FICHE SRC-0802 · fichier du corpus : 40-candidats/roussel/B_PROG_G_CAMPAGNE_Roussel_2026-12-21_B_v1_Recueil-Roussel-programme-2027-releve-a-la-source.md >>>>>
+<<<<< DÉBUT FICHE SRC-0802 · fichier du corpus : 40-candidats/roussel/B_PROG_G_CAMPAGNE_Roussel_2026-12-21_B_v2_Recueil-Roussel-programme-2027-releve-a-la-source.md >>>>>
 ---
 id: SRC-0802
 strate: B
@@ -381,6 +381,9 @@ fiabilite: B
 date_des_donnees: 2026-12-20 (page « Nos propositions » sans date de publication ; documents du parti datés de 2025-02 à 2026-12-14 d'après leurs métadonnées) ; contrôle à la source le 2026-12-21
 date_de_collecte: 2026-12-21
 statut: résumé
+version: 2
+date_de_mise_a_jour: 2026-12-21
+modifications_v2: "Section « Compléments relus le 21 décembre 2026 » ajoutée : lignes trouvées dans les documents tentés après le premier relevé, chacune retrouvée sur le texte de la source."
 ---
 
 # Recueil — Fabien Roussel : programme 2027, propositions relevées à la source
@@ -762,6 +765,51 @@ Dossier comparé : `B_FICHE_G_CAMPAGNE_Roussel_2026-12-12_B_v3_Dossier-Roussel.m
 11. **Chiffres qui diffèrent entre textes** (à ne pas fusionner) : budget de l'ANAH, 20 Md€ par an (cahier logement, 2025) contre 30 Md€ par an (plan climat, 2026) ; part du fret ferroviaire visée, 30 % (cahier mobilités, 2025) contre 25 % (plan climat, 2026) ; logements neufs, 200 000 logements sociaux par an et 2 millions en cinq ans (campagne) contre 300 000 logements neufs par an dès 2030 (plan climat) et 400 000 à 500 000 par an (19 novembre) ; recrutements d'enseignants, 90 000 (campagne) sans équivalent dans les textes du parti lus.
 12. **Dossier, rubrique 11 : « Programme présidentiel de 2022 non lu »** : inchangé, non relu ici.
 
+## Compléments relus le 21 décembre 2026
+
+Documents tentés après le premier relevé (liste : `02-registres/a-recuperer-programmes_2026-12-21.md`), puis chaque ligne recontrôlée sur le texte de la source ; seules les lignes retrouvées mot pour mot sont reprises ici ; l'extrait de contrôle n'est pas recopié (règle D-21). Ce qui n'a pas pu être lu ou retrouvé est dans `02-registres/complements-programmes_2026-12-21.md`.
+
+### Thème 02 — emploi et pouvoir d'achat
+- [C] Salariés : 50 % des droits de vote dans les conseils d'administration, pour pouvoir s'opposer à une décision négative pour l'entreprise (propos tenus à des salariés d'Air Liquide, de la chimie iséroise et de Thales, le 15/12) — https://www.fabienroussel2027.fr/posts/5ZizB0ZFNmO6DJKtM9X0kg/a-echirolles-fabien-roussel-a-repondu-pendant-pres-de-deux-heures-aux-questions-des-habitants, corps de l'article (publié le 19/12/2026), lu le 21/12/2026
+  - Note : publication du 19/12, lue le 21/12 (règle des 48 heures : à relire).
+- [C] Il écrira à la direction de Thales pour demander que Thales reste au capital de Trixell et continue d'investir dans la santé — même article, lu le 21/12/2026
+- [C] Lycéens et étudiants : loi d'amnistie pour les jeunes poursuivis pour avoir manifesté, rénovation immédiate des établissements, allocation d'autonomie pour les étudiants (thèmes 05 et 07) — même article, lu le 21/12/2026
+- [P] Handicap : remplacer l'AAH par un revenu au niveau d'un Smic revalorisé pour les personnes qui ne peuvent pas ou peu travailler (déjà au recueil, R-399 : confirmation) — https://www.pcf.fr/document/4brB30senttoU0KiGHJE3S/document-cahier-handicap-ppp.pdf, p. 9 (« Nos propositions »), lu le 21/12/2026
+- [P] Handicap, emploi : maintien dans l'emploi avec rémunération et qualification équivalentes, avec ou sans reconversion ; obligations des employeurs durcies (prévention, aménagement de poste, sanctions financières plus fortes, accompagnement renforcé des PME et TPE) ; lutte contre les discriminations ; statut de salarié plein pour les travailleurs des ESAT puis intégration dans le monde du travail ; aides aux employeurs conditionnées au recrutement de personnes handicapées — même cahier, p. 9, lu le 21/12/2026
+  - Chiffres de constat (p. 8, et non p. 9 comme écrit dans le premier relevé des compléments) : « En 2023, le taux d’emploi des personnes handicapées était de 39%, comparé […] » Chômage de 12 % (p. 8). Quota de 6 % : « stagne autour de 3,5% » (p. 8-9).
+- [P] ESS : droit de préemption des salariés pour reprendre leur entreprise en SCOP ou SCIC ; loi d'expérimentation « entreprise de territoire » ; fonds territoriaux ; réorganisation des tribunaux de commerce ; financement par l'épargne salariale (10 % de 144 Md€) ; coopératives d'activité et d'emploi ; critères de gestion d'efficacité sociale, écologique et économique ; autre rôle des banques ; refus des appels d'offres qui mettent les associations en concurrence avec le privé, défense du subventionnement — https://www.pcf.fr/document/70pAorIFkHdwOEpxoPp4Cv/document-cahier-ess.pdf, pp. 2, 4 et 14-15 (section 4), lu le 21/12/2026
+  - Contexte chiffré du cahier, confirmé : « En réalité 10% du PIB, 14% des emplois privés, 12 millions de […] » (p. 4) ; « 489 liquidations ont eu lieu en 2024, +50 % en 2 ans » (p. 2) ; « En France, tous les ans, 30 000 entreprises petites et moyennes saines et bien organisées » sans repreneur (INSEE 2020, p. 14).
+- [P] ESS : critique du contrat d'engagement républicain et de la loi du 24 août 2021 (art. 12 et 16), des contrats à impact et des entreprises à mission — même cahier, section 3, pp. 11-13, lu le 21/12/2026
+
+### Thème 02 — tourisme (précisions)
+- [C] Grand Oral du tourisme (mardi 1er décembre, publié le 3 décembre) : environ 400 professionnels et élus présents à Paris, secteur de 2 millions de salariés ; priorité au droit aux vacances par de meilleurs salaires — https://www.fabienroussel2027.fr/posts/2n3MEqAt3svqMmXTH9V5p3/au-grand-oral-du-tourisme-fabien-roussel-a-defendu-le-droit-aux-vacances-pour-tous, corps de l'article, lu le 21/12/2026
+- [C] (déjà au recueil, thème 09, ligne 14 : confirmation) Ministère du Tourisme de plein exercice, budget d'Atout France renforcé, offices de tourisme, baisse des factures d'énergie des petites entreprises du secteur — même page
+
+### Thème 07 — sécurité et justice
+- [C] Narcotrafic : plus d'enquêteurs, de magistrats et de douaniers ; dénonce l'absence de commissariat à Échirolles (40 000 habitants) ; formule « Quand l'État recule, ce sont les mafias qui gagnent » — article d'Échirolles (voir ci-dessus), lu le 21/12/2026
+
+### Thème 06 / 02 — énergie et carburants
+- [C-presse] Il demande à TotalEnergies de baisser de 30 à 50 centimes le prix de l'essence et, en cas de refus, parle de « nationalisation-sanction » ; il appelle à occuper les ronds-points et à se rassembler devant les sous-préfectures, l'Élysée, le siège de Total et celui de Rubis — LCP (Maxence Kagni), 11/09/2026, https://lcp.fr/actualites/presidentielle-a-la-fete-de-l-huma-fabien-roussel-au-defi-de-prouver-l-utilite-d-une, corps de l'article, lu le 21/12/2026
+
+### Thème 03 — santé et protection sociale (handicap : accessibilité, école, institutions)
+- [P] Handicap, accessibilité (p. 11) : accessibilité et conception universelle dans la Constitution ; abrogation de la loi ELAN (100 % de logements neufs accessibles, ascenseur dès le premier niveau) ; abrogation de l'ordonnance de 2014 et fin des reports ; aides publiques conditionnées à l'accessibilité ; sanctions significatives ; programmation de l'accessibilité des transports et financement du transport adapté ; contrôle par les préfets, accessibilité numérique comprise — https://www.pcf.fr/document/4brB30senttoU0KiGHJE3S/document-cahier-handicap-ppp.pdf, p. 11, lu le 21/12/2026
+- [P] Handicap, école (pp. 12-13) : AESH et autres professionnels intégrés à l'Éducation nationale, avec formation, statut et rémunération ; baisse des effectifs plus forte dans les classes accueillant des enfants handicapés ; assises sur la conception universelle de l'apprentissage ; accompagnement financé des étudiants ; secteur médico-social intégré à l'Éducation nationale — même cahier, lu le 21/12/2026
+- [P] Handicap, institutions (p. 7) : convention citoyenne des personnes handicapées ; réforme du CNCPH ; modification de la définition légale du handicap — même cahier, p. 7, lu le 21/12/2026
+
+### Thème 10 — Europe, international, défense
+- [C-presse] Ukraine : il appelle à un cessez-le-feu rapide pour écarter le risque d'engrenage ; il veut réorienter l'argent du ministère de la Guerre vers les services publics (aucun montant donné) ; la France doit retrouver son leadership dans la bataille diplomatique — LCP, 11/09/2026, même adresse que la ligne carburants, lu le 21/12/2026
+
+### Confirmations de lignes déjà au recueil (rien à ajouter, extrait et source relus)
+- [C] Thème 09, ligne 4 : « choc d'investissement et de soutien » pour les communes, qui ont perdu 80 Md€ de dotation en dix ans — https://www.fabienroussel2027.fr/posts/6MmjG4vyLpXCk0lhfR49Ws/au-congres-des-maires-fabien-roussel-a-porte-la-voix-des-communes, corps de l'article (108e Congrès des maires, mercredi 25 novembre, publié le 1er décembre), lu le 21/12/2026. Le texte ne chiffre pas le choc ; il ajoute une baisse des factures d'énergie.
+- [C] Thème 02, ligne 7 : intervention de l'État pour réguler les marges de la grande distribution (aucun pourcentage de marge) — https://www.fabienroussel2027.fr/posts/5jeDlPg3nzwLdqR7cNCsV7/lors-du-grand-oral-bfmtv-le-figaro-fabien-roussel-a-defendu-ses-propositions-contre-la-vie-chere, corps de l'article (publié le 1er décembre), lu le 21/12/2026
+- [C] Thème 06, ligne 6 : entrée de l'État au capital de TotalEnergies ou, à défaut, nationalisation — même page
+  - Réserve : la page se contredit sur la date : titre « Le dimanche 29 novembre », corps « ce dimanche 26 novembre ». Le 29 novembre 2026 étant un dimanche, c'est la date probable, mais le site ne tranche pas.
+- [C] Thème 10, ligne 3 : poids diplomatique de la France au service d'un accord rapide en Ukraine ; opposition à l'envoi de militaires français — même page
+- [C-presse] Thème 07, ligne 8 : fraude fiscale : prison, déchéance des droits civiques ou travaux d'intérêt général — LCP (Ivan Valerio), dimanche 6 septembre 2026, https://lcp.fr/actualites/fabien-roussel-officiellement-candidat-du-pcf-a-l-election-presidentielle-de-2027-441389, corps de l'article, lu le 21/12/2026
+  - Ajouts, confirmés : 72 % des adhérents ont validé la candidature (« les communistes ont approuvé à 72 % la candidature de leur premier secrétaire ») ; sur le budget : « il ne faut pas nous imposer un budget qui demandera des sacrifices […] » ; il a indiqué qu'il rencontrera bientôt le Premier ministre Sébastien Lecornu (propos rapportés par LCP).
+- [C] Mesure n° 1, « Indexation des salaires et des retraites » : échelle mobile des salaires, refus du gel des pensions, proposition de loi déjà déposée ; la page ne contient ni chiffre, ni taux, ni TVA sur l'énergie — https://www.fabienroussel2027.fr/pages/3y5HsW7NY2yUhNpYEyb1xa/indexation-des-salaires-et-des-retraites-sur-l-inflation, corps de la page, lu le 21/12/2026
+- [C-presse] Débats immigration, ligne 8 : régularisation de « tous les sans-papiers qui travaillent » ; l'entretien de Public Sénat date du 2 février 2022 (position de 2022, pas de 2026) — https://www.publicsenat.fr/actualites/politique/immigration-fabien-roussel-propose-la-regularisation-de-tous-les-travailleurs-sans, corps de l'article (daté « 02/02/2022 »), lu le 21/12/2026
+
 ## Non récupéré
 
 - Pages individuelles des 20 mesures du site de campagne (par exemple https://www.fabienroussel2027.fr/pages/3y5HsW7NY2yUhNpYEyb1xa/indexation-des-salaires-et-des-retraites-sur-l-inflation) : non lues une à une, le texte figure sur la page d'ensemble (R-390).
@@ -784,7 +832,7 @@ Dossier comparé : `B_FICHE_G_CAMPAGNE_Roussel_2026-12-12_B_v3_Dossier-Roussel.m
 - Les documents qui apportent le plus de mesures (R-390, R-391, R-392, R-393, R-394, R-395, R-397) ont été lus en entier ou presque ; R-396, R-398 et R-399 ne l'ont été que partiellement (propositions relevées par sondage des sommaires et des passages chiffrés).
 - Aucun jugement n'est porté sur la faisabilité ou le coût des mesures.
 - Contrôle du 21 décembre 2026 : 20 points relus à la source, 12 confirmés, 8 corrigés, 0 non retrouvé ou non vérifiable.
-<<<<< FIN FICHE SRC-0802 · 40-candidats/roussel/B_PROG_G_CAMPAGNE_Roussel_2026-12-21_B_v1_Recueil-Roussel-programme-2027-releve-a-la-source.md >>>>>
+<<<<< FIN FICHE SRC-0802 · 40-candidats/roussel/B_PROG_G_CAMPAGNE_Roussel_2026-12-21_B_v2_Recueil-Roussel-programme-2027-releve-a-la-source.md >>>>>
 
 ---
 

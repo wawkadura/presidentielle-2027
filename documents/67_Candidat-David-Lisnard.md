@@ -360,7 +360,7 @@ Ce recueil relève deux documents sur David Lisnard : un relevé du site officie
 - **Fiches du corpus concernées** : SRC-0433 (rubrique 5, thèmes 10 et 11) ; SRC-0320 (fiche 10 : options de réforme de l'Union, tableau OTAN) ; SRC-0440 (matrice, thème 10).
 <<<<< FIN FICHE SRC-0620 · 40-candidats/lisnard/B_PROG_NA_CAMPAGNE_Lisnard_2026-12-12_B_v1_Recueil-Lisnard-Nouvelle-Energie-et-programme-europeen.md >>>>>
 
-<<<<< DÉBUT FICHE SRC-0798 · fichier du corpus : 40-candidats/lisnard/B_PROG_NA_CAMPAGNE_Lisnard_2026-12-21_B_v1_Recueil-Lisnard-programme-2027-releve-a-la-source.md >>>>>
+<<<<< DÉBUT FICHE SRC-0798 · fichier du corpus : 40-candidats/lisnard/B_PROG_NA_CAMPAGNE_Lisnard_2026-12-21_B_v2_Recueil-Lisnard-programme-2027-releve-a-la-source.md >>>>>
 ---
 id: SRC-0798
 strate: B
@@ -375,6 +375,9 @@ fiabilite: B
 date_des_donnees: 2026-12-18 (publication la plus récente lue ; les pages « programme » ne sont pas datées)
 date_de_collecte: 2026-12-21
 statut: résumé
+version: 2
+date_de_mise_a_jour: 2026-12-21
+modifications_v2: "Section « Compléments relus le 21 décembre 2026 » ajoutée : lignes trouvées dans les documents tentés après le premier relevé, chacune retrouvée sur le texte de la source."
 ---
 
 # Recueil — David Lisnard : programme 2027, propositions relevées à la source
@@ -740,6 +743,41 @@ Dossier de référence : `B_FICHE_NA_CAMPAGNE_Lisnard_2026-12-12_B_v3_Dossier-Li
 11. **Date du programme** : le dossier dit « pages non datées » ; confirmé pour les pages du programme ; les pages « questions » portent une date de mise à jour (16 oct., 27 nov., 17 déc. 2026).
 12. **Éléments du dossier non confirmés à la source dans ce recueil** : l'assurance privée à but non lucratif (le dossier dit assurance privée sans précision) ; « rétention portée à 24 mois » confirmé ; « suppression de deux impôts de production C3S et CVAE » : confirmé, mais le programme écrit dit « le cas échéant » pour la CVAE.
 
+## Compléments relus le 21 décembre 2026
+
+Documents tentés après le premier relevé (liste : `02-registres/a-recuperer-programmes_2026-12-21.md`), puis chaque ligne recontrôlée sur le texte de la source ; seules les lignes retrouvées mot pour mot sont reprises ici ; l'extrait de contrôle n'est pas recopié (règle D-21). Ce qui n'a pas pu être lu ou retrouvé est dans `02-registres/complements-programmes_2026-12-21.md`.
+
+### Thème 04 — Retraites
+- [C] Tribune du 17/11/2026 (Figaro, reprise sur le site du parti) : retraites = 24,4 % de la dépense publique et 13,9 % du PIB, plus de 420 Md€ par an ; « certains » évaluent le déficit à 80 Md€ en excluant des financements publics, chiffre qui n’est pas le déficit comptable ; cotisations du privé environ 28 % du salaire brut — https://www.unenouvelleenergie.fr/pour-une-reforme-des-retraites-qui-reconcilie-les-generations/, tribune du 17/11/2026, lu le 21/12/2026
+- [C] Même tribune : convergence des règles public-privé et fin des régimes spéciaux, usure évaluée selon des critères communs ; allocation sociale unique ; certaines années, désindexer les pensions les plus élevées et revenir sur l’abattement fiscal de 10 % ; refus d’aligner la CSG des retraités sur celle des actifs (réduire plutôt celle des actifs) ; effort proportionné aux moyens — https://www.unenouvelleenergie.fr/pour-une-reforme-des-retraites-qui-reconcilie-les-generations/, tribune du 17/11/2026, lu le 21/12/2026
+- [C] Même tribune : étage de capitalisation collective obligatoire complétant une répartition réformée et une capitalisation libre ; modalités de la transition présentées « bientôt » — https://www.unenouvelleenergie.fr/pour-une-reforme-des-retraites-qui-reconcilie-les-generations/, tribune du 17/11/2026, lu le 21/12/2026
+- [P] Page « capitalisation » (mise à jour 17/12/2026) : pension minimale par répartition dès 65 ans, ASPA maintenue à 1 043,59 €/mois (personne seule, 2026), transition en environ huit tranches vers 116 Md€ capitalisés (environ 40 % des retraites) ; exemple de Saint-Raphaël (3/07) : 300 000 € en répartition contre plus d’un million cinq capitalisés à 4,2 % pour un salaire médian (environ 2 200 € net) — https://www.unenouvelleenergie.fr/questions/david-lisnard-est-il-favorable-a-la-retraite-par-capitalisation/, page « questions », mise à jour 17/12/2026, lu le 21/12/2026
+- [C-presse] 22/11/2026 (BFMTV et Le Figaro, relayés par la page du parti) : 27 ou 28 points de cotisation dont 24 à la répartition et 3 à la capitalisation ; 30 Md€ manquants, un point de PIB par an pour la capitalisation ; 1,7 cotisant par bénéficiaire (Mutualité, 20/01/2026) ; Hervé Novelli travaille sur le projet. Désindexation : avant d’en parler, il s’attaquera à la réforme de l’État — https://www.unenouvelleenergie.fr/questions/quel-age-de-depart-a-la-retraite-david-lisnard-defend-il/, page « questions », mise à jour 17/12/2026, lu le 21/12/2026
+### Thème 01 — Finances publiques et fiscalité
+- [P] Suppression de la C3S et, le cas échéant, de la CVAE : 11,5 Md€, en plus des 10 Md€ déjà prévus par le gouvernement ; impôts de production de 2 % à 1 % du PIB ; droits de succession : réforme pour les entreprises — https://www.unenouvelleenergie.fr/questions/david-lisnard-veut-il-baisser-les-impots/, page « questions », mise à jour 27/11/2026, lu le 21/12/2026
+- [C] Mutualité 20/01/2026 : sur 200 Md€ d’économies, 40 Md€ aux entreprises, 40 Md€ à la dette (20 % pour moderniser l’État à Saint-Raphaël), 120 Md€ en pouvoir d’achat ; 80 Md€ d’économies dès la première année annoncés à Saint-Raphaël (3/07) et détaillés à la Mutualité ; objectif de 300 Md€ à La Gagne — https://www.unenouvelleenergie.fr/questions/david-lisnard-veut-il-baisser-les-impots/, page « questions », mise à jour 27/11/2026, lu le 21/12/2026
+- [C-presse] AFP 10/12/2026 (France 2) : 450 000 postes publics supprimés pour revenir aux effectifs du quinquennat Hollande, presque un point de PIB (30 Md€ par an en année pleine), IA pour alléger la paperasse — https://www.lagazettefrance.fr/article/secu-ouverte-au-prive-contrat-de-travail-unique-plus-de-carte-scolaire-lisnard-precise-son-programme, dépêche AFP du 10/12/2026, lu le 21/12/2026
+### Thème 03 — Santé et protection sociale
+- [C-presse] AFP 10/12/2026 : choix entre la Caisse nationale avec complémentaire et un assureur privé « dès le premier euro », garantie des soins maintenue, modèle néerlandais, « double guichet » limité ; contrat unique CDI/CDD avec cause réelle et sérieuse maintenue ; fin de vie : il a changé d’avis, « difficile de revenir en arrière » sur la loi d’août, référendum non exclu — https://www.lagazettefrance.fr/article/secu-ouverte-au-prive-contrat-de-travail-unique-plus-de-carte-scolaire-lisnard-precise-son-programme, dépêche AFP du 10/12/2026, lu le 21/12/2026
+### Thème 05 — Éducation
+- [C-presse] AFP 10/12/2026 : carte scolaire supprimée « en milieu urbain », « crédit éducation » par enfant, plus important pour les milieux pauvres — https://www.lagazettefrance.fr/article/secu-ouverte-au-prive-contrat-de-travail-unique-plus-de-carte-scolaire-lisnard-precise-son-programme, dépêche AFP du 10/12/2026, lu le 21/12/2026
+### Thème 07 — Sécurité et justice / 08 — Immigration
+- [C-presse] AFP 10/12/2026 : location provisoire de places de prison à l’étranger ; établissements pour primo-délinquants ; contreparties fiscales pour les maires accueillant une prison ; déchéance de nationalité pour binationaux récemment naturalisés auteurs d’actes de délinquance graves et répétés — https://www.lagazettefrance.fr/article/secu-ouverte-au-prive-contrat-de-travail-unique-plus-de-carte-scolaire-lisnard-precise-son-programme, dépêche AFP du 10/12/2026, lu le 21/12/2026
+### Thème 06 — Climat, énergie, environnement (agriculture)
+- [P] Carnet agriculture (page web du programme, sans date ni signature) : fin des surtranspositions, clauses miroirs obligatoires, PAC recentrée sur la souveraineté alimentaire, nouvelles techniques génomiques, phytosanitaires à usage raisonné, statut d’exploitation unique, guichet numérique unique, cépages résistants et biocontrôle en AOC, filière française d’engrais azotés décarbonés, bassines « techniquement justifiées et localement décidées » ; 70 % des fruits importés, exploitations −60 % en trente ans, 57 h de travail dont 9 h de papiers par semaine — https://www.unenouvelleenergie.fr/notre-programme/agriculture/, page agriculture du programme, lu le 21/12/2026
+### Thème 10 — Europe, international, défense
+- [P] Armée (page du parti, mise à jour 27/11/2026) : régalien = un cinquième du budget de l’État ; défense à augmenter sans montant (RMC, 21/04/2026) ; 8 Md€ de crédits de paiement manquants (20/01/2026) ; conflit intensif tenable « trois semaines » (La Gagne, 29/08/2026) ; système de combat aérien souverain (09/06/2026) ; critique de la LPM 2024-2030 d’après une tribune de 2024. Aucune position sur l’OTAN ni sur un pourcentage du PIB — https://www.unenouvelleenergie.fr/questions/quel-candidat-veut-renforcer-l-armee/, page « questions », mise à jour 27/11/2026, lu le 21/12/2026
+- [P] Ukraine (page du parti, mise à jour 27/11/2026) : « l’intérêt de la France c’est que la Russie ne gagne pas cette guerre » (Sud Radio, 29/02/2024) ; priorité aux armes ; dépendance au renseignement américain (BFMTV, 20/04/2026) — https://www.unenouvelleenergie.fr/questions/quelle-est-la-position-de-david-lisnard-sur-la-guerre-en-ukraine/, page « questions », mise à jour 27/11/2026, lu le 21/12/2026
+
+### Corrections signalées pour ce recueil
+
+- Ligne du recueil : Tribune du 17/11 « non lue, résumé seul » → confirmé : lue ; elle est signée de Lisnard ([C]) d’après la description de la page (« Une tribune de David Lisnard parue dans le Figaro ») ; elle confirme l’abattement de 10 % (retour certaines années), la désindexation des pensions les plus élevées et la capitalisation collective obligatoire + individuelle libre — https://www.unenouvelleenergie.fr/pour-une-reforme-des-retraites-qui-reconcilie-les-generations/, extrait : « Un étage de capitalisation collective obligatoire doit compléter une répartition réformée et une capitalisation libre. »
+- Ligne du recueil : Site de campagne lisnard2027.fr → confirmé : page d’attente qui renvoie vers unenouvelleenergie.fr — https://www.lisnard2027.fr/, extrait : « Le site de campagne ouvre prochainement. »
+- Ligne du recueil : Page « Notre programme » → confirmé : trois axes et des pages thématiques ; le « Livre noir » n’y est pas relu ici — https://www.unenouvelleenergie.fr/notre-programme/, extrait : « Le programme de Nouvelle Énergie pour 2027 »
+- Ligne du recueil : Page capitalisation : « désindexation non proposée à ce stade » → corrigé : la page dit qu’avant de parler d’enlever une partie de l’indexation, il s’attaquera à la réforme de l’État ; l’expression « à ce stade » n’y figure pas — https://www.unenouvelleenergie.fr/questions/quel-age-de-depart-a-la-retraite-david-lisnard-defend-il/, extrait : « il s’attaquera à la réforme de l’État, qui sera la mère des réformes »
+- Ligne du recueil : Même page : « 80 Md€ la première année » rattaché à la Mutualité → corrigé : annoncé à Saint-Raphaël (3/07/2026), « détaillées à la Mutualité » — https://www.unenouvelleenergie.fr/questions/david-lisnard-veut-il-baisser-les-impots/, extrait : « avec 80 milliards d’euros d’économies dès la première année, détaillées à la Mutualité »
+- Ligne du recueil : Âge légal (absent de le premier relevé des compléments) → ajout utile : le programme défend un âge légal de 65 ans jugé urgent, avant la réforme d’ensemble — https://www.unenouvelleenergie.fr/questions/quel-age-de-depart-a-la-retraite-david-lisnard-defend-il/, extrait : « la norme de l’âge légal de 65 ans est, écrit-il, un impératif national urgent »
+
 ## Non récupéré
 
 - **Le « Livre noir de la bureaucratie »** (carnet thématique cité sur la page « Notre programme » ; « en préparation » selon l'article du 9 avril 2026) : adresse non trouvée ; il apporterait des mesures sur les 35 heures, les normes et les agences (la page « 35 heures » le cite).
@@ -764,7 +802,7 @@ Dossier de référence : `B_FICHE_NA_CAMPAGNE_Lisnard_2026-12-12_B_v3_Dossier-Li
 8. **Statut du programme (contrôle du 21 décembre 2026)** : le site lisnard2027.fr (relu en ligne le 21 déc.) indique que « le projet est présenté sur » unenouvelleenergie.fr ; la page « Où trouver le programme de David Lisnard » du parti dit que le programme du candidat y est publié ; le meeting de Lyon est présenté par le parti comme le premier meeting de campagne où il expose « ses propositions ». Mais les pages « Notre programme » ne sont ni signées ni datées et mêlent des passages anciens : elles restent [P] tant qu'un propos daté du candidat ne reprend pas la mesure ([C]). Voir `verification.md`.
 9. **Page modifiée entre deux lectures** : la page « Réussir une nouvelle ambition française » a changé entre la copie du 12 déc. et la lecture en ligne du 21 déc. (minimum vieillesse). Le compteur d'adhérents en ligne le 21 déc. (« au 20 décembre ») est postérieur au 18 déc. : non retenu. Hors décompte, relus au passage : « zéro artificialisation nette » (corrigé : le candidat dénonce, sans mesure précise), ZFE (21 mai 2026), défense à 3 % du PIB, désindexation à 2 200 €, abattement de 10 %, 90 000 candidats en médecine (page « Santé ») : confirmés ; 60 000 (carnet PDF) : texte du PDF non extractible cette fois, non vérifié.
 Contrôle du 21 décembre 2026 : 15 points relus à la source, 13 confirmés, 2 corrigés, 0 non retrouvés ou non vérifiables.
-<<<<< FIN FICHE SRC-0798 · 40-candidats/lisnard/B_PROG_NA_CAMPAGNE_Lisnard_2026-12-21_B_v1_Recueil-Lisnard-programme-2027-releve-a-la-source.md >>>>>
+<<<<< FIN FICHE SRC-0798 · 40-candidats/lisnard/B_PROG_NA_CAMPAGNE_Lisnard_2026-12-21_B_v2_Recueil-Lisnard-programme-2027-releve-a-la-source.md >>>>>
 
 ---
 

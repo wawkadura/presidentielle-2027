@@ -275,7 +275,7 @@ Ce recueil complète SRC-0692 (recueil de lot D, volet RN de R-192) et la fiche 
 - **Fiches du corpus concernées** : SRC-0432 ; SRC-0692.
 <<<<< FIN FICHE SRC-0741 · 40-candidats/le-pen/A_PRIM_ED_CAMPAGNE_Le-Pen_2026-12-12_B_v1_Recueil-Le-Pen-RN-statuts-contre-budget-2026-equipe-de-campagne-et-enquetes-parquet.md >>>>>
 
-<<<<< DÉBUT FICHE SRC-0797 · fichier du corpus : 40-candidats/le-pen/B_PROG_ED_CAMPAGNE_Le-Pen_2026-12-21_B_v1_Recueil-Le-Pen-programme-2027-releve-a-la-source.md >>>>>
+<<<<< DÉBUT FICHE SRC-0797 · fichier du corpus : 40-candidats/le-pen/B_PROG_ED_CAMPAGNE_Le-Pen_2026-12-21_B_v2_Recueil-Le-Pen-programme-2027-releve-a-la-source.md >>>>>
 ---
 id: SRC-0797
 strate: B
@@ -290,6 +290,9 @@ fiabilite: B
 date_des_donnees: 2026-12-21 (date de relecture à la source ; aucune version de programme 2027 n'existe à la source ; page la plus récente lue : 17 décembre 2026)
 date_de_collecte: 2026-12-21
 statut: résumé
+version: 2
+date_de_mise_a_jour: 2026-12-21
+modifications_v2: "Section « Compléments relus le 21 décembre 2026 » ajoutée : lignes trouvées dans les documents tentés après le premier relevé, chacune retrouvée sur le texte de la source."
 ---
 
 # Recueil — Marine Le Pen : programme 2027, propositions relevées à la source
@@ -602,6 +605,39 @@ Dossier : `corpus-drive/40-candidats/le-pen/B_FICHE…v4_Dossier-Le-Pen.md` (SRC
 - **Thème 10** : l'échéance de la fin de l'aide à l'Ukraine existe sous quatre formulations (R-347) ; le dossier en note deux ; « prise de fonctions » apparaît dans Euronews et Toute l'Europe (pages non relues le 21 décembre 2026), alors que le dossier lit « après l'élection » (formulation de Sud Radio, relue).
 - **Candidature et procédure** : le dossier attribue à la procédure 1 une audience de cassation du 16 décembre ; elle a eu lieu (QPC rejetées) ; examen du pourvoi le 4 mars 2027 (Public Sénat, Club des juristes), décision environ quatre semaines après ; le dossier cite deux dates (4 ou 16 mars) : le 4 mars est confirmé. Éligibilité : désaccord entre sources (R-343).
 
+## Compléments relus le 21 décembre 2026
+
+Documents tentés après le premier relevé (liste : `02-registres/a-recuperer-programmes_2026-12-21.md`), puis chaque ligne recontrôlée sur le texte de la source ; seules les lignes retrouvées mot pour mot sont reprises ici ; l'extrait de contrôle n'est pas recopié (règle D-21). Ce qui n'a pas pu être lu ou retrouvé est dans `02-registres/complements-programmes_2026-12-21.md`.
+
+### Thème 04 — Retraites
+- [C] Abrogation de la réforme de 2023 au 1er janvier 2028 ; réduction de moitié du déficit d’ici 2032 (présentation du 17/11/2026, page du 24/11) ; taux plein automatique maintenu à 67 ans ; « carrières longues » maintenu quand plus favorable ; âge du premier emploi stable (six mois à plein temps, apprentissage et alternance compris) comme troisième critère — https://marinelepen.com/actualites/marine-le-pen-presente-sa-reforme-pour-reparer-le-systeme-de-retraites, page du 24/11/2026, lu le 21/12/2026
+- [C] Au moins 160 trimestres pour liquider, décote de 2,5 % par trimestre manquant plafonnée à 50 % ; trimestre validé après un mi-temps sur trois mois ; chômage : au plus quatre trimestres validés sans cotisation, deux de plus pour les seniors de 55 à 65 ans, puis deux autres de 60 à 65 ans — https://marinelepen.com/actualites/marine-le-pen-presente-sa-reforme-pour-reparer-le-systeme-de-retraites, page du 24/11/2026, lu le 21/12/2026
+- [C] Salarié ayant tous ses droits et qui continue : exonération de cotisations retraite et chômage (« plus de 10% de salaire net », près de 20 % de coût du travail pour l’employeur) ; cumul emploi-retraite rétabli et assoupli ; indexation de toutes les pensions garantie cinq ans ; majoration trois enfants de 10 % à 12 % pour les mères dès 2028 — https://marinelepen.com/actualites/marine-le-pen-presente-sa-reforme-pour-reparer-le-systeme-de-retraites, page du 24/11/2026, lu le 21/12/2026
+- [C] Pilier de capitalisation obligatoire conçu avec l’UDR : cotisations patronales existantes réorientées (1 % logement, FNAL, moitié de la contribution formation), au moins 12 Md€ par an plus 25 Md€ du Fonds de réserve ; gestion par la Caisse des dépôts ; rendement 4 à 6 % ; près de 900 Md€ en une génération ; 60 000 € pour un entrant de 2028, 22 000 € pour un salarié de 37 ans à 62 ans — https://marinelepen.com/actualites/marine-le-pen-presente-sa-reforme-pour-reparer-le-systeme-de-retraites, page du 24/11/2026, lu le 21/12/2026
+- [C] Déploiement progressif jusqu’en 2032 ; la page ne donne aucun solde chiffré pour 2032 — https://marinelepen.com/actualites/marine-le-pen-presente-sa-reforme-pour-reparer-le-systeme-de-retraites, page du 24/11/2026, lu le 21/12/2026
+### Thème 09 — Logement et territoires
+- [C] Abrogation des lois SRU et ZAN ; DPE informatif (plus d’interdiction de location) ; suppression des normes plus strictes que le minimum européen par décret et ordonnances ; foncier de l’État et des grandes entreprises publiques mis à disposition contre des logements à loyer modéré (foncier : environ 40 % du coût d’un projet) — https://marinelepen.com/actualites/liberer-la-construction-au-grand-oral-de-la-construction-marine-le-pen-presente-son-plan-pour-le-logement, page du 19/11/2026, lu le 21/12/2026
+- [C] PEEC (ex-« 1 % logement ») réaffectée au pilier de capitalisation ; produit de la vente de HLM réinvesti ; ambition de 100 000 logements sociaux par an ; près de 6 millions de m² de bureaux vides en Île-de-France à transformer ; commande publique : critère de localisation, trois rangs de sous-traitance au plus, exclusion des fraudeurs ; suppression de CFE, CVAE et C3S — https://marinelepen.com/actualites/liberer-la-construction-au-grand-oral-de-la-construction-marine-le-pen-presente-son-plan-pour-le-logement, page du 19/11/2026, lu le 21/12/2026
+- [C] Outre-mer (27/11/2026) : ministère d’État des Outre-mer et du domaine maritime ; loi-programme sur dix ans ; conseil interministériel au moins deux fois par an ; effort de l’État relevé de 10 % (près de 3 Md€ d’ici 2032) ; octroi de mer réformé (1,8 Md€, compensé) ; défiscalisations ciblées (Pons, Girardin) ; plan eau évalué chaque année devant le Parlement ; chlordécone ; Mayotte ; abrogation du droit du sol ; suspension de l’aide aux Comores ; base interarmées à Nouméa — https://marinelepen.com/actualites/la-france-au-grand-large-une-vision-pour-loutre-mer, page du 27/11/2026, lu le 21/12/2026
+### Thème 10 — Europe, international, défense
+- [C] Bruxelles, 14/10/2026 : contribution plafonnée à 5 Md€ pour le budget 2028-2034 ; refus de tout élargissement ; préférence européenne en commande publique ; TVA à 5,5 % sur l’énergie ; prix de l’électricité fixé par la France ; relance d’Euratom ; harmonisation tabac-alcool ; taux unique de 20 à 25 % sur les grandes sociétés ; part de la contribution selon l’intensité carbone ; contribution nette actuelle « près de 10 milliards » — https://marinelepen.com/actualites/deplacement-a-bruxelles-pour-une-renaissance-europeenne, texte du 14/10/2026, lu le 21/12/2026
+- [C] Rome (Atreju), 06/12/2026 : thème « Renaissance » ; « nouvelle majorité » à Bruxelles ; alliance Italie-France-Espagne ; « Europe des nations ». Aucune mesure chiffrée — https://marinelepen.com/actualites/discours-de-marine-le-pen-a-rome, discours du 06/12/2026, lu le 21/12/2026
+### Thème 11 — Institutions / 07 — Sécurité / 08 — Immigration / 04 — Retraites
+- [C] Orléans, 25/10/2026 : référendum ; proportionnelle avec prime majoritaire ; Premier ministre Jordan Bardella, nom annoncé avant l’élection, gouvernement « d’union nationale » souhaité ; « communauté nationale » inscrite dans la Constitution et interdiction du communautarisme ; trois certitudes (poursuites, peine, exécution) ; casseur-payeur ; cartels considérés comme terroristes ; double frontière française et européenne ; expulsion automatique et définitive des étrangers délinquants ; règle d’or ; refus de repousser l’âge à 65, 67 ou 70 ans ; part fiscale pleine dès le deuxième enfant ; abrogation de la loi Hulot — https://marinelepen.com/actualites/discours-de-marine-le-pen-a-orleans, discours du 25/10/2026, lu le 21/12/2026
+- [C] Orléans (nuances) : « 27 ans » est présenté comme l’âge moyen actuel du premier emploi stable, pas comme une mesure ; la dispense d’impôt sur le revenu vise ceux qui entreprennent, « notamment aux jeunes » — https://marinelepen.com/actualites/discours-de-marine-le-pen-a-orleans, discours du 25/10/2026, lu le 21/12/2026
+### Thème 11 — Institutions et démocratie
+- [C] Colmar, 18/12/2026 : soutien aux fêtes populaires ; région Alsace à faire « exister institutionnellement » ; aucune mesure chiffrée — https://marinelepen.com/actualites/discours-de-colmar-banquet-de-noel, discours du 18/12/2026, lu le 21/12/2026
+### Thème 05 — Éducation
+- [P] Public Sénat, 31/08/2026 : le programme présidentiel n’étant pas publié, l’article s’appuie sur les propositions RN de 2024 (exclusions puis structures spécialisées, carte de France et frise du récit national, retour des séries du bac, abrogation du Pacte enseignant, remplacement obligatoire des absents). Ligne relative au parti, non à la candidate — https://www.publicsenat.fr/actualites/politique/presidentielle-2027-que-proposent-les-candidats-pour-lecole, article du 31/08/2026, paragraphe Marine Le Pen, lu le 21/12/2026
+### Thème 03 — Santé
+- [C-presse] Repère 2027 : position de Marine Le Pen en santé « non établie à ce jour » — https://repere2027.fr/programmes/sante/, fiche thème santé, lu le 21/12/2026
+
+### Corrections signalées pour ce recueil
+
+- Ligne du recueil : « Aucune adresse de site de campagne trouvée » → corrigé : https://marinelepen.com/ est le site officiel de campagne (journal de campagne : actualités, communiqués, discours) — https://marinelepen.com/, extrait : « Présidentielle 2027 : Marine Le Pen, site officiel de campagne »
+- Ligne du recueil : Orléans : gouvernement d’union nationale, Bardella, double frontière → confirmé ; le nom du Premier ministre est annoncé avant l’élection du président — https://marinelepen.com/actualites/discours-de-marine-le-pen-a-orleans, extrait : « L’annonce du nom du Premier ministre dès avant l’élection du président est […] »
+- Ligne du recueil : Âge : le site du 24/11 ne fixe pas un âge unique → confirmé : la page parle de 160 trimestres et de taux plein à 67 ans, sans âge légal unique — https://marinelepen.com/actualites/marine-le-pen-presente-sa-reforme-pour-reparer-le-systeme-de-retraites, extrait : « Elle maintient le taux plein automatique à 67 ans »
+
 ## Non récupéré
 
 - Site du Rassemblement national (https://rassemblementnational.fr, toutes pages, dont `/communiques`, `/documents/…`) : réponse HTTP 307 d'un service de protection (Sucuri) à toute requête automatique, y compris l'accueil ; `robots.txt` lu (tout autorisé) mais la page de vérification n'est pas contournée. Ce que l'on y chercherait : le contre-budget du 6 octobre 2026, le document des retraites du 17 novembre, tout « projet 2027 », les communiqués, `202406-programme.pdf` (législatives 2024, listé dans « Le projet »).
@@ -622,7 +658,7 @@ Dossier : `corpus-drive/40-candidats/le-pen/B_FICHE…v4_Dossier-Le-Pen.md` (SRC
 - Les propos d'adversaires (ministres, concurrents, Medef) sont des affirmations rapportées, non des faits.
 - Règle des 48 heures : aucune page lue n'est postérieure au 17 décembre 2026.
 - Contrôle du 21 décembre 2026 : 25 points relus à la source, 17 confirmés, 7 corrigés, 1 non retrouvé ou non vérifiable.
-<<<<< FIN FICHE SRC-0797 · 40-candidats/le-pen/B_PROG_ED_CAMPAGNE_Le-Pen_2026-12-21_B_v1_Recueil-Le-Pen-programme-2027-releve-a-la-source.md >>>>>
+<<<<< FIN FICHE SRC-0797 · 40-candidats/le-pen/B_PROG_ED_CAMPAGNE_Le-Pen_2026-12-21_B_v2_Recueil-Le-Pen-programme-2027-releve-a-la-source.md >>>>>
 
 <<<<< DÉBUT FICHE SRC-0692 · fichier du corpus : 40-candidats/le-pen/D_PRES_ED_CAMPAGNE_Le-Pen_2024-07-09_C_v2_Recueil-Le-Pen-information-judiciaire-campagne-2022.md >>>>>
 ---

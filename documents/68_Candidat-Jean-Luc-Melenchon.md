@@ -387,7 +387,7 @@ Ce recueil réunit les pièces collectées le 12 décembre 2026 pour le dossier 
 - **Fiches du corpus concernées** : SRC-0434 (§ 3 « Probité », procédure 1 ; lacune « Procédures 1 et 2 »).
 <<<<< FIN FICHE SRC-0691 · 40-candidats/melenchon/B_PROG_EG_CAMPAGNE_Melenchon_2026-12-12_B_v1_Recueil-Melenchon-comptes-publics-decret-2000-HATVP-et-procedures.md >>>>>
 
-<<<<< DÉBUT FICHE SRC-0799 · fichier du corpus : 40-candidats/melenchon/B_PROG_EG_CAMPAGNE_Melenchon_2026-12-21_B_v1_Recueil-Melenchon-programme-2027-releve-a-la-source.md >>>>>
+<<<<< DÉBUT FICHE SRC-0799 · fichier du corpus : 40-candidats/melenchon/B_PROG_EG_CAMPAGNE_Melenchon_2026-12-21_B_v2_Recueil-Melenchon-programme-2027-releve-a-la-source.md >>>>>
 ---
 id: SRC-0799
 strate: B
@@ -402,6 +402,9 @@ fiabilite: B
 date_des_donnees: 2026-12-21
 date_de_collecte: 2026-12-21
 statut: résumé
+version: 2
+date_de_mise_a_jour: 2026-12-21
+modifications_v2: "Section « Compléments relus le 21 décembre 2026 » ajoutée : lignes trouvées dans les documents tentés après le premier relevé, chacune retrouvée sur le texte de la source."
 ---
 
 # Recueil — Jean-Luc Mélenchon : programme 2027, propositions relevées à la source
@@ -794,6 +797,328 @@ Dossier de comparaison : SRC-0434 et SRC-0691.
 - Positions du dossier qui reposent sur la presse et qui n'ont pas été retrouvées à la source : date de candidature (3 mai 2026, TF1) ; date du document budgétaire (14 octobre 2026) ; changements entre éditions (LCP, novembre 2026) ; accord avec Les Écologistes : le texte de l'accord a été lu (R-361), sans date affichée.
 - Écart de comptage : 1 068 mesures relevées contre 1 069 annoncées (non vérifié à la source le 21 décembre 2026).
 
+## Compléments relus le 21 décembre 2026
+
+Documents tentés après le premier relevé (liste : `02-registres/a-recuperer-programmes_2026-12-21.md`), puis chaque ligne recontrôlée sur le texte de la source ; seules les lignes retrouvées mot pour mot sont reprises ici ; l'extrait de contrôle n'est pas recopié (règle D-21). Ce qui n'a pas pu être lu ou retrouvé est dans `02-registres/complements-programmes_2026-12-21.md`.
+
+### thème 01 — finances publiques et fiscalité
+- [C] Plan BTP-logement : financement par axe en Md€/an (État / pôle public bancaire et autres acteurs) — nouveaux logements publics 3 / 14 ; isolation 5,3 / 5,3 ; bâtiments publics, associatifs et tertiaires privés 1,2 / 9 ; accession non spéculative — / 2 ; total État 12 Md€/an — https://melenchon2027.fr/programme/plans-investissement/btp-logement/, tableau « en milliards d’euros par an », lu le 21/12/2026
+- [C] Plan BTP-logement : les « autres acteurs » du tableau ne sont pas détaillés (colonne « Pôle public bancaire et autres acteurs ») — https://melenchon2027.fr/programme/plans-investissement/btp-logement/, tableau, lu le 21/12/2026
+- [C] Plan Automobile : 1,4 Md€ de dépenses de l’État et 4,5 Md€ d’investissements par an tous acteurs confondus ; batteries 500 M€ État / 900 M€ pôle et autres, location abordable 300 / 700, sous-traitance 200 / 800 — https://melenchon2027.fr/programme/plans-investissement/automobile/, texte et tableau, lu le 21/12/2026
+- [C] Plan Automobile : le Fonds Avenir Automobile (sous-traitance, au sein du pôle public bancaire) est doté de 4 Md€ dans le texte ; ce fonds ne figure pas dans le tableau tel quel — https://melenchon2027.fr/programme/plans-investissement/automobile/, texte, lu le 21/12/2026
+- [C] Plan Textile : 240 M€/an pour l’État ; le tableau donne pour la colonne « pôle public bancaire, PAC et autres » 270 + 80 + 50 + 40 + 10 = 450 M€/an (calcul fait ici : la case total de cette colonne est vide) — https://melenchon2027.fr/programme/plans-investissement/textile/, tableau, lu le 21/12/2026
+- [C] Plan Textile : 3,45 Md€ d’investissements totaux (État et pôle public bancaire) sur le quinquennat — https://melenchon2027.fr/programme/plans-investissement/textile/, texte, lu le 21/12/2026
+- [C] Plan Restauration de la nature : 7,28 Md€/an dont 1,5 Md€ pour l’État ; la majorité vient du redéploiement de dépenses néfastes à la biodiversité, de la PAC et du fonds de dépollution — https://melenchon2027.fr/programme/plans-investissement/restauration-nature/, texte et tableau, lu le 21/12/2026
+- [C] Restauration de la nature : origine des financements — redéploiement des dépenses néfastes, PAC, fonds de dépollution — https://melenchon2027.fr/programme/plans-investissement/restauration-nature/, texte, lu le 21/12/2026
+- [C] Outre-mer : 2 Md€ par an, 10 Md€ sur le quinquennat, pour un plan pluriannuel d’investissement — https://melenchon2027.fr/programme/plans-thematiques/outre-mer/, partie sur le plan d’investissement, lu le 21/12/2026
+- [C] Sport : financement par l’élargissement de la taxe Buffet aux droits de diffusion internationaux (rendue progressive), une taxe sur la vente d’équipements sportifs, des prélèvements accrus sur paris et jeux, une taxe sur les indemnités et commissions des hauts transferts — https://melenchon2027.fr/programme/plans-thematiques/sport/, partie « financer la pratique sportive », lu le 21/12/2026
+- [C] Sport : taxation de la vente d’équipements sportifs et relèvement des prélèvements sur paris sportifs et jeux d’argent — https://melenchon2027.fr/programme/plans-thematiques/sport/, idem, lu le 21/12/2026
+- [C] Santé : intégrer les complémentaires dans la Sécurité sociale, économie annoncée de près de 10 Md€ de frais de gestion ; 17 centimes de frais de gestion par euro cotisé en complémentaire — https://melenchon2027.fr/programme/plans-thematiques/sante/, mesures sur les complémentaires, lu le 21/12/2026
+- [C] Santé : 17 centimes de frais de gestion et de concurrence par euro cotisé à la complémentaire — https://melenchon2027.fr/programme/plans-thematiques/sante/, idem, lu le 21/12/2026
+- [C] Santé : suppression de l’ONDAM, avec des ressources propres affectées à l’Assurance maladie — https://melenchon2027.fr/programme/plans-thematiques/sante/, mesures de financement, lu le 21/12/2026
+- [C] Féminisme : au moins 3 Md€ dès la première année, dans le cadre d’un budget rectificatif, contre les violences sexistes et sexuelles — https://melenchon2027.fr/programme/plans-thematiques/feminisme/, partie violences, lu le 21/12/2026
+- [C] Féminisme : 2 Md€ de budget complémentaire pour lutter contre les violences faites aux enfants — https://melenchon2027.fr/programme/plans-thematiques/feminisme/, idem, lu le 21/12/2026
+- [C] Santé : trois milliards d’euros contre les violences faites aux femmes (repris du plan Féminisme) — https://melenchon2027.fr/programme/plans-thematiques/sante/, mesure violences, lu le 21/12/2026
+- [C] Pauvreté : coût de la pauvreté cité à 67 Md€/an (collectif ALERTE) ; son éradication « coûterait beaucoup moins cher » ; la page ne chiffre pas ses mesures dans ce passage — https://melenchon2027.fr/plans-thematiques/pauvrete/, partie I, lu le 21/12/2026
+
+### thème 02 — emploi et pouvoir d’achat
+- [C] Outre-mer : SMIC à 1 700 € net par mois ; point d’indice +10 % ; APL +10 % — https://melenchon2027.fr/programme/plans-thematiques/outre-mer/, partie sur le pouvoir d’achat, lu le 21/12/2026
+- [C] Outre-mer : point d’indice +10 % et APL +10 %, prime de vie chère étendue aux minima sociaux et aux revenus sous le seuil de pauvreté, titularisation des précaires de la territoriale — https://melenchon2027.fr/programme/plans-thematiques/outre-mer/, idem, lu le 21/12/2026
+- [C] Outre-mer : titularisation des précaires de la fonction publique territoriale — https://melenchon2027.fr/programme/plans-thematiques/outre-mer/, idem, lu le 21/12/2026
+- [C] Outre-mer : blocage des prix des produits de première nécessité et interdiction de la « réduflation » — https://melenchon2027.fr/programme/plans-thematiques/outre-mer/, partie prix, lu le 21/12/2026
+- [C] Outre-mer : contrôle, et blocage si nécessaire, du prix des billets d’avion vers l’Hexagone — https://melenchon2027.fr/programme/plans-thematiques/outre-mer/, idem, lu le 21/12/2026
+- [C] Outre-mer : plafond de 25 % de parts de marché pour les groupes de distribution — https://melenchon2027.fr/programme/plans-thematiques/outre-mer/, idem, lu le 21/12/2026
+- [C] Outre-mer : 50 % de recrutements locaux dans les corps de la fonction publique — https://melenchon2027.fr/programme/plans-thematiques/outre-mer/, idem, lu le 21/12/2026
+- [C] Outre-mer : bouclier douanier par une taxe « kilométrique » en faveur des productions locales — https://melenchon2027.fr/programme/plans-thematiques/outre-mer/, idem, lu le 21/12/2026
+- [C] Pauvreté : état d’urgence social déclenché à partir d’un faisceau d’indices (prix, 115, aide alimentaire, surendettement, demandeurs d’emploi) — https://melenchon2027.fr/plans-thematiques/pauvrete/, partie état d’urgence sociale, lu le 21/12/2026
+- [C] Pauvreté : blocage des loyers, y compris commerciaux, et gel temporaire des remboursements de crédit ; échelle mobile des salaires temporaire — https://melenchon2027.fr/plans-thematiques/pauvrete/, idem, lu le 21/12/2026
+- [C] Pauvreté : carburant ramené « dans un premier temps » à 1,70 € le litre avec plafonnement des marges des raffineurs ; première tranche gratuite d’électricité, chaleur, eau, gaz — https://melenchon2027.fr/plans-thematiques/pauvrete/, idem, lu le 21/12/2026
+- [C] Pauvreté : première tranche gratuite de consommation d’électricité, de chaleur, d’eau, de gaz — https://melenchon2027.fr/plans-thematiques/pauvrete/, idem, lu le 21/12/2026
+- [C] Pauvreté : abrogation de la loi Kasbarian — https://melenchon2027.fr/plans-thematiques/pauvrete/, idem, lu le 21/12/2026
+- [C] Pauvreté : garantie d’autonomie dès 18 ans (indépendants fiscalement) et dès 16 ans pour les élèves de l’enseignement professionnel — https://melenchon2027.fr/plans-thematiques/pauvrete/, garantie d’autonomie, lu le 21/12/2026
+- [C] Pauvreté : garantie d’autonomie versée par l’État sans contrepartie — https://melenchon2027.fr/plans-thematiques/pauvrete/, idem, lu le 21/12/2026
+- [C] Pauvreté : exemple d’un couple avec deux enfants à 2 128 € de revenus mensuels, seuil du foyer à 3 075 €, complément de 947 € — https://melenchon2027.fr/plans-thematiques/pauvrete/, idem, lu le 21/12/2026
+- [C] Pauvreté : minimum vieillesse (ASPA) porté au niveau du seuil de pauvreté — https://melenchon2027.fr/plans-thematiques/pauvrete/, idem, lu le 21/12/2026
+- [C] Pauvreté : abrogation des dispositions de la loi pour le plein emploi qui conditionnent le RSA à une durée minimale d’activité — https://melenchon2027.fr/plans-thematiques/pauvrete/, idem, lu le 21/12/2026
+- [C] Pauvreté : versement automatique de la garantie d’autonomie — https://melenchon2027.fr/plans-thematiques/pauvrete/, idem, lu le 21/12/2026
+- [C] Pauvreté : abrogation de la loi sur les autorisations de découvert ; énergie en gestion 100 % publique sur des régies locales — https://melenchon2027.fr/plans-thematiques/pauvrete/, énergie, eau, lu le 21/12/2026
+- [C] Pauvreté : eau en gestion 100 % publique, par des régies locales — https://melenchon2027.fr/plans-thematiques/pauvrete/, idem, lu le 21/12/2026
+- [C] Pauvreté : aucune suspension avant examen contradictoire de la situation — https://melenchon2027.fr/plans-thematiques/pauvrete/, accès aux droits, lu le 21/12/2026
+- [C] Pauvreté : bonne foi présumée, indus plafonnés avec échéancier — https://melenchon2027.fr/plans-thematiques/pauvrete/, idem, lu le 21/12/2026
+- [C] Pauvreté : récupérations d’indus plafonnées selon les ressources du foyer, avec échéancier soutenable — https://melenchon2027.fr/plans-thematiques/pauvrete/, idem, lu le 21/12/2026
+- [C] Pauvreté : régularisation des travailleurs, étudiants et parents d’enfants scolarisés sans papiers (ni nombre ni critères chiffrés) — https://melenchon2027.fr/plans-thematiques/pauvrete/, idem, lu le 21/12/2026
+- [C] Pauvreté : permanence d’accès aux droits à moins de 15 minutes en transports ; refus du « tout numérique » — https://melenchon2027.fr/plans-thematiques/pauvrete/, idem, lu le 21/12/2026
+- [C] Féminisme : prime compensatoire d’au moins 10 % du salaire brut si l’employeur ne prouve pas l’égalité salariale — https://melenchon2027.fr/programme/plans-thematiques/feminisme/, partie travail, lu le 21/12/2026
+- [C] Féminisme : congé d’au moins 10 jours pour sortir d’une situation de violence — https://melenchon2027.fr/programme/plans-thematiques/feminisme/, idem, lu le 21/12/2026
+- [C] Féminisme : référent harcèlement dans les entreprises d’au moins 50 salariés (contre 250 aujourd’hui) — https://melenchon2027.fr/programme/plans-thematiques/feminisme/, idem, lu le 21/12/2026
+- [C] Féminisme : quota maximal de contrats précaires (10 % PME, 5 % grandes entreprises) — https://melenchon2027.fr/programme/plans-thematiques/feminisme/, idem, lu le 21/12/2026
+- [C] Féminisme : alignement de la rémunération des heures complémentaires sur les heures supplémentaires — https://melenchon2027.fr/programme/plans-thematiques/feminisme/, idem, lu le 21/12/2026
+- [C] Féminisme : rétablissement des CHSCT — https://melenchon2027.fr/programme/plans-thematiques/feminisme/, idem, lu le 21/12/2026
+- [C] Féminisme : congé d’accueil de l’enfant obligatoire pour les deux parents, 20 semaines par parent — https://melenchon2027.fr/programme/plans-thematiques/feminisme/, partie famille, lu le 21/12/2026
+- [C] Féminisme : 500 000 places en crèche et modes de garde dans les cinq ans ; service public unique de la petite enfance — https://melenchon2027.fr/programme/plans-thematiques/feminisme/, idem, lu le 21/12/2026
+- [C] Féminisme : abrogation du quotient conjugal — https://melenchon2027.fr/programme/plans-thematiques/feminisme/, idem, lu le 21/12/2026
+- [C] Féminisme : défiscalisation des pensions alimentaires — https://melenchon2027.fr/programme/plans-thematiques/feminisme/, idem, lu le 21/12/2026
+- [C] Féminisme : retour sur le report de l’âge de majoration des allocations familiales (14 à 18 ans) — https://melenchon2027.fr/programme/plans-thematiques/feminisme/, idem, lu le 21/12/2026
+- [C] Santé au travail : médecine du travail élargie aux chômeurs ; visites médicales obligatoires tous les 5 ans appliquées — https://melenchon2027.fr/programme/plans-thematiques/sante/, santé au travail, lu le 21/12/2026
+- [C] Santé au travail : effectifs portés à 120 % de l’effectif cible pour remplacer les absents — https://melenchon2027.fr/programme/plans-thematiques/sante/, idem, lu le 21/12/2026
+- [C] Ruralités : garantie d’emploi, tout chômeur de longue durée pouvant être embauché au moins au SMIC — https://melenchon2027.fr/programme/plans-thematiques/ruralite/, partie emploi, lu le 21/12/2026
+- [C] Ruralités : conditionnement des aides aux entreprises à la localisation et au maintien des emplois — https://melenchon2027.fr/programme/plans-thematiques/ruralite/, idem, lu le 21/12/2026
+- [C] Automobile : amende de 10 000 € par véhicule, dans la limite de 10 % du chiffre d’affaires, en cas de non-respect des seuils d’achat de véhicules électriques — https://melenchon2027.fr/programme/plans-investissement/automobile/, texte, lu le 21/12/2026
+- [C] Automobile : moratoire sur les fermetures de site — https://melenchon2027.fr/programme/plans-investissement/automobile/, texte, lu le 21/12/2026
+- [C] Automobile : pacte productif entre l’État actionnaire et les constructeurs — https://melenchon2027.fr/programme/plans-investissement/automobile/, texte, lu le 21/12/2026
+- [C] Automobile : plus de 40 000 emplois créés (estimation de la page) — https://melenchon2027.fr/programme/plans-investissement/automobile/, texte, lu le 21/12/2026
+- [C] Automobile : plus de 135 000 personnes à former — https://melenchon2027.fr/programme/plans-investissement/automobile/, texte, lu le 21/12/2026
+- [C] Textile : 10 % des vêtements neufs consommés en France produits sur le territoire en 2032, contre environ 3 % aujourd’hui — https://melenchon2027.fr/programme/plans-investissement/textile/, objectifs, lu le 21/12/2026
+- [C] Textile : au moins 55 000 emplois directs — https://melenchon2027.fr/programme/plans-investissement/textile/, texte, lu le 21/12/2026
+- [C] Textile : +40 000 hectares de lin sur 200 000 cultivés aujourd’hui — https://melenchon2027.fr/programme/plans-investissement/textile/, texte, lu le 21/12/2026
+- [C] Textile : 65 000 hectares de chanvre en 2032, soit 40 000 de plus qu’actuellement — https://melenchon2027.fr/programme/plans-investissement/textile/, texte, lu le 21/12/2026
+- [C] Textile : 70 000 tonnes de textile réemployé en 2032 contre 10 000 aujourd’hui — https://melenchon2027.fr/programme/plans-investissement/textile/, texte, lu le 21/12/2026
+- [C] Textile : 200 000 tonnes d’habillement recyclé, contre 60 000 aujourd’hui — https://melenchon2027.fr/programme/plans-investissement/textile/, texte, lu le 21/12/2026
+- [C] Textile : durée de vie des vêtements multipliée par deux — https://melenchon2027.fr/programme/plans-investissement/textile/, texte, lu le 21/12/2026
+- [C] Textile : affichage obligatoire du score environnemental de l’Ademe sur l’étiquette et sur les plateformes — https://melenchon2027.fr/programme/plans-investissement/textile/, texte, lu le 21/12/2026
+- [C] Textile : fonds du pôle public bancaire dédié aux projets de sites de confection (acquisition de machines récentes) — https://melenchon2027.fr/programme/plans-investissement/textile/, texte, lu le 21/12/2026
+- [C] Automobile (ligne corrigée) : seuils d’achat de véhicules électriques relevés à 90 % en 2030, contre 70 % actuellement — https://melenchon2027.fr/programme/plans-investissement/automobile/, texte, lu le 21/12/2026
+- [C] Textile (ligne corrigée) : gestion publique de la filière en lien avec l’Ademe ; la REP actuelle, gérée par les éco-organismes, est jugée défaillante (la page ne dit pas « REP en gestion publique ») — https://melenchon2027.fr/programme/plans-investissement/textile/, texte, lu le 21/12/2026
+
+### thème 03 — santé et protection sociale
+- [C] Santé, urgence : suppression des franchises médicales et participations forfaitaires ; plafonds passés de 50 à 70 € depuis le 1er octobre 2026 selon la page — https://melenchon2027.fr/programme/plans-thematiques/sante/, partie urgence, lu le 21/12/2026
+- [C] Santé : plafonds annuels des franchises passés de 50 à 70 € depuis le 1er octobre 2026 (constat de la page) — https://melenchon2027.fr/programme/plans-thematiques/sante/, partie diagnostic, lu le 21/12/2026
+- [C] Santé, urgence : point d’indice des soignants +10 % — https://melenchon2027.fr/programme/plans-thematiques/sante/, urgence, lu le 21/12/2026
+- [C] Santé, urgence : suspension des fermetures de services et de lits motivées par les seules économies budgétaires — https://melenchon2027.fr/programme/plans-thematiques/sante/, urgence, lu le 21/12/2026
+- [C] Psychiatrie : 2 500 postes de psychologues dans les centres médico-psychologiques — https://melenchon2027.fr/programme/plans-thematiques/sante/, psychiatrie, lu le 21/12/2026
+- [C] Psychiatrie : au moins 360 lits de pédopsychiatrie — https://melenchon2027.fr/programme/plans-thematiques/sante/, psychiatrie, lu le 21/12/2026
+- [C] Psychiatrie : engager l’interdiction de la contention mécanique — https://melenchon2027.fr/programme/plans-thematiques/sante/, psychiatrie, lu le 21/12/2026
+- [C] Hôpital : plan pluriannuel de 100 000 soignants et médecins de plus à l’hôpital, 300 000 dans le médico-social et les EHPAD — https://melenchon2027.fr/programme/plans-thematiques/sante/, hôpital, lu le 21/12/2026
+- [C] Santé : garantie d’autonomie de 1 337 € pour les étudiants en médecine ; objectif de 10 000 CESP en fin de quinquennat — https://melenchon2027.fr/programme/plans-thematiques/sante/, études de médecine, lu le 21/12/2026
+- [C] Hôpital : objectif de 20 % de lits vacants pour gérer les variations d’activité — https://melenchon2027.fr/programme/plans-thematiques/sante/, hôpital, lu le 21/12/2026
+- [C] Hôpital : sortie du « tout T2A » — https://melenchon2027.fr/programme/plans-thematiques/sante/, hôpital, lu le 21/12/2026
+- [C] Hôpital : titularisation des contractuels hospitaliers — https://melenchon2027.fr/programme/plans-thematiques/sante/, hôpital, lu le 21/12/2026
+- [C] Santé : réouverture graduelle de services d’urgences et de maternités de proximité — https://melenchon2027.fr/programme/plans-thematiques/sante/, hôpital, lu le 21/12/2026
+- [C] Soins de proximité : centres de santé avec des professionnels salariés — https://melenchon2027.fr/programme/plans-thematiques/sante/, soins de proximité, lu le 21/12/2026
+- [C] Soins de proximité : pharmacies publiques et communautaires là où les besoins l’exigent — https://melenchon2027.fr/programme/plans-thematiques/sante/, soins de proximité, lu le 21/12/2026
+- [C] Soins de proximité : vacations de quatre à douze heures en zone de désert médical — https://melenchon2027.fr/programme/plans-thematiques/sante/, soins de proximité, lu le 21/12/2026
+- [C] Soins de proximité : suppression de 10 millions de certificats médicaux par an — https://melenchon2027.fr/programme/plans-thematiques/sante/, soins de proximité, lu le 21/12/2026
+- [C] Médicament : pôle public du médicament — https://melenchon2027.fr/programme/plans-thematiques/sante/, médicament, lu le 21/12/2026
+- [C] Médicament : vente à l’unité autorisée — https://melenchon2027.fr/programme/plans-thematiques/sante/, médicament, lu le 21/12/2026
+- [C] Médicament : publicité et visiteurs médicaux interdits — https://melenchon2027.fr/programme/plans-thematiques/sante/, médicament, lu le 21/12/2026
+- [C] Médicament : vaccins et traitements diffusés sous licence d’office — https://melenchon2027.fr/programme/plans-thematiques/sante/, médicament, lu le 21/12/2026
+- [C] Addictions : cannabis récréatif sous monopole d’État, recettes des taxes affectées — https://melenchon2027.fr/programme/plans-thematiques/sante/, addictions, lu le 21/12/2026
+- [C] Alimentation : Nutri-Score obligatoire — https://melenchon2027.fr/programme/plans-thematiques/sante/, alimentation, lu le 21/12/2026
+- [C] Environnement-santé : interdiction immédiate du glyphosate et des néonicotinoïdes — https://melenchon2027.fr/programme/plans-thematiques/sante/, alimentation, lu le 21/12/2026
+- [C] Handicap : AAH et pensions d’invalidité au niveau du SMIC — https://melenchon2027.fr/programme/plans-thematiques/handicap/, partie droits, lu le 21/12/2026
+- [C] Handicap : droit opposable en cas de refus de prise en charge au sein des MDPH — https://melenchon2027.fr/programme/plans-thematiques/handicap/, idem, lu le 21/12/2026
+- [C] Handicap : PCH détachée de l’évaluation arbitraire de la MDPH, besoins de compensation financés intégralement, accès ouvert aux plus de 60 ans — https://melenchon2027.fr/programme/plans-thematiques/handicap/, idem, lu le 21/12/2026
+- [C] Handicap : nouveau corps de catégorie B pour les accompagnants et titularisation des AESH actuels ; suppression des PIAL — https://melenchon2027.fr/programme/plans-thematiques/handicap/, AESH, lu le 21/12/2026
+- [C] Handicap : suppression des pôles inclusifs d’accompagnement localisés (PIAL) — https://melenchon2027.fr/programme/plans-thematiques/handicap/, idem, lu le 21/12/2026
+- [C] Handicap : dix élèves au maximum par classe en ULIS — https://melenchon2027.fr/programme/plans-thematiques/handicap/, scolarité, lu le 21/12/2026
+- [C] Handicap : statut de salarié aux travailleurs en ESAT dans un premier temps — https://melenchon2027.fr/programme/plans-thematiques/handicap/, emploi, lu le 21/12/2026
+- [C] Handicap : référent handicap dès 50 salariés (contre 250 aujourd’hui) — https://melenchon2027.fr/programme/plans-thematiques/handicap/, emploi, lu le 21/12/2026
+- [C] Handicap : fin des dérogations réglementaires qui entravent l’accessibilité des logements et des ERP ; la page rappelle que la part de logements obligatoirement accessibles est passée de 100 % à 20 % (loi ELAN) — https://melenchon2027.fr/programme/plans-thematiques/handicap/, logement, lu le 21/12/2026
+- [C] Handicap : sanction des refus de soins fondés sur le handicap — https://melenchon2027.fr/programme/plans-thematiques/handicap/, santé, lu le 21/12/2026
+- [C] Enfance : sécurité sociale pour tous les enfants, 100 % Sécu, gratuité des restaurants scolaires et des fournitures — https://melenchon2027.fr/plans-thematiques/enfance/, partie 1.1, lu le 21/12/2026
+- [C] Enfance : « mettre en sécurité sociale tous les enfants » et instaurer le 100 % Sécu — https://melenchon2027.fr/plans-thematiques/enfance/, idem, lu le 21/12/2026
+- [C] Enfance : interdiction des expulsions sans relogement ; allocation de soutien familial revalorisée (montant non précisé) — https://melenchon2027.fr/plans-thematiques/enfance/, idem, lu le 21/12/2026
+- [C] Enfance : revalorisation de l’allocation de soutien familial — https://melenchon2027.fr/plans-thematiques/enfance/, idem, lu le 21/12/2026
+- [C] Enfance : protection de l’enfance comme service public centralisé — https://melenchon2027.fr/plans-thematiques/enfance/, protection, lu le 21/12/2026
+- [C] Enfance : jeunes majeurs accompagnés jusqu’à 25 ans — https://melenchon2027.fr/plans-thematiques/enfance/, protection, lu le 21/12/2026
+- [C] Enfance : 235 juges des enfants et 235 greffiers de plus ; Contrôleur général des lieux de placement indépendant — https://melenchon2027.fr/plans-thematiques/enfance/, protection, lu le 21/12/2026
+- [C] Enfance : création d’un Contrôleur général des lieux de placement, indépendant des pouvoirs publics — https://melenchon2027.fr/plans-thematiques/enfance/, protection, lu le 21/12/2026
+- [C] Enfance : 82 préconisations de la Ciivise, seules 23 appliquées selon la page — https://melenchon2027.fr/plans-thematiques/enfance/, violences, lu le 21/12/2026
+- [C] Enfance : entretien individuel annuel de dépistage des violences de la maternelle à la terminale — https://melenchon2027.fr/plans-thematiques/enfance/, violences, lu le 21/12/2026
+- [C] Enfance : attestation d’honorabilité pour toutes les personnes travaillant dans les établissements scolaires — https://melenchon2027.fr/plans-thematiques/enfance/, violences, lu le 21/12/2026
+- [C] Enfance : audition selon le protocole NICHD par un policier ou gendarme formé — https://melenchon2027.fr/plans-thematiques/enfance/, violences, lu le 21/12/2026
+- [C] Enfance : avocat spécialisé dès le début de la procédure, sans examen des conditions de ressources — https://melenchon2027.fr/plans-thematiques/enfance/, violences, lu le 21/12/2026
+- [C] Enfance : 500 000 places d’accueil des jeunes enfants — https://melenchon2027.fr/plans-thematiques/enfance/, petite enfance, lu le 21/12/2026
+- [C] Enfance : ratio moyen de 5 enfants d’âges mélangés par adulte — https://melenchon2027.fr/plans-thematiques/enfance/, petite enfance, lu le 21/12/2026
+- [C] Enfance : congé de 20 semaines par parent, obligatoire pour les deux parents — https://melenchon2027.fr/plans-thematiques/enfance/, petite enfance, lu le 21/12/2026
+- [C] Enfance : service public de prévention périnatale, du projet parental aux deux ans de l’enfant — https://melenchon2027.fr/plans-thematiques/enfance/, petite enfance, lu le 21/12/2026
+- [C] Enfance : interdiction des aides publiques aux crèches privées lucratives — https://melenchon2027.fr/plans-thematiques/enfance/, petite enfance, lu le 21/12/2026
+
+### thème 05 — éducation et recherche (dont sport)
+- [C] ESR : 250 000 places dans l’ESR public, plateforme nationale centralisée — https://melenchon2027.fr/programme/plans-thematiques/esr/, partie 3, lu le 21/12/2026
+- [C] ESR : gratuité de la licence au doctorat, suppression de la CVEC — https://melenchon2027.fr/programme/plans-thematiques/esr/, partie 3, lu le 21/12/2026
+- [C] ESR : repas à un euro dans les CROUS pour tous les étudiants — https://melenchon2027.fr/programme/plans-thematiques/esr/, partie 3, lu le 21/12/2026
+- [C] ESR : construction de logements étudiants et jeunes travailleurs à hauteur de 30 000 par an — https://melenchon2027.fr/programme/plans-thematiques/esr/, partie 3, lu le 21/12/2026
+- [C] ESR : 8 000 contrats doctoraux supplémentaires par an, contrat doctoral étendu à 4 ans — https://melenchon2027.fr/programme/plans-thematiques/esr/, partie 3, lu le 21/12/2026
+- [C] ESR : plan de recrutement de 40 000 personnels statutaires au moins sur 5 ans — https://melenchon2027.fr/programme/plans-thematiques/esr/, partie 3, lu le 21/12/2026
+- [C] ESR : plafonnement du recours aux non-titulaires à 5 % des effectifs — https://melenchon2027.fr/programme/plans-thematiques/esr/, partie 3, lu le 21/12/2026
+- [C] ESR : point d’indice +10 % — https://melenchon2027.fr/programme/plans-thematiques/esr/, partie 3, lu le 21/12/2026
+- [C] ESR : service des enseignants-chercheurs à 160 h de TD par an ; 384 à 320 h pour les enseignants sans obligation de recherche — https://melenchon2027.fr/programme/plans-thematiques/esr/, partie 3, lu le 21/12/2026
+- [C] ESR : service des enseignants-chercheurs abaissé à 160 heures de TD par an — https://melenchon2027.fr/programme/plans-thematiques/esr/, partie 3, lu le 21/12/2026
+- [C] ESR : congé pour recherche d’une année tous les sept ans — https://melenchon2027.fr/programme/plans-thematiques/esr/, partie 3, lu le 21/12/2026
+- [C] ESR : R&D à au moins 3 % du PIB dont 1,5 % pour le secteur public en 2032 (2,2 % du PIB en 2024) — https://melenchon2027.fr/programme/plans-thematiques/esr/, partie 2, lu le 21/12/2026
+- [C] ESR : 2,2 % du PIB consacrés à la R&D en 2024 selon la page — https://melenchon2027.fr/programme/plans-thematiques/esr/, partie 2, lu le 21/12/2026
+- [C] ESR : suppression du CIR au profit de dotations récurrentes (plus de 8 Md€ de coût selon la page) — https://melenchon2027.fr/programme/plans-thematiques/esr/, partie 2, lu le 21/12/2026
+- [C] ESR : suppression du HCÉRES — https://melenchon2027.fr/programme/plans-thematiques/esr/, partie 3, lu le 21/12/2026
+- [C] ESR : suppression de l’ANR et des structures liées au PIA — https://melenchon2027.fr/programme/plans-thematiques/esr/, partie 3, lu le 21/12/2026
+- [C] ESR : abrogation des lois LRU et Fioraso — https://melenchon2027.fr/programme/plans-thematiques/esr/, partie 3, lu le 21/12/2026
+- [C] ESR : mandat unique pour les présidents d’université — https://melenchon2027.fr/programme/plans-thematiques/esr/, partie 3, lu le 21/12/2026
+- [C] ESR : fusions d’établissements déjà réalisées ou amorcées soumises à référendum — https://melenchon2027.fr/programme/plans-thematiques/esr/, partie 3, lu le 21/12/2026
+- [C] ESR : interdiction du caractère lucratif des écoles privées du supérieur — https://melenchon2027.fr/programme/plans-thematiques/esr/, partie 4, lu le 21/12/2026
+- [C] ESR, formation continue : Conseil national de la qualification professionnelle pour remplacer Qualiopi — https://melenchon2027.fr/programme/plans-thematiques/esr/, partie 4, lu le 21/12/2026
+- [C] ESR, formation continue : priorité aux organismes publics (AFPA, GRETA, centres polytechniques professionnels, CNAM, universités) — https://melenchon2027.fr/programme/plans-thematiques/esr/, partie 4, lu le 21/12/2026
+- [C] ESR : service public de la publication scientifique — https://melenchon2027.fr/programme/plans-thematiques/esr/, partie 6, lu le 21/12/2026
+- [C] Sport : droit à l’activité physique et sportive pour toutes et tous tout au long de la vie — https://melenchon2027.fr/programme/plans-thematiques/sport/, partie III, lu le 21/12/2026
+- [C] Sport : Pass Sport à 200 €, étendu aux enfants de 3 à 18 ans et aux adultes à faibles revenus — https://melenchon2027.fr/programme/plans-thematiques/sport/, partie III, lu le 21/12/2026
+- [C] Sport : suppression de l’Agence nationale du sport (ANS), missions et personnels réinternalisés — https://melenchon2027.fr/programme/plans-thematiques/sport/, partie III, lu le 21/12/2026
+- [C] Sport : passage à 4 h d’EPS par semaine — https://melenchon2027.fr/programme/plans-thematiques/sport/, partie III, lu le 21/12/2026
+- [C] Sport : grand plan de rénovation et de construction des équipements sportifs — https://melenchon2027.fr/programme/plans-thematiques/sport/, partie III, lu le 21/12/2026
+- [C] Sport : plan national d’urgence pour l’apprentissage de la natation (441 noyades mortelles à l’été 2026 selon la page) — https://melenchon2027.fr/programme/plans-thematiques/sport/, partie III, lu le 21/12/2026
+- [C] Sport : statut de bénévole et congé d’engagement bénévole — https://melenchon2027.fr/programme/plans-thematiques/sport/, partie III, lu le 21/12/2026
+- [C] Sport : interdiction de toute multipropriété dans le sport professionnel — https://melenchon2027.fr/programme/plans-thematiques/sport/, partie III, lu le 21/12/2026
+- [C] Sport : interdiction du « nommage » (naming) d’équipements sportifs financés majoritairement par des acteurs publics — https://melenchon2027.fr/programme/plans-thematiques/sport/, partie III, lu le 21/12/2026
+- [C] Sport : chaîne de télévision du service public sur la TNT — https://melenchon2027.fr/programme/plans-thematiques/sport/, partie III, lu le 21/12/2026
+- [C] Sport : diffusion en clair d’au moins un match par journée de chaque compétition sur un canal TNT — https://melenchon2027.fr/programme/plans-thematiques/sport/, partie III, lu le 21/12/2026
+- [C] Sport : abrogation de la loi d’exception sur les JO d’hiver 2030 et financement de l’État conditionné à des garanties environnementales et sociales — https://melenchon2027.fr/programme/plans-thematiques/sport/, JO d’hiver, lu le 21/12/2026
+- [C] Sport : fin du ski sur glaciers au printemps — https://melenchon2027.fr/programme/plans-thematiques/sport/, partie III, lu le 21/12/2026
+- [C] Sport : fin des expérimentations de vidéosurveillance algorithmique — https://melenchon2027.fr/programme/plans-thematiques/sport/, partie III, lu le 21/12/2026
+- [C] Sport : levée des interdictions de tenues ou signes religieux dans les compétitions et établissements sportifs, sous réserve de sécurité — https://melenchon2027.fr/programme/plans-thematiques/sport/, partie III, lu le 21/12/2026
+- [C] Laïcité : plus de 12 Md€ d’argent public par an cités pour l’enseignement privé — https://melenchon2027.fr/programme/plans-thematiques/laicite/, partie I, lu le 21/12/2026
+- [C] Laïcité : concordat en Alsace-Moselle, coût cité à plus de 55 M€ par an — https://melenchon2027.fr/programme/plans-thematiques/laicite/, partie I, lu le 21/12/2026
+- [C] Laïcité : abrogation de la loi Carle et interdiction des subventions facultatives des collectivités à l’investissement dans le privé — https://melenchon2027.fr/programme/plans-thematiques/laicite/, partie III, lu le 21/12/2026
+- [C] Laïcité : aucun financement public pour la construction des édifices religieux, des activités cultuelles et des établissements confessionnels — https://melenchon2027.fr/programme/plans-thematiques/laicite/, partie III, lu le 21/12/2026
+- [C] Laïcité : abrogation des avantages fiscaux accordés aux cultes non prévus par la loi de 1905 — https://melenchon2027.fr/programme/plans-thematiques/laicite/, partie III, lu le 21/12/2026
+- [C] Laïcité : service public laïc et gratuit des obsèques — https://melenchon2027.fr/programme/plans-thematiques/laicite/, partie III, lu le 21/12/2026
+- [C] Laïcité : Miviludes transformée en autorité administrative indépendante ; rétablissement de l’Observatoire de la laïcité — https://melenchon2027.fr/programme/plans-thematiques/laicite/, partie III, lu le 21/12/2026
+
+### thème 06 — climat, énergie, environnement
+- [C] Automobile : 20 millions de voitures électriques en circulation en 2040 — https://melenchon2027.fr/programme/plans-investissement/automobile/, texte, lu le 21/12/2026
+- [C] Automobile : rythme d’électrification de 1,5 million de véhicules particuliers par an — https://melenchon2027.fr/programme/plans-investissement/automobile/, texte, lu le 21/12/2026
+- [C] Automobile : 2 millions de véhicules électriques produits par an en France — https://melenchon2027.fr/programme/plans-investissement/automobile/, texte, lu le 21/12/2026
+- [C] Automobile : véhicule électrique léger fabriqué en France à partir de 10 000 € — https://melenchon2027.fr/programme/plans-investissement/automobile/, texte, lu le 21/12/2026
+- [C] Automobile : cible d’au moins 100 GWh de capacité annuelle de production de batteries — https://melenchon2027.fr/programme/plans-investissement/automobile/, texte, lu le 21/12/2026
+- [C] Automobile : service public de la location abordable, objectif de 1,4 million de véhicules légers loués d’ici 2032 — https://melenchon2027.fr/programme/plans-investissement/automobile/, texte, lu le 21/12/2026
+- [C] Automobile : contenu européen d’au moins 85 % pour les véhicules bénéficiant d’aides publiques — https://melenchon2027.fr/programme/plans-investissement/automobile/, texte, lu le 21/12/2026
+- [C] Automobile : bonus exclu au-delà de 30 000 € — https://melenchon2027.fr/programme/plans-investissement/automobile/, texte, lu le 21/12/2026
+- [C] Restauration de la nature : d’ici 2032, 100 000 hectares de zones humides et 5 000 km de rivières restaurés en plus, 750 000 hectares de forêts renouvelés — https://melenchon2027.fr/programme/plans-investissement/restauration-nature/, objectifs, lu le 21/12/2026
+- [C] Restauration de la nature : 750 000 hectares de peuplements dépérissants ou vulnérables renouvelés ou adaptés — https://melenchon2027.fr/programme/plans-investissement/restauration-nature/, texte, lu le 21/12/2026
+- [C] Restauration de la nature : interdiction des coupes rases (sauf impasse sanitaire) et 25 % de la forêt laissés en libre évolution — https://melenchon2027.fr/programme/plans-investissement/restauration-nature/, texte, lu le 21/12/2026
+- [C] Restauration de la nature : 25 % de la forêt française en libre évolution — https://melenchon2027.fr/programme/plans-investissement/restauration-nature/, texte, lu le 21/12/2026
+- [C] Restauration de la nature : zéro cadmium dans les engrais en 2032 — https://melenchon2027.fr/programme/plans-investissement/restauration-nature/, objectifs, lu le 21/12/2026
+- [C] Restauration de la nature : fonds national de dépollution abondé par les pollueurs — https://melenchon2027.fr/programme/plans-investissement/restauration-nature/, texte, lu le 21/12/2026
+- [C] Restauration de la nature : moratoire sur les mégabassines — https://melenchon2027.fr/programme/plans-investissement/restauration-nature/, texte, lu le 21/12/2026
+- [C] Restauration de la nature : effort d’abord concentré sur les 10,5 millions d’habitants recevant une eau non conforme — https://melenchon2027.fr/programme/plans-investissement/restauration-nature/, texte, lu le 21/12/2026
+- [C] Mer : au moins 150 M€ issus de l’ETS pour la décarbonation du transport maritime dès 2027 — https://melenchon2027.fr/programme/plans-thematiques/mer/, partie III, lu le 21/12/2026
+- [C] Mer : protection de 30 % de l’espace maritime français d’ici 2030 dont un tiers en protection stricte — https://melenchon2027.fr/programme/plans-thematiques/mer/, partie III, lu le 21/12/2026
+- [C] Mer : éolien en mer d’au moins 45 GW et hydrolien de 5 GW en 2050 — https://melenchon2027.fr/programme/plans-thematiques/mer/, partie III, lu le 21/12/2026
+- [C] Mer : propriété publique des Chantiers de l’Atlantique conservée ; nationalisation de l’atelier de Brest — https://melenchon2027.fr/programme/plans-thematiques/mer/, partie III, lu le 21/12/2026
+- [C] Mer : 2e COP Océans accueillie en France en 2028 — https://melenchon2027.fr/programme/plans-thematiques/mer/, partie III, lu le 21/12/2026
+- [C] Mer : moratoire sur l’exploitation minière des grands fonds marins — https://melenchon2027.fr/programme/plans-thematiques/mer/, partie III, lu le 21/12/2026
+- [C] Eau : fin des dernières délégations au privé, objectif de 100 % de gestion publique par des régies — https://melenchon2027.fr/programme/plans-thematiques/eau/, partie 3, lu le 21/12/2026
+- [C] Eau : gratuité des premiers mètres cubes et tarification progressive — https://melenchon2027.fr/programme/plans-thematiques/eau/, partie 3, lu le 21/12/2026
+- [C] Eau : respect de l’interdiction des coupures d’eau et interdiction des réductions de débit — https://melenchon2027.fr/programme/plans-thematiques/eau/, partie 3, lu le 21/12/2026
+- [C] Eau : moratoire immédiat sur les mégabassines — https://melenchon2027.fr/programme/plans-thematiques/eau/, partie 3, lu le 21/12/2026
+- [C] Eau : agences de l’eau refondues en agences écorégionales du cycle de l’eau — https://melenchon2027.fr/programme/plans-thematiques/eau/, partie 3, lu le 21/12/2026
+- [C] Eau : « règle bleue » — https://melenchon2027.fr/programme/plans-thematiques/eau/, partie 3, lu le 21/12/2026
+- [C] Eau : renouvellement du réseau à environ 0,6 % par an contre 1,2 % nécessaire (diagnostic) — https://melenchon2027.fr/programme/plans-thematiques/eau/, diagnostic, lu le 21/12/2026
+- [C] Condition animale : interdiction et fermeture au plus vite des fermes-usines — https://melenchon2027.fr/programme/plans-thematiques/condition-animale/, partie III, lu le 21/12/2026
+- [C] Condition animale : au moins 50 % de menus végétariens et végétaliens en restauration collective d’ici 2032 — https://melenchon2027.fr/programme/plans-thematiques/condition-animale/, partie III, lu le 21/12/2026
+- [C] Condition animale : réduction à terme de 50 % de la consommation moyenne de produits d’origine animale — https://melenchon2027.fr/programme/plans-thematiques/condition-animale/, partie II, lu le 21/12/2026
+- [C] Condition animale : interdiction de l’élevage pour la fourrure et de tout commerce de fourrure — https://melenchon2027.fr/programme/plans-thematiques/condition-animale/, partie III, lu le 21/12/2026
+- [C] Condition animale : jours sans chasse les week-ends, jours fériés et vacances scolaires — https://melenchon2027.fr/programme/plans-thematiques/condition-animale/, partie III, lu le 21/12/2026
+- [C] Condition animale : transport d’animaux vivants limité à 8 heures, 4 heures pour les plus fragiles — https://melenchon2027.fr/programme/plans-thematiques/condition-animale/, partie III, lu le 21/12/2026
+- [C] Ruralités : mise en œuvre du zéro artificialisation nette — https://melenchon2027.fr/programme/plans-thematiques/ruralite/, partie III, lu le 21/12/2026
+- [C] Ruralités : isolation d’au moins 700 000 logements par an — https://melenchon2027.fr/programme/plans-thematiques/ruralite/, partie III, lu le 21/12/2026
+- [C] Ruralités : remplacement progressif des chauffages au fioul et au gaz fossile — https://melenchon2027.fr/programme/plans-thematiques/ruralite/, partie III, lu le 21/12/2026
+
+### thème 07 — sécurité et justice
+- [C] Enfance, justice des mineurs : retour aux principes de l’ordonnance de février 1945 — https://melenchon2027.fr/plans-thematiques/enfance/, partie 1.3, lu le 21/12/2026
+- [C] Enfance, justice des mineurs : interruption des programmes de construction de centres éducatifs fermés — https://melenchon2027.fr/plans-thematiques/enfance/, partie 1.3, lu le 21/12/2026
+- [C] Enfance, justice des mineurs : 4 000 personnels administratifs et 6 000 agents de la PJJ sur 5 ans — https://melenchon2027.fr/plans-thematiques/enfance/, partie 1.3, lu le 21/12/2026
+- [C] Féminisme, justice : fin de la correctionnalisation des viols — https://melenchon2027.fr/programme/plans-thematiques/feminisme/, partie III, lu le 21/12/2026
+- [C] Féminisme, justice : abrogation des cours criminelles départementales — https://melenchon2027.fr/programme/plans-thematiques/feminisme/, partie III, lu le 21/12/2026
+- [C] Féminisme, justice : pôle judiciaire spécialisé dans les violences intrafamiliales par cour d’appel — https://melenchon2027.fr/programme/plans-thematiques/feminisme/, partie III, lu le 21/12/2026
+- [C] Ruralités : brigades de gendarmerie de proximité en zone rurale (engagement de création, « aujourd’hui à l’arrêt ») — https://melenchon2027.fr/programme/plans-thematiques/ruralite/, partie III, lu le 21/12/2026
+
+### thème 08 — immigration et intégration
+- [C] Enfance : présomption de minorité, abrogation des tests osseux, mise à l’abri des mineurs qui se présentent — https://melenchon2027.fr/plans-thematiques/enfance/, partie 1.1, lu le 21/12/2026
+- [C] Enfance : abrogation des dérogations au droit commun contraires à l’intérêt de l’enfant, notamment à Mayotte — https://melenchon2027.fr/plans-thematiques/enfance/, partie 1.5, lu le 21/12/2026
+- [C] Outre-mer, Mayotte : suppression du titre de séjour territorialisé, rétablissement du droit du sol — https://melenchon2027.fr/programme/plans-thematiques/outre-mer/, Mayotte, lu le 21/12/2026
+- [C] Outre-mer, Mayotte : rétablissement du droit du sol et refus de toute mesure dérogatoire du droit des étrangers — https://melenchon2027.fr/programme/plans-thematiques/outre-mer/, Mayotte, lu le 21/12/2026
+- [C] Outre-mer, Mayotte : alignement immédiat des prestations sociales et du droit du travail sur l’Hexagone — https://melenchon2027.fr/programme/plans-thematiques/outre-mer/, Mayotte, lu le 21/12/2026
+- [C] Féminisme : accès aux dispositifs de protection pour les victimes étrangères quel que soit leur statut administratif — https://melenchon2027.fr/programme/plans-thematiques/feminisme/, partie III, lu le 21/12/2026
+- [C] Féminisme : intégration de l’aide médicale d’État au régime général de la Sécurité sociale — https://melenchon2027.fr/programme/plans-thematiques/feminisme/, partie III, lu le 21/12/2026
+
+### thème 09 — logement et territoires
+- [C] BTP-logement : 200 000 logements publics par an, dont 140 000 logements très sociaux (PLAI) — https://melenchon2027.fr/programme/plans-investissement/btp-logement/, objectifs, lu le 21/12/2026
+- [C] BTP-logement : logements pour seniors (40 000 par an), jeunes (30 000 par an) et hébergement d’urgence (10 000 par an) — https://melenchon2027.fr/programme/plans-investissement/btp-logement/, texte, lu le 21/12/2026
+- [C] BTP-logement : 150 000 logements par an issus du parc existant (vacants, changement d’usage, conventionnement) — https://melenchon2027.fr/programme/plans-investissement/btp-logement/, texte, lu le 21/12/2026
+- [C] BTP-logement : au moins 700 000 isolations de qualité par an ; 150 000 logements publics rénovés par an — https://melenchon2027.fr/programme/plans-investissement/btp-logement/, texte, lu le 21/12/2026
+- [C] BTP-logement : 400 000 chaudières au fioul remplacées par an (quatre fois plus qu’aujourd’hui) et 350 000 chaudières à gaz — https://melenchon2027.fr/programme/plans-investissement/btp-logement/, texte, lu le 21/12/2026
+- [C] BTP-logement : le « dispositif Jeanbrun » (réduction d’impôt pour propriétaires bailleurs) est critiqué — https://melenchon2027.fr/programme/plans-investissement/btp-logement/, texte, lu le 21/12/2026
+- [C] Outre-mer : référendum national en septembre 2027 sur le fondement de l’article 11 — https://melenchon2027.fr/programme/plans-thematiques/outre-mer/, Kanaky-Nouvelle-Calédonie, lu le 21/12/2026
+- [C] Outre-mer : consultation locale sur l’indépendance en décembre 2027 — https://melenchon2027.fr/programme/plans-thematiques/outre-mer/, Kanaky-Nouvelle-Calédonie, lu le 21/12/2026
+- [C] Outre-mer : accession à l’indépendance organisée entre mai 2027 et le 1er janvier 2028 — https://melenchon2027.fr/programme/plans-thematiques/outre-mer/, Kanaky-Nouvelle-Calédonie, lu le 21/12/2026
+- [C] Outre-mer : amnistie des militants politiques kanak ; fermeture de la prison du Camp-Est — https://melenchon2027.fr/programme/plans-thematiques/outre-mer/, Kanaky-Nouvelle-Calédonie, lu le 21/12/2026
+- [C] Outre-mer : préparer la fermeture de la prison du Camp-Est — https://melenchon2027.fr/programme/plans-thematiques/outre-mer/, Kanaky-Nouvelle-Calédonie, lu le 21/12/2026
+- [C] Outre-mer, La Réunion : au moins 5 000 logements sociaux par an — https://melenchon2027.fr/programme/plans-thematiques/outre-mer/, La Réunion, lu le 21/12/2026
+- [C] Outre-mer, Guyane : transfert de 250 000 hectares à la Collectivité et de 400 000 hectares à des peuples autochtones — https://melenchon2027.fr/programme/plans-thematiques/outre-mer/, Guyane, lu le 21/12/2026
+- [C] Outre-mer, Guyane : 400 nouvelles classes dans le primaire en 10 ans — https://melenchon2027.fr/programme/plans-thematiques/outre-mer/, Guyane, lu le 21/12/2026
+- [C] Outre-mer, Guyane : ratification de la convention n°169 de l’OIT — https://melenchon2027.fr/programme/plans-thematiques/outre-mer/, Guyane, lu le 21/12/2026
+- [C] Outre-mer, Polynésie : rétrocession de Moruroa et Fangataufa — https://melenchon2027.fr/programme/plans-thematiques/outre-mer/, Polynésie, lu le 21/12/2026
+- [C] Outre-mer, Martinique : financement à 100 % de la reconstruction de la piste de l’aéroport Aimé Césaire — https://melenchon2027.fr/programme/plans-thematiques/outre-mer/, Martinique, lu le 21/12/2026
+- [C] Outre-mer : autonomie énergétique par le 100 % renouvelable — https://melenchon2027.fr/programme/plans-thematiques/outre-mer/, partie écologique, lu le 21/12/2026
+- [C] Outre-mer : 4 février jour férié national en mémoire des victimes de l’esclavage — https://melenchon2027.fr/programme/plans-thematiques/outre-mer/, mémoire, lu le 21/12/2026
+- [C] Outre-mer, Mayotte : accélérer la construction du deuxième hôpital annoncé dès 2019 — https://melenchon2027.fr/programme/plans-thematiques/outre-mer/, Mayotte, lu le 21/12/2026
+- [C] Outre-mer, Mayotte : droit à l’eau, plan d’infrastructures « quoi qu’il en coûte » — https://melenchon2027.fr/programme/plans-thematiques/outre-mer/, Mayotte, lu le 21/12/2026
+- [C] Ruralités : refus des fusions forcées de communes — https://melenchon2027.fr/programme/plans-thematiques/ruralite/, partie III, lu le 21/12/2026
+- [C] Ruralités : ingénierie publique gratuite pour les petites communes — https://melenchon2027.fr/programme/plans-thematiques/ruralite/, partie III, lu le 21/12/2026
+- [C] Ruralités : taxe unique et progressive sur les logements vacants — https://melenchon2027.fr/programme/plans-thematiques/ruralite/, partie III, lu le 21/12/2026
+- [C] Ruralités : renationalisation de la SNCF et réouverture des lignes du quotidien — https://melenchon2027.fr/programme/plans-thematiques/ruralite/, partie III, lu le 21/12/2026
+- [C] Ruralités : transports scolaires gratuits — https://melenchon2027.fr/programme/plans-thematiques/ruralite/, partie III, lu le 21/12/2026
+- [C] Ruralités : réouverture progressive d’urgences, maternités et EHPAD publics à moins de trente minutes de chaque Français — https://melenchon2027.fr/programme/plans-thematiques/ruralite/, partie III, lu le 21/12/2026
+- [C] Ruralités : quota maximal de locations de meublés touristiques dans les zones en tension — https://melenchon2027.fr/programme/plans-thematiques/ruralite/, partie III, lu le 21/12/2026
+- [C] Ruralités : états généraux des espaces ruraux — https://melenchon2027.fr/programme/plans-thematiques/ruralite/, partie III, lu le 21/12/2026
+- [C] Ruralités : abrogation des « conventions ruralité » qui conduisent à la fermeture ou au regroupement d’écoles — https://melenchon2027.fr/programme/plans-thematiques/ruralite/, partie III, lu le 21/12/2026
+- [C] Outre-mer, Mayotte (ligne corrigée) : niveau de vie inférieur de plus de 80 % à celui de l’Hexagone ; la pauvreté touche « trois quarts des Mahorais·es » (et non « près de 8 sur 10 ») — https://melenchon2027.fr/programme/plans-thematiques/outre-mer/, diagnostic, lu le 21/12/2026
+
+### thème 10 — Europe, international, défense
+- [C] Outre-mer, diplomatie : application de l’article 349 TFUE et défense du POSEI — https://melenchon2027.fr/programme/plans-thematiques/outre-mer/, partie III, lu le 21/12/2026
+- [C] Outre-mer : accords de co-souveraineté avec Maurice (Tromelin) et Madagascar (îles Éparses) — https://melenchon2027.fr/programme/plans-thematiques/outre-mer/, partie III, lu le 21/12/2026
+- [C] Mer : application du traité de l’ONU sur la haute mer — https://melenchon2027.fr/programme/plans-thematiques/mer/, partie 2.2, lu le 21/12/2026
+- [C] Mer : traité international contre la pollution plastique — https://melenchon2027.fr/programme/plans-thematiques/mer/, partie 2.2, lu le 21/12/2026
+- [C] Mer : extension à l’Arctique de l’interdiction de prospection et d’exploitation en vigueur en Antarctique — https://melenchon2027.fr/programme/plans-thematiques/mer/, partie 2.2, lu le 21/12/2026
+- [C] Mer : neutralité carbone du transport maritime d’ici 2050 — https://melenchon2027.fr/programme/plans-thematiques/mer/, partie 2.2, lu le 21/12/2026
+- [C] Féminisme : aide publique au développement à 0,7 % du RNB — https://melenchon2027.fr/programme/plans-thematiques/feminisme/, partie III, lu le 21/12/2026
+
+### thème 11 — institutions et démocratie
+- [C] Handicap : collèges de représentants des personnes handicapées consultés avant l’élaboration des politiques — https://melenchon2027.fr/programme/plans-thematiques/handicap/, partie 1.3, lu le 21/12/2026
+- [C] Handicap : accessibilité des bureaux de vote — https://melenchon2027.fr/programme/plans-thematiques/handicap/, partie 1.3, lu le 21/12/2026
+- [C] Enfance : droit de vote à 16 ans — https://melenchon2027.fr/plans-thematiques/enfance/, partie 1.5, lu le 21/12/2026
+- [C] Enfance : « autorité parentale » remplacée par « responsabilité parentale » — https://melenchon2027.fr/plans-thematiques/enfance/, partie 2.3, lu le 21/12/2026
+- [C] Enfance : Code de l’enfance — https://melenchon2027.fr/plans-thematiques/enfance/, partie 2.3, lu le 21/12/2026
+- [C] Sport : consultation populaire avant tout dépôt de candidature à un grand événement ; comité de suivi avec des citoyens tirés au sort — https://melenchon2027.fr/programme/plans-thematiques/sport/, partie 2.1, lu le 21/12/2026
+- [C] Sport : citoyens tirés au sort dans le comité de suivi des grands événements — https://melenchon2027.fr/programme/plans-thematiques/sport/, partie 2.1, lu le 21/12/2026
+- [C] Synthèse des contributions : consultation du 20 mai au 20 juin, « près de 24 000 » contributions reçues — https://melenchon2027.fr/synthese-des-contributions/, début de page, lu le 21/12/2026
+- [C] Synthèse : consultation ouverte du 20 mai au 20 juin — https://melenchon2027.fr/synthese-des-contributions/, début de page, lu le 21/12/2026
+- [C] Synthèse : chapitre école, 1616 contributions reçues dont 600 déjà présentes dans le programme — https://melenchon2027.fr/synthese-des-contributions/, chapitre école, lu le 21/12/2026
+- [C] Synthèse : chapitre énergies, 688 contributions dont 64 déjà dans le programme — https://melenchon2027.fr/synthese-des-contributions/, chapitre énergies, lu le 21/12/2026
+- [C] Synthèse : chapitre Europe, 149 contributions dont 4 déjà dans le programme — https://melenchon2027.fr/synthese-des-contributions/, chapitre Europe, lu le 21/12/2026
+- [C] Synthèse : chapitre santé, 504 contributions dont 200 déjà dans le programme — https://melenchon2027.fr/synthese-des-contributions/, chapitre santé, lu le 21/12/2026
+- [C] Synthèse : proposition récurrente d’une commission d’enquête sur l’affaire Epstein — https://melenchon2027.fr/synthese-des-contributions/, propositions nouvelles, lu le 21/12/2026
+- [C] Synthèse : proposition de plafonnement des dividendes en proportion des bénéfices ou des salaires — https://melenchon2027.fr/synthese-des-contributions/, propositions nouvelles, lu le 21/12/2026
+- [C] Synthèse : proposition de conscription pour le secours collectif — https://melenchon2027.fr/synthese-des-contributions/, propositions nouvelles, lu le 21/12/2026
+- [C] Construction du programme : 41 groupes thématiques — https://melenchon2027.fr/construction-programme/, étapes, lu le 21/12/2026
+- [C] Construction du programme : dernière version de L’Avenir en commun datée d’avril 2025 — https://melenchon2027.fr/construction-programme/, en-tête, lu le 21/12/2026
+- [C] Construction du programme : étape 3, publication de L’Avenir en commun actualisé puis de ses déclinaisons — https://melenchon2027.fr/construction-programme/, étapes, lu le 21/12/2026
+- [C] Auditions programmatiques : audition sur la planification écologique avec Greenpeace France, le Réseau Action Climat et l’Institut de l’économie pour le climat (liste d’auditions, sans conclusions ni chiffres) — https://melenchon2027.fr/auditions-programmatiques/, page, lu le 21/12/2026
+- [C] Auditions programmatiques : audition sur la sécurité sociale de l’alimentation — https://melenchon2027.fr/auditions-programmatiques/, page, lu le 21/12/2026
+- [C] Auditions programmatiques : audition « Lutte contre le VIH » avec l’association AIDES — https://melenchon2027.fr/auditions-programmatiques/, page, lu le 21/12/2026
+- [C] Auditions programmatiques : audition sur les droits des personnes trans — https://melenchon2027.fr/auditions-programmatiques/, page, lu le 21/12/2026
+
+### thème 12 — numérique et IA
+- [C] ESR : cadre à fixer pour l’usage de l’IA générative à l’université et dans la recherche — https://melenchon2027.fr/programme/plans-thematiques/esr/, partie 3, lu le 21/12/2026
+- [C] ESR : bascule vers les logiciels libres et les solutions souveraines — https://melenchon2027.fr/programme/plans-thematiques/esr/, partie 3, lu le 21/12/2026
+- [C] Santé : protection des données de santé et souveraineté numérique — https://melenchon2027.fr/programme/plans-thematiques/sante/, partie 3.2.14, lu le 21/12/2026
+
+### Corrections signalées pour ce recueil
+
+- Ligne 27 et 57 et note 5 du recueil (« plus de 24 000 » / « près de 24 000 ») → la page de synthèse écrit « près de 24 000 » ; la page /construction-programme/ ne donne aucun chiffre — https://melenchon2027.fr/synthese-des-contributions/, extrait : « L’équipe de campagne en a reçu près de 24 000 ! »
+- Section « Non récupéré » : l’adresse de la page Pauvreté est `/plans-thematiques/pauvrete/` (sans `programme/`, sans accent) ; Enfance : `/plans-thematiques/enfance/`. Les formes `/programme/plans-thématiques/pauvrete/`, `/programme/plans-thematiques/pauvrete/` et `/programme/plans-thematiques/enfance/` répondent 404 (testé le 21/12/2026).
+- Ligne 145 du recueil (petite enfance : « gel des places du secteur privé lucratif ») → le plan Enfance parle de l’interdiction des aides publiques aux crèches privées lucratives, pas d’un gel des places — https://melenchon2027.fr/plans-thematiques/enfance/ (adresse exacte : /plans-thematiques/enfance/), extrait : « l’interdiction des aides publiques aux crèches privées lucratives »
+- Pas de correction pour les lignes 140, 142, 212, 202, 306, 260, 179 : confirmées, voir les lignes du dessus (garantie d’autonomie 1 337 € ; AAH au SMIC, statut de salarié en ESAT, corps de catégorie B pour les accompagnants ; 45 GW en 2050 ; 50 % de menus végétariens, fourrure, jours sans chasse ; Observatoire de la laïcité et subventions ; 2 Md€ par an, référendum de septembre 2027 ; 250 000 places). Ligne 201 (ZFE) : les pages Automobile ne contiennent ni « ZFE » ni « zones à faibles émissions » (recherche textuelle) ; le moratoire reste sourcé par le livre seul.
+- Ligne 140 : la page Outre-mer reprend aussi « 1 337 euros pour une personne seule » — https://melenchon2027.fr/programme/plans-thematiques/outre-mer/, extrait : « seuil de pauvreté (1 337 euros pour une personne seule) »
+
 ## Non récupéré
 
 - PDF « pôle public bancaire » : https://melenchon2027.fr/wp-content/uploads/2026/10/DP-POLE-PUBLIC-BANCAIRE_ST.pdf — non lu (adresse relevée sur R-362).
@@ -811,7 +1136,7 @@ Dossier de comparaison : SRC-0434 et SRC-0691.
 - Les lignes de la section par thème regroupent parfois plusieurs mesures : le nombre de lignes n'est pas le nombre de mesures.
 - Les plans thématiques et d'investissement n'ont pas été lus : des positions plus détaillées peuvent s'y trouver.
 - Contrôle du 21 décembre 2026 : 32 points relus à la source, 28 confirmés, 2 corrigés, 0 non retrouvé, 2 non vérifiables (comptage des mesures, numérotation du projet). Détail dans `verification.md`.
-<<<<< FIN FICHE SRC-0799 · 40-candidats/melenchon/B_PROG_EG_CAMPAGNE_Melenchon_2026-12-21_B_v1_Recueil-Melenchon-programme-2027-releve-a-la-source.md >>>>>
+<<<<< FIN FICHE SRC-0799 · 40-candidats/melenchon/B_PROG_EG_CAMPAGNE_Melenchon_2026-12-21_B_v2_Recueil-Melenchon-programme-2027-releve-a-la-source.md >>>>>
 
 ---
 

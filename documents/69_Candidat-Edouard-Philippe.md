@@ -672,7 +672,7 @@ Ce recueil relève l'article d'Europe 1 sur la visite d'Édouard Philippe à Kie
 - **Fiches du corpus concernées** : SRC-0320 (fiche 10, section 7, tableau Ukraine et OTAN) ; SRC-0435 (rubrique 5, thème 10) ; SRC-0440 (matrice, thème 10, divergence Philippe).
 <<<<< FIN FICHE SRC-0621 · 40-candidats/philippe/B_PRES_C_DEFENSE_Philippe_2026-12-12_B_v1_Recueil-Philippe-deplacement-a-Kiev.md >>>>>
 
-<<<<< DÉBUT FICHE SRC-0800 · fichier du corpus : 40-candidats/philippe/B_PROG_C_CAMPAGNE_Philippe_2026-12-21_B_v1_Recueil-Philippe-programme-2027-complement-par-theme.md >>>>>
+<<<<< DÉBUT FICHE SRC-0800 · fichier du corpus : 40-candidats/philippe/B_PROG_C_CAMPAGNE_Philippe_2026-12-21_B_v2_Recueil-Philippe-programme-2027-complement-par-theme.md >>>>>
 ---
 id: SRC-0800
 strate: B
@@ -687,6 +687,9 @@ fiabilite: B
 date_des_donnees: 2026-12-18 (dernière date relevée ; pages du programme mises à jour les 18, 20 et 30 novembre 2026)
 date_de_collecte: 2026-12-21
 statut: résumé
+version: 2
+date_de_mise_a_jour: 2026-12-21
+modifications_v2: "Section « Compléments relus le 21 décembre 2026 » ajoutée : lignes trouvées dans les documents tentés après le premier relevé, chacune retrouvée sur le texte de la source."
 ---
 
 # Recueil — Édouard Philippe : programme 2027, propositions relevées à la source
@@ -1136,6 +1139,173 @@ Le dossier SRC-0435 renvoie la santé au volume 2. Constat au 21 déc. : (1) le 
 11. **Retraites** : dossier : un Français sur trois « pourrait partir avant 65 ans » ; LCP (29 sept.) rapporte « entre 60 et 64 ans » dans la vidéo (relu le 21 décembre 2026 : LCP écrit « pourra » ; le site écrit « avant 65 ans », sans borne basse).
 12. **Installation des médecins** : site : un an de négociation ; AFP (26 nov.) : six mois.
 
+## Compléments relus le 21 décembre 2026
+
+Documents tentés après le premier relevé (liste : `02-registres/a-recuperer-programmes_2026-12-21.md`), puis chaque ligne recontrôlée sur le texte de la source ; seules les lignes retrouvées mot pour mot sont reprises ici ; l'extrait de contrôle n'est pas recopié (règle D-21). Ce qui n'a pas pu être lu ou retrouvé est dans `02-registres/complements-programmes_2026-12-21.md`.
+
+### thème 03 — santé et protection sociale
+- [C] Prévention : dépistage de l'hypertension en pharmacie dès le début du quinquennat — https://www.edouardphilippe.fr/questions-reponses/sante, rubrique 01, Q1, lu le 21/12/2026
+- [C] Bilan de santé mentale à l'école à 6 et 12 ans ; bilans de santé personnalisés pour les femmes — https://www.edouardphilippe.fr/questions-reponses/sante, rubrique 01, Q1, lu le 21/12/2026
+- [C] Nutri-Score et vaccination HPV rendus obligatoires — https://www.edouardphilippe.fr/questions-reponses/sante, rubrique 01, Q1, lu le 21/12/2026
+- [C] Prévention financée sans nouvel impôt ; ordonnances dès l'été 2027 fixant objectifs et budget de la prévention sur cinq ans — https://www.edouardphilippe.fr/questions-reponses/sante, rubrique 01, Q1, lu le 21/12/2026
+- [C] Financement de la prévention sans nouvel impôt, en dépensant mieux — https://www.edouardphilippe.fr/questions-reponses/sante, rubrique 01, Q1, lu le 21/12/2026
+- [C] Vaccin grippe obligatoire pour les soignants et les résidents d'Ehpad ; HPV pour filles et garçons — https://www.edouardphilippe.fr/questions-reponses/sante, rubrique 01, Q4, lu le 21/12/2026
+- [C] HPV obligatoire pour les filles comme pour les garçons — https://www.edouardphilippe.fr/questions-reponses/sante, rubrique 01, Q4, lu le 21/12/2026
+- [C] Drogues : modèle islandais (parents, écoles, associations, pilotage par les données) ; la réponse ne traite pas l'alcool (absence constatée) — https://www.edouardphilippe.fr/questions-reponses/sante, rubrique 01, Q5, lu le 21/12/2026
+- [C] Santé mentale : centres d'intervention précoce dans chaque région, centres experts — https://www.edouardphilippe.fr/questions-reponses/sante, rubrique 02, Q2 (7e question de la page), lu le 21/12/2026
+- [C] Santé mentale : infirmière spécialisée auprès du médecin traitant, avis psychiatrique par télé-expertise — https://www.edouardphilippe.fr/questions-reponses/sante, rubrique 02, Q2 (7e question), lu le 21/12/2026
+- [C] Santé des femmes : au moins un centre mobile de dépistage du cancer du sein par région — https://www.edouardphilippe.fr/questions-reponses/sante, rubrique 02, Q3 (8e question), lu le 21/12/2026
+- [C] Santé des femmes : maisons des femmes doublées, une par département ; prise en charge de l'endométriose et du « SMOP » (sigle de la page ; le premier relevé des compléments écrivait SOPK) — https://www.edouardphilippe.fr/questions-reponses/sante, rubrique 02, Q3 (8e question), lu le 21/12/2026
+- [C] Déserts médicaux : obligation de solidarité d'au moins une semaine par an en zone sous-dotée, près de 250 000 médecins concernés ; généralisation de Médecins Solidaires — https://www.edouardphilippe.fr/questions-reponses/sante, rubrique 03, Q1 (10e question), lu le 21/12/2026
+- [C] Médecins Solidaires généralisé — https://www.edouardphilippe.fr/questions-reponses/sante, rubrique 03, Q1 (10e question), lu le 21/12/2026
+- [C] Un an de négociation territoire par territoire sur la répartition du temps médical — https://www.edouardphilippe.fr/questions-reponses/sante, rubrique 03, Q1 (10e question), lu le 21/12/2026
+- [C] Si la négociation échoue : installation en zone bien dotée seulement en remplacement d'un confrère — https://www.edouardphilippe.fr/questions-reponses/sante, rubrique 03, Q1 (10e question), lu le 21/12/2026
+- [C] Urgences : publication en ligne du temps d'attente moyen de chaque hôpital et clinique — https://www.edouardphilippe.fr/questions-reponses/sante, rubrique 03, Q5 (14e question), lu le 21/12/2026
+- [C] Hôpital : plan d'investissement lancé, sans montant donné (absence constatée) — https://www.edouardphilippe.fr/questions-reponses/sante, rubrique 04, Q1 (15e question), lu le 21/12/2026
+- [C] Hôpitaux et cliniques : résultats publiés en ligne (attente aux urgences, infections, mortalité néonatale) ; un tiers de « leur » rémunération liée à la qualité (hôpitaux et cliniques, d'après le contexte de la phrase) — https://www.edouardphilippe.fr/questions-reponses/sante, rubrique 04, Q1 (15e question), lu le 21/12/2026
+- [C] Résultats publiés : temps d'attente, infections contractées à l'hôpital, mortalité des nouveau-nés — https://www.edouardphilippe.fr/questions-reponses/sante, rubrique 04, Q1 (15e question), lu le 21/12/2026
+- [C] Agences et opérateurs sanitaires divisés par deux — https://www.edouardphilippe.fr/questions-reponses/sante, rubrique 04, Q3 (17e question), lu le 21/12/2026
+- [C] Dépenses d'assurance maladie : pas plus vite que la richesse nationale pendant cinq ans — https://www.edouardphilippe.fr/questions-reponses/sante, rubrique 05, Q1 (18e question), lu le 21/12/2026
+- [C] Jours de carence identiques public/privé — https://www.edouardphilippe.fr/questions-reponses/sante, rubrique 05, Q1 (18e question), lu le 21/12/2026
+- [C] Délai de trois à six mois entre arrêt maladie et rupture conventionnelle — https://www.edouardphilippe.fr/questions-reponses/sante, rubrique 05, Q1 (18e question), lu le 21/12/2026
+- [C] Médicaments anciens réévalués plus souvent — https://www.edouardphilippe.fr/questions-reponses/sante, rubrique 05, Q1 (18e question), lu le 21/12/2026
+- [C] Dépassements d'honoraires plafonnés ; prix de la consultation connu avant le rendez-vous — https://www.edouardphilippe.fr/questions-reponses/sante, rubrique 05, Q2 (19e question), lu le 21/12/2026
+- [C] Dépassements d'honoraires plafonnés — https://www.edouardphilippe.fr/questions-reponses/sante, rubrique 05, Q2 (19e question), lu le 21/12/2026
+- [C] Prime aux médicaments dont le principe actif est fabriqué dans l'UE (montant non donné) — https://www.edouardphilippe.fr/questions-reponses/sante, rubrique 05, Q3 (20e question), lu le 21/12/2026
+- [C] Essais cliniques massivement simplifiés ; accès aux traitements innovants dans des délais garantis — https://www.edouardphilippe.fr/questions-reponses/sante, rubrique 05, Q3 (20e question), lu le 21/12/2026
+- [C] Délais garantis d'accès aux traitements innovants — https://www.edouardphilippe.fr/questions-reponses/sante, rubrique 05, Q3 (20e question), lu le 21/12/2026
+
+### thème 05 — éducation et recherche
+- [C] IA : zéro avant le collège, sensibilisation au collège, intégration progressive au lycée — https://www.edouardphilippe.fr/questions-reponses/ecoles, rubrique 01, question « Avec l'IA, lire et écrire comptent-ils encore plus ? », lu le 21/12/2026
+- [C] IA : zéro avant le collège — https://www.edouardphilippe.fr/questions-reponses/ecoles, rubrique 01, même question, lu le 21/12/2026
+- [C] IA encouragée pour les professeurs (préparation des cours) — https://www.edouardphilippe.fr/questions-reponses/ecoles, rubrique 01, même question, lu le 21/12/2026
+- [C] Bac conservé avec préparation renforcée — https://www.edouardphilippe.fr/questions-reponses/ecoles, rubrique 01, question sur le bac, lu le 21/12/2026
+- [C] Davantage de devoirs/interrogations ne comptant pas pour Parcoursup — https://www.edouardphilippe.fr/questions-reponses/ecoles, rubrique 01, question sur le bac, lu le 21/12/2026
+- [C] Parcoursup amélioré, sans retour en arrière — https://www.edouardphilippe.fr/questions-reponses/ecoles, rubrique 01, question « Faut-il réformer Parcoursup ? », lu le 21/12/2026
+- [C] Alternance généralisée à l'université — https://www.edouardphilippe.fr/questions-reponses/ecoles, rubrique 01, question sur la voie professionnelle, lu le 21/12/2026
+- [C] Collège commun gardé (mêmes programmes, même socle) — https://www.edouardphilippe.fr/questions-reponses/ecoles, rubrique 01, question sur le collège unique, lu le 21/12/2026
+- [C] Ni classes ni groupes de niveau : « réponses sur mesure » — https://www.edouardphilippe.fr/questions-reponses/ecoles, rubrique 01, question sur les groupes de niveau, lu le 21/12/2026
+- [C] Royaume-Uni cité comme modèle PISA (affirmation de la page, non sourcée) — https://www.edouardphilippe.fr/questions-reponses/ecoles, rubrique 01, question « Faut-il s'inspirer des pays qui réussissent ? », lu le 21/12/2026
+- [C] Enseignants : +20 % de rémunération moyenne sur le quinquennat, près de 7 000 € par an en fin de quinquennat, ciblé milieu de carrière — https://www.edouardphilippe.fr/questions-reponses/ecoles, rubrique 02, « Comment revaloriser les enseignants ? », lu le 21/12/2026
+- [C] Hausse entièrement financée par la baisse démographique (près d'un million d'élèves en moins d'ici cinq ans) — https://www.edouardphilippe.fr/questions-reponses/ecoles, rubrique 02, même question, lu le 21/12/2026
+- [C] Rémunération : place au mérite collectif et individuel — https://www.edouardphilippe.fr/questions-reponses/ecoles, rubrique 02, « Les professeurs seront-ils évalués ? », lu le 21/12/2026
+- [C] Compte rendu du 15/10 : objectif de +20 % en moyenne, sans coût global donné — https://www.edouardphilippe.fr/actualites/ecole-edouard-philippe-defend-l-exigence-et-la-liberte-des-equipes, paragraphe sur la rémunération, lu le 21/12/2026
+- [C] Périscolaire : attestation d'honorabilité généralisée — https://www.edouardphilippe.fr/questions-reponses/ecoles, rubrique 03, question sur le périscolaire, lu le 21/12/2026
+- [C] Contrôle de chaque lieu d'accueil au moins tous les trois ans (dix aujourd'hui) ; adulte soupçonné immédiatement écarté — https://www.edouardphilippe.fr/questions-reponses/ecoles, rubrique 03, question sur le périscolaire, lu le 21/12/2026
+- [C] Formation de tous les adultes au contact des enfants — https://www.edouardphilippe.fr/questions-reponses/ecoles, rubrique 02, « Et les animateurs, les ATSEM, les AESH ? », lu le 21/12/2026
+- [C] Réseaux sociaux interdits aux moins de 15 ans ; loi censurée à réécrire — https://www.edouardphilippe.fr/questions-reponses/ecoles, rubrique 03, « Et les réseaux sociaux ? », lu le 21/12/2026
+- [C] Texte éventuellement soumis à référendum — https://www.edouardphilippe.fr/questions-reponses/ecoles, rubrique 03, « Et les réseaux sociaux ? », lu le 21/12/2026
+- [C] Amende immédiate pour parents violents dans l'enceinte de l'école — https://www.edouardphilippe.fr/questions-reponses/ecoles, rubrique 03, « Comment protéger les enseignants face aux parents agressifs ? », lu le 21/12/2026
+- [C] École, justice et santé à réformer par ordonnances dès l'été 2027 — https://www.edouardphilippe.fr/questions-reponses/ecoles, rubrique 04, « Quelle vision pour l'école de demain ? », lu le 21/12/2026
+- [C] Rentrée avancée d'une à deux semaines pour les élèves qui en ont besoin (possibilité pour les établissements) ; quelques jours en moins à la Toussaint ou à Pâques — https://www.edouardphilippe.fr/questions-reponses/ecoles, rubrique 04, « Faut-il raccourcir les vacances ? », lu le 21/12/2026
+- [C] Vacances : quelques jours en moins à la Toussaint ou à Pâques en échange de journées allégées — https://www.edouardphilippe.fr/questions-reponses/ecoles, rubrique 04, même question, lu le 21/12/2026
+- [C] Hors contrat : « pas de guerre scolaire », vigilance et exigence — https://www.edouardphilippe.fr/questions-reponses/ecoles, rubrique 04, question sur le privé et le hors contrat, lu le 21/12/2026
+- [C] Petits effectifs généralisés sur toutes les petites classes (dédoublement en éducation prioritaire jugé utile) — https://www.edouardphilippe.fr/questions-reponses/ecoles, rubrique 04, « Quel bilan tirez-vous de votre action à Matignon ? », lu le 21/12/2026
+- [C] Fonds d'adaptation climatique de 2 Md€ par an (adaptation des écoles) — https://www.edouardphilippe.fr/questions-reponses/ecoles, rubrique 05, « Quelles sont les mesures chiffrées ? », lu le 21/12/2026
+- [C] Horaires adaptables lors des canicules, décision locale — https://www.edouardphilippe.fr/questions-reponses/ecoles, rubrique 04, « Faut-il adapter l'école au réchauffement climatique ? », lu le 21/12/2026
+- [C] Lycéens : blocage inacceptable, droit de manifester entier — https://www.edouardphilippe.fr/questions-reponses/ecoles, rubrique 05, « Que répondez-vous aux lycéens mobilisés ? », lu le 21/12/2026
+- [P] Discours du 5/07/2026 : l'école va perdre 1 million d'élèves en 5 ans — https://horizonsleparti.fr/discours-dedouard-philippe-lors-de-son-grand-meeting-a-ladidas-arena-5-juillet-2026/, section école, lu le 21/12/2026
+- [P] Discours du 5/07/2026 : vacances d'été raccourcies ; journées moins longues — https://horizonsleparti.fr/discours-dedouard-philippe-lors-de-son-grand-meeting-a-ladidas-arena-5-juillet-2026/, section école, lu le 21/12/2026
+
+### thème 01 — finances publiques et fiscalité
+- [P] « Deal fiscal » proposé le 6/11/2025 : 50 Md€ d'impôts de production en moins contre 50 Md€ d'aides publiques en moins — https://horizonsleparti.fr/discours-dedouard-philippe-lors-du-conseil-national-a-reims-10-mai-2026/, passage sur la politique de l'offre, lu le 21/12/2026
+- [P] Deal fiscal neutre pour les finances publiques, valable 5 ans — https://horizonsleparti.fr/discours-dedouard-philippe-lors-du-conseil-national-a-reims-10-mai-2026/, même passage, lu le 21/12/2026
+- [P] Ordonnance de suppression de normes adoptée juste après les élections — https://horizonsleparti.fr/discours-dedouard-philippe-lors-du-conseil-national-a-reims-10-mai-2026/, passage sur la consultation des chefs d'entreprise, lu le 21/12/2026
+- [P] Consultation des chefs d'entreprise confiée à Christelle Morançais — https://horizonsleparti.fr/discours-dedouard-philippe-lors-du-conseil-national-a-reims-10-mai-2026/, même passage, lu le 21/12/2026
+- [P] Discours du 5/07/2026 : baisser la dépense plutôt qu'augmenter les impôts — https://horizonsleparti.fr/discours-dedouard-philippe-lors-de-son-grand-meeting-a-ladidas-arena-5-juillet-2026/, section comptes publics, lu le 21/12/2026
+- [P] Discours du 5/07/2026 : baisser les dépenses sociales et supprimer les niches fiscales avant de songer à augmenter les impôts « de ceux qui travaillent » (pas « avant toute hausse ») — https://horizonsleparti.fr/discours-dedouard-philippe-lors-de-son-grand-meeting-a-ladidas-arena-5-juillet-2026/, même section, lu le 21/12/2026
+- [C-presse] Règle d'or budgétaire soumise à l'approbation des Français (« dès les premiers mois » non retrouvé dans la Gazette) — https://www.lagazettefrance.fr/article/presidentielle-edouard-philippe-le-pari-de-la-verite-pour-rebondir, section « Redresser le pays » en 180 jours, lu le 21/12/2026
+- [C-presse] Au Parlement : budget rectificatif, loi de finances pluriannuelle et budgets 2028 — https://www.lagazettefrance.fr/article/presidentielle-edouard-philippe-le-pari-de-la-verite-pour-rebondir, section « Redresser le pays » en 180 jours, lu le 21/12/2026
+
+### thème 02 — emploi et pouvoir d'achat
+- [P] Discours du 10/05/2026 : agenda social 2027-2032, consultation des partenaires sociaux à partir de septembre — https://horizonsleparti.fr/discours-dedouard-philippe-lors-du-conseil-national-a-reims-10-mai-2026/, passage sur le dialogue social, lu le 21/12/2026
+- [P] Sujets de l'agenda social : retraites, emploi des jeunes et seniors, financement du modèle social, temps de travail, chômage ; aucun chiffre — https://horizonsleparti.fr/discours-dedouard-philippe-lors-du-conseil-national-a-reims-10-mai-2026/, même passage, lu le 21/12/2026
+- [C-presse] Sortie des 35 heures : retour sur les 35 heures et heures supplémentaires défiscalisées — https://www.publicsenat.fr/actualites/politique/capitalisation-suppression-de-250-000-postes-de-fonctionnaires-autonomie-des-ecoles-fin-des-35-heures-aides-pour-les-familles-edouard-philippe-presente-son-projet-massif-et, passage sur les mesures économiques, lu le 21/12/2026
+- [C-presse] Ouverture du temps de travail à la négociation collective, par ordonnances — https://www.lagazettefrance.fr/article/presidentielle-edouard-philippe-le-pari-de-la-verite-pour-rebondir, section « Redresser le pays » en 180 jours, lu le 21/12/2026
+
+### thème 07 — sécurité et justice
+- [P] Narcotrafic : état d'urgence narco (perquisitions administratives, assignations à résidence, limité dans le temps et l'espace ; y compris reconnaissance faciale) — https://horizonsleparti.fr/le-plan-dedouard-philippe-contre-le-narcotrafic/, mesure 1, lu le 21/12/2026
+- [P] Narcotrafic : peines pouvant s'additionner jusqu'à 20 ans dès la première condamnation (fin de la confusion des peines) — https://horizonsleparti.fr/le-plan-dedouard-philippe-contre-le-narcotrafic/, mesure 2, lu le 21/12/2026
+- [P] Narcotrafic : régime d'application des peines des narcotrafiquants aligné sur celui des terroristes — https://horizonsleparti.fr/le-plan-dedouard-philippe-contre-le-narcotrafic/, mesure 2, lu le 21/12/2026
+- [P] Narcotrafic : réforme du renseignement économique et financier, cryptomonnaies — https://horizonsleparti.fr/le-plan-dedouard-philippe-contre-le-narcotrafic/, mesure 3, lu le 21/12/2026
+- [P] Narcotrafic : « fiche S financière » (profil bancaire spécifique) — https://horizonsleparti.fr/le-plan-dedouard-philippe-contre-le-narcotrafic/, mesure 4, lu le 21/12/2026
+- [P] Narcotrafic : fin de l'excuse de minorité et comparution immédiate des mineurs — https://horizonsleparti.fr/le-plan-dedouard-philippe-contre-le-narcotrafic/, mesure 5, lu le 21/12/2026
+- [P] Narcotrafic : plus de 10 000 mineurs impliqués (chiffre de la page, au conditionnel) — https://horizonsleparti.fr/le-plan-dedouard-philippe-contre-le-narcotrafic/, mesure 5, lu le 21/12/2026
+- [P] Narcotrafic : maires — sanction de l'usage de stupéfiants et fermetures administratives — https://horizonsleparti.fr/le-plan-dedouard-philippe-contre-le-narcotrafic/, mesure 6, lu le 21/12/2026
+- [P] Narcotrafic : opérations « place nette » dans les boîtes de nuit et festivals — https://horizonsleparti.fr/le-plan-dedouard-philippe-contre-le-narcotrafic/, mesure 7, lu le 21/12/2026
+- [P] Narcotrafic : information des employeurs publics en cas de poursuite pour usage — https://horizonsleparti.fr/le-plan-dedouard-philippe-contre-le-narcotrafic/, mesure 8, lu le 21/12/2026
+- [P] Narcotrafic : plan anticorruption des fonctionnaires (criblage des fonctions sensibles) — https://horizonsleparti.fr/le-plan-dedouard-philippe-contre-le-narcotrafic/, mesure 9, lu le 21/12/2026
+- [P] Narcotrafic : recouvrement forcé des amendes ; un tiers seulement recouvré en matière de stupéfiants (chiffre de la page) — https://horizonsleparti.fr/le-plan-dedouard-philippe-contre-le-narcotrafic/, mesure 10, lu le 21/12/2026
+- [P] Narcotrafic : « plan Marshall » des ports et aéroports — https://horizonsleparti.fr/le-plan-dedouard-philippe-contre-le-narcotrafic/, mesure 11, lu le 21/12/2026
+- [P] Narcotrafic : liste noire européenne des pays producteurs et de transit — https://horizonsleparti.fr/le-plan-dedouard-philippe-contre-le-narcotrafic/, mesure 12, lu le 21/12/2026
+- [P] Narcotrafic : « Harpie maritime » aux Antilles, moyens permanents de la Marine nationale doublés — https://horizonsleparti.fr/le-plan-dedouard-philippe-contre-le-narcotrafic/, mesure 13, lu le 21/12/2026
+- [P] Discours du 5/07/2026 : pouvoir de sanction pénale des maires pour les petites infractions — https://horizonsleparti.fr/discours-dedouard-philippe-lors-de-son-grand-meeting-a-ladidas-arena-5-juillet-2026/, section justice, lu le 21/12/2026
+- [P] Discours du 5/07/2026 : condamnations très tôt à des peines de prison très courtes — https://horizonsleparti.fr/discours-dedouard-philippe-lors-de-son-grand-meeting-a-ladidas-arena-5-juillet-2026/, section justice, lu le 21/12/2026
+- [P] Discours du 5/07/2026 : magistrats recrutés plus âgés, aux expériences diverses — https://horizonsleparti.fr/discours-dedouard-philippe-lors-de-son-grand-meeting-a-ladidas-arena-5-juillet-2026/, section justice, lu le 21/12/2026
+- [P] Discours du 5/07/2026 : la modification de la loi Taubira vise l'autorité du gouvernement sur les parquets (précision sur le premier relevé des compléments) — https://horizonsleparti.fr/discours-dedouard-philippe-lors-de-son-grand-meeting-a-ladidas-arena-5-juillet-2026/, section justice, lu le 21/12/2026
+
+### thème 08 — immigration et intégration
+- [P] Discours du 10/05/2026 : « reprendre le contrôle de l'immigration familiale », sans objectif chiffré — https://horizonsleparti.fr/discours-dedouard-philippe-lors-du-conseil-national-a-reims-10-mai-2026/, passage sur l'immigration, lu le 21/12/2026
+- [P] Discours du 5/07/2026 : étrangers délinquants expulsés et privés d'aides sociales — https://horizonsleparti.fr/discours-dedouard-philippe-lors-de-son-grand-meeting-a-ladidas-arena-5-juillet-2026/, section immigration, lu le 21/12/2026
+- [P] Discours du 5/07/2026 : pas de sortie de la CEDH ni des traités européens, à l'exemple d'autres pays — https://horizonsleparti.fr/discours-dedouard-philippe-lors-de-son-grand-meeting-a-ladidas-arena-5-juillet-2026/, section immigration, lu le 21/12/2026
+- [P] Discours du 5/07/2026 : modèles cités, Danemark, Suède, Allemagne — https://horizonsleparti.fr/discours-dedouard-philippe-lors-de-son-grand-meeting-a-ladidas-arena-5-juillet-2026/, section immigration, lu le 21/12/2026
+
+### thème 10 — Europe, international, défense
+- [P] Discours du 5/07/2026 : « souveraineté européenne intégrale » (IA, énergie, défense, marchés financiers) — https://horizonsleparti.fr/discours-dedouard-philippe-lors-de-son-grand-meeting-a-ladidas-arena-5-juillet-2026/, section Europe, lu le 21/12/2026
+- [P] Discours du 5/07/2026 : aux côtés de l'Ukraine ; aucun budget de défense chiffré trouvé — https://horizonsleparti.fr/discours-dedouard-philippe-lors-de-son-grand-meeting-a-ladidas-arena-5-juillet-2026/, section introductive, lu le 21/12/2026
+- [P] Discours du 10/05/2026 : « France libre dans une Europe forte », sans chiffre — https://horizonsleparti.fr/discours-dedouard-philippe-lors-du-conseil-national-a-reims-10-mai-2026/, section introductive, lu le 21/12/2026
+- [P] Manifeste : projet européen avec exigence de subsidiarité — https://horizonsleparti.fr/le-manifeste/, principe 10, lu le 21/12/2026
+- [P] Manifeste : rejet des « extrêmes de tous bords » — https://horizonsleparti.fr/le-manifeste/, principe 12, lu le 21/12/2026
+- [P] Manifeste : rejet de la « décroissance ruineuse » — https://horizonsleparti.fr/le-manifeste/, principe 15, lu le 21/12/2026
+- [P] Manifeste : indépendance nationale — https://horizonsleparti.fr/le-manifeste/, principe 9, lu le 21/12/2026
+
+### thème 11 — institutions et démocratie
+- [C-presse] Article 11 bis (modèle suisse) : votations annuelles sur de grandes orientations — https://lcp.fr/actualites/presidentielle-2027-edouard-philippe-veut-des-votations-annuelles-pour-consulter-les, premier paragraphe, lu le 21/12/2026
+- [C-presse] Le Parlement serait obligé de tenir compte des votations pour légiférer — https://lcp.fr/actualites/presidentielle-2027-edouard-philippe-veut-des-votations-annuelles-pour-consulter-les, paragraphe sur les votations, lu le 21/12/2026
+- [C-presse] Prochaine votation suisse citée : 28/02/2027 — https://lcp.fr/actualites/presidentielle-2027-edouard-philippe-veut-des-votations-annuelles-pour-consulter-les, paragraphe sur la Suisse, lu le 21/12/2026
+- [C-presse] Retraites : âge légal à 65 ans et 45 années de cotisations ; école « mère des batailles » — https://lcp.fr/actualites/presidentielle-2027-edouard-philippe-veut-des-votations-annuelles-pour-consulter-les, deuxième paragraphe, lu le 21/12/2026
+- [C-presse] Retour du référendum et votations annuelles — https://www.lagazettefrance.fr/article/presidentielle-edouard-philippe-le-pari-de-la-verite-pour-rebondir, section sur le pouvoir, lu le 21/12/2026
+- [C-presse] Un président qui doit « se concentrer sur ce qui ne relève que de lui » (la page écrit « ne relève que de lui ») — https://www.lagazettefrance.fr/article/presidentielle-edouard-philippe-le-pari-de-la-verite-pour-rebondir, section sur le pouvoir, lu le 21/12/2026
+- [C-presse] Refus de la primaire, position inchangée — https://lcp.fr/actualites/presidentielle-2027-promettant-des-reformes-radicales-edouard-philippe-cherche-une, paragraphe « Je n'ai jamais changé d'avis », lu le 21/12/2026
+- [C-presse] Appel à ce que chaque responsable national tire les conséquences d'ici la fin février (plutôt que « se positionner ») — https://lcp.fr/actualites/presidentielle-2027-promettant-des-reformes-radicales-edouard-philippe-cherche-une, même paragraphe, lu le 21/12/2026
+- [C-presse] Réunion de Gérard Larcher du 1/12 des prétendants de la droite et du centre, sans accord — https://www.sudradio.fr/sud-radio/presidentielle-2027-edouard-philippe-mise-t-il-sur-son-livre-programme-pour-relancer-sa-campagne, section sur la primaire, lu le 21/12/2026
+- [C-presse] Réunion Larcher : impasse — https://www.sudradio.fr/sud-radio/presidentielle-2027-edouard-philippe-mise-t-il-sur-son-livre-programme-pour-relancer-sa-campagne, section sur la primaire, lu le 21/12/2026
+- [P] Discours du 10/05/2026 : 1 000 réunions d'appartement simultanées (25 juin), 15 000 personnes visées — https://horizonsleparti.fr/discours-dedouard-philippe-lors-du-conseil-national-a-reims-10-mai-2026/, passage sur les réunions d'appartement, lu le 21/12/2026
+- [P] 15 000 personnes reçues visées — https://horizonsleparti.fr/discours-dedouard-philippe-lors-du-conseil-national-a-reims-10-mai-2026/, même passage, lu le 21/12/2026
+- [P] Direction de campagne collégiale : Guevenoux, Boyer, Béchu — https://horizonsleparti.fr/discours-dedouard-philippe-lors-du-conseil-national-a-reims-10-mai-2026/, passage sur la direction de campagne, lu le 21/12/2026
+- [P] Direction de campagne collégiale de trois personnes — https://horizonsleparti.fr/discours-dedouard-philippe-lors-du-conseil-national-a-reims-10-mai-2026/, passage sur la direction de campagne, lu le 21/12/2026
+- [C] Réunion d'appartement du 25 juin : 9 500 participants selon les organisateurs (source : site de campagne, non LCP) ; 2e édition le 15 octobre — https://www.edouardphilippe.fr/actualites/ecole-edouard-philippe-defend-l-exigence-et-la-liberte-des-equipes, paragraphe d'ouverture, lu le 21/12/2026
+- [C] Grand Tour : étape de Colmar le 21/12 — https://www.edouardphilippe.fr/, bloc « Le Grand Tour », lu le 21/12/2026
+- [C] Grand meeting à Arras le dimanche 24/01/2027 — https://www.edouardphilippe.fr/, bloc « Le Grand Tour », lu le 21/12/2026
+- [C-presse] Arras : « grande réunion publique de campagne » le 24/01 — https://lcp.fr/actualites/presidentielle-2027-promettant-des-reformes-radicales-edouard-philippe-cherche-une, dernier paragraphe, lu le 21/12/2026
+
+### thème 06 — climat, énergie, environnement
+- [P] Discours du 5/07/2026 : plan fret ferroviaire pour « faire disparaître des millions de camions », sans échéance — https://horizonsleparti.fr/discours-dedouard-philippe-lors-de-son-grand-meeting-a-ladidas-arena-5-juillet-2026/, section climat, lu le 21/12/2026
+
+### Corrections signalées pour ce recueil
+
+- Correction : « 22 questions-réponses » de la santé (section « Santé : ce qui existe réellement », point 2) → 21 questions (5+4+5+3+4) ; la page compte 21 titres de question — https://www.edouardphilippe.fr/questions-reponses/sante, liste des rubriques ; extrait : « Prévenir 5 questions 02 Protéger à chaque âge 4 questions 03 Se […] »
+- Correction : Pages « réunion d'appartement » : école = 50 questions (19+7+8+9+7), santé = 21 ; adresses /questions-reponses/ecoles et /questions-reponses/sante — https://www.edouardphilippe.fr/questions-reponses/ecoles, liste des rubriques ; extrait : « Apprendre 19 questions 02 Enseigner 7 questions 03 Protéger 8 questions 04 […] »
+- Confirmation : Ligne 153 (14 000 médecins/an) : confirmé — https://www.edouardphilippe.fr/questions-reponses/sante, rubrique 03, Q1 ; extrait : « Pendant tout le quinquennat, 14 000 médecins seront formés chaque année »
+- Confirmation : Ligne 153 (20 000 assistants médicaux, 10 000 IPA) : confirmé — https://www.edouardphilippe.fr/questions-reponses/sante, rubrique 03, Q2 ; extrait : « je recruterai 20 000 assistants médicaux et 10 000 infirmiers en pratique avancée »
+- Confirmation : Ligne 158 (génération sans tabac en 2032) : confirmé ; « modèle islandais » pour les drogues à ajouter (voir ci-dessus) — https://www.edouardphilippe.fr/questions-reponses/sante, rubrique 01, Q5 ; extrait : « une génération sans tabac d'ici 2032 »
+- Confirmation : Ligne 151 (une semaine par an en zone sous-dotée) : confirmé — https://www.edouardphilippe.fr/questions-reponses/sante, rubrique 03, Q1 ; extrait : « au moins une semaine par an à des consultations ou à des […] »
+- Confirmation : Ligne 161 (assistant médical IA gratuit, souverain) : confirmé — https://www.edouardphilippe.fr/questions-reponses/sante, rubrique 05, Q4 ; extrait : « Chaque Français disposera gratuitement d'un assistant médical personnel fondé sur l'IA, souverain […] »
+- Confirmation : Ligne 162 (répit de 15 jours par an pour les aidants) : confirmé — https://www.edouardphilippe.fr/questions-reponses/sante, rubrique 02, Q4 ; extrait : « une garantie nationale de 15 jours de répit par an pour les proches aidants »
+- Confirmation : Ligne 187 (téléphone interdit de l'école au lycée) : confirmé par la question dédiée (la réponse « harcèlement » dit seulement « école et collège ») — https://www.edouardphilippe.fr/questions-reponses/ecoles, rubrique 03, « Faut-il interdire le téléphone portable à l'école ? » ; extrait : « Oui, strictement, à l'école primaire, au collège et au lycée »
+- Correction : Ligne 189 (rentrée avancée pour établissements volontaires ; notes de juin) : précisé — c'est une « possibilité pour les établissements », pour les élèves qui en ont besoin, avec quelques jours en moins à la Toussaint ou à Pâques ; notes de juin confirmées — https://www.edouardphilippe.fr/questions-reponses/ecoles, rubrique 04, « Faut-il raccourcir les vacances ? » ; extrait : « les notes de juin compteront au bulletin de l'année suivante »
+- Confirmation : Ligne 190 (amende de responsabilisation décidée par le maire) : confirmé — https://www.edouardphilippe.fr/questions-reponses/ecoles, rubrique 03, « Que proposez-vous contre le harcèlement ? » ; extrait : « le maire pourra sanctionner sur proposition de l'équipe éducative »
+- Confirmation : Ligne 196 (uniforme au choix de l'école) : confirmé — https://www.edouardphilippe.fr/questions-reponses/ecoles, rubrique 03, « Êtes-vous favorable à l'uniforme ? » ; extrait : « La décision appartiendra à chaque établissement »
+- Confirmation : Ligne 167 (65 ans et 45 ans de cotisation) : confirmé (LCP 11/12) — https://lcp.fr/actualites/presidentielle-2027-edouard-philippe-veut-des-votations-annuelles-pour-consulter-les, deuxième paragraphe ; extrait : « âge légal à 65 ans et 45 années de cotisations »
+- Confirmation : Ligne 167 : confirmé aussi par Public Sénat 18/11 — https://www.publicsenat.fr/actualites/politique/capitalisation-suppression-de-250-000-postes-de-fonctionnaires-autonomie-des-ecoles-fin-des-35-heures-aides-pour-les-familles-edouard-philippe-presente-son-projet-massif-et, paragraphe sur les retraites ; extrait : « âge de départ à 65 ans et durée de cotisation à 45 ans »
+- Confirmation : Ligne 95 (250 000 postes, un départ sur trois non remplacé grâce à l'IA) : confirmé (Public Sénat 18/11) — https://www.publicsenat.fr/actualites/politique/capitalisation-suppression-de-250-000-postes-de-fonctionnaires-autonomie-des-ecoles-fin-des-35-heures-aides-pour-les-familles-edouard-philippe-presente-son-projet-massif-et, paragraphe sur le public ; extrait : « réduire de 250.000 le nombre de postes de fonctionnaires sur le quinquennat »
+- Confirmation : Ligne 95 : non-remplacement d'un fonctionnaire sur trois, fonctions de bureau, gains de productivité de l'IA — https://www.publicsenat.fr/actualites/politique/capitalisation-suppression-de-250-000-postes-de-fonctionnaires-autonomie-des-ecoles-fin-des-35-heures-aides-pour-les-familles-edouard-philippe-presente-son-projet-massif-et, paragraphe sur le public ; extrait : « un fonctionnaire sur trois partant à la retraite dans les fonctions de […] »
+- Confirmation : Ligne 347 (plan des 180 jours) : confirmé (Gazette 9/12) — https://www.lagazettefrance.fr/article/presidentielle-edouard-philippe-le-pari-de-la-verite-pour-rebondir, section « Redresser le pays » en 180 jours ; extrait : « En 180 jours, il faudra redresser le pays. »
+- Confirmation : Livre : 200 pages selon la Gazette — https://www.lagazettefrance.fr/article/presidentielle-edouard-philippe-le-pari-de-la-verite-pour-rebondir, premier tiers de l'article ; extrait : « ouvrage de 200 pages publié mercredi chez Jean-Claude Lattès »
+- Confirmation : Livre : 192 pages et 9,90 € selon Sud Radio (les deux sources divergent sur le nombre de pages) — https://www.sudradio.fr/sud-radio/presidentielle-2027-edouard-philippe-mise-t-il-sur-son-livre-programme-pour-relancer-sa-campagne, premier paragraphe ; extrait : « un ouvrage de 192 pages vendu 9,90 € »
+- Confirmation : Réunion d'appartement santé : 3e édition, jeudi 26 novembre, plus de 300 questions posées (confirmé) — https://www.edouardphilippe.fr/questions-reponses/sante, chapô ; extrait : « Le jeudi 26 novembre, pour la 3ᵉ édition de la plus grande […] »
+- Section « Non récupéré » : page /elus non revérifiée (voir « Lignes écartées »).
+
 ## Non récupéré
 
 - PDF du livret : accès par formulaire de données personnelles, non rempli ; texte déjà dans SRC-0792.
@@ -1155,7 +1325,7 @@ Le dossier SRC-0435 renvoie la santé au volume 2. Constat au 21 déc. : (1) le 
 - Toutes les affirmations sont celles du candidat, de son parti ou de la presse ; aucune vérification indépendante des chiffres (16 Md€, 17 Md€, 9,3 %, 274 000, 87,5 %…).
 - Pages du livret par proposition : déduites de SRC-0792.
 - Contrôle du 21 décembre 2026 : 25 points relus à la source, 21 confirmés, 1 corrigé, 3 non retrouvés ou non vérifiables.
-<<<<< FIN FICHE SRC-0800 · 40-candidats/philippe/B_PROG_C_CAMPAGNE_Philippe_2026-12-21_B_v1_Recueil-Philippe-programme-2027-complement-par-theme.md >>>>>
+<<<<< FIN FICHE SRC-0800 · 40-candidats/philippe/B_PROG_C_CAMPAGNE_Philippe_2026-12-21_B_v2_Recueil-Philippe-programme-2027-complement-par-theme.md >>>>>
 
 ---
 

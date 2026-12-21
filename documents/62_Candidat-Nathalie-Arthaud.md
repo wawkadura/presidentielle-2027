@@ -205,7 +205,7 @@ Pages lues le 13 décembre 2026, sauf indication.
 - Susceptible de changer avant avril 2027 : parrainages, désignation formelle par LO, mesures sur la sécurité, l'éducation, les retraites et le numérique, liste officielle des candidats.
 <<<<< FIN FICHE SRC-0790 · 40-candidats/arthaud/B_FICHE_NA_CAMPAGNE_Arthaud_2026-12-13_B_v3_Dossier-Arthaud.md >>>>>
 
-<<<<< DÉBUT FICHE SRC-0793 · fichier du corpus : 40-candidats/arthaud/B_PROG_EG_CAMPAGNE_Arthaud_2026-12-21_B_v1_Recueil-Arthaud-programme-2027-releve-a-la-source.md >>>>>
+<<<<< DÉBUT FICHE SRC-0793 · fichier du corpus : 40-candidats/arthaud/B_PROG_EG_CAMPAGNE_Arthaud_2026-12-21_B_v2_Recueil-Arthaud-programme-2027-releve-a-la-source.md >>>>>
 ---
 id: SRC-0793
 strate: B
@@ -220,6 +220,9 @@ fiabilite: B
 date_des_donnees: 2026-12-18 (dernier document daté ; dépliant du 2026-11-03, brochure du 2026-06-26, discours du 2026-09-26)
 date_de_collecte: 2026-12-21
 statut: résumé
+version: 2
+date_de_mise_a_jour: 2026-12-21
+modifications_v2: "Section « Compléments relus le 21 décembre 2026 » ajoutée : lignes trouvées dans les documents tentés après le premier relevé, chacune retrouvée sur le texte de la source."
 ---
 
 # Recueil — Nathalie Arthaud : programme 2027, propositions relevées à la source
@@ -426,6 +429,40 @@ Dossier : `corpus-drive/40-candidats/arthaud/B_FICHE_NA_CAMPAGNE_Arthaud_2026-12
 - Priorités 03 et 05 : recherche faite dans R-300 à R-302 et R-307 ; santé : une seule proposition (financement des hôpitaux par la confiscation des profits) ; éducation et recherche : une seule ligne (financement des écoles, embauches), aucune position sur examens, Parcoursup, carte scolaire, recherche.
 - Dossier : « pas de programme au sens classique » : confirmé (R-308 ; R-301 p. 29).
 
+## Compléments relus le 21 décembre 2026
+
+Documents tentés après le premier relevé (liste : `02-registres/a-recuperer-programmes_2026-12-21.md`), puis chaque ligne recontrôlée sur le texte de la source ; seules les lignes retrouvées mot pour mot sont reprises ici ; l'extrait de contrôle n'est pas recopié (règle D-21). Ce qui n'a pas pu être lu ou retrouvé est dans `02-registres/complements-programmes_2026-12-21.md`.
+
+### Thème 10 — Europe, international, défense
+- [C] Rejet du protectionnisme, de la « souveraineté nationale » et du « produire français » : pour elle, il ne protège « ni l'emploi ni les salaires » ; elle range l'extrême droite, LFI, le PCF et la CGT parmi ceux qui le prônent — https://www.lutte-ouvriere.org/medias/document/fichiers/2026/06/brochure_caravane_2026-01_-_couleur.pdf, p. 16 (suite p. 17), section « Contre le protectionnisme », lu le 21/12/2026
+- [P] Libre-échange et protectionnisme : rejet des deux, « deux politiques pour la bourgeoisie » ; la fin des traités de libre-échange ne développerait pas les emplois ; aucune mesure, aucun chiffre ; l'Union européenne n'est pas citée dans la page — https://www.nathalie-arthaud.info/presidentielle/qui-sommes-nous/libre-echange-protectionnisme-deux-politiques-bourgeoisie-165657, page datée du 24/03/2024, lu le 21/12/2026
+- [C] Discours de la fête de LO (28/05/2026, version brochure « lundi ») : la révolution internationale est présentée comme la seule perspective pour en finir avec les guerres ; guerres attribuées aux lois du capitalisme ; aucun plan de paix ni cessez-le-feu proposé ; il faut construire des partis révolutionnaires et les regrouper dans une internationale — https://portail.lutte-ouvriere.org/portail/brochures/fete-lutte-ouvriere-2026-discours-nathalie-arthaud-lundi-194656.html, lu le 21/12/2026
+- [C] Même discours : elle dit que les pays européens « vendent leurs services » à Zelensky pour avoir accès à la table des négociations ; elle affirme que la France participe aux opérations militaires contre l'Iran ; aucune proposition sur les institutions européennes — même adresse, lu le 21/12/2026
+- [C] Chiffres cités dans le discours, sans source dans le texte : 3 000 milliards de dollars de dépenses mondiales d'armement par an ; au moins 10 ans et 500 milliards d'euros pour reconstruire ce qui a été détruit en Ukraine — même adresse, lu le 21/12/2026
+- [P] Page « Qui sommes-nous ? » : « La guerre est omniprésente dans le monde parce qu'elle est au cœur même du capitalisme » ; LO se revendique de l'internationalisme — https://www.nathalie-arthaud.info/presidentielle/qui-sommes-nous.html, rubrique « À la une », lu le 21/12/2026
+
+### Thème 08 — Immigration et intégration
+- [C-presse] Elle critique les préfectures qui « transforment en enfer » le renouvellement des cartes de séjour (fête de LO, dimanche 24/05/2026, d'après Parlons Politique ; la phrase est rapportée par le média, seuls les mots « transforment en enfer » sont entre guillemets ; le média écrit « cartes de séjour », pas « titres ») — https://www.parlons-politique.fr/elections/nathalie-arthaud-defend-une-rupture-sociale-et-refuse-le-barrage-rn-par-le-vote-au-nom-des-travailleurs_17386/, section « Ce que Nathalie Arthaud met en cause », lu le 21/12/2026
+- [C] Elle décrit des « rafles » de police dans les transports urbains pour traquer les sans-papiers et dit que la réduction des possibilités de renouvellement des titres de séjour met des dizaines de milliers de travailleurs en situation irrégulière ; elle critique François Ruffin pour s'être élevé contre « l'immigration pour le travail » — brochure caravane (PDF ci-dessus), p. 13-14, section « Contre leur campagne xénophobe et raciste », lu le 21/12/2026
+- [C] Discours de la fête (version « lundi ») : aucune position sur la politique migratoire de la France ; dénonciation du nationalisme, du militarisme et de la xénophobie — portail LO (adresse ci-dessus), lu le 21/12/2026. Le mot « immigration » n'apparaît que dans « police anti-immigration à Minneapolis » ; « réfugiés » apparaît dans une description des camps dans le monde.
+
+### Thème 11 — Institutions et démocratie
+- [C-presse] Elle rejette le front républicain et juge que le « cirque électoral » ne suffit pas à faire barrage au RN en 2027. Nuance : les mots « expropriation de la grande bourgeoisie » et « propriété commune des moyens de production » sont attribués par le média au projet de Lutte ouvrière, pas à Arthaud en citation directe — Parlons Politique (adresse ci-dessus), 24/05/2026, lu le 21/12/2026
+- [C] Critique des réformes qui « encadrent » le capitalisme ou y injectent « une petite dose de planification et de nationalisations » (brochure p. 31, texte non nominatif) ; et, p. 25-26, elle range Retailleau, Philippe, Attal, Glucksmann, Hollande, Faure, Roussel et Mélenchon parmi ceux qui servent la bourgeoisie ; positions sur les autres candidats, aucune mesure — brochure caravane (PDF ci-dessus), p. 25-26 et p. 31, lu le 21/12/2026. **Pagination corrigée** : la ligne de le premier relevé des compléments plaçait tout en p. 25-26 ; la formule sur la « petite dose » est p. 31.
+- [P] Page « Derrière le personnel politique, qui sont les vrais maîtres de la société ? » : seule mesure explicite : exproprier les grandes entreprises « sans indemnités ni rachat » pour un contrôle par les travailleurs et la majorité de la population ; chiffres sans source : les 20 plus riches = autant que 40 % de la population ; 300 000 salariés du groupe Auchan dans le monde — https://www.nathalie-arthaud.info/presidentielle/qui-sommes-nous/qui-sommes-nous-nos-idees-et-positions-politiques-derriere-le-personnel-politique-qui-sont-les-vrais-maitres-de-la-societe, page datée du 08/10/2017, lu le 21/12/2026
+
+### Thème 02 — Emploi et pouvoir d'achat
+- [C] Affiches de campagne publiées le 15/11/2026 : les intitulés des fichiers donnent les slogans « Tout augmente », « Nous faisons tourner la société », « Ni chair à canon, ni chair à patron », « Le capitalisme, c'est la guerre », « De l'argent pour les salaires », « À bas le racisme et la xénophobie », « Vive la mobilisation de la jeunesse » ; la page ne contient aucune revendication chiffrée. **Réserve : confirmé sur les noms de fichiers seulement ; les images n'ont pas été vues, accents et majuscules reconstitués** — https://www.nathalie-arthaud.info/presidentielle/documents/affiches-campagne-209872.html, lu le 21/12/2026
+- [P] Pages « Nos activités dans les entreprises » (15/01/2009) et « La classe ouvrière existe-t-elle encore ? » (12/01/2009) : aucune mesure ; textes de 2009 — https://www.nathalie-arthaud.info/presidentielle/qui-sommes-nous/qui-sommes-nous-dans-les-entreprises et https://www.nathalie-arthaud.info/presidentielle/qui-sommes-nous/qui-sommes-nous-classe-ouvriere, lu le 21/12/2026
+
+### Corrections signalées pour ce recueil
+
+- Ligne du recueil : « Autre PDF `brochure_caravane_2026-01_-_couleur.pdf` … non ouvert ; même intitulé de couverture que R-301 » → le fichier est ouvert (36 pages dans l'extraction PDFKit) ; même texte que R-301 : les chiffres sont aux mêmes pages imprimées (270 milliards p. 6 ; 74 milliards p. 7 ; « 300, 400, 500 euros » p. 9 ; 36 et 10 milliards p. 23 ; régularisation p. 14) — copie locale le premier relevé des compléments/telechargements/arthaud-brochure-caravane/brochure_caravane.pdf`, extrait : « 270 milliards d’aides publiques et d’exonérations » (p. 6) ; « Supplément gratuit à Lutte ouvrière n° 3021 du 26 juin 2026 » (dernière page). Écart de pagination 36 / 37 pages : non expliqué, R-301 non rouvert.
+- Ligne du recueil : « Pages « Nos positions » … non lues » → lues ; aucune mesure de 2027 ; dates des métadonnées : 2009 (entreprises, classe ouvrière), 2017 (personnel politique), 2024 (libre-échange) — extrait : « Libre-échange et protectionnisme, deux politiques pour la bourgeoisie ! 24/03/2024 »
+- Ligne du recueil : presse du 24 mai 2026, « pour « sans-papiers et salariés précaires » » → dans l'article, la formule est dans la partie « Qui gagne, qui perd ? », rédigée par le média ; elle n'est pas une citation d'Arthaud. Le seul propos entre guillemets sur le sujet est « transforment en enfer » — https://www.parlons-politique.fr/elections/nathalie-arthaud-defend-une-rupture-sociale-et-refuse-le-barrage-rn-par-le-vote-au-nom-des-travailleurs_17386/, extrait : « les propositions de Nathalie Arthaud bénéficient d’abord aux étrangers sans papiers et […] »
+- Ligne du recueil : « Discours de la fête de lundi … aucune mesure relevée » → confirmé : aucune mesure sur salaires, logement ou retraites (les mots « logement » et « retraite » n'apparaissent pas dans le texte) ; positions sur la guerre et l'internationalisme — portail LO, extrait : « Alors ces guerres ne sont pas les nôtres. »
+- Affiches : les slogans ci-dessus complètent le recueil (voir réserve sur les noms de fichiers).
+
 ## Non récupéré
 - Quatre vidéos « Un programme de lutte » (18/12/2026), éditoriaux en vidéo (30/11, 14/12), discours en vidéo (26/09, 51 min) : pas de transcription ; apporteraient les formulations orales (https://www.nathalie-arthaud.info/presidentielle/rubrique/presidentielle-multimedia.html).
 - Affiches de campagne (15/11/2026) : https://www.nathalie-arthaud.info/presidentielle/documents/affiches-campagne-209872.html : non lues.
@@ -442,7 +479,7 @@ Dossier : `corpus-drive/40-candidats/arthaud/B_FICHE_NA_CAMPAGNE_Arthaud_2026-12
 - Une quarantaine de pages au plus : une trentaine de pages web, deux PDF et trois pages de discours lus.
 - Les textes de LO de 2009 (Europe, écologie) et les agrégateurs ne servent à aucun thème.
 - Contrôle du 21 décembre 2026 : 15 points relus à la source, 8 confirmés, 4 corrigés, 3 non retrouvés ou non vérifiables.
-<<<<< FIN FICHE SRC-0793 · 40-candidats/arthaud/B_PROG_EG_CAMPAGNE_Arthaud_2026-12-21_B_v1_Recueil-Arthaud-programme-2027-releve-a-la-source.md >>>>>
+<<<<< FIN FICHE SRC-0793 · 40-candidats/arthaud/B_PROG_EG_CAMPAGNE_Arthaud_2026-12-21_B_v2_Recueil-Arthaud-programme-2027-releve-a-la-source.md >>>>>
 
 ---
 

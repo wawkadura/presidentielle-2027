@@ -400,7 +400,7 @@ Ce recueil relève le livret de programme écologique de Raphaël Glucksmann, ci
 - **Fiches du corpus concernées** : SRC-0431 (§ 4 « Programme », § 5 thèmes 1 et 6, § 8 « Chiffrage », lacunes) ; SRC-0450 (tableau, fiche Glucksmann).
 <<<<< FIN FICHE SRC-0694 · 40-candidats/glucksmann/B_PROG_G_CAMPAGNE_Glucksmann_2026-11-09_B_v1_Recueil-Glucksmann-livret-Revolution-ecologique-100-premiers-jours.md >>>>>
 
-<<<<< DÉBUT FICHE SRC-0796 · fichier du corpus : 40-candidats/glucksmann/B_PROG_G_CAMPAGNE_Glucksmann_2026-12-21_B_v1_Recueil-Glucksmann-programme-2027-releve-a-la-source.md >>>>>
+<<<<< DÉBUT FICHE SRC-0796 · fichier du corpus : 40-candidats/glucksmann/B_PROG_G_CAMPAGNE_Glucksmann_2026-12-21_B_v2_Recueil-Glucksmann-programme-2027-releve-a-la-source.md >>>>>
 ---
 id: SRC-0796
 strate: B
@@ -415,6 +415,9 @@ fiabilite: B
 date_des_donnees: 2026-11-09
 date_de_collecte: 2026-12-21
 statut: résumé
+version: 2
+date_de_mise_a_jour: 2026-12-21
+modifications_v2: "Section « Compléments relus le 21 décembre 2026 » ajoutée : lignes trouvées dans les documents tentés après le premier relevé, chacune retrouvée sur le texte de la source."
 ---
 
 # Recueil — Raphaël Glucksmann : programme 2027, propositions relevées à la source
@@ -682,6 +685,38 @@ Bilan : 23 débats sur 27 ont au moins une position relevée (13 avec une positi
 10. **Positions du dossier qui ne reposaient que sur la presse** (le dossier ne dit pas lesquelles sont les neuf ; liste établie à partir de ses renvois [10] à [19]) : héritages 15 Md€ (reste presse, deux titres : R-333) ; hausse de 85 à 150 € des salaires (presse seule : R-336) ; loi pluriannuelle des finances locales (presse R-336 ; aussi [P] R-330, p. 47) ; service civique de 10 mois, convention citoyenne sur l'immigration, retraites (presse R-333, R-334 ; aucune trace dans le livret) ; proportionnelle et 49.3 (presse R-335, R-336 ; aussi [P] R-330, p. 46) ; dissuasion nucléaire étendue et emprunt de 500 Md€ (presse R-338 ; aussi [P] R-330, p. 11, qui date de 2025). Aucune de ces positions n'a été retrouvée dans un texte signé du candidat en 2026 : les seuls textes lus sont le livret (autres mesures), la lettre du 25 août (résumé, sans chiffre) et l'Acte I du parti.
 11. **Taux de 5 % au-delà de 100 M€** : presse seule (R-337), absent du livret : le dossier le note déjà.
 
+## Compléments relus le 21 décembre 2026
+
+Documents tentés après le premier relevé (liste : `02-registres/a-recuperer-programmes_2026-12-21.md`), puis chaque ligne recontrôlée sur le texte de la source ; seules les lignes retrouvées mot pour mot sont reprises ici ; l'extrait de contrôle n'est pas recopié (règle D-21). Ce qui n'a pas pu être lu ou retrouvé est dans `02-registres/complements-programmes_2026-12-21.md`.
+
+### Thème 07 — Sécurité et justice
+- [C-presse] Narcotrafic : « point de bascule », lutte contre le blanchiment d’argent et les cryptomonnaies qui servent à laver l’argent des trafiquants ; confiance aux maires (armement de la police municipale ou non, vidéosurveillance), usage encadré par la loi (propos du 19/11/2025, avant la candidature) — https://www.publicsenat.fr/actualites/politique/narcotrafic-raphael-glucksmann-defend-une-politique-sans-naivete-aucune-sur-la-securite, article du 19/11/2025, lu le 21/12/2026
+- [C-presse] Police municipale : pas de position tranchée sur l’armement, la décision est laissée aux maires ; cite le maire de Montpellier comme exemple de politique « sans naïveté aucune sur la sécurité » (propos du 19/11/2025) — https://www.publicsenat.fr/actualites/politique/narcotrafic-raphael-glucksmann-defend-une-politique-sans-naivete-aucune-sur-la-securite, article du 19/11/2025, lu le 21/12/2026
+### Thème 10 — Europe, international, défense
+- [C] Ukraine : saisir les « plus de 210 milliards d’euros » d’avoirs russes gelés en Europe ; bouclier anti-aérien sur le ciel ukrainien ; augmenter l’aide (réponse publiée par le Grand Continent) — https://legrandcontinent.eu/fr/2026/10/06/quelle-geopolitique-pour-la-primaire-socialiste/, question 1 (guerre en Ukraine), réponse de Glucksmann, lu le 21/12/2026
+- [C] Fin de la règle d’unanimité : passage à la majorité qualifiée, notamment en politique étrangère et en fiscalité ; « bond fédéral » assumé ; ressources propres « décuplées » (réponse publiée par le Grand Continent) — https://legrandcontinent.eu/fr/2026/10/06/quelle-geopolitique-pour-la-primaire-socialiste/, question 6 (construction européenne), réponse de Glucksmann, lu le 21/12/2026
+- [C] Instrument européen de réaction rapide contre les surcapacités chinoises (quotas et droits de douane en quelques jours) ; préférence européenne dans la commande publique ; euro numérique ; 300 Md€ par an partant aux États-Unis à réorienter — https://legrandcontinent.eu/fr/2026/10/06/quelle-geopolitique-pour-la-primaire-socialiste/, réponses Chine, États-Unis et Europe, lu le 21/12/2026
+- [C] Intelligence artificielle : laboratoire de frontière « sur le modèle du CERN », fonds souverain, socle de calcul et de cloud souverain adossé à l’électricité décarbonée ; Europe à « moins de 5 % » de la puissance de calcul mondiale — https://legrandcontinent.eu/fr/2026/10/06/quelle-geopolitique-pour-la-primaire-socialiste/, réponse sur l’intelligence artificielle, lu le 21/12/2026
+- [C] Global Gateway comme alternative aux nouvelles routes de la soie ; partenariat de co-développement avec l’Afrique et la Méditerranée ; Liban : désarmement du Hezbollah et pression sur Israël ; engagements de défense envers les pays du Golfe. Le budget de défense n’est pas chiffré dans la réponse — https://legrandcontinent.eu/fr/2026/10/06/quelle-geopolitique-pour-la-primaire-socialiste/, réponses Sud global et Moyen-Orient, lu le 21/12/2026
+- [C-presse] Dissuasion nucléaire : « dimension européenne » affirmée mais pas de mutualisation à vingt-sept (décision souveraine du président) ; refus de remplacer le siège français à l’ONU par un siège européen, un siège supplémentaire pour l’UE possible — https://legrandcontinent.eu/fr/2026/12/18/comment-raphael-glucksmann-veut-presider-la-france-entretien-exclusif/, réponse sur la souveraineté européenne (siège à l’ONU, dissuasion), lu le 21/12/2026
+- [C-presse] Suppression du droit de veto : la France ne serait pas obligée d’envoyer des troupes, « un pays ne pourra plus bloquer une décision européenne » ; saisie des 210 Md€ d’avoirs russes jugée légale par les juristes du Parlement européen et de la Commission, avec un mécanisme de coordination et de sécurité demandé par la Belgique ; application ferme du Digital Services Act — https://legrandcontinent.eu/fr/2026/12/18/comment-raphael-glucksmann-veut-presider-la-france-entretien-exclusif/, réponses sur le veto, les avoirs russes et le numérique, lu le 21/12/2026
+### Thème 11 — Institutions et démocratie
+- [C-presse] Le président est « chef de l’État », pas chef de la majorité ; élection présidentielle au suffrage universel maintenue — https://legrandcontinent.eu/fr/2026/12/18/comment-raphael-glucksmann-veut-presider-la-france-entretien-exclusif/, première réponse ; réponse sur l’indépendance nationale, lu le 21/12/2026
+- [C-presse] Proportionnelle aux législatives dès après l’élection, avant toute dissolution ; scrutin régional avec circonscriptions infrarégionales à définir ; réglé « à la fin de l’été » ; référendum (article 11) si le Parlement ne s’accorde pas ; vote de confiance obligatoire, censure constructive et fin du 49.3 couplés — https://legrandcontinent.eu/fr/2026/12/18/comment-raphael-glucksmann-veut-presider-la-france-entretien-exclusif/, questions sur le mode de scrutin, lu le 21/12/2026
+- [C-presse] Conseil constitutionnel : président élu par ses pairs, et non plus nommé par le président de la République ; seuil de blocage des nominations (trois cinquièmes des commissions des lois) à revoir pour renforcer la légitimité — https://legrandcontinent.eu/fr/2026/12/18/comment-raphael-glucksmann-veut-presider-la-france-entretien-exclusif/, réponse sur le Conseil constitutionnel, lu le 21/12/2026
+### Thème 06 — Climat, énergie, environnement
+- [C] Près des deux tiers de l’énergie viennent du pétrole et du gaz importés, « un milliard d’euros par semaine » ; technologies chinoises acceptées sous conditions (valeur ajoutée, emplois, transferts de technologie en Europe) — https://legrandcontinent.eu/fr/2026/10/06/quelle-geopolitique-pour-la-primaire-socialiste/, réponse sur l’écologie et l’énergie, lu le 21/12/2026
+- [C-presse] Plan de 55 réacteurs de l’après-1973 cité en exemple d’indépendance énergétique ; aucune mesure sur de nouveaux réacteurs dans le texte lu — https://legrandcontinent.eu/fr/2026/12/18/comment-raphael-glucksmann-veut-presider-la-france-entretien-exclusif/, réponse sur l’indépendance nationale, lu le 21/12/2026
+
+### Corrections signalées pour ce recueil
+
+- Ligne du recueil : Ligne 166 (maires, caméras, blanchiment ; « non relu ») → confirmé à la source, avec une précision : le texte dit « lutter contre le blanchiment » et vise les cryptomonnaies utilisées par les trafiquants (le recueil écrit « encadrer les cryptomonnaies ») ; pas de position sur l’armement de la police municipale — https://www.publicsenat.fr/actualites/politique/narcotrafic-raphael-glucksmann-defend-une-politique-sans-naivete-aucune-sur-la-securite, extrait : « qu’il s’agisse d’armer ou pas la police municipale ou d’installer des caméras de vidéosurveillance »
+- Ligne du recueil : Ligne 197 (« suppression du droit de veto dans l'UE », R-334) → confirmé par deux textes du candidat publiés par le Grand Continent (majorité qualifiée en politique étrangère et fiscalité, 06/10 ; suppression du droit de veto, 18/12) — https://legrandcontinent.eu/fr/2026/12/18/comment-raphael-glucksmann-veut-presider-la-france-entretien-exclusif/, extrait : « l’affirmation réelle du projet européen, qui passe notamment par la suppression du droit de veto »
+- Ligne du recueil : Ligne 198 (extension de la dissuasion « aux partenaires ») → nuancé : le 18/12/2026 il affirme une « dimension européenne » mais refuse la mutualisation ; la décision reste celle du président de la République — https://legrandcontinent.eu/fr/2026/12/18/comment-raphael-glucksmann-veut-presider-la-france-entretien-exclusif/, extrait : « Mais ce n’est pas une mutualisation. On ne va pas mutualiser à […] »
+- Ligne du recueil : Ligne 210 (proportionnelle « sitôt élu ») → confirmé et complété : proportionnelle avant la dissolution, scrutin régional, référendum par l’article 11 si blocage — https://legrandcontinent.eu/fr/2026/12/18/comment-raphael-glucksmann-veut-presider-la-france-entretien-exclusif/, extrait : « Je veux le faire tout de suite, avant la dissolution »
+- Ligne du recueil : Ligne 287 (entretien du Grand Continent « du 6 octobre ») → corrigé : l’adresse du 06/10/2026 est un article de Guillaume Duval qui rassemble les réponses de cinq candidats à la primaire (Faure, Glucksmann, Guedj, Maurel, Royal) ; l’entretien individuel est celui du 18/12/2026 — https://legrandcontinent.eu/fr/2026/10/06/quelle-geopolitique-pour-la-primaire-socialiste/, extrait : « Olivier Faure, Raphaël Glucksmann, Jérôme Guedj et Emmanuel Maurel ont répondu à toutes nos questions. »
+- Ligne du recueil : Acte I : 42 chantiers → confirmé : 42 chantiers ; la page liste 16 intitulés de thèmes (décompte fait ici) ; aucune date sur la page — https://place-publique.eu/pages/6mRSwq5tuSrSi68Cw1IADX/l-acte-i, extrait : « Télécharger les 42 chantiers du projet - Acte I »
+
 ## Non récupéré
 - https://cahierdenoel.glucks2027.fr/ : relue le 21 décembre 2026 ; page vide (« On ouvre le cahier… ») ; le plan du site (modifié le 17 décembre) ne liste qu'un article d'exemple et une page d'exemple : aucune proposition à ce jour.
 - https://monsalaire.glucks2027.fr/ (simulateur) : page dynamique ; le texte (SMIC, CSG, date, financement) a été lu dans le code public du site le 21 décembre 2026 ; les résultats chiffrés d'un cas type ne sont pas relus.
@@ -702,7 +737,7 @@ Bilan : 23 débats sur 27 ont au moins une position relevée (13 avec une positi
 
 ## Contrôle (21 décembre 2026)
 Détail dans `verification.md`. Points relus : livret (200 Md€, dette 2032, 50 Md€ sans taux ni seuil, chèque énergie, leasing, pompes à chaleur, écoles, sécurité civile, variante « lancer » / « négocier » un grand emprunt, nucléaire) ; simulateur (SMIC 1 700 € net, CSG, 1er septembre 2027, financement par héritages) ; Acte I (SMIC 1 600 € net, retraites, fonds européen de défense de 500 Md€, dissuasion, budget de l'Union) ; presse (taux de 5 % au-delà de 100 M€, héritages 15 Md€, 85 à 150 €, retraites, proportionnelle, 49.3, référendum d'initiative citoyenne, 420 000 logements, 500 Md€ « à confirmer ») ; lettre du 25 août ; dates de la primaire. Corrigés : provenance du propos sur les héritages ; « ne défend pas » un retour à 60 ans (et non « refuse ») ; « généraliser » le référendum d'initiative citoyenne ; dates de la primaire ; statut de la lettre du 25 août (texte intégral relu, signé du candidat).
-<<<<< FIN FICHE SRC-0796 · 40-candidats/glucksmann/B_PROG_G_CAMPAGNE_Glucksmann_2026-12-21_B_v1_Recueil-Glucksmann-programme-2027-releve-a-la-source.md >>>>>
+<<<<< FIN FICHE SRC-0796 · 40-candidats/glucksmann/B_PROG_G_CAMPAGNE_Glucksmann_2026-12-21_B_v2_Recueil-Glucksmann-programme-2027-releve-a-la-source.md >>>>>
 
 ---
 

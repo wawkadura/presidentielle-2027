@@ -444,7 +444,7 @@ Ce recueil relève deux articles de Vie publique (DILA) sur les circulaires sign
 - **Fiches du corpus concernées** : SRC-0436 (rubrique 5, thèmes 8 et 11 ; rubrique 6, décision européenne) ; SRC-0320 (fiche 10, options sur la primauté du droit, ligne Retailleau) ; SRC-0440 (matrice, thème 10).
 <<<<< FIN FICHE SRC-0622 · 40-candidats/retailleau/B_INST_D_IMMIGRATION_Retailleau_2026-12-12_B_v1_Recueil-Retailleau-circulaires-et-programme-europeen.md >>>>>
 
-<<<<< DÉBUT FICHE SRC-0801 · fichier du corpus : 40-candidats/retailleau/B_PROG_D_CAMPAGNE_Retailleau_2026-12-21_B_v1_Recueil-Retailleau-programme-2027-releve-a-la-source.md >>>>>
+<<<<< DÉBUT FICHE SRC-0801 · fichier du corpus : 40-candidats/retailleau/B_PROG_D_CAMPAGNE_Retailleau_2026-12-21_B_v2_Recueil-Retailleau-programme-2027-releve-a-la-source.md >>>>>
 ---
 id: SRC-0801
 strate: B
@@ -459,6 +459,9 @@ fiabilite: B
 date_des_donnees: 2026-12-15
 date_de_collecte: 2026-12-21
 statut: résumé
+version: 2
+date_de_mise_a_jour: 2026-12-21
+modifications_v2: "Section « Compléments relus le 21 décembre 2026 » ajoutée : lignes trouvées dans les documents tentés après le premier relevé, chacune retrouvée sur le texte de la source."
 ---
 
 # Recueil — Bruno Retailleau : programme 2027, propositions relevées à la source
@@ -1407,6 +1410,64 @@ Une ligne par divergence : les deux formulations, les deux références, sans tr
 - **Étiquettes** : toutes les lignes portent désormais [C], [P], [P ?] ou [C-presse] ; la version précédente est conservée dans `recueil-v1.md`.
 - **Divergences** : dix points où le site et un livret ou le plan formulent différemment sont listés dans la section « Divergences » ci-dessus.
 
+## Compléments relus le 21 décembre 2026
+
+Documents tentés après le premier relevé (liste : `02-registres/a-recuperer-programmes_2026-12-21.md`), puis chaque ligne recontrôlée sur le texte de la source ; seules les lignes retrouvées mot pour mot sont reprises ici ; l'extrait de contrôle n'est pas recopié (règle D-21). Ce qui n'a pas pu être lu ou retrouvé est dans `02-registres/complements-programmes_2026-12-21.md`.
+
+### thème 01 — finances publiques et fiscalité
+- [C-presse] Plan « Rétablir l'ordre dans les comptes publics » : présenté par Bruno Retailleau lui-même en conférence de presse au siège des Républicains, le lundi 12 octobre 2026 (article de 17h13, avec AFP). Le texte des fiches reste non retrouvé. — https://lcp.fr/actualites/face-a-une-france-quasiment-en-faillite-bruno-retailleau-presente-un-plan-d-economies-de, article complet, lu le 21/12/2026
+- [C-presse] Plan d'économies cumulées de 197 Md€ sur cinq ans, jusqu'en 2032 ; déficit sous 3 % en 2031 puis 2,2 % en 2032, « sans augmentation d'impôts » (LCP). — https://lcp.fr/actualites/face-a-une-france-quasiment-en-faillite-bruno-retailleau-presente-un-plan-d-economies-de, article complet, lu le 21/12/2026
+- [C-presse] Répartition selon LCP : État 96 Md€ ; social 91 Md€ (retraites 42, arrêts maladie 4, immigration 10) ; collectivités 10 Md€. — https://lcp.fr/actualites/face-a-une-france-quasiment-en-faillite-bruno-retailleau-presente-un-plan-d-economies-de, article complet, lu le 21/12/2026
+- [C-presse] Sur les 197 Md€ : 146 vont à la réduction de la dépense et de la dette de l'État, 51 sont « rendus » (21 aux ménages, 30 aux entreprises) ; dette citée « à plus de 3.400 milliards » par LCP, « près de 3600 » par Public Sénat. — https://lcp.fr/actualites/face-a-une-france-quasiment-en-faillite-bruno-retailleau-presente-un-plan-d-economies-de ; https://www.publicsenat.fr/actualites/economie/presidentielle-2027-bruno-retailleau-sengage-sur-un-plan-deconomies-de-pres-de-200-milliards-deuros-sil-est-elu, LCP (article complet) ; Public Sénat (chapeau et 1er paragraphe), lu le 21/12/2026
+- [C-presse] Public Sénat (12/10/2026, 17h28) : effort de 10 Md€ sur les seules 2 232 collectivités de plus de 10 M€ de budget, sur les dépenses de fonctionnement hors personnels et prestations sociales ; 400 000 agents non remplacés sur 5,9 millions, pour 25 Md€ ; règle d'or par référendum (texte de 2011). — https://www.publicsenat.fr/actualites/economie/presidentielle-2027-bruno-retailleau-sengage-sur-un-plan-deconomies-de-pres-de-200-milliards-deuros-sil-est-elu, sections « 10 milliards… », « Les collectivités… », fin d'article, lu le 21/12/2026
+- [C-presse] Public Sénat : « une très grande partie des économies prévues » (immigration) dépend de la révision constitutionnelle ; seuls 4,5 Md€ sont chiffrés pour les deux mesures citées (cinq ans de séjour et de travail ; asile hors des frontières). Précise la formulation du relevé (« une grande partie des 10 Md€ »). — https://www.publicsenat.fr/actualites/economie/presidentielle-2027-bruno-retailleau-sengage-sur-un-plan-deconomies-de-pres-de-200-milliards-deuros-sil-est-elu, section « 10 milliards d'euros d'économies sur l'immigration », lu le 21/12/2026
+- [C-presse] Public Sénat écrit, dans le même article, 56 Md€ d'allègements fiscaux (chapeau) et 51 Md€ rendus (21 + 30) dans le corps du texte ; LCP ne donne que 51 (le chiffre 56 est absent de LCP). — https://www.publicsenat.fr/actualites/economie/presidentielle-2027-bruno-retailleau-sengage-sur-un-plan-deconomies-de-pres-de-200-milliards-deuros-sil-est-elu, chapeau et section « 30 milliards d'euros d'allègements pour les entreprises », lu le 21/12/2026
+- [C-presse] Normes : « passer au bulldozer, pas simplement à la tronçonneuse » un certain nombre de normes ; on n'abroge plutôt que simplifier (LCP). — https://lcp.fr/actualites/face-a-une-france-quasiment-en-faillite-bruno-retailleau-presente-un-plan-d-economies-de, article complet, lu le 21/12/2026
+- [C] Entreprises (mesure 04.05) : suppression intégrale de la C3S, chiffrée à 5,3 Md€. — https://www.avecretailleau.fr/api/programme, mesure 04.05, champ engagement, lu le 21/12/2026
+
+### thème 02 — emploi et pouvoir d'achat
+- [C] Heures supplémentaires (mesure 03.02) : seuil « zéro cotisation » à partir de 1 623 heures par an (au lieu de 1 607) ; au-delà, aucune cotisation salariale ni patronale, le salarié garde plus de 90 % du brut, CSG et CRDS restant dues. — https://www.avecretailleau.fr/api/programme, mesure 03.02, champ engagement, lu le 21/12/2026, lu le 21/12/2026
+- [C] Assurance chômage (mesure 03.06) : gain annuel annoncé de 12,5 à 15,7 Md€, dont 0,5 à 0,7 Md€ pour les frontaliers. — https://www.avecretailleau.fr/api/programme, mesure 03.06, champ financement, lu le 21/12/2026
+- [C-presse] Meeting du 20 juin 2026 (parc Floral, bois de Vincennes) : plafonnement du total des prestations sociales à 70 % du Smic. — https://www.publicsenat.fr/actualites/politique/presidentielle-jirai-jusquau-bout-de-lelection-pour-remettre-la-france-a-lendroit-clame-bruno-retailleau-a-son-premier-grand-meeting, article du 20/06/2026, 19h35, lu le 21/12/2026
+
+### thème 03 — santé et protection sociale
+- [C] Retraites (mesure 14.01) : le site avance des cotisations qui « atteignent déjà 28 % dans le privé » (chiffre du site, non vérifié). — https://www.avecretailleau.fr/api/programme, mesure 14.01, champ financement, lu le 21/12/2026
+- [C] Santé : le site classe « Santé » (ref 17) parmi les thèmes en construction, avec la seule accroche « Soigner partout, et à temps » ; aucune des 150 mesures publiées n'est rattachée au thème 17 (comptage fait sur le fichier). — https://www.avecretailleau.fr/api/programme, champ themesEnConstruction, thème 17, lu le 21/12/2026
+
+### thème 06 — climat, énergie, environnement
+- [C] Électricité (mesure 08.04) : les investissements de RTE et Enedis, près de 200 Md€ d'ici 2040 dont 47 Md€ pour le raccordement de l'éolien en mer, « ne seront pas engagés ». — https://www.avecretailleau.fr/api/programme, mesure 08.04, champ financement, lu le 21/12/2026
+
+### thème 12 — numérique et IA
+- [C] IA dans l'État (mesure 10.10) : économies annuelles à terme estimées à environ 7,5 Md€ de masse salariale, 4 Md€ d'achats publics et 3 à 4 Md€ de fraude. — https://www.avecretailleau.fr/api/programme, mesure 10.10, champ financement, lu le 21/12/2026
+
+### thème 07 — sécurité et justice
+- [C-presse] Meeting du 20 juin 2026 (parc Floral) : suppression du juge d'application des peines, castration chimique des pédocriminels « sans leur consentement », cour disciplinaire pour les magistrats, « tronçonneuse » sur les normes (proposition de meeting rapportée par Public Sénat ; non présente sur le site de campagne). — https://www.publicsenat.fr/actualites/politique/presidentielle-jirai-jusquau-bout-de-lelection-pour-remettre-la-france-a-lendroit-clame-bruno-retailleau-a-son-premier-grand-meeting, article du 20/06/2026, 19h35, section justice, lu le 21/12/2026
+- [C-presse] Maintien de l'ordre (conférence de presse du lundi 19/10/2026, LCP) : nouvelle doctrine protégeant les manifestants pacifiques tout en assumant la répression ferme des violences ; la consigne « d'aller au contact » est formulée au conditionnel (« s'il était encore ministre ») ; une intervention policière ne doit pas être présumée fautive. L'article ne parle ni de juge d'application des peines ni de cour disciplinaire. — https://lcp.fr/actualites/violences-du-17-octobre-qui-propose-quoi-sur-le-maintien-de-l-ordre-444073, section « À droite, Bruno Retailleau… », article du 19/10/2026 (maj 20/10), lu le 21/12/2026
+- [C-presse] LFI : sur BFMTV et RMC le 1er octobre 2026, Retailleau a « émis l'hypothèse » d'interdire LFI, en concédant une manœuvre « très difficile en droit » (hypothèse, non mesure du programme) ; contexte : blocages lycéens étendus à 400 établissements, 625 interpellations. — https://lcp.fr/actualites/bruno-retailleau-envisage-l-interdiction-de-lfi-qu-il-accuse-d-organiser-l-insurrection, article du 01/10/2026, 11h17, lu le 21/12/2026
+
+### thème 08 — immigration et intégration
+- [C-presse] Droit du sol : Retailleau veut le supprimer par référendum (CNews et Europe 1, mardi 8/09/2026) ; après révision constitutionnelle, deux textes soumis aux Français (réduire l'immigration ; politique pénale de grande fermeté) ; il cite l'abrogation à Mayotte ; aucune date de référendum donnée dans l'article. — https://www.lagazettefrance.fr/article/retailleau-veut-supprimer-le-droit-du-sol-par-referendum, dépêche AFP du 09/09/2026, 8h50, lu le 21/12/2026
+
+### thème 11 — institutions et démocratie
+- [C-presse] Calendrier (Le Grand Continent, 14/12/2026) : départ de Macron le 13 mai, dissolution le 15 mai, législatives les 6 et 13 juin, révision déposée au Sénat le 25 mai, référendum le 3 octobre ; l'année est 2027 (la question parle d'un « référendum constitutionnel dès la rentrée 2027 »). Voie retenue : article 89, article 11 exclu pour réviser la Constitution. — https://legrandcontinent.eu/fr/2026/12/14/entretien-bruno-retailleau/, entretien, réponses sur le calendrier et sur l'article 89, lu le 21/12/2026
+- [C-presse] « Référendum d'arbitrage » : référendum ou vote du Congrès pour contredire une jurisprudence du Conseil constitutionnel, avec une majorité des trois cinquièmes exigée ; le Conseil ne contrôle que la régularité formelle du décret de convocation d'un référendum de l'article 11. — https://legrandcontinent.eu/fr/2026/12/14/entretien-bruno-retailleau/, entretien, réponses sur le Conseil constitutionnel, lu le 21/12/2026
+- [C-presse] Même entretien : règle d'or reprenant le texte de 2011 ; article premier de la Charte « pays de tradition judéo-chrétienne et république laïque » ; pas de « Frexit juridique » (droit européen sous la Constitution, au-dessus de la loi) ; pas de sortie de la CEDH, mais une loi organique « de type laser » ; diplomatie et défense dans le domaine réservé. — https://legrandcontinent.eu/fr/2026/12/14/entretien-bruno-retailleau/, entretien, réponses règle d'or, Charte, droit européen, CEDH, domaine réservé, lu le 21/12/2026
+- [C-presse] Public Sénat, 3/09/2026 (entretien au Figaro cité) : le président pourrait redonner la parole aux Français ou réunir le Congrès après une censure du Conseil constitutionnel (« censurer la censure ») ; « bouclier constitutionnel » face au droit européen ; la Charte de l'ordre républicain « pourrait inscrire » peines minimales, rétention de sûreté, condition d'assimilation, plafonds migratoires (conditionnel de l'article) ; référendum « à la rentrée 2027 ». — https://www.publicsenat.fr/actualites/politique/presidentielle-2027-bruno-retailleau-veut-renverser-la-table-avec-une-profonde-reforme-constitutionnelle, article du 03/09/2026, 14h20, lu le 21/12/2026
+
+### thèmes en construction (Justice, Sécurité, Culture, Tourisme, Écologie)
+- [C] Accroches de l'API : Justice (ref 12) « Une peine prononcée doit être une peine exécutée » ; Sécurité (13) « L'ordre est la première des libertés » ; Culture (16) « Transmettre ce que nous avons reçu » ; Tourisme (18) « Première destination du monde, fierté de tous les territoires » ; Écologie (19) « Ecologie. ». Aucune mesure rattachée. — https://www.avecretailleau.fr/api/programme, champ themesEnConstruction, lu le 21/12/2026
+
+### Corrections signalées pour ce recueil
+
+- Section « Non récupéré » : « treize notes techniques » (R-381) → 18 notes (5 « compétitivité et pouvoir d'achat » + 13 « réindustrialisation ») : CONFIRMÉ par la page du parti (comptage des puces). — https://republicains.fr/nos-propositions
+- « 150 mesures » : confirmé par le champ stats de l'API (3 ambitions, 20 thèmes, 150 mesures, 84 pages de livret) ; la FAQ compte 60 questions. — https://www.avecretailleau.fr/api/programme
+- Date de mise à jour de « Supprimer le principe de précaution par référendum » (01.11) : le recueil écrit 2026-09-11 → l'API donne 2026-09-22 (date de l'API, à retenir si la ligne cite l'API). — https://www.avecretailleau.fr/api/programme
+- CONTR-282 (50 ou 100 règles) : confirmé que l'API titre la mesure 04.01 « Supprimer 100 règles » (maj 11/09/2026) alors que son champ « sujet » dit « Les 50 règles » et la FAQ « cinquante » (non revérifié ici). — https://www.avecretailleau.fr/api/programme
+- Carte scolaire (02.01) : confirmé, mesure datée du 15/12/2026. — https://www.avecretailleau.fr/api/programme
+- Plan du 12 octobre [P ?] : les chiffres peuvent porter [C-presse] (présentation par le candidat en conférence de presse au siège de LR) ; l'original et la nature « parti » ou « campagne » des fiches ne sont pas retrouvés, [P ?] reste pour le texte des fiches. — https://lcp.fr/actualites/face-a-une-france-quasiment-en-faillite-bruno-retailleau-presente-un-plan-d-economies-de
+- Chiffrage consolidé : la FAQ Q2 le renvoie au livret PDF (« source faisant foi ») ; non lu ici. — https://www.avecretailleau.fr/api/programme
+- Page /candidat : « Élu avec 74 % des voix » (2025, Président des Républicains) ; Public Sénat (20/06/2026) écrit « plus de 74 % des adhérents » pour la désignation comme candidat : les deux sources donnent 74 %, la distinction 74 % / 73,8 % du relevé n'est pas tranchée ici. — https://www.avecretailleau.fr/candidat ; https://www.publicsenat.fr/actualites/politique/presidentielle-jirai-jusquau-bout-de-lelection-pour-remettre-la-france-a-lendroit-clame-bruno-retailleau-a-son-premier-grand-meeting
+
 ## Non récupéré
 
 - **Calameo, 18 notes techniques** (liste donnée par R-381, adresses non rouvertes : budget de pages) : elles détailleraient le seuil zéro cotisation, le RIA, l'assurance chômage, le compte social unique, le travail des seniors et treize notes de réindustrialisation ; non lues.
@@ -1435,7 +1496,7 @@ Une ligne par divergence : les deux formulations, les deux références, sans tr
 - Les propositions répétées dans plusieurs livrets et sur le site (seuil zéro cotisation, 15 Md€ d'impôts de production, 80 ans, contrat de long terme, Revenu familial, transmission, logement social prioritaire aux actifs) sont listées à chaque thème concerné mais ne doivent pas être additionnées dans le nombre de mesures ; les 150 mesures du site ne sont comptées qu'une fois chacune dans R-383 à R-387.
 - Orientation « D » reprise du dossier existant, sans nouvel examen.
 - Contrôle du 21 décembre 2026 : 25 points relus à la source, 20 confirmés, 3 corrigés, 2 non retrouvés ou non vérifiables.
-<<<<< FIN FICHE SRC-0801 · 40-candidats/retailleau/B_PROG_D_CAMPAGNE_Retailleau_2026-12-21_B_v1_Recueil-Retailleau-programme-2027-releve-a-la-source.md >>>>>
+<<<<< FIN FICHE SRC-0801 · 40-candidats/retailleau/B_PROG_D_CAMPAGNE_Retailleau_2026-12-21_B_v2_Recueil-Retailleau-programme-2027-releve-a-la-source.md >>>>>
 
 ---
 

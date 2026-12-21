@@ -2668,7 +2668,7 @@ Options : A « Ajouter des règles nationales : une autorité qui autorise ou co
 - Contrôle du 21 décembre 2026 : 224 pages enregistrées, 224 relevées, aucune page vide.
 <<<<< FIN FICHE SRC-0805 · 40-candidats/attal/B_PROG_C_CAMPAGNE_Attal_2026-12-21_B_v1_Recueil-Attal-224-mesures-du-site-de-campagne.md >>>>>
 
-<<<<< DÉBUT FICHE SRC-0794 · fichier du corpus : 40-candidats/attal/B_PROG_C_CAMPAGNE_Attal_2026-12-21_B_v1_Recueil-Attal-programme-2027-releve-a-la-source.md >>>>>
+<<<<< DÉBUT FICHE SRC-0794 · fichier du corpus : 40-candidats/attal/B_PROG_C_CAMPAGNE_Attal_2026-12-21_B_v2_Recueil-Attal-programme-2027-releve-a-la-source.md >>>>>
 ---
 id: SRC-0794
 strate: B
@@ -2683,6 +2683,9 @@ fiabilite: B
 date_des_donnees: 2026-12-02 (présentation du livret ; sans date imprimée) ; PDF en ligne modifié le 2026-12-10 (en-tête HTTP) ; pages de mesures du site publiées entre le 2026-05-23 et le 2026-12-02 (pages lues) ; pages lues les 2026-12-20 et 2026-12-21
 date_de_collecte: 2026-12-21
 statut: résumé
+version: 2
+date_de_mise_a_jour: 2026-12-21
+modifications_v2: "Section « Compléments relus le 21 décembre 2026 » ajoutée : lignes trouvées dans les documents tentés après le premier relevé, chacune retrouvée sur le texte de la source."
 ---
 
 # Recueil — Gabriel Attal : programme 2027, propositions relevées à la source
@@ -3275,6 +3278,37 @@ Dossier de comparaison : SRC-0430 (v3). Mise à jour du 2026-12-21 (les points c
 11. Le dossier mentionne le chiffre de « 5 milliards » pour l'assurance chômage : confirmé dans le financement de la CSG (PDF p. 17) et sur la page du site ; au tableau p. 21, 1 Md€ au budget 2028 et 12 Md€ en 2029-2032 (appariement non vérifié) : divergence 2. [C]
 12. Correction du recueil du 2026-12-20 sur les n° 49 à 52 du livret (santé) et sur le n° 66 (outre-mer), établie grâce au PDF (R-317). [C]
 
+## Compléments relus le 21 décembre 2026
+
+Documents tentés après le premier relevé (liste : `02-registres/a-recuperer-programmes_2026-12-21.md`), puis chaque ligne recontrôlée sur le texte de la source ; seules les lignes retrouvées mot pour mot sont reprises ici ; l'extrait de contrôle n'est pas recopié (règle D-21). Ce qui n'a pas pu être lu ou retrouvé est dans `02-registres/complements-programmes_2026-12-21.md`.
+
+### Thème 01 — Finances publiques et fiscalité
+- [C] Détail ligne par ligne du plan « 150 Md€ d'économies sur le quinquennat » (les totaux 20 + 32 + 98 = 150 étaient déjà au recueil). Même tableau, mêmes montants dans les deux PDF — https://doc.attal.app/programme.pdf (copie locale), p. 21 ; livret https://doc.parti.re/2026/Un%20temps%20d'avance.pdf (copie locale), p. 21 (double page 20-21), lu le 21/12/2026. Les montants sont lus sur l'image de la page, la couche de texte séparant libellés et montants ; les extraits ci-dessous ne citent donc que les libellés (et les montants quand ils sont contigus).
+  - 1/ « Dès l'été 2027 : coup de frein à la dépense » 20 Md€ = coup d'arrêt aux dépenses publiques et gel des enveloppes budgétaires 17 Md€ + reprise en main des dépenses d'arrêts maladie et de transports sanitaires 3 Md€.
+  - 2/ « Budget 2028 » 32 Md€ = année blanche pour l'État et ses opérateurs (hors école et régalien) 10 ; année blanche sur les prestations sociales 8 ; efficacité de la dépense de santé 5 ; maîtrise de la dépense publique locale 5 ; responsabilisation des assurés sur arrêts maladie et transports sanitaires 3 ; réforme de l'assurance chômage 1.
+  - 3/ « Réformes structurelles (économies cumulées sur la période 2029-2032) » 98 Md€ = train de vie de l'État et opérateurs 22 ; frein aux dépenses et prestations sociales 16 ; efficacité de la dépense de santé 15 ; assurance chômage et incitation à la reprise du travail 12 ; fin des doublons et simplification du mille-feuille territorial 12 ; fraudes sociales et fiscales 8 ; durée effective de travail au cours de la vie 5 ; retour au travail et taux d'emploi 5 ; suppression de 100 000 postes de fonctionnaires 3.
+  - Total : les trois blocs font 150 Md€ (vérifié : 20 + 32 + 98). Aucune ligne « retraites » ni « loyers » dans le tableau ; assurance chômage 1 Md€ (2028) puis 12 Md€ (2029-2032).
+- [C] « Double règle d'or » dans la Constitution : en dehors d'une crise, déficits publics interdits, adoptée par référendum, effet en 2037 ; le Premier ministre et le gouvernement devront démissionner si la trajectoire n'est pas respectée trois ans sans crise. **Pagination corrigée** : ces textes sont sur la page 20 (en face du tableau, p. 21), pas sur la page du tableau — PDF 72 p. p. 20 ; livret p. 20, lu le 21/12/2026
+
+### Thème 04 — Retraites
+- [C] Graphique « 1 000 € à la naissance : ce que ça peut donner à la retraite » : à 65 ans, 173 000 € avec 50 € par mois dès 23 ans et 50 000 € sans autre versement (à 6 %) ; 84 000 € et 14 000 € (à 4 %) ; hypothèses : rendement annuel constant, versements mensuels, avant inflation, frais et fiscalité. Le texte de la page 50 dit « près de 50 000 € », capital qui « peut dépasser 170 000 € » avec 50 € par mois, soit une rente de 500 €/mois. **Pagination corrigée** : p. 50 (texte) et p. 51 (graphique), pas 51-52 ; et la formule est « dépasser 170 000 € », pas « plus de 170 000 € » — https://doc.attal.app/programme.pdf (copie locale), lu le 21/12/2026
+
+### Thème 06 — Climat, énergie, environnement
+- [C] Graphique « part des fossiles » : deux versions. PDF 72 p., p. 22 : 60 % aujourd'hui, 40 % en 2030, 29 % en 2035. Livret du parti, p. 22 (double page 22-23) : 60 % aujourd'hui, 40 % en 2030, 30 % en 2050 (graphique intitulé « Part des énergies fossiles dans notre consommation d'énergie »). Années vérifiées sur l'image des deux pages — lu le 21/12/2026
+
+### Thèmes 03, 05, 08, 09, 11
+- Aucune mesure absente du recueil : constat confirmé. La page https://attalpresident.fr/programme affiche 224 adresses de mesures ; les 23 pages thématiques renvoient exactement aux mêmes 224 adresses ; les 224 sont toutes présentes dans les recueils Attal (recherche de l'adresse). La page « éducation » contient bien 39 mesures. Liste sauvegardée dans `textes/attal/attalpresident-224-adresses-mesures.txt`. (Constat d'absence, pas d'extrait ; les textes de présentation des pages n'ont pas été lus.)
+
+### Corrections signalées pour ce recueil
+
+- « Appariement ligne par ligne du tableau des 150 Md€ » → fait ; totaux 20 / 32 / 98 confirmés — programme.pdf p. 21, extrait : « Total effort quinquennat 150 Md€ ».
+- « 100 000 postes : 3 Md€ (tableau) » → confirmé, période 2029-2032 — extrait : « Suppression de 100 000 postes de fonctionnaires 3 Mds€ ».
+- « Graphique des énergies fossiles (29 % ou 30 % en 2035) » → corrigé : 29 % est étiqueté 2035 (PDF 72 p., p. 22) ; 30 % est étiqueté 2050 (livret du parti, p. 22). Le « 30 % en 2035 » du site (`plan-messmer-2`) n'est dans aucun des deux PDF (non rouvert sur le site) — extrait livret : « 100% 60% 40% 30% 0% AUJOURD’HUI 2030 2050 ».
+- « Schémas de la capitalisation » → confirmés (50 000 / 14 000 / 173 000 / 84 000 €), p. 51.
+- Page `aucune-hausse-impots` : « les deux tiers » est une citation de la page, sans répartition ni montant ; date affichée 3 juillet 2026, « Mis à jour le 19 décembre 2026 » — https://attalpresident.fr/programme/mesures/aucune-hausse-impots, extrait : « les deux tiers de l'effort d'économies portent sur le modèle social ». La même page cite « nouvelle réforme des retraites » parmi les économies, sans chiffre : extrait « Année blanche, réforme de l'assurance chômage, nouvelle réforme des retraites, plan contre […] ».
+- « Renaissance : aucun texte de programme relevé sur le site du parti » → confirmé pour https://www.parti.re/ : la page ne contient que « Adhérer » et « Recotiser » et des liens de réseaux sociaux — extrait : « Renaissance Adhérer Recotiser Renaissance ».
+- « 22 pages thématiques et 30 chapitres non relus » → listes de mesures des 23 pages relues (voir ci-dessus) ; les quatre pages de chapitres n'ont pas été rouvertes.
+
 ## Non récupéré
 
 - **Pages de mesures du site non lues** : 181 des 224 mesures (liste dans « Propositions par thème », lignes « titre seul ») : le texte, la date de publication, les chiffres, le calendrier et le financement n'ont pas été relevés ; budget de pages atteint (une quarantaine). Elles auraient précisé, pour les thèmes en ordre du fichier des débats : 01 (7 mesures), 02 (11), 03 (26), 04 (2), 05 (25), 06 (35), 07 (36), 08 (3), 09 (5), 10 (16), 11 (7), 12 (8). Les thèmes dont plus de la moitié des mesures reste en titre seul sont 03, 05, 06, 07 et 10. [C]
@@ -3297,7 +3331,7 @@ Dossier de comparaison : SRC-0430 (v3). Mise à jour du 2026-12-21 (les points c
 - Aucun [P] : le parti n'a pas de texte de programme dans les pages lues.
 - Les pages de mesures contiennent des phrases à visée de persuasion (« Financé à l'euro près », « Grâce à cette mesure ») : elles sont relevées sans reprise à notre compte ; les chiffres cités dans les pages (par exemple 5,4 % de déficit en 2026, 2 162 Md€ d'encours d'assurance-vie, 1,7 million d'élèves en moins) sont ceux de la page, non vérifiés. [C]
 - Contrôle du 21 décembre 2026 : 34 points relus à la source, 28 confirmés, 4 corrigés, 2 non retrouvés ou non vérifiables.
-<<<<< FIN FICHE SRC-0794 · 40-candidats/attal/B_PROG_C_CAMPAGNE_Attal_2026-12-21_B_v1_Recueil-Attal-programme-2027-releve-a-la-source.md >>>>>
+<<<<< FIN FICHE SRC-0794 · 40-candidats/attal/B_PROG_C_CAMPAGNE_Attal_2026-12-21_B_v2_Recueil-Attal-programme-2027-releve-a-la-source.md >>>>>
 
 ---
 

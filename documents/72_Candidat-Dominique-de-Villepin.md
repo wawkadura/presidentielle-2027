@@ -336,7 +336,7 @@ Ce recueil complète SRC-0697 (recueil de lot D) et la fiche SRC-0438.
 - **Fiches du corpus concernées** : SRC-0438 (procédure 2) ; SRC-0697.
 <<<<< FIN FICHE SRC-0748 · 40-candidats/villepin/A_PRIM_NA_CAMPAGNE_Villepin_2026-12-12_C_v1_Recueil-Villepin-presse-sur-l-information-judiciaire-de-Strasbourg.md >>>>>
 
-<<<<< DÉBUT FICHE SRC-0803 · fichier du corpus : 40-candidats/villepin/B_PROG_NA_CAMPAGNE_Villepin_2026-12-21_B_v1_Recueil-Villepin-programme-2027-releve-a-la-source.md >>>>>
+<<<<< DÉBUT FICHE SRC-0803 · fichier du corpus : 40-candidats/villepin/B_PROG_NA_CAMPAGNE_Villepin_2026-12-21_B_v2_Recueil-Villepin-programme-2027-releve-a-la-source.md >>>>>
 ---
 id: SRC-0803
 strate: B
@@ -351,6 +351,9 @@ fiabilite: B
 date_des_donnees: 2026-12-20 (version en ligne ce jour ; les pages du programme ne sont pas datées ; chronique « Big Bang » du 28 août 2026)
 date_de_collecte: 2026-12-21
 statut: résumé
+version: 2
+date_de_mise_a_jour: 2026-12-21
+modifications_v2: "Section « Compléments relus le 21 décembre 2026 » ajoutée : lignes trouvées dans les documents tentés après le premier relevé, chacune retrouvée sur le texte de la source."
 ---
 
 # Recueil — Dominique de Villepin : programme 2027, propositions relevées à la source
@@ -973,6 +976,17 @@ Ce que publie le candidat (R-427, R-401, R-405, R-426) : déficit sous 3 % en 20
 - **Écarts internes à la source** : +200 €/mois et +100 € au Smic en dix ans (n° 106 ; R-426) contre ≈ +6 % et ≈ 90 € au Smic sur deux quinquennats (R-427) ; 30 % des sièges de CA (n° 155) contre un tiers (R-428) ; actifs du Fonds France 1 200-1 500 Md€ (R-426) contre 1 200-1 600 Md€ (n° 186) ; référendum retraites avril 2028 (n° 161) contre juin 2028 (R-428).
 - **Thèmes du dossier sans chiffre** : défense « LPM pérennisée » ; la source ajoute 3,5 % du PIB visé pour 2031-2036, sous conditions (n° 50).
 
+## Compléments relus le 21 décembre 2026
+
+Documents tentés après le premier relevé (liste : `02-registres/a-recuperer-programmes_2026-12-21.md`), puis chaque ligne recontrôlée sur le texte de la source ; seules les lignes retrouvées mot pour mot sont reprises ici ; l'extrait de contrôle n'est pas recopié (règle D-21). Ce qui n'a pas pu être lu ou retrouvé est dans `02-registres/complements-programmes_2026-12-21.md`.
+
+### Thème 01 — finances publiques et fiscalité
+- [C-presse] Programme économique présenté le 28 août 2026 (texte ‹ Big bang – la règle républicaine ›, publié sur le site de La France humaniste, rapporté par LCP) : suppression de toutes les niches fiscales et sociales par « une grande loi d'extinction », progressive et évaluée tout au long du quinquennat ; une partie de l'argent récupéré sert à compenser immédiatement les effets sur l'emploi, les entreprises et les associations, une autre à financer des politiques de l'emploi, de la recherche, du logement et de l'outre-mer. L'article ne donne aucun montant par usage (ni ‹ 11 / 11 / 12 Md€ ›, ni 34 Md€) — https://lcp.fr/actualites/presidentielle-2027-dominique-villepin-veut-une-nouvelle-abolition-des-privileges-et-un, corps de l'article, lu le 21/12/2026
+- [C-presse] Même article : déficit public ramené à 3 % du PIB à la fin du quinquennat, par une réduction drastique des dépenses publiques et une croissance annuelle évaluée à 0,8 % (confirme en partie les lignes n° 1-8 du recueil) — même adresse, lu le 21/12/2026
+- [C-presse] Même article : simplification radicale de la fiscalité, avec neuf grands impôts dont un impôt unique sur le patrimoine, une imposition unique et renforcée des successions en contrepartie de la défiscalisation intégrale des transmissions de son vivant ; l'article ne donne pas de coût global — même adresse, lu le 21/12/2026
+- [C-presse] Même article : taux unique de CSG pour tous, assiette élargie aux dépenses d'intelligence artificielle, basculement vers la CSG de plus de 200 Md€ de cotisations des salariés et des employeurs — même adresse, lu le 21/12/2026
+- [C-presse] Même article : Dominique de Villepin dit avoir modélisé des cures de rigueur « avec autant de justice sociale que possible » et juge vain d'approcher les comptes publics avec des recettes soi-disant raisonnables. La suite de le premier relevé des compléments (aucune hausse générale de TVA) n'est pas dans cet article — même adresse, lu le 21/12/2026
+
 ## Non récupéré
 
 - LCP, 28 août 2026 (https://lcp.fr/actualites/presidentielle-2027-dominique-villepin-veut-une-nouvelle-abolition-des-privileges-et-un) : non lu (source secondaire ; la source primaire R-427 a été lue).
@@ -990,7 +1004,7 @@ Ce que publie le candidat (R-427, R-401, R-405, R-426) : déficit sous 3 % en 20
 - Les pages ne sont pas datées : la version est celle en ligne le 2026-12-20, aucune archive.
 - Aucun contenu de page postérieur au 18 décembre 2026 n'a été identifié (les chroniques les plus récentes lues datent d'octobre 2026) ; non vérifié page par page.
 - Contrôle du 21 décembre 2026 : 20 points relus à la source, 17 confirmés, 0 corrigés, 3 non retrouvés ou non vérifiables.
-<<<<< FIN FICHE SRC-0803 · 40-candidats/villepin/B_PROG_NA_CAMPAGNE_Villepin_2026-12-21_B_v1_Recueil-Villepin-programme-2027-releve-a-la-source.md >>>>>
+<<<<< FIN FICHE SRC-0803 · 40-candidats/villepin/B_PROG_NA_CAMPAGNE_Villepin_2026-12-21_B_v2_Recueil-Villepin-programme-2027-releve-a-la-source.md >>>>>
 
 ---
 
