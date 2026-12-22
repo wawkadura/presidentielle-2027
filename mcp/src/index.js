@@ -187,7 +187,7 @@ const OUTILS = [
   },
   {
     name: "chercher_sources",
-    description: "Cherche dans les 244 sources (organisme, titre, type, strate A faits / B engagements / C modélisations / D perspectives, fiabilité, date).",
+    description: "Cherche dans toutes les sources (organisme, titre, type, strate A faits / B engagements / C modélisations / D perspectives, fiabilité, date).",
     inputSchema: {
       type: "object",
       properties: {

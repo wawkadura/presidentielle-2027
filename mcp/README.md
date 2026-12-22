@@ -17,7 +17,7 @@ Permet à une IA (Claude, ChatGPT, Mistral, Cursor…) d'interroger la base de f
 | `comparer_candidats` | Tous les candidats (ou quelques-uns) sur un thème, même grille |
 | `chiffres` | Les séries officielles d'un thème, année par année, avec source et précautions |
 | `chercher` | Recherche plein texte dans toute la base |
-| `chercher_sources` / `source` | Les 244 sources, par mot, type, strate ; le détail d'une source |
+| `chercher_sources` / `source` | Les sources, par mot, type, strate ; le détail d'une source |
 | `lire_document` | L'un des 61 documents de la base (par pages s'il est long) |
 | `methode` | La méthode du projet |
 
