@@ -13,7 +13,8 @@ Vérifie :
   4. aucune adresse e-mail ;
   5. aucun lien vers le Google Drive privé ni nom listé dans
      outils/noms-prives.txt (fichier local, exclu du dépôt) : si ce
-     contrôle échoue, lancer d'abord outils/nettoyer_pour_public.py.
+     contrôle échoue, lancer d'abord outils/nettoyer_pour_public.py ;
+  6. aucun nom de dossier de travail (`wk-…`) ni chemin d'ordinateur.
 Sortie : une ligne de bilan ; code de retour 1 s'il y a la moindre erreur.
 """
 import pathlib
@@ -57,6 +58,9 @@ for f in fichiers:
     for nom in noms:
         if re.search(r"\b" + re.escape(nom) + r"\b", texte):
             erreurs.append(f"{f} : nom privé trouvé (lancer outils/nettoyer_pour_public.py)")
+    m = re.search(r"\bwk-[a-z]\S*|/Users/[A-Za-z]\S*|(?<![\w.])/home/[a-z]\S*", texte)
+    if m:
+        erreurs.append(f"{f} : dossier de travail ou chemin d'ordinateur ({m.group(0)[:60]})")
     m = courriel.search(texte)
     if m:
         erreurs.append(f"{f} : adresse e-mail trouvée ({m.group(0)})")

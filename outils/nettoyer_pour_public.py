@@ -10,7 +10,9 @@ Le script modifie les fichiers sur place, toujours de la même façon :
      dans le corpus sont gardés ;
   2. les noms listés dans outils/noms-prives.txt (un par ligne ; fichier
      local, exclu du dépôt) sont remplacés par « le responsable du projet »,
-     y compris en minuscules dans un nom de fichier (« le-responsable »).
+     y compris en minuscules dans un nom de fichier (« le-responsable ») ;
+  3. les noms de dossiers de travail (`wk-…`), qui n'existent que sur
+     l'ordinateur du projet, deviennent « un dossier de travail non publié ».
 Il ne touche à rien d'autre : faits, chiffres, sources publiques et dates
 restent identiques. Sortie : le nombre de remplacements par catégorie.
 """
@@ -24,6 +26,8 @@ URL = r"https://(?:drive|docs)\.google\.com/[^\s)\]>|;,]*"
 lien_md = re.compile(r"\[([^\]]*)\]\(" + URL + r"\)")   # [texte](lien) -> texte
 sep_url = re.compile(r"\s*·\s*" + URL)                 # « · lien » dans les marqueurs
 url_seule = re.compile(r"<?" + URL + r">?")            # lien nu
+
+travail = re.compile(r"`[^`\n]*\bwk-[a-z][^`\n]*`")     # `wk-xxx/…` entre accents graves
 
 LISTE = pathlib.Path(__file__).with_name("noms-prives.txt")
 NOMS = [l.strip() for l in LISTE.read_text(encoding="utf-8").splitlines() if l.strip()] if LISTE.exists() else []
@@ -53,7 +57,7 @@ def un_nom(texte, PRENOM):
     return texte, n + k
 
 
-total = {"liens Drive": 0, "prénom": 0}
+total = {"liens Drive": 0, "prénom": 0, "dossiers de travail": 0}
 for p in sorted(dossier.glob("*.md")):
     texte = p.read_text(encoding="utf-8")
     avant = texte
@@ -61,8 +65,12 @@ for p in sorted(dossier.glob("*.md")):
     texte, b = sep_url.subn("", texte)
     texte, c = url_seule.subn("(lien Drive privé retiré)", texte)
     texte, d = sans_prenom(texte)
+    texte, w = travail.subn("un dossier de travail non publié", texte)
+    texte = texte.replace("le dossier de travail local un dossier de travail", "un dossier de travail")
+    texte = re.sub(r"(copie (?:de lecture )?locale) un dossier de travail", r"\1 dans un dossier de travail", texte)
     total["liens Drive"] += a + b + c
     total["prénom"] += d
+    total["dossiers de travail"] += w
     if texte != avant:
         p.write_text(texte, encoding="utf-8")
 

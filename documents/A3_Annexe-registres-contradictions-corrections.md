@@ -921,7 +921,7 @@ Sommaire : Nathalie Arthaud · Gabriel Attal · Nicolas Dupont-Aignan · Raphaë
 | Entretiens télévisés (BFMTV 12/12, LCI, ICI) | non relevée | non tenté | vidéos / enregistrements sans texte |
 | Affiches de campagne du 15/11/2026 | https://www.nathalie-arthaud.info/presidentielle/documents/affiches-campagne-209872.html | lu (page) | 21/12/2026. La page ne donne que huit fichiers image (JPG/PNG) ; les intitulés de fichiers donnent les slogans, les images n'ont pas été vues (voir plus bas) |
 | Texte « Le monde capitaliste en plein chaos », 56e congrès (*Lutte de classe* n° 260) | https://lutte-ouvriere.org/mensuel/article/56e-congres-lutte-ouvriere-210631.html | lu (page), texte absent | 21/12/2026. Page publiée le 13/12/2026 ; annonce les deux textes d'orientation mais ne contient ni leur corps ni lien (contenu tronqué ou chargé dynamiquement). Pas d'autre adresse essayée |
-| Brochure `brochure_caravane_2026-01_-_couleur.pdf` | https://www.lutte-ouvriere.org/medias/document/fichiers/2026/06/brochure_caravane_2026-01_-_couleur.pdf | lu | 21/12/2026. 36 pages, date PDF 25/06/2026, copie dans `wk-recup/telechargements/arthaud-brochure-caravane/` |
+| Brochure `brochure_caravane_2026-01_-_couleur.pdf` | https://www.lutte-ouvriere.org/medias/document/fichiers/2026/06/brochure_caravane_2026-01_-_couleur.pdf | lu | 21/12/2026. 36 pages, date PDF 25/06/2026, copie dans un dossier de travail non publié |
 | Pages « Nos positions » du site (libre-échange ; renverser le capitalisme ; entreprises ; féminisme ; classe ouvrière ; « derrière le personnel politique ») | https://www.nathalie-arthaud.info/presidentielle/qui-sommes-nous.html et sous-pages | lu | 21/12/2026. Six pages lues, une fois chacune. Aucune page « Europe » n'existe dans la liste du menu. Les pages portent des dates de 2009, 2017 et 2024 (métadonnées) : textes anciens du parti [P] |
 | Discours de la fête de LO, lundi (mai 2026) | https://portail.lutte-ouvriere.org/portail/brochures/fete-lutte-ouvriere-2026-discours-nathalie-arthaud-lundi-194656.html | lu | 21/12/2026 |
 | Page Parlons Politique du 24/05/2026 | https://www.parlons-politique.fr/elections/nathalie-arthaud-defend-une-rupture-sociale-et-refuse-le-barrage-rn-par-le-vote-au-nom-des-travailleurs_17386/ | lu | 21/12/2026 (bannière cookies seulement) |
@@ -1403,7 +1403,7 @@ Base d'adresses : `https://melenchon2027.fr`. Toutes les pages ont été lues le
 | Plan d'investissement Automobile | /programme/plans-investissement/automobile/ | lu | 21/12/2026 |
 | Plan d'investissement Textile | /programme/plans-investissement/textile/ | lu | 21/12/2026 |
 | Plan d'investissement Restauration de la nature | /programme/plans-investissement/restauration-nature/ | lu | 21/12/2026 |
-| PDF « pôle public bancaire » (16 pages, A5, créé 27/10/2026 d'après les métadonnées) | /wp-content/uploads/2026/10/DP-POLE-PUBLIC-BANCAIRE_ST.pdf | erreur (téléchargé, texte non extrait) | Le fichier est enregistré dans `wk-recup/telechargements/pole-public-bancaire/dp-pole-public-bancaire.pdf`. L'outil de lecture n'a pas pu décompresser le texte ; ni pdftotext, ni pypdf, ni PyMuPDF n'est installé sur le Mac (je n'ai rien installé). Aucun chiffre du document n'est relevé. |
+| PDF « pôle public bancaire » (16 pages, A5, créé 27/10/2026 d'après les métadonnées) | /wp-content/uploads/2026/10/DP-POLE-PUBLIC-BANCAIRE_ST.pdf | erreur (téléchargé, texte non extrait) | Le fichier est enregistré dans un dossier de travail non publié. L'outil de lecture n'a pas pu décompresser le texte ; ni pdftotext, ni pypdf, ni PyMuPDF n'est installé sur le Mac (je n'ai rien installé). Aucun chiffre du document n'est relevé. |
 | Auditions programmatiques | /auditions-programmatiques/ | lu | 21/12/2026 ; modifiée 8/09/2026 (métadonnées) |
 | Synthèse des contributions | /synthese-des-contributions/ | lu (94 % du texte) | 21/12/2026 ; les 6 085 derniers caractères (fin du chapitre 18) non lus |
 | Page de construction | /construction-programme/ | lu | 21/12/2026 |
@@ -1529,7 +1529,7 @@ Le recueil ne contient aucun chiffre ni détail issu des treize plans ni des qua
 - Aucune contradiction CONTR-132 à CONTR-345 autre que celles ci-dessus ne concerne Mélenchon et les documents lus.
 
 ### Ce qui reste à faire à la main
-- PDF « pôle public bancaire » : à lire avec un lecteur PDF (fichier déjà téléchargé dans `wk-recup/telechargements/pole-public-bancaire/`) pour le fonctionnement et le chiffrage des 100 Md€/an.
+- PDF « pôle public bancaire » : à lire avec un lecteur PDF (fichier déjà téléchargé dans un dossier de travail non publié) pour le fonctionnement et le chiffrage des 100 Md€/an.
 - Fin du chapitre 18 de la synthèse des contributions (6 085 derniers caractères, `offset 100000`).
 - PDF des plans (liens ci-dessus) et dossier de presse du 7 novembre 2026 : numéros de page.
 - Plans thématiques pas encore sortis dans la liste : aucun à ce jour ; le plan agriculture est cité par le plan Textile (« plan dédié à l'agriculture ») : à chercher.
@@ -1677,7 +1677,7 @@ Le recueil ne contient aucun chiffre ni détail issu des treize plans ni des qua
 | Entretien du Figaro (début septembre 2026) | non trouvé | non tenté | recherche web : aucun lien trouvé ; l'article de Public Sénat du 3/09/2026 qui le cite est lu (ci-dessous) |
 | Entretien BFMTV du 3 novembre 2026 | — | non tenté | enregistrement sans texte publié |
 | Document consolidé (chiffrage), FAQ Q2 | non indiqué | non tenté | adresse inconnue ; l'API du site ne l'indique pas non plus (60 questions, champ « mesures » vide pour Q12) |
-| /api/programme | https://www.avecretailleau.fr/api/programme | lu (curl + lecture de page) | 21/12/2026 ; robots.txt du site : `Allow: /api/programme`. Fichier : `wk-recup/telechargements/avecretailleau-api-programme/programme.json` (438 279 octets, 150 mesures, 60 questions) ; table des références : `wk-recup/retailleau-refs-mesures.tsv` |
+| /api/programme | https://www.avecretailleau.fr/api/programme | lu (curl + lecture de page) | 21/12/2026 ; robots.txt du site : `Allow: /api/programme`. Fichier : un dossier de travail non publié (438 279 octets, 150 mesures, 60 questions) ; table des références : un dossier de travail non publié |
 | /feed.xml | https://www.avecretailleau.fr/feed.xml | lu | 21/12/2026 : 8 communiqués (7/01 au 8/09/2026), descriptions tronquées |
 | /candidat | https://www.avecretailleau.fr/candidat | lu | 21/12/2026 |
 | Page individuelle d'une mesure (contrôle) | https://www.avecretailleau.fr/projet/mesure/abroger-le-zan | lu | 21/12/2026 : une page sur 150 ; les 149 autres non ouvertes, contrôlées par le fichier JSON (voir plus bas) |
@@ -1735,7 +1735,7 @@ Le recueil ne contient aucun chiffre ni détail issu des treize plans ni des qua
 
 ### Confirmations et corrections du recueil
 - Section « Non récupéré », 18 notes techniques Calameo : le recueil écrivait « treize notes » à la ligne 101 (R-381) et « 18 » ailleurs ; la page du parti en liste bien 18 (5 compétitivité + 13 réindustrialisation). Corrigé : 18.
-- Section « Non récupéré », références de mesure (« ref ») absentes de l'export : trouvées. Format `NN.MM` = numéro du thème (01 à 20) et rang de la mesure dans le thème (06.16 = Abroger le ZAN, rang 16 du thème Logement) ; chaque page de mesure affiche en plus un numéro général de 1 à 150 (« Mesure n°73 » pour le ZAN). 150 références, de 01.01 à 20.11, listées dans `wk-recup/retailleau-refs-mesures.tsv`. Thèmes publiés : 14 (01 à 11, 14, 15, 20) ; thèmes en construction : 12, 13, 16, 17, 18, 19.
+- Section « Non récupéré », références de mesure (« ref ») absentes de l'export : trouvées. Format `NN.MM` = numéro du thème (01 à 20) et rang de la mesure dans le thème (06.16 = Abroger le ZAN, rang 16 du thème Logement) ; chaque page de mesure affiche en plus un numéro général de 1 à 150 (« Mesure n°73 » pour le ZAN). 150 références, de 01.01 à 20.11, listées dans un dossier de travail non publié. Thèmes publiés : 14 (01 à 11, 14, 15, 20) ; thèmes en construction : 12, 13, 16, 17, 18, 19.
 - « 150 mesures » : confirmé par l'API (150 mesures, 3 ambitions, 20 thèmes, 84 pages de livret d'après le champ `stats`) ; la FAQ compte 60 questions, comme le recueil.
 - Contrôle de l'export `/llms-full.txt` contre les pages : l'API (source de l'application) donne les mêmes titres que le recueil pour les 150 mesures (17 écarts d'apostrophes typographiques seulement) ; dates de mise à jour identiques sauf une : « Supprimer le principe de précaution par référendum » (01.11) est datée du 2026-09-22 dans l'API contre 2026-09-11 au recueil. Les chiffres du recueil se retrouvent dans l'API, sauf six détails listés plus haut. Dernière mise à jour dans l'API : 2026-12-15 (écoles, enseignement supérieur, protection des enfants).
 - Plan du 12 octobre [P ?] : les articles de LCP et de Public Sénat du 12/10/2026 écrivent que Retailleau a présenté le plan en conférence de presse au siège des Républicains. Les chiffres du plan peuvent donc porter [C-presse] (présentation par le candidat) ; l'original et la nature « fiche de parti » ou « fiche de campagne » ne sont pas retrouvés, donc [P ?] reste pour le texte des fiches.
@@ -1765,7 +1765,7 @@ Le recueil ne contient aucun chiffre ni détail issu des treize plans ni des qua
 
 ## Fabien Roussel
 
-Outil de lecture : lecture de page avec résumé automatique (les PDF n'ont pas pu être résumés par cet outil ; ils ont été relus directement, pages rendues). Les PDF téléchargés sont dans `D/wk-recup/telechargements/cahier-ess/`, `cahier-handicap/`, `cahier-mobilite/` (non exécutés).
+Outil de lecture : lecture de page avec résumé automatique (les PDF n'ont pas pu être résumés par cet outil ; ils ont été relus directement, pages rendues). Les PDF téléchargés sont dans un dossier de travail non publié, `cahier-handicap/`, `cahier-mobilite/` (non exécutés).
 
 ### Documents tentés
 | Document | Adresse | Résultat | Raison ou date de lecture |
@@ -1834,7 +1834,7 @@ Outil de lecture : lecture de page avec résumé automatique (les PDF n'ont pas 
 - CONTR-308 (institutions) : l'article d'Échirolles ne traite pas des institutions. Non.
 
 ### Ce qui reste à faire à la main
-- Cahier PCF « Mobilités » (24 p.) : à relire intégralement (https://www.pcf.fr/document/6vBMeBUTRY0PIgjCAiHnYS/document-cahier-mobilite-ppp.pdf ; copie locale dans `wk-recup/telechargements/cahier-mobilite/`).
+- Cahier PCF « Mobilités » (24 p.) : à relire intégralement (https://www.pcf.fr/document/6vBMeBUTRY0PIgjCAiHnYS/document-cahier-mobilite-ppp.pdf ; copie locale dans un dossier de travail non publié).
 - Plan climat « Empreinte 2050 », version complète (170 pages) : suivre le lien « Télécharger le plan climat » de la page https://assets.nationbuilder.com/pcf/pages/26494/attachments/original/1737022702/document_-_4p_e%CC%81nergie.pdf ; lire aussi la contribution critique https://assets.nationbuilder.com/pcf/pages/41970/attachments/original/1781687538/0d1512410500-Contribution.pdf.
 - Dix-neuf autres pages individuelles de mesures, en particulier celle de la baisse de la TVA (taux).
 - « L'École en commun » (réseau École du PCF) et contributions du 40e congrès : à chercher sur pcf.fr.
@@ -2132,7 +2132,7 @@ Liens : `(lien Drive privé retiré)/view`.
 
 ## 2. Séries du même dossier absentes de `work/series-src-ids.csv` (7)
 
-Ces fichiers sont dans le dossier Drive des séries et portent un identifiant SRC, mais ne figurent pas dans `work/series-src-ids.csv`. Leur en-tête a été lu (copie locale `wk-tableau-de-bord/md/`, fichier local `repo/` ou lecture du Drive le 2026-12-12). SRC-0162 et SRC-0163 : maintien soumis à une décision du responsable du projet (données collectées malgré l'interdiction du fichier `robots.txt` du site de la DREES).
+Ces fichiers sont dans le dossier Drive des séries et portent un identifiant SRC, mais ne figurent pas dans `work/series-src-ids.csv`. Leur en-tête a été lu (copie locale dans un dossier de travail non publié, fichier local `repo/` ou lecture du Drive le 2026-12-12). SRC-0162 et SRC-0163 : maintien soumis à une décision du responsable du projet (données collectées malgré l'interdiction du fichier `robots.txt` du site de la DREES).
 
 | SRC | Titre | Période | Source | Dossier | Identifiant Drive |
 |---|---|---|---|---|---|

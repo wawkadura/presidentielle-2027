@@ -748,7 +748,7 @@ Autres documents du corpus :
 
 Chaque fichier de séries donne ses propres sources primaires (Insee, Eurostat, DREES, Dares, DEPP, SSMSI, ministère de la Justice, Ofpra, SDES, Citepa, OTAN, Direction du budget, etc.) et ses URL. Les fichiers ont été lus dans le Drive le 2026-12-11.
 
-Les calculs sont faits par un script Python conservé dans le dossier de travail local `presidentielle-2027/wk-tableau-de-bord/` (hors corpus) : `indicateurs.py` (définition des indicateurs), `construire_tableau.py` (calculs et fichier `.csv`), `generer_md.py` (cette fiche). Le même dossier contient la copie des fichiers de séries lus (`series/`), le contrôle de ces copies (`controle-copies.csv`) et la liste des valeurs utilisées (`valeurs-utilisees.csv`).
+Les calculs sont faits par un script Python conservé dans un dossier de travail non publié (hors corpus) : `indicateurs.py` (définition des indicateurs), `construire_tableau.py` (calculs et fichier `.csv`), `generer_md.py` (cette fiche). Le même dossier contient la copie des fichiers de séries lus (`series/`), le contrôle de ces copies (`controle-copies.csv`) et la liste des valeurs utilisées (`valeurs-utilisees.csv`).
 
 ## Lacunes et points à revérifier
 

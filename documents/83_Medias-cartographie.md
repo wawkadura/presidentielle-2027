@@ -734,7 +734,7 @@ Lecture rapide : les propriétaires sont ceux publiés à la date indiquée ; pl
 3. CB News, ACPM 2025 par titre, 2026-04-28 : https://www.cbnews.fr/medias/acpm-23-dfp-presse-payante-grand-public-2025
 4. Ozap, audiences radio sept.-oct. 2026 et TV novembre 2026 (URL dans les lignes concernées).
 5. Reuters Institute, Digital News Report 2025 et 2026, France : https://reutersinstitute.politics.ox.ac.uk/digital-news-report/2026/france
-6. Études de tiers : médialab Sciences Po et coauteurs, arXiv 2602.06604 (2026-02-06) ; Sobhy, FrIdéo (data.gouv.fr) ; Media Bias/Fact Check ; Pew Research Center (2018) ; Fondation Jean-Jaurès / L'ObSoCo (2026-10-23). Détail et statut de lecture : voir fichier de travail `wk-medias/media_orientation_sources.md`.
+6. Études de tiers : médialab Sciences Po et coauteurs, arXiv 2602.06604 (2026-02-06) ; Sobhy, FrIdéo (data.gouv.fr) ; Media Bias/Fact Check ; Pew Research Center (2018) ; Fondation Jean-Jaurès / L'ObSoCo (2026-10-23). Détail et statut de lecture : voir fichier de travail un dossier de travail non publié.
 7. Arcom, liste des décisions : https://www.arcom.fr/se-documenter/espace-juridique/decisions ; Conseil d'État, décisions citées dans les lignes CNews et C8.
 Dates de lecture : 2026-12-12.
 <<<<< FIN FICHE SRC-0500 · 70-medias-angles-morts/D_FICHE_NA_CAMPAGNE_NA_2026-12-12_C_v5_Cartographie-medias-information-generale.md >>>>>
