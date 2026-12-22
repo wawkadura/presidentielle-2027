@@ -9,13 +9,13 @@
 | 1 | SRC-0752 | Recueil — Commission des sondages : notices n° 10425 (Verian) et n° 10426 (Cluster17), baromètres de décembre 2026 | NA | A | 2026-12-12 |
 | 2 | SRC-0751 | Recueil — Commission des sondages : notices d'intentions de vote de juillet à novembre 2026 | NA | A | 2026-12-12 |
 | 3 | SRC-0423 | Fiabilité des sondages passés : 2002, 2007, 2012, 2017, 2022 | NA | B | 2026-12-10 |
-| 4 | SRC-0421 | Moyennes sur 30 jours et seuils de 3 % et 5 % | NA | B | 2026-12-10 |
-| 5 | SRC-0424 | Popularité et baromètres — dernières vagues au 10 décembre 2026 | NA | B | 2026-12-10 |
-| 6 | SRC-0422 | Sondages de second tour — présidentielle 2027 | NA | B | 2026-12-10 |
+| 4 | SRC-0424 | Popularité et baromètres — dernières vagues au 10 décembre 2026 | NA | B | 2026-12-10 |
+| 5 | SRC-0422 | Sondages de second tour — présidentielle 2027 | NA | B | 2026-12-10 |
+| 6 | SRC-0421 | Moyennes sur 30 jours et seuils de 3 % et 5 % | NA | B | 2026-12-10 |
 | 7 | SRC-0460 | Mise à jour des sondages — 12 décembre 2026 | NA | B | 2026-12-12 |
 | 8 | SRC-0624 | Recueil — Odoxa, intentions de vote à l'élection présidentielle de 2027, vague d'octobre 2026 | NA | B | 2026-12-12 |
 | 9 | SRC-0423 | Fiabilite des sondages passes (tableau) | NA | B | 2026-12-10 |
-| 10 | SRC-0421 | Moyennes 30 jours et seuils (tableau) | NA | B | 2026-12-10 |
+| 10 | — | Moyennes 30 jours et seuils (tableau) | NA | B | 2026-12-10 |
 | 11 | SRC-0424 | Popularite et barometres (tableau) | NA | B | 2026-12-10 |
 | 12 | SRC-0422 | Sondages second tour (tableau) | NA | B | 2026-12-10 |
 | 13 | SRC-0460 | Mise a jour sondages (tableau) | NA | B | 2026-12-12 |
@@ -446,204 +446,6 @@ Constats tirés des cinq tableaux ci-dessus, sans extrapolation.
 - **Second tour** : hors champ de cette fiche.
 - La règle des 10 jours et la règle de moyenne sont des **[CHOIX]** du projet ; une autre fenêtre (3 ou 7 jours) changerait légèrement les moyennes.
 <<<<< FIN FICHE SRC-0423 · 60-sondages/D_SOND_NA_CAMPAGNE_NA_2026-12-10_B_v1_Fiabilite-des-sondages-passes.md >>>>>
-
-<<<<< DÉBUT FICHE SRC-0421 · fichier du corpus : 60-sondages/D_SOND_NA_CAMPAGNE_NA_2026-12-10_B_v1_Moyennes-30-jours-et-seuils.md >>>>>
----
-id: SRC-0421
-strate: D
-type: SOND
-theme: CAMPAGNE
-candidat_ou_president: NA
-source_primaire: Calcul du projet à partir des notices de la Commission des sondages (fiche SRC-0420)
-url_origine: https://www.commission-des-sondages.fr/notices/
-auteur_ou_institution: Projet (calcul) ; données Ifop, Ipsos BVA, Toluna Harris Interactive, OpinionWay, Elabe, Odoxa, Cluster17, YouGov
-orientation: NA
-fiabilite: B
-date_des_donnees: 2026-12-10
-date_de_collecte: 2026-12-10
-statut: synthèse du projet
-terrain: sondages dont le terrain se termine entre le 2026-11-11 et le 2026-12-10
-echantillon: 14 sondages, 8 instituts, 58 hypothèses
-methode: moyennes arithmétiques, règle décrite ci-dessous
-scenario: toutes hypothèses, puis hypothèse la plus large de chaque sondage
----
-
-# Moyennes sur 30 jours et seuils de 3 % et 5 %
-
-Fenêtre : **11 novembre – 10 décembre 2026**. Données : fiche SRC-0420 et son CSV. Fichier associé : `D_SOND_NA_CAMPAGNE_NA_2026-12-10_B_v1_Moyennes-30-jours-et-seuils.csv`.
-
-## À lire avant tout chiffre
-
-1. **Marge d'erreur.** Une moyenne de plusieurs sondages réduit le bruit, mais ne le supprime pas. Les instituts annoncent des marges de ± 1,4 à ± 3,3 points selon le score (notices citées dans SRC-0420). Un écart de 1 à 3 points entre deux personnes n'est pas une avance certaine.
-2. **Intention de vote ≠ prévision.** Ces moyennes décrivent l'état des réponses entre le 11 novembre et le 10 décembre 2026. Elles ne prédisent pas le vote du 18 avril 2027.
-3. **Effet des hypothèses.** La liste des candidats n'est pas arrêtée. Le score d'une personne dépend de qui est testé avec elle. C'est pourquoi le minimum et le maximum sont donnés à côté de chaque moyenne.
-4. **Indécis et abstention.** Les pourcentages portent sur les intentions exprimées. Entre 12 % et 18 % des personnes interrogées n'expriment pas de choix dans les notices lues (voir SRC-0420).
-
-## Règle de calcul (appliquée de la même façon à toutes les personnes)
-
-1. **Sondages retenus** : tout sondage de premier tour dont le **dernier jour de terrain** est compris entre le 11 novembre et le 10 décembre 2026, soit 14 sondages de 8 instituts.
-2. **Score d'une personne dans un sondage** : moyenne simple de ses scores dans les hypothèses de ce sondage **où elle figure**. Les hypothèses où elle n'est pas testée ne comptent pas (elles ne valent pas zéro).
-3. **Score d'une personne dans un institut** : moyenne simple de ses scores de sondage pour cet institut.
-4. **Moyenne sur 30 jours** : moyenne simple des scores d'institut. Chaque institut pèse autant, qu'il ait publié un ou quatre sondages. La moyenne simple des sondages est donnée à côté pour comparaison.
-5. **Minimum et maximum** : plus petite et plus grande valeur publiées pour cette personne, toutes hypothèses confondues.
-6. **Valeurs spéciales** : « < 1 » est compté 0,5 ; « – » ou 0 est compté 0.
-7. **Seuil (critère 2 de la règle « deux sur trois »)** : une personne passe le seuil de 3 % si son score d'institut est **supérieur ou égal à 3 %** dans **au moins trois instituts**. Même test à 5 % (test de sensibilité).
-8. **Variante de contrôle** : même calcul, en ne gardant dans chaque sondage que l'**hypothèse la plus large** (celle qui compte le plus de candidats ; la première en cas d'égalité). Cette variante se rapproche d'une offre où tous les candidats déclarés se maintiennent.
-
-Statut des moyennes : **déduit** (calcul du projet sur des données dont le statut de vérification figure dans SRC-0420).
-
-## Sondages de la fenêtre
-
-| Institut | Commanditaire | Terrain | Inscrits | Hypothèses | Notice CDS |
-|---|---|---|---|---|---|
-| OpinionWay | Les Échos et Radio Classique | 2026-12-08 → 2026-12-09 | 945 | 3 | non en ligne |
-| Ifop | LCI, Le Figaro et Sud Radio | 2026-12-07 → 2026-12-09 | 1884 | 5 | 10423 |
-| Odoxa | presse régionale, Public Sénat et Le Nouvel Obs | 2026-12-02 → 2026-12-03 | 1202 | 3 | 10419 |
-| Toluna Harris Interactive | M6, RTL et L'Express | 2026-12-02 → 2026-12-03 | 2103 | 6 | 10414 |
-| Ipsos BVA | Le Monde, le CEVIPOF, la Fondation Jean-Jaurès et l'Institut Montaigne | 2026-11-26 → 2026-12-03 | 12490 | 5 | 10415 |
-| Ifop | LCI, Le Figaro et Sud Radio | 2026-11-27 → 2026-11-30 | 1694 | 7 | 10405 |
-| OpinionWay | RCF et La Vie | 2026-11-25 → 2026-11-26 | 912 | 1 | 10406 |
-| OpinionWay | CNews | 2026-11-25 → 2026-11-26 | 912 | 1 | 10400 |
-| Cluster17 | Politico | 2026-11-24 → 2026-11-26 | 1534 | 5 | 10404 |
-| Toluna Harris Interactive | M6, RTL et L'Express | 2026-11-18 → 2026-11-19 | 2088 | 3 | 10393 |
-| YouGov | Le HuffPost | 2026-11-12 → 2026-11-17 | 952 | 5 | 10382 |
-| Ifop | TF1-LCI, Le Figaro et Sud Radio | 2026-11-13 → 2026-11-16 | 1690 | 6 | 10384 |
-| Elabe | BFM TV et La Tribune Dimanche | 2026-11-12 → 2026-11-13 | 1500 | 6 | 10375 |
-| OpinionWay | CNews | 2026-11-10 → 2026-11-12 | 964 | 2 | 10371 |
-
-Point d'attention : les deux sondages OpinionWay des 25-26 novembre (RCF-La Vie et CNews) ont les mêmes dates et le même effectif (912) mais des listes et des valeurs légèrement différentes. Ils sont comptés comme deux sondages. Le sondage OpinionWay des 8-9 décembre n'est pas confirmé à la source primaire (notice non en ligne).
-
-## Tableau A — toutes les hypothèses où la personne figure
-
-| Personne | Moyenne (équilibrée par institut) | Moyenne simple des sondages | Sondages | Instituts | Hypothèses | Min | Max | Instituts ≥ 3 % | Instituts ≥ 5 % |
-|---|---|---|---|---|---|---|---|---|---|
-| Marine Le Pen | 32,6 | 32,8 | 14 | 8 | 58 | 28,5 | 40 | 8 | 8 |
-| Jean-Luc Mélenchon | 18,7 | 18,2 | 14 | 8 | 58 | 16 | 22 | 8 | 8 |
-| David Lisnard | 13,5 | 13,5 | 14 | 8 | 45 | 8 | 23 | 8 | 8 |
-| Raphaël Glucksmann | 11,6 | 11,4 | 14 | 8 | 58 | 8 | 17 | 8 | 8 |
-| Édouard Philippe | 10,4 | 10 | 14 | 8 | 43 | 6 | 19 | 8 | 8 |
-| Bruno Retailleau | 5,2 | 4,7 | 13 | 7 | 40 | 2 | 13 | 7 | 4 |
-| Gabriel Attal | 4,9 | 4,7 | 13 | 7 | 31 | 2 | 13 | 6 | 5 |
-| Éric Zemmour | 3,5 | 3,4 | 14 | 8 | 58 | 2 | 5,5 | 7 | 0 |
-| Teddy Riner | 2,8 | 2,6 | 14 | 8 | 29 | 0,5 | 5 | 3 | 0 |
-| François Ruffin | 2,5 | 2,5 | 2 | 2 | 2 | 2 | 3 | 1 | 0 |
-| Marine Tondelier | 2,5 | 2,2 | 14 | 8 | 43 | 1 | 6 | 2 | 0 |
-| Dominique de Villepin | 2,4 | 2,3 | 12 | 7 | 31 | 1 | 4 | 2 | 0 |
-| Nicolas Dupont-Aignan | 2 | 1,8 | 14 | 8 | 58 | 1 | 3,5 | 0 | 0 |
-| Fabien Roussel | 1,9 | 1,9 | 14 | 8 | 58 | 1 | 3,5 | 0 | 0 |
-| François Asselineau | 1,5 | 1,5 | 1 | 1 | 1 | 1,5 | 1,5 | 0 | 0 |
-| Natacha Polony | 1,4 | 1,2 | 6 | 4 | 6 | 1 | 2 | 0 | 0 |
-| Nathalie Arthaud | 0,8 | 0,8 | 14 | 8 | 58 | 0 | 1,5 | 0 | 0 |
-| Karim Bouamrane | 0,3 | 0,4 | 3 | 2 | 4 | 0 | 1 | 0 | 0 |
-
-### Scores par institut (règle A)
-
-| Personne | Cluster17 | Elabe | Ifop | Ipsos BVA | Odoxa | OpinionWay | Toluna Harris Interactive | YouGov |
-|---|---|---|---|---|---|---|---|---|
-| Marine Le Pen | 31,3 | 32,4 | 34,2 | 31,5 | 33 | 33 | 31,3 | 34,2 |
-| Jean-Luc Mélenchon | 21,2 | 17,5 | 19 | 17,5 | 20,5 | 16,4 | 18,1 | 19,2 |
-| David Lisnard | 13,2 | 9,2 | 15,5 | 15,3 | 18,8 | 12,3 | 14 | 9,5 |
-| Raphaël Glucksmann | 11,6 | 13,1 | 11,7 | 12,6 | 12,8 | 10,6 | 10,6 | 10 |
-| Édouard Philippe | 11 | 12,4 | 11,2 | 9,7 | 12,2 | 8,8 | 8,2 | 10 |
-| Bruno Retailleau | 5,2 | 5,8 | 4,4 | 6,3 | – | 3,9 | 4,2 | 6,8 |
-| Gabriel Attal | 2,5 | 7 | 5,1 | 5,5 | – | 3,6 | 5,5 | 5,3 |
-| Éric Zemmour | 3,2 | 3,9 | 3,2 | 3,2 | 4,3 | 2,9 | 4 | 3,2 |
-| Teddy Riner | 2 | 4,5 | 2,3 | 2,2 | 3,2 | 2,2 | 2,7 | 3 |
-| François Ruffin | – | 3 | 2 | – | – | – | – | – |
-| Marine Tondelier | 2,3 | 3,1 | 2,1 | 2,9 | 1,7 | 1,8 | 1,2 | 4,8 |
-| Dominique de Villepin | 3 | 2,8 | 1,9 | 3,3 | – | 2,2 | 1,8 | 2 |
-| Nicolas Dupont-Aignan | 2,8 | 2,7 | 2 | 2 | 2 | 1,5 | 1 | 1,8 |
-| Fabien Roussel | 2,2 | 2 | 2,4 | 2 | 1 | 1,7 | 1,2 | 2,4 |
-| François Asselineau | 1,5 | – | – | – | – | – | – | – |
-| Natacha Polony | 2 | 1,5 | 1 | 1 | – | – | – | – |
-| Nathalie Arthaud | 0,6 | 0,6 | 0,6 | 0,5 | 0,8 | 1 | 1 | 1 |
-| Karim Bouamrane | – | – | 0 | – | – | 0,6 | – | – |
-
-## Tableau B — hypothèse la plus large de chaque sondage
-
-| Personne | Moyenne (équilibrée par institut) | Moyenne simple des sondages | Sondages | Instituts | Hypothèses | Min | Max | Instituts ≥ 3 % | Instituts ≥ 5 % |
-|---|---|---|---|---|---|---|---|---|---|
-| Marine Le Pen | 30,9 | 31,5 | 14 | 8 | 14 | 28,5 | 34 | 8 | 8 |
-| Jean-Luc Mélenchon | 17,8 | 17,4 | 14 | 8 | 14 | 16 | 20 | 8 | 8 |
-| David Lisnard | 12,1 | 12,4 | 14 | 8 | 14 | 8 | 17,5 | 8 | 8 |
-| Raphaël Glucksmann | 10 | 9,9 | 14 | 8 | 14 | 8 | 12 | 8 | 8 |
-| Édouard Philippe | 8,2 | 8,2 | 14 | 8 | 14 | 6 | 12 | 8 | 8 |
-| Bruno Retailleau | 4,1 | 3,8 | 13 | 7 | 13 | 2 | 6 | 7 | 2 |
-| Gabriel Attal | 3,6 | 3,6 | 13 | 7 | 13 | 2 | 5 | 6 | 0 |
-| Éric Zemmour | 3 | 3 | 14 | 8 | 14 | 2 | 5 | 6 | 0 |
-| Teddy Riner | 2,6 | 2,5 | 14 | 8 | 14 | 0,5 | 4,5 | 3 | 0 |
-| Marine Tondelier | 2,4 | 2,1 | 14 | 8 | 14 | 1 | 5 | 2 | 1 |
-| Dominique de Villepin | 2,1 | 2 | 11 | 6 | 11 | 1 | 3 | 1 | 0 |
-| François Ruffin | 2 | 2 | 1 | 1 | 1 | 2 | 2 | 0 | 0 |
-| Nicolas Dupont-Aignan | 1,8 | 1,6 | 14 | 8 | 14 | 1 | 2 | 0 | 0 |
-| Fabien Roussel | 1,6 | 1,6 | 14 | 8 | 14 | 1 | 2 | 0 | 0 |
-| François Asselineau | 1,5 | 1,5 | 1 | 1 | 1 | 1,5 | 1,5 | 0 | 0 |
-| Natacha Polony | 1,4 | 1,2 | 6 | 4 | 6 | 1 | 2 | 0 | 0 |
-| Nathalie Arthaud | 0,6 | 0,7 | 14 | 8 | 14 | 0 | 1 | 0 | 0 |
-| Karim Bouamrane | 0,2 | 0,3 | 3 | 2 | 3 | 0 | 0,5 | 0 | 0 |
-
-## Listes
-
-### Seuil de 3 % dans au moins trois instituts
-
-- **Règle A (toutes hypothèses)** — 9 personnes : Marine Le Pen, Jean-Luc Mélenchon, David Lisnard, Raphaël Glucksmann, Édouard Philippe, Bruno Retailleau, Gabriel Attal, Éric Zemmour, Teddy Riner.
-- **Règle B (hypothèse la plus large)** — 9 personnes : Marine Le Pen, Jean-Luc Mélenchon, David Lisnard, Raphaël Glucksmann, Édouard Philippe, Bruno Retailleau, Gabriel Attal, Éric Zemmour, Teddy Riner.
-
-### Seuil de 5 % dans au moins trois instituts (test de sensibilité)
-
-- **Règle A** — 7 personnes : Marine Le Pen, Jean-Luc Mélenchon, David Lisnard, Raphaël Glucksmann, Édouard Philippe, Bruno Retailleau, Gabriel Attal.
-- **Règle B** — 5 personnes : Marine Le Pen, Jean-Luc Mélenchon, David Lisnard, Raphaël Glucksmann, Édouard Philippe.
-
-### Ce que le passage de 3 % à 5 % change
-
-- Personnes qui passent 3 % mais pas 5 % (règle A) : Éric Zemmour, Teddy Riner.
-- Personnes qui passent 3 % mais pas 5 % (règle B) : Bruno Retailleau, Gabriel Attal, Éric Zemmour, Teddy Riner.
-- Personnes dont la liste dépend de la règle de calcul (A ou B) au seuil de 3 % : personne ; au seuil de 5 % : Gabriel Attal, Bruno Retailleau.
-
-Ces listes ne portent que sur le **critère 2** (sondages). La règle du dépôt demande deux critères sur trois ; les critères 1 (groupe parlementaire ou 5 % à un scrutin national) et 3 (campagne effective) ne sont pas traités ici.
-
-Rappel de prudence : pour une personne dont la moyenne est proche du seuil (entre 2 % et 4 %, ou entre 4 % et 6 %), le franchissement n'est pas statistiquement établi avec des marges de ± 1,4 point au minimum. Personnes dans ce cas (règle A) : Bruno Retailleau, Gabriel Attal, Éric Zemmour, Teddy Riner, François Ruffin, Marine Tondelier, Dominique de Villepin.
-
-## Dominique de Villepin (suivi quel que soit son score)
-
-- Moyenne sur 30 jours, règle A : **2,4 %** (12 sondages, 7 instituts, 31 hypothèses ; minimum 1 %, maximum 4 %).
-- Règle B (hypothèse la plus large) : 2,1 %.
-- Instituts où son score moyen atteint 3 % : 2 sur 7. Instituts où il atteint 5 % : 0.
-- Avant et après l'officialisation de sa candidature, datée du 20 novembre 2026 par l'index secondaire : moyenne simple des hypothèses dont le terrain finit avant le 20 novembre : 2 % (7 hypothèses) ; moyenne des hypothèses dont le terrain commence le 20 novembre ou après : 2,4 % (24 hypothèses). Écart inférieur aux marges d'erreur ; aucune conclusion possible.
-- Il n'est pas testé dans toutes les hypothèses : détail ci-dessous.
-
-| Institut | Terrain | Scores de D. de Villepin par hypothèse | Hypothèses sans lui |
-|---|---|---|---|
-| OpinionWay | 2026-12-08 → 2026-12-09 | H1 : 1 ; H2 : 2 ; H3 : 2 | 0 sur 3 |
-| Ifop | 2026-12-07 → 2026-12-09 | H1 : 1,5 ; H2 : 2 ; H3 : 3 | 2 sur 5 |
-| Odoxa | 2026-12-02 → 2026-12-03 | non testé | 3 sur 3 |
-| Toluna Harris Interactive | 2026-12-02 → 2026-12-03 | H1 : 2 ; H2 : 2 ; H3 : 2 ; H4 : 2 ; H5 : 2 ; H6 : 2 | 0 sur 6 |
-| Ipsos BVA | 2026-11-26 → 2026-12-03 | H1 : 2,5 ; H2 : 3 ; H3 : 3,5 ; H4 : 3,5 ; H5 : 4 | 0 sur 5 |
-| Ifop | 2026-11-27 → 2026-11-30 | H1 : 2 ; H2 : 2 ; H3 : 2 | 4 sur 7 |
-| OpinionWay | 2026-11-25 → 2026-11-26 | H1 : 3 | 0 sur 1 |
-| OpinionWay | 2026-11-25 → 2026-11-26 | H1 : 2 | 0 sur 1 |
-| Cluster17 | 2026-11-24 → 2026-11-26 | H4 : 3 ; H5 : 3 | 3 sur 5 |
-| Toluna Harris Interactive | 2026-11-18 → 2026-11-19 | H1 : 1 ; H2 : 2 ; H3 : 2 | 0 sur 3 |
-| YouGov | 2026-11-12 → 2026-11-17 | H5 : 2 | 4 sur 5 |
-| Ifop | 2026-11-13 → 2026-11-16 | H1 : 1,5 | 5 sur 6 |
-| Elabe | 2026-11-12 → 2026-11-13 | H1 : 2,5 ; H2 : 3 | 4 sur 6 |
-| OpinionWay | 2026-11-10 → 2026-11-12 | non testé | 2 sur 2 |
-
-## Sources
-
-1. Fiche SRC-0420 et son CSV, dossier `60-sondages/` — données et URL de chaque notice — établie le 2026-12-10.
-2. Commission des sondages, « Notices » — https://www.commission-des-sondages.fr/notices/ — lu le 2026-12-10.
-3. Règles du dépôt : `40-candidats/00-regles-de-selection-et-traitement.md` (critère 2 : moyenne sur 30 jours d'au moins 3 % dans au moins trois instituts ; test à 5 %) — lu le 2026-12-10.
-
-## Lacunes et points à revérifier
-
-- La règle du dépôt (« moyenne sur 30 jours d'au moins 3 % dans au moins trois instituts ») ne dit pas comment traiter les hypothèses multiples. Le choix fait ici (règles A et B) est un **[CHOIX]** du projet, à inscrire au registre des choix.
-- Les hypothèses classées « confirmé en partie » ou « non confirmé » dans SRC-0420 entrent dans le calcul. Retirer le sondage OpinionWay des 8-9 décembre (non confirmé) ne change pas le nombre d'instituts.
-- La fenêtre glisse chaque jour. Le calcul est à refaire à chaque mise à jour, en particulier à l'entrée en phase 2 (15 mars 2027).
-- Personnes testées dans moins de trois instituts : le seuil « trois instituts » ne peut pas être atteint, quel que soit leur score. C'est une limite de la règle, pas une mesure de leur audience.
-- François Ruffin figure dans deux sondages de la fenêtre, réalisés avant le retrait de sa candidature que l'index secondaire date du 21 novembre 2026. François Asselineau, Natacha Polony, Karim Bouamrane et Teddy Riner sont testés par une partie seulement des instituts ; la candidature de plusieurs d'entre eux n'est pas confirmée à la source primaire dans cette fiche.
-- Les personnes non testées par les instituts n'apparaissent pas. Leur absence ne dit rien de leur niveau.
-<<<<< FIN FICHE SRC-0421 · 60-sondages/D_SOND_NA_CAMPAGNE_NA_2026-12-10_B_v1_Moyennes-30-jours-et-seuils.md >>>>>
 
 <<<<< DÉBUT FICHE SRC-0424 · fichier du corpus : 60-sondages/D_SOND_NA_CAMPAGNE_NA_2026-12-10_B_v1_Popularite-et-barometres.md >>>>>
 ---
@@ -1102,6 +904,207 @@ Codes : voir le tableau « Méthode ». Le numéro de page renvoie à la notice,
 - **Duels non testés** : l'absence d'un duel dans ce fichier signifie qu'aucun institut ne l'a publié sur la période, pas qu'il est impossible.
 <<<<< FIN FICHE SRC-0422 · 60-sondages/D_SOND_NA_CAMPAGNE_NA_2026-12-10_B_v1_Sondages-second-tour.md >>>>>
 
+<<<<< DÉBUT FICHE SRC-0421 · fichier du corpus : 60-sondages/D_SOND_NA_CAMPAGNE_NA_2026-12-10_B_v2_Moyennes-30-jours-et-seuils.md >>>>>
+---
+id: SRC-0421
+strate: D
+type: SOND
+theme: CAMPAGNE
+candidat_ou_president: NA
+source_primaire: Calcul du projet à partir des notices de la Commission des sondages (fiche SRC-0420)
+url_origine: https://www.commission-des-sondages.fr/notices/
+auteur_ou_institution: Projet (calcul) ; données Ifop, Ipsos BVA, Toluna Harris Interactive, OpinionWay, Elabe, Odoxa, Cluster17, YouGov
+orientation: NA
+fiabilite: B
+date_des_donnees: 2026-12-10
+date_de_collecte: 2026-12-10
+statut: synthèse du projet
+terrain: sondages dont le terrain se termine entre le 2026-11-11 et le 2026-12-10
+echantillon: 14 sondages, 8 instituts, 58 hypothèses
+methode: moyennes arithmétiques, règle décrite ci-dessous
+scenario: toutes hypothèses, puis hypothèse la plus large de chaque sondage
+version: 2
+date_de_mise_a_jour: 2026-12-22
+modifications_v2: "22 décembre 2026 : OpinionWay des 8-9 décembre 2026 : échantillon et notice corrigés ; moyennes relues sur les notices."
+---
+
+# Moyennes sur 30 jours et seuils de 3 % et 5 %
+
+Fenêtre : **11 novembre – 10 décembre 2026**. Données : fiche SRC-0420 et son CSV. Fichier associé : `D_SOND_NA_CAMPAGNE_NA_2026-12-10_B_v1_Moyennes-30-jours-et-seuils.csv`.
+
+## À lire avant tout chiffre
+
+1. **Marge d'erreur.** Une moyenne de plusieurs sondages réduit le bruit, mais ne le supprime pas. Les instituts annoncent des marges de ± 1,4 à ± 3,3 points selon le score (notices citées dans SRC-0420). Un écart de 1 à 3 points entre deux personnes n'est pas une avance certaine.
+2. **Intention de vote ≠ prévision.** Ces moyennes décrivent l'état des réponses entre le 11 novembre et le 10 décembre 2026. Elles ne prédisent pas le vote du 18 avril 2027.
+3. **Effet des hypothèses.** La liste des candidats n'est pas arrêtée. Le score d'une personne dépend de qui est testé avec elle. C'est pourquoi le minimum et le maximum sont donnés à côté de chaque moyenne.
+4. **Indécis et abstention.** Les pourcentages portent sur les intentions exprimées. Entre 12 % et 18 % des personnes interrogées n'expriment pas de choix dans les notices lues (voir SRC-0420).
+
+## Règle de calcul (appliquée de la même façon à toutes les personnes)
+
+1. **Sondages retenus** : tout sondage de premier tour dont le **dernier jour de terrain** est compris entre le 11 novembre et le 10 décembre 2026, soit 14 sondages de 8 instituts.
+2. **Score d'une personne dans un sondage** : moyenne simple de ses scores dans les hypothèses de ce sondage **où elle figure**. Les hypothèses où elle n'est pas testée ne comptent pas (elles ne valent pas zéro).
+3. **Score d'une personne dans un institut** : moyenne simple de ses scores de sondage pour cet institut.
+4. **Moyenne sur 30 jours** : moyenne simple des scores d'institut. Chaque institut pèse autant, qu'il ait publié un ou quatre sondages. La moyenne simple des sondages est donnée à côté pour comparaison.
+5. **Minimum et maximum** : plus petite et plus grande valeur publiées pour cette personne, toutes hypothèses confondues.
+6. **Valeurs spéciales** : « < 1 » est compté 0,5 ; « – » ou 0 est compté 0.
+7. **Seuil (critère 2 de la règle « deux sur trois »)** : une personne passe le seuil de 3 % si son score d'institut est **supérieur ou égal à 3 %** dans **au moins trois instituts**. Même test à 5 % (test de sensibilité).
+8. **Variante de contrôle** : même calcul, en ne gardant dans chaque sondage que l'**hypothèse la plus large** (celle qui compte le plus de candidats ; la première en cas d'égalité). Cette variante se rapproche d'une offre où tous les candidats déclarés se maintiennent.
+
+Statut des moyennes : **déduit** (calcul du projet sur des données dont le statut de vérification figure dans SRC-0420).
+
+## Sondages de la fenêtre
+
+| Institut | Commanditaire | Terrain | Inscrits | Hypothèses | Notice CDS |
+|---|---|---|---|---|---|
+| OpinionWay | Les Échos et Radio Classique | 2026-12-08 → 2026-12-09 | 944 | 3 | 10424 |
+| Ifop | LCI, Le Figaro et Sud Radio | 2026-12-07 → 2026-12-09 | 1884 | 5 | 10423 |
+| Odoxa | presse régionale, Public Sénat et Le Nouvel Obs | 2026-12-02 → 2026-12-03 | 1202 | 3 | 10419 |
+| Toluna Harris Interactive | M6, RTL et L'Express | 2026-12-02 → 2026-12-03 | 2103 | 6 | 10414 |
+| Ipsos BVA | Le Monde, le CEVIPOF, la Fondation Jean-Jaurès et l'Institut Montaigne | 2026-11-26 → 2026-12-03 | 12490 | 5 | 10415 |
+| Ifop | LCI, Le Figaro et Sud Radio | 2026-11-27 → 2026-11-30 | 1694 | 7 | 10405 |
+| OpinionWay | RCF et La Vie | 2026-11-25 → 2026-11-26 | 912 | 1 | 10406 |
+| OpinionWay | CNews | 2026-11-25 → 2026-11-26 | 912 | 1 | 10400 |
+| Cluster17 | Politico | 2026-11-24 → 2026-11-26 | 1534 | 5 | 10404 |
+| Toluna Harris Interactive | M6, RTL et L'Express | 2026-11-18 → 2026-11-19 | 2088 | 3 | 10393 |
+| YouGov | Le HuffPost | 2026-11-12 → 2026-11-17 | 952 | 5 | 10382 |
+| Ifop | TF1-LCI, Le Figaro et Sud Radio | 2026-11-13 → 2026-11-16 | 1690 | 6 | 10384 |
+| Elabe | BFM TV et La Tribune Dimanche | 2026-11-12 → 2026-11-13 | 1500 | 6 | 10375 |
+| OpinionWay | CNews | 2026-11-10 → 2026-11-12 | 964 | 2 | 10371 |
+
+Point d'attention : les deux sondages OpinionWay des 25-26 novembre (RCF-La Vie et CNews) ont les mêmes dates et le même effectif (912) mais des listes et des valeurs légèrement différentes. Ils sont comptés comme deux sondages. Le sondage OpinionWay des 8-9 décembre n'est pas confirmé à la source primaire (notice non en ligne).
+
+## Tableau A — toutes les hypothèses où la personne figure
+
+| Personne | Moyenne (équilibrée par institut) | Moyenne simple des sondages | Sondages | Instituts | Hypothèses | Min | Max | Instituts ≥ 3 % | Instituts ≥ 5 % |
+|---|---|---|---|---|---|---|---|---|---|
+| Marine Le Pen | 32,6 | 32,8 | 14 | 8 | 58 | 28,5 | 40 | 8 | 8 |
+| Jean-Luc Mélenchon | 18,7 | 18,2 | 14 | 8 | 58 | 16 | 22 | 8 | 8 |
+| David Lisnard | 13,5 | 13,5 | 14 | 8 | 45 | 8 | 23 | 8 | 8 |
+| Raphaël Glucksmann | 11,6 | 11,4 | 14 | 8 | 58 | 8 | 17 | 8 | 8 |
+| Édouard Philippe | 10,4 | 10 | 14 | 8 | 43 | 6 | 19 | 8 | 8 |
+| Bruno Retailleau | 5,2 | 4,7 | 13 | 7 | 40 | 2 | 13 | 7 | 4 |
+| Gabriel Attal | 4,9 | 4,7 | 13 | 7 | 31 | 2 | 13 | 6 | 5 |
+| Éric Zemmour | 3,5 | 3,4 | 14 | 8 | 58 | 2 | 5,5 | 7 | 0 |
+| Teddy Riner | 2,8 | 2,6 | 14 | 8 | 29 | 0,5 | 5 | 3 | 0 |
+| François Ruffin | 2,5 | 2,5 | 2 | 2 | 2 | 2 | 3 | 1 | 0 |
+| Marine Tondelier | 2,5 | 2,2 | 14 | 8 | 43 | 1 | 6 | 2 | 0 |
+| Dominique de Villepin | 2,4 | 2,3 | 12 | 7 | 31 | 1 | 4 | 2 | 0 |
+| Nicolas Dupont-Aignan | 2 | 1,8 | 14 | 8 | 58 | 1 | 3,5 | 0 | 0 |
+| Fabien Roussel | 1,9 | 1,9 | 14 | 8 | 58 | 1 | 3,5 | 0 | 0 |
+| François Asselineau | 1,5 | 1,5 | 1 | 1 | 1 | 1,5 | 1,5 | 0 | 0 |
+| Natacha Polony | 1,4 | 1,2 | 6 | 4 | 6 | 1 | 2 | 0 | 0 |
+| Nathalie Arthaud | 0,8 | 0,8 | 14 | 8 | 58 | 0 | 1,5 | 0 | 0 |
+| Karim Bouamrane | 0,3 | 0,4 | 3 | 2 | 4 | 0 | 1 | 0 | 0 |
+
+### Scores par institut (règle A)
+
+| Personne | Cluster17 | Elabe | Ifop | Ipsos BVA | Odoxa | OpinionWay | Toluna Harris Interactive | YouGov |
+|---|---|---|---|---|---|---|---|---|
+| Marine Le Pen | 31,3 | 32,4 | 34,2 | 31,5 | 33 | 33 | 31,3 | 34,2 |
+| Jean-Luc Mélenchon | 21,2 | 17,5 | 19 | 17,5 | 20,5 | 16,4 | 18,1 | 19,2 |
+| David Lisnard | 13,2 | 9,2 | 15,5 | 15,3 | 18,8 | 12,3 | 14 | 9,5 |
+| Raphaël Glucksmann | 11,6 | 13,1 | 11,7 | 12,6 | 12,8 | 10,6 | 10,6 | 10 |
+| Édouard Philippe | 11 | 12,4 | 11,2 | 9,7 | 12,2 | 8,8 | 8,2 | 10 |
+| Bruno Retailleau | 5,2 | 5,8 | 4,4 | 6,3 | – | 3,9 | 4,2 | 6,8 |
+| Gabriel Attal | 2,5 | 7 | 5,1 | 5,5 | – | 3,6 | 5,5 | 5,3 |
+| Éric Zemmour | 3,2 | 3,9 | 3,2 | 3,2 | 4,3 | 2,9 | 4 | 3,2 |
+| Teddy Riner | 2 | 4,5 | 2,3 | 2,2 | 3,2 | 2,2 | 2,7 | 3 |
+| François Ruffin | – | 3 | 2 | – | – | – | – | – |
+| Marine Tondelier | 2,3 | 3,1 | 2,1 | 2,9 | 1,7 | 1,8 | 1,2 | 4,8 |
+| Dominique de Villepin | 3 | 2,8 | 1,9 | 3,3 | – | 2,2 | 1,8 | 2 |
+| Nicolas Dupont-Aignan | 2,8 | 2,7 | 2 | 2 | 2 | 1,5 | 1 | 1,8 |
+| Fabien Roussel | 2,2 | 2 | 2,4 | 2 | 1 | 1,7 | 1,2 | 2,4 |
+| François Asselineau | 1,5 | – | – | – | – | – | – | – |
+| Natacha Polony | 2 | 1,5 | 1 | 1 | – | – | – | – |
+| Nathalie Arthaud | 0,6 | 0,6 | 0,6 | 0,5 | 0,8 | 1 | 1 | 1 |
+| Karim Bouamrane | – | – | 0 | – | – | 0,6 | – | – |
+
+## Tableau B — hypothèse la plus large de chaque sondage
+
+| Personne | Moyenne (équilibrée par institut) | Moyenne simple des sondages | Sondages | Instituts | Hypothèses | Min | Max | Instituts ≥ 3 % | Instituts ≥ 5 % |
+|---|---|---|---|---|---|---|---|---|---|
+| Marine Le Pen | 30,9 | 31,5 | 14 | 8 | 14 | 28,5 | 34 | 8 | 8 |
+| Jean-Luc Mélenchon | 17,8 | 17,4 | 14 | 8 | 14 | 16 | 20 | 8 | 8 |
+| David Lisnard | 12,1 | 12,4 | 14 | 8 | 14 | 8 | 17,5 | 8 | 8 |
+| Raphaël Glucksmann | 10 | 9,9 | 14 | 8 | 14 | 8 | 12 | 8 | 8 |
+| Édouard Philippe | 8,2 | 8,2 | 14 | 8 | 14 | 6 | 12 | 8 | 8 |
+| Bruno Retailleau | 4,1 | 3,8 | 13 | 7 | 13 | 2 | 6 | 7 | 2 |
+| Gabriel Attal | 3,6 | 3,6 | 13 | 7 | 13 | 2 | 5 | 6 | 0 |
+| Éric Zemmour | 3 | 3 | 14 | 8 | 14 | 2 | 5 | 6 | 0 |
+| Teddy Riner | 2,6 | 2,5 | 14 | 8 | 14 | 0,5 | 4,5 | 3 | 0 |
+| Marine Tondelier | 2,4 | 2,1 | 14 | 8 | 14 | 1 | 5 | 2 | 1 |
+| Dominique de Villepin | 2,1 | 2 | 11 | 6 | 11 | 1 | 3 | 1 | 0 |
+| François Ruffin | 2 | 2 | 1 | 1 | 1 | 2 | 2 | 0 | 0 |
+| Nicolas Dupont-Aignan | 1,8 | 1,6 | 14 | 8 | 14 | 1 | 2 | 0 | 0 |
+| Fabien Roussel | 1,6 | 1,6 | 14 | 8 | 14 | 1 | 2 | 0 | 0 |
+| François Asselineau | 1,5 | 1,5 | 1 | 1 | 1 | 1,5 | 1,5 | 0 | 0 |
+| Natacha Polony | 1,4 | 1,2 | 6 | 4 | 6 | 1 | 2 | 0 | 0 |
+| Nathalie Arthaud | 0,6 | 0,7 | 14 | 8 | 14 | 0 | 1 | 0 | 0 |
+| Karim Bouamrane | 0,2 | 0,3 | 3 | 2 | 3 | 0 | 0,5 | 0 | 0 |
+
+## Listes
+
+### Seuil de 3 % dans au moins trois instituts
+
+- **Règle A (toutes hypothèses)** — 9 personnes : Marine Le Pen, Jean-Luc Mélenchon, David Lisnard, Raphaël Glucksmann, Édouard Philippe, Bruno Retailleau, Gabriel Attal, Éric Zemmour, Teddy Riner.
+- **Règle B (hypothèse la plus large)** — 9 personnes : Marine Le Pen, Jean-Luc Mélenchon, David Lisnard, Raphaël Glucksmann, Édouard Philippe, Bruno Retailleau, Gabriel Attal, Éric Zemmour, Teddy Riner.
+
+### Seuil de 5 % dans au moins trois instituts (test de sensibilité)
+
+- **Règle A** — 7 personnes : Marine Le Pen, Jean-Luc Mélenchon, David Lisnard, Raphaël Glucksmann, Édouard Philippe, Bruno Retailleau, Gabriel Attal.
+- **Règle B** — 5 personnes : Marine Le Pen, Jean-Luc Mélenchon, David Lisnard, Raphaël Glucksmann, Édouard Philippe.
+
+### Ce que le passage de 3 % à 5 % change
+
+- Personnes qui passent 3 % mais pas 5 % (règle A) : Éric Zemmour, Teddy Riner.
+- Personnes qui passent 3 % mais pas 5 % (règle B) : Bruno Retailleau, Gabriel Attal, Éric Zemmour, Teddy Riner.
+- Personnes dont la liste dépend de la règle de calcul (A ou B) au seuil de 3 % : personne ; au seuil de 5 % : Gabriel Attal, Bruno Retailleau.
+
+Ces listes ne portent que sur le **critère 2** (sondages). La règle du dépôt demande deux critères sur trois ; les critères 1 (groupe parlementaire ou 5 % à un scrutin national) et 3 (campagne effective) ne sont pas traités ici.
+
+Rappel de prudence : pour une personne dont la moyenne est proche du seuil (entre 2 % et 4 %, ou entre 4 % et 6 %), le franchissement n'est pas statistiquement établi avec des marges de ± 1,4 point au minimum. Personnes dans ce cas (règle A) : Bruno Retailleau, Gabriel Attal, Éric Zemmour, Teddy Riner, François Ruffin, Marine Tondelier, Dominique de Villepin.
+
+## Dominique de Villepin (suivi quel que soit son score)
+
+- Moyenne sur 30 jours, règle A : **2,4 %** (12 sondages, 7 instituts, 31 hypothèses ; minimum 1 %, maximum 4 %).
+- Règle B (hypothèse la plus large) : 2,1 %.
+- Instituts où son score moyen atteint 3 % : 2 sur 7. Instituts où il atteint 5 % : 0.
+- Avant et après l'officialisation de sa candidature, datée du 20 novembre 2026 par l'index secondaire : moyenne simple des hypothèses dont le terrain finit avant le 20 novembre : 2 % (7 hypothèses) ; moyenne des hypothèses dont le terrain commence le 20 novembre ou après : 2,4 % (24 hypothèses). Écart inférieur aux marges d'erreur ; aucune conclusion possible.
+- Il n'est pas testé dans toutes les hypothèses : détail ci-dessous.
+
+| Institut | Terrain | Scores de D. de Villepin par hypothèse | Hypothèses sans lui |
+|---|---|---|---|
+| OpinionWay | 2026-12-08 → 2026-12-09 | H1 : 1 ; H2 : 2 ; H3 : 2 | 0 sur 3 |
+| Ifop | 2026-12-07 → 2026-12-09 | H1 : 1,5 ; H2 : 2 ; H3 : 3 | 2 sur 5 |
+| Odoxa | 2026-12-02 → 2026-12-03 | non testé | 3 sur 3 |
+| Toluna Harris Interactive | 2026-12-02 → 2026-12-03 | H1 : 2 ; H2 : 2 ; H3 : 2 ; H4 : 2 ; H5 : 2 ; H6 : 2 | 0 sur 6 |
+| Ipsos BVA | 2026-11-26 → 2026-12-03 | H1 : 2,5 ; H2 : 3 ; H3 : 3,5 ; H4 : 3,5 ; H5 : 4 | 0 sur 5 |
+| Ifop | 2026-11-27 → 2026-11-30 | H1 : 2 ; H2 : 2 ; H3 : 2 | 4 sur 7 |
+| OpinionWay | 2026-11-25 → 2026-11-26 | H1 : 3 | 0 sur 1 |
+| OpinionWay | 2026-11-25 → 2026-11-26 | H1 : 2 | 0 sur 1 |
+| Cluster17 | 2026-11-24 → 2026-11-26 | H4 : 3 ; H5 : 3 | 3 sur 5 |
+| Toluna Harris Interactive | 2026-11-18 → 2026-11-19 | H1 : 1 ; H2 : 2 ; H3 : 2 | 0 sur 3 |
+| YouGov | 2026-11-12 → 2026-11-17 | H5 : 2 | 4 sur 5 |
+| Ifop | 2026-11-13 → 2026-11-16 | H1 : 1,5 | 5 sur 6 |
+| Elabe | 2026-11-12 → 2026-11-13 | H1 : 2,5 ; H2 : 3 | 4 sur 6 |
+| OpinionWay | 2026-11-10 → 2026-11-12 | non testé | 2 sur 2 |
+
+## Sources
+
+1. Fiche SRC-0420 et son CSV, dossier `60-sondages/` — données et URL de chaque notice — établie le 2026-12-10.
+2. Commission des sondages, « Notices » — https://www.commission-des-sondages.fr/notices/ — lu le 2026-12-10.
+3. Règles du dépôt : `40-candidats/00-regles-de-selection-et-traitement.md` (critère 2 : moyenne sur 30 jours d'au moins 3 % dans au moins trois instituts ; test à 5 %) — lu le 2026-12-10.
+
+## Lacunes et points à revérifier
+
+- La règle du dépôt (« moyenne sur 30 jours d'au moins 3 % dans au moins trois instituts ») ne dit pas comment traiter les hypothèses multiples. Le choix fait ici (règles A et B) est un **[CHOIX]** du projet, à inscrire au registre des choix.
+- Les hypothèses classées « confirmé en partie » ou « non confirmé » dans SRC-0420 entrent dans le calcul. Retirer le sondage OpinionWay des 8-9 décembre (non confirmé) ne change pas le nombre d'instituts.
+- La fenêtre glisse chaque jour. Le calcul est à refaire à chaque mise à jour, en particulier à l'entrée en phase 2 (15 mars 2027).
+- Personnes testées dans moins de trois instituts : le seuil « trois instituts » ne peut pas être atteint, quel que soit leur score. C'est une limite de la règle, pas une mesure de leur audience.
+- François Ruffin figure dans deux sondages de la fenêtre, réalisés avant le retrait de sa candidature que l'index secondaire date du 21 novembre 2026. François Asselineau, Natacha Polony, Karim Bouamrane et Teddy Riner sont testés par une partie seulement des instituts ; la candidature de plusieurs d'entre eux n'est pas confirmée à la source primaire dans cette fiche.
+- Les personnes non testées par les instituts n'apparaissent pas. Leur absence ne dit rien de leur niveau.
+<<<<< FIN FICHE SRC-0421 · 60-sondages/D_SOND_NA_CAMPAGNE_NA_2026-12-10_B_v2_Moyennes-30-jours-et-seuils.md >>>>>
+
 <<<<< DÉBUT FICHE SRC-0460 · fichier du corpus : 60-sondages/D_SOND_NA_CAMPAGNE_NA_2026-12-12_B_v1_Mise-a-jour-sondages.md >>>>>
 ---
 id: SRC-0460
@@ -1427,7 +1430,7 @@ Ce recueil relève le rapport complet d'Odoxa sur les intentions de vote d'octob
 | 2022 | Nathalie Arthaud | 0.56 | 0.55 | 11 | -0.01 | 0.65 | 18 | 8 | 0.08 | https://www.conseil-constitutionnel.fr/decision/2022/2022195PDR.htm | https://fr.wikipedia.org/wiki/Liste_de_sondages_sur_l%27%C3%A9lection_pr%C3%A9sidentielle_fran%C3%A7aise_de_2022 |
 <<<<< FIN FICHE SRC-0423 · 60-sondages/D_SOND_NA_CAMPAGNE_NA_2026-12-10_B_v1_Fiabilite-des-sondages-passes.csv >>>>>
 
-<<<<< DÉBUT FICHE SRC-0421 · fichier du corpus : 60-sondages/D_SOND_NA_CAMPAGNE_NA_2026-12-10_B_v1_Moyennes-30-jours-et-seuils.csv >>>>>
+<<<<< DÉBUT FICHE sans identifiant · fichier du corpus : 60-sondages/D_SOND_NA_CAMPAGNE_NA_2026-12-10_B_v1_Moyennes-30-jours-et-seuils.csv >>>>>
 | personne | regle | moyenne_equilibree_par_institut_pct | moyenne_simple_des_sondages_pct | nb_sondages | nb_instituts | nb_hypotheses | min_pct | max_pct | nb_instituts_moyenne_ge_3 | nb_instituts_moyenne_ge_5 | moyenne_Cluster17 | moyenne_Elabe | moyenne_Ifop | moyenne_Ipsos BVA | moyenne_Odoxa | moyenne_OpinionWay | moyenne_Toluna Harris Interactive | moyenne_YouGov |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | Marine Le Pen | toutes hypothèses où la personne figure | 32.61 | 32.82 | 14 | 8 | 58 | 28.5 | 40 | 8 | 8 | 31.30 | 32.42 | 34.20 | 31.50 | 33.00 | 32.96 | 31.33 | 34.20 |
@@ -1466,7 +1469,7 @@ Ce recueil relève le rapport complet d'Odoxa sur les intentions de vote d'octob
 | Natacha Polony | hypothèse la plus large de chaque sondage | 1.38 | 1.25 | 6 | 4 | 6 | 1 | 2 | 0 | 0 | 2.00 | 1.50 | 1.00 | 1.00 |  |  |  |  |
 | Nathalie Arthaud | hypothèse la plus large de chaque sondage | 0.65 | 0.68 | 14 | 8 | 14 | 0 | 1 | 0 | 0 | 0.50 | 0.50 | 0.17 | 0.50 | 0.50 | 1.00 | 1.00 | 1.00 |
 | Karim Bouamrane | hypothèse la plus large de chaque sondage | 0.25 | 0.33 | 3 | 2 | 3 | 0 | 0.5 | 0 | 0 |  |  | 0.00 |  |  | 0.50 |  |  |
-<<<<< FIN FICHE SRC-0421 · 60-sondages/D_SOND_NA_CAMPAGNE_NA_2026-12-10_B_v1_Moyennes-30-jours-et-seuils.csv >>>>>
+<<<<< FIN FICHE sans identifiant · 60-sondages/D_SOND_NA_CAMPAGNE_NA_2026-12-10_B_v1_Moyennes-30-jours-et-seuils.csv >>>>>
 
 <<<<< DÉBUT FICHE SRC-0424 · fichier du corpus : 60-sondages/D_SOND_NA_CAMPAGNE_NA_2026-12-10_B_v1_Popularite-et-barometres.csv >>>>>
 | institut | commanditaire | date_debut_terrain | date_fin_terrain | echantillon | mode | indicateur | question | personne | valeur | unite | url_notice | numero_notice_cds | statut | note |

@@ -7,11 +7,11 @@
 | N° | Identifiant | Titre | Orientation | Fiabilité | Date des données |
 |---|---|---|---|---|---|
 | 1 | SRC-0450 | État des lieux des chiffrages des programmes — 21 décembre 2026 | NA | B | 2026-12-12 |
-| 2 | SRC-0450 | Etat des lieux des chiffrages (tableau) | NA | B | 2026-12-12 |
+| 2 | — | Etat des lieux des chiffrages (tableau) | NA | B | 2026-12-12 |
 | 3 | SRC-0750 | Recueil — OFCE : Revue n° 194, perspectives économiques 2026-2027 pour la France (remplacement de la « note de juin 2026 ») | NA | A | 2026-04-30 |
 | 4 | SRC-0705 | Recueil — OFCE : référence « note de juin 2026 » citée par ÉlyséeScope (note non identifiée) | NA | C | 2026-12-12 |
 
-<<<<< DÉBUT FICHE SRC-0450 · fichier du corpus : 50-chiffrages/D_FICHE_NA_CHIFFRAGE_NA_2026-12-12_B_v3_Etat-des-lieux-des-chiffrages.md >>>>>
+<<<<< DÉBUT FICHE SRC-0450 · fichier du corpus : 50-chiffrages/D_FICHE_NA_CHIFFRAGE_NA_2026-12-12_B_v4_Etat-des-lieux-des-chiffrages.md >>>>>
 ---
 id: SRC-0450
 titre: "État des lieux des chiffrages des programmes au 21 décembre 2026"
@@ -26,14 +26,15 @@ orientation: NA
 fiabilite: B
 date_des_donnees: 2026-12-21
 date_de_collecte: 2026-12-21
-version: 3
+version: 4
 statut: synthèse du projet
 hypotheses: "aucun montant reconstitué ni additionné ; chaque montant est donné tel qu'annoncé, avec son horizon, son étiquette ([C], [C-presse], [P]) et sa source ; aucune évaluation propre"
 sources_utilisees: [SRC-0311, SRC-0312, SRC-0313, SRC-0314, SRC-0316, SRC-0320, SRC-0322, SRC-0430, SRC-0431, SRC-0432, SRC-0433, SRC-0434, SRC-0435, SRC-0436, SRC-0437, SRC-0438, SRC-0439, SRC-0501, SRC-0691, SRC-0693, SRC-0694, SRC-0703, SRC-0704, SRC-0705, SRC-0750, SRC-0793, SRC-0794, SRC-0795, SRC-0796, SRC-0797, SRC-0798, SRC-0799, SRC-0800, SRC-0801, SRC-0802, SRC-0803, SRC-0804, SRC-0805]
 confiance: "moyenne pour les montants annoncés (relus à la source le 21 décembre 2026 pour onze personnes sur douze ; presse seule pour Marine Le Pen) ; faible pour toute comparaison entre personnes (périmètres et horizons différents)"
-date_de_mise_a_jour: 2026-12-21
+date_de_mise_a_jour: 2026-12-22
 modifications_v2: "Retailleau : 197 Md€ est un niveau annuel atteint en 2032 (SRC-0704), plus un cumul de cinq ans. Mélenchon : 25 et 24,7 Md€ sont le même montant (SRC-0691). Attal : livret du 2 décembre lu (SRC-0693). Glucksmann : livret lu, 50 Md€ de contribution à part des 200 Md€ non précisée (SRC-0694). Institut Montaigne et OFCE : pages relues (SRC-0703, SRC-0705, SRC-0750)."
 modifications_v3: "Douze personnes au lieu de dix (ajout de Nathalie Arthaud, sans chiffrage, et de Nicolas Dupont-Aignan, chiffrage du parti). Chaque montant est repris des recueils du 21 décembre 2026 (SRC-0793 à SRC-0805) avec son étiquette [C], [C-presse] ou [P]. Changements d'étiquette : le document budgétaire de Mélenchon est un texte du mouvement [P] ; le plan Knafo (Zemmour), le chiffrage de Debout la France et le plan climat du PCF (Roussel) sont des textes du parti ; le plan du 12 octobre de Retailleau est de source [P ?] (émetteur non nommé) et repris par son site [C] ; le contre-budget de Le Pen reste connu par la presse [C-presse]. Villepin : chiffrage partiel publié (125 Md€ en année pleine d'ici 2031, 65 Md€ après croissance). Lisnard : 80 Md€ la première année retrouvé dans les pages du parti. Philippe : 50 Md€ d'impôts de production compensés par 50 Md€ d'aides en moins. Mélenchon : pôle public bancaire à 100 Md€ par an. Attal : frein d'urgence « dès 2027 » (site) et « dès l'été 2027 » (livret). Montants de la version 2 retirés ou signalés non retrouvés : voir « Lacunes et points à revérifier »."
+modifications_v4: "22 décembre 2026 : Comparateur de la Fondation iFRAP relu : trois montants confirmés. Jugements Delannoy et Ecalle retrouvés à la source."
 ---
 
 # État des lieux des chiffrages des programmes — 21 décembre 2026
@@ -191,13 +192,13 @@ Aucune évaluation d'ensemble d'un programme 2027 au 21 décembre 2026 : les dou
 | Institut des politiques publiques | gouvernance scientifique et collégiale | non classé | études sur le budget 2027 ; pas de programme (reprise de la version 2) |
 | OFCE | organisme indépendant | une attribution isolée, à gauche (2017) | Revue n° 194 (avril 2026) : solde public de − 5,1 % (2025), − 4,8 % (2026), − 4,4 % (2027) du PIB, sans analyse de programme (SRC-0750) ; la « note de juin 2026 » citée par ÉlyséeScope n'est pas identifiée et aucun montant n'est attribuable à l'OFCE (SRC-0705) |
 | Institut Montaigne | « indépendant et apartisan » (page « Notre démarche », SRC-0703) | libéral, droite ou centre droit (plusieurs sources, SRC-0501) | chiffrage des mesures des candidats annoncé pour le premier trimestre 2027 ; protocole de chiffrage non publié ; aucun coût de programme publié (SRC-0703) ; le recueil Lisnard relève la même annonce (L'Essentiel de l'éco, 9 décembre 2026, SRC-0798) |
-| Fondation iFRAP | pas de positionnement partisan déclaré | libéral, droite libérale (plusieurs sources) | comparateur « Présidentielle 2027 » et chiffrage annoncé (version 2) : non relus le 21 décembre 2026 |
+| Fondation iFRAP | pas de positionnement partisan déclaré | libéral, droite libérale (plusieurs sources) | comparateur « Présidentielle 2027 » relu le 22 décembre 2026 (https://www.ifrap.org/comparateurs/presidentielle-2027) |
 | Rexecode | indépendant | proche du patronat (plusieurs sources) | aucun (version 2) |
 | Terra Nova | progressiste, indépendant des partis | proche du PS, gauche (plusieurs sources) | aucun (version 2) |
 | Fondapol | libéral, progressiste et européen | droite (plusieurs sources) | aucun (version 2) |
 | Fipeco | absent de SRC-0501 | non relevée | aucun trouvé par recherche le 12/12 (version 2) |
 
-Comparateur iFRAP : SRC-0501 rapporte des chiffrages « renseignés par les candidats ou établis par l'IFRAP ». Il n'a pas été relu le 21 décembre 2026 : les montants de la version 2 qui n'en provenaient que (Attal « dès mai 2027 », Lisnard 80 Md€ la première année, Zemmour 280 Md€) ne sont plus appuyés sur lui ; le 80 Md€ de Lisnard et le 280 Md€ du plan Knafo sont retrouvés dans les recueils (SRC-0798, SRC-0804). Des simulateurs de sites tiers (ÉlyséeScope, Trajectoires France) ne documentent pas leur méthode : non retenus.
+Comparateur iFRAP : SRC-0501 rapporte des chiffrages « renseignés par les candidats ou établis par l'IFRAP ». Relu le 22 décembre 2026, il porte un frein d'urgence de 20 Md€ « dès mai 2027 » pour Gabriel Attal (son livret écrit « à l'été 2027 »), 80 Md€ d'économies la première année pour David Lisnard et 280 Md€ d'ici 2032 pour Éric Zemmour. Ce sont des reprises par un tiers, pas des textes des candidats ; le 80 Md€ de Lisnard et le 280 Md€ du plan Knafo sont retrouvés dans les recueils (SRC-0798, SRC-0804). Des simulateurs de sites tiers (ÉlyséeScope, Trajectoires France) ne documentent pas leur méthode : non retenus.
 
 Plan de Bruno Retailleau du 12 octobre 2026 : le recueil SRC-0704 le décrit comme « estimations de la campagne, sans évaluation indépendante » ; SRC-0801 le range [P ?], l'émetteur n'étant pas nommé dans le texte.
 
@@ -233,7 +234,7 @@ Recueils relus à la source le 21 décembre 2026 (dossier `corpus-drive/40-candi
 
 - SRC-0793 — Nathalie Arthaud ; SRC-0794 — Gabriel Attal (livret et site) ; SRC-0805 — Gabriel Attal (224 pages de mesures) ; SRC-0795 — Nicolas Dupont-Aignan ; SRC-0796 — Raphaël Glucksmann ; SRC-0797 — Marine Le Pen ; SRC-0798 — David Lisnard ; SRC-0799 — Jean-Luc Mélenchon ; SRC-0800 — Édouard Philippe (complément par thème) ; SRC-0801 — Bruno Retailleau ; SRC-0802 — Fabien Roussel ; SRC-0803 — Dominique de Villepin ; SRC-0804 — Éric Zemmour.
 
-Autres pièces du dossier `corpus-drive/50-chiffrages/` : SRC-0703 (Institut Montaigne, « Notre démarche »), SRC-0704 (fiches presse Retailleau du 12 octobre 2026), SRC-0705 (relevé ÉlyséeScope), SRC-0750 (OFCE, Revue n° 194). Matrice des candidats, thème 01 : `D_FICHE_NA_CAMPAGNE_NA_2026-12-12_B_v6_Matrice-candidats-themes.md`.
+Autres pièces du dossier `corpus-drive/50-chiffrages/` : SRC-0703 (Institut Montaigne, « Notre démarche »), SRC-0704 (fiches presse Retailleau du 12 octobre 2026), SRC-0705 (relevé ÉlyséeScope), SRC-0750 (OFCE, Revue n° 194). Matrice des candidats, thème 01 : `D_FICHE_NA_CAMPAGNE_NA_2026-12-12_B_v7_Matrice-candidats-themes.md`.
 
 Corpus : dossiers SRC-0430 à SRC-0439 (articles de presse cités, version 2) ; fiches thématiques SRC-0311, SRC-0312, SRC-0313, SRC-0314, SRC-0316, SRC-0320, SRC-0322 ; cartographie SRC-0501 ; SRC-0691 (document LFI), SRC-0693 (livret Attal), SRC-0694 (livret Glucksmann).
 
@@ -244,7 +245,7 @@ Corpus : dossiers SRC-0430 à SRC-0439 (articles de presse cités, version 2) ; 
 - Étiquettes à confirmer : les pages « questions » du parti Nouvelle Énergie citent des propos datés de David Lisnard ; le recueil les étiquette [P] ou [C] selon la page. La page « Économie et finances » de Debout la France présente son contenu comme le financement du programme présidentiel et parle du candidat à la troisième personne ; elle n'est ni signée ni datée.
 - Montants de la version 2 non retrouvés dans les recueils du 21 décembre 2026 :
   - Bruno Retailleau : total de 65 Md€ (51 + 14 autofinancés) et total de 9 Md€ de fraude (5 + 4) ; les composantes sont retrouvées (51, 14, 5, 4), pas les sommes ; SRC-0704 (12 décembre) les donne ; 400 000 agents non remplacés et décote entre 63 et 65 ans : retrouvés sous forme de mesures, hors tableau.
-  - Marine Le Pen : jugement des experts Éric Delannoy et François Ecalle sur le contre-budget de 2025 (SRC-0432, version 2) : non retrouvé à la source.
+  - Marine Le Pen : jugement des experts Éric Delannoy et François Ecalle sur le contre-budget de 2025 (SRC-0432, version 2) : retrouvé ensuite à la source (Public Sénat, 24 octobre 2025), Éric Delannoy jugeant impossible d'atteindre les économies revendiquées sur les prestations aux étrangers et les propositions sans crédibilité économique, François Ecalle le budget aussi difficile à chiffrer qu'à qualifier.
   - Jean-Luc Mélenchon : jugement de quatre économistes rapporté par l'AFP et réponse d'Éric Coquerel (SRC-0434, version 2) : non retrouvés à la source.
   - Éric Zemmour : « 200 milliards par an » d'une page de fédération (octobre 2025) : non retrouvé à la source.
   - Gabriel Attal : « dès mai 2027 » du comparateur iFRAP ; équilibre de l'assurance maladie en 2032 : le recueil écrit équilibre des comptes de la Sécurité sociale en 2032 (site).
@@ -259,9 +260,9 @@ Corpus : dossiers SRC-0430 à SRC-0439 (articles de presse cités, version 2) ; 
 - Contre-budget du 6 octobre 2026, Rassemblement national — document d'origine non retrouvé (SRC-0797) — économies, recettes, trajectoire, hypothèses — SRC-0450, SRC-0797.
 - Chiffrage consolidé de Bruno Retailleau (« livret PDF » cité par la FAQ du site) — non repéré (SRC-0801).
 - Chiffrage complet du programme de Jean-Luc Mélenchon (R-360) — non retrouvé à la source (SRC-0799).
-<<<<< FIN FICHE SRC-0450 · 50-chiffrages/D_FICHE_NA_CHIFFRAGE_NA_2026-12-12_B_v3_Etat-des-lieux-des-chiffrages.md >>>>>
+<<<<< FIN FICHE SRC-0450 · 50-chiffrages/D_FICHE_NA_CHIFFRAGE_NA_2026-12-12_B_v4_Etat-des-lieux-des-chiffrages.md >>>>>
 
-<<<<< DÉBUT FICHE SRC-0450 · fichier du corpus : 50-chiffrages/D_FICHE_NA_CHIFFRAGE_NA_2026-12-12_B_v3_Etat-des-lieux-des-chiffrages.csv >>>>>
+<<<<< DÉBUT FICHE sans identifiant · fichier du corpus : 50-chiffrages/D_FICHE_NA_CHIFFRAGE_NA_2026-12-12_B_v3_Etat-des-lieux-des-chiffrages.csv >>>>>
 | personne | chiffrage_ensemble | document | date_document | url | economies_annoncees | depenses_nouvelles_annoncees | recettes_ou_baisses_impots | solde_annonce | horizon | hypothese_croissance | evaluation_independante | ecarts_releves | statut_verification | sources |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | Nathalie Arthaud | non | dépliant du 3/11/2026, brochure du 26/06/2026, discours du 26/09/2026 [C] (SRC-0793, R-300 à R-302) ; journal et pages du parti [P] | 2026-11-03 ; 2026-06-26 ; 2026-09-26 | https://www.nathalie-arthaud.info/presidentielle/documents/depliant-campagne-209499.html | aucun montant | aucun chiffrage global | aucune hausse ou baisse chiffrée | aucun objectif de déficit ou de dette | non précisé | non relevée | aucune | dette citée à 3 500 Md€ (R-301, texte de la candidate) et 3 600 Md€ (R-306, texte du parti) ; le « 3 000 milliards » est un propos de participant rapporté par le journal (R-304), pas un chiffre de la candidate | confirmé à la source le 2026-12-21 (SRC-0793) | SRC-0793 |
@@ -276,7 +277,7 @@ Corpus : dossiers SRC-0430 à SRC-0439 (articles de presse cités, version 2) ; 
 | Fabien Roussel | non | page « Nos propositions » (« En 20 mesures ») et actualités du site de campagne [C] ; textes du PCF (plan Empreinte 2050, cahiers) [P] (SRC-0802) | non daté (page « Nos propositions ») ; 2026-12-08 ; 2026-12-14 (plan climat du parti) | https://www.fabienroussel2027.fr/pages/1rwsiNi7SAI0XvTGq0MO4N/nos-propositions | aucun montant ; gel des budgets militaires, sans montant [C] | fonds public de 500 Md€ sur cinq ans (industrie) ; 15 Md€ par an (logement) ; 5 Md€ de plus par an (rénovation) [C] | non chiffrées [C] ; texte du parti : recettes nouvelles jusqu'à 144 Md€ [P] | non publié [C] ; texte du parti : excédent d'environ 71 Md€ [P] | cinq ans (fonds industriel) ; 15 ans (nationalisations, texte du parti) | non relevée | aucune | le plan climat du PCF (nationalisations ≈ 189 Md€, dépenses courantes ≈ 73 Md€, recettes jusqu'à 144 Md€, excédent ≈ 71 Md€) est du parti : le site de campagne ne reprend pas ces chiffres comme chiffrage de la candidature ; aucun coût donné pour le Smic, la retraite à 60 ans, les nationalisations de TotalEnergies et des banques | confirmé à la source le 2026-12-21 (site de campagne) ; chiffres du plan climat = textes du parti | SRC-0802 ; SRC-0437 |
 | Dominique de Villepin | partiel [C] | programme « Réussir à nouveau » (258 propositions, non daté) et chronique « Big Bang » du 28/08/2026, texte du candidat [C] (SRC-0803) | non daté (lu le 2026-12-20/21) ; 2026-08-28 (chronique) | https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-1.html | besoin de 125 Md€ en année pleine d'ici 2031 ; 65 Md€ restant après l'effet de la croissance [C] | non totalisées ; 1,5 Md€ par an (agriculture), 3 Md€ par an (violences), 4,5 Md€ par an (décarbonation), 15 Md€ par an (capitalisation publique) [C] | un tiers de hausses d'impôts (8 patrimoine, 9 fiscalité environnementale, 2,5 fraude) ; niches : paliers d'environ 12 Md€ par an, niches ≈ 175 Md€ par an éteintes en cinq ans [C] | déficit < 3 % en 2031 (2,9 %) ; croissance retenue 0,8 % [C] | 2031 (année pleine) ; cinq ans (niches) | 0,8 % les premières années [C] | aucune | paliers de 35 Md€ par an (niches, chap. 5) contre 12 Md€ par an (réduction du déficit) : l'affectation en trois tiers (11 + 11 + 12) est décrite dans la chronique, le recueil ne les additionne pas ; « sous les 3 % » (chronique) contre 2,9 % (chap. 1) ; 1 200 à 1 500 Md€ (page économie) contre 1 200 à 1 600 Md€ (chap. 19) pour les actifs du Fonds France | confirmé à la source le 2026-12-21 (pages lues les 20 et 21 décembre) | SRC-0803 ; SRC-0438 |
 | Éric Zemmour | non signé par le candidat ; plan du parti [P] | aucun chiffrage d'ensemble sur ericzemmour.fr [C] ; budget2027.fr, « plan de Sarah Knafo », non daté, non signé du candidat [P] (SRC-0804) | non daté | https://www.budget2027.fr/ | texte du parti : 312 Md€ d'économies, 280 Md€ nets en 2032 [P] | texte du parti : 32 Md€ (défense 16, santé 7, intérieur et justice 3, écoles 3, petites communes et Outre-mer 3) [P] | texte du parti : 140 Md€ de baisses d'impôts [P] | texte du parti : 140 Md€ de déficit en moins en 2032 [P] | 2032 | non publiée | aucune | la page du plan écrit « 280 milliards de dépenses en moins » (net de 32 Md€ de dépenses nouvelles) ; ni méthode, ni hypothèse de croissance, ni calendrier annuel, ni trajectoire de déficit ou de dette ; le « 200 milliards par an » d'une page de fédération (version 2) : non retrouvé à la source le 21 décembre 2026 | page lue le 2026-12-21 ; certains chiffres « à vérifier à la source » (outil de lecture n'ayant rendu qu'un résumé) ; plan du parti, non signé du candidat | SRC-0804 ; SRC-0439 |
-<<<<< FIN FICHE SRC-0450 · 50-chiffrages/D_FICHE_NA_CHIFFRAGE_NA_2026-12-12_B_v3_Etat-des-lieux-des-chiffrages.csv >>>>>
+<<<<< FIN FICHE sans identifiant · 50-chiffrages/D_FICHE_NA_CHIFFRAGE_NA_2026-12-12_B_v3_Etat-des-lieux-des-chiffrages.csv >>>>>
 
 <<<<< DÉBUT FICHE SRC-0750 · fichier du corpus : 50-chiffrages/A_CHIF_NA_CHIFFRAGE_NA_2026-04-30_A_v1_Recueil-OFCE-Revue-194-perspectives-2026-2027-France.md >>>>>
 ---

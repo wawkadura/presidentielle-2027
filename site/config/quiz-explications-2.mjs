@@ -12,7 +12,6 @@ export const EXPLICATIONS_2 = {
       ["mix électrique", "Répartition de la production d'électricité entre ses sources : nucléaire, eau, vent, soleil, gaz..."],
     ],
     aujourdhui: [
-      { texte: "La France compte 57 réacteurs nucléaires.", preuve: "prolonger les 57 réacteurs et en construire de nouveaux ; ou fermer progressivement le parc et renoncer aux nouveaux réacteurs." },
       { texte: "La filière nucléaire fournit 67,7 % de la production d'électricité sans carbone.", preuve: "la construction s'appuie sur une filière qui fournit 67,7 % de la production sans carbone (SRC-0221) ; la sortie écarte le risque d'accident et les déchets." },
       { texte: "Le coût de construction de l'EPR de Flamanville est estimé à 23,7 milliards d'euros, contre 3,2 à 3,3 milliards visés en 2006.", preuve: "Le coût total de construction de l'EPR de Flamanville est estimé à 23,7 Md€ de 2023, intérêts intercalaires compris ; la cible de 2006 était de 3,2 à 3,3 Md€ de 2015, pour la seule construction" },
       { texte: "Le premier EPR a été raccordé au réseau douze ans après la date prévue.", preuve: "Le premier EPR a été raccordé douze ans après la date prévue" },
@@ -259,14 +258,14 @@ export const EXPLICATIONS_2 = {
       ["logement vacant", "Logement vide, qui n'est ni habité ni loué."],
       ["location touristique de courte durée", "Location d'un logement à des visiteurs pour quelques jours ou quelques semaines."],
       ["bail", "Contrat de location entre un propriétaire et un locataire."],
-      ["indice de référence des loyers (IRL)", "Indice qui plafonne la hausse annuelle des loyers en cours de bail."],
+      ["indice de référence des loyers (IRL)", "Indice national qui sert de référence pour réviser les loyers."],
       ["décile", "Tranche de 10 % de la population, classée par revenus."],
     ],
     aujourdhui: [
       { texte: "L'encadrement des loyers existe, mais à titre d'expérience et seulement dans des communes volontaires.", preuve: "plafond de loyer à la signature ou au renouvellement du bail, expérimental, dans des communes volontaires" },
       { texte: "Il est prolongé jusqu'au 24 novembre 2028 par la loi du 21 novembre 2026.", preuve: "L'encadrement des loyers est prolongé jusqu'au 24 novembre 2028, à périmètre constant, par la loi du 21 novembre 2026" },
       { texte: "Le dispositif concerne 1,2 million de locataires sur 7,7 millions (Cour des comptes, octobre 2026).", preuve: "le dispositif concerne 1,2 million de locataires sur 7,7 millions" },
-      { texte: "En cours de bail, la hausse annuelle d'un loyer est plafonnée par un indice national, l'IRL.", preuve: "indice qui plafonne la hausse annuelle des loyers en cours de bail" },
+      { texte: "Un indice national, l'IRL, sert de référence pour réviser les loyers.", preuve: "indice de référence pour la révision des loyers" },
     ],
     pour: [
       "Selon l'Institut des politiques publiques, l'encadrement a modéré les loyers de 2 à 4 %, soit 612 millions d'euros par an pour les locataires.",

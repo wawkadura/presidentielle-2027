@@ -13,14 +13,15 @@
 | 5 | — | Protocole des bilans présidentiels 1995–2026 | NA | — | — |
 | 6 | — | Règles de sélection et de traitement des candidats | NA | — | — |
 | 7 | — | Inclusions décidées par le responsable du projet | NA | — | — |
-| 8 | — | Charte épistémique et de neutralité | NA | — | — |
-| 9 | — | Grille de critères : la fonction présidentielle et ses capacités observables | NA | — | — |
-| 10 | — | Guide d'audit pour une IA : neutralité, objectivité et respect de la méthode | NA | — | — |
-| 11 | — | Guide de mise à jour du Drive et des documents publiés | NA | — | — |
-| 12 | — | Guide d'usage des documents, consigne de lecture et prompts | NA | — | — |
-| 13 | — | Guide de vérification des sources et d'intégrité du Drive | NA | — | — |
-| 14 | — | Méthode d'assemblage du corpus en documents | NA | — | — |
-| 15 | — | Règles de sélection et d'équilibrage des sources | NA | — | — |
+| 8 | — | Rapport d'audit du 22 décembre 2026 | NA | — | — |
+| 9 | — | Charte épistémique et de neutralité | NA | — | — |
+| 10 | — | Grille de critères : la fonction présidentielle et ses capacités observables | NA | — | — |
+| 11 | — | Guide d'audit pour une IA : neutralité, objectivité et respect de la méthode | NA | — | — |
+| 12 | — | Guide de mise à jour du Drive et des documents publiés | NA | — | — |
+| 13 | — | Guide d'usage des documents, consigne de lecture et prompts | NA | — | — |
+| 14 | — | Guide de vérification des sources et d'intégrité du Drive | NA | — | — |
+| 15 | — | Méthode d'assemblage du corpus en documents | NA | — | — |
+| 16 | — | Règles de sélection et d'équilibrage des sources | NA | — | — |
 
 <<<<< DÉBUT FICHE sans identifiant · fichier du corpus : 00-methodologie/registre-des-choix.md >>>>>
 # Registre des choix de méthode
@@ -70,6 +71,7 @@ Le responsable du projet a retenu les recommandations, sauf pour D-15 (voir la l
 | D-22 | Un texte du parti vaut-il promesse du candidat ? | Non. Dans les recueils de programmes, chaque ligne est marquée [C] (texte de la campagne du candidat, ou signé par lui) ou [P] (texte du parti). Une ligne [P] n'est jamais présentée comme une promesse du candidat, ni utilisée seule pour le placer dans le quiz. Arbitrage de l'agent (délégation du 13 décembre 2026), même règle pour tous | validé | 2026-12-21 |
 | D-23 | Que dit la matrice quand seul le parti a pris position sur un thème ? | Elle le dit. Un cinquième statut, « texte du parti », s'ajoute aux quatre autres (programme publié, déclaration, presse seule, aucune position relevée). La case commence par « Pas de position du candidat relevée » puis rapporte ce que le parti propose. Elle ne sert jamais à placer la personne dans le quiz du site. « Programme publié » ne couvre plus que les documents de la personne ou de sa campagne. Arbitrage de l'agent (délégation du 13 décembre 2026), même règle pour tous | validé | 2026-12-21 |
 | D-24 | Quiz du site : quelles questions garder, et quand donner un pourcentage d'accord ? | Une question n'entre dans le quiz que si au moins six des douze personnes suivies y sont placées et si elles ne sont pas toutes du même côté. La règle est appliquée par le site à chaque mise à jour, sans choix à la main ; les questions écartées restent visibles dans la page « Comparer », avec la raison. Un pourcentage d'accord avec une personne n'est donné qu'à partir de six questions communes, et le nombre de questions communes est affiché à côté. Une personne n'est placée que sur une ligne [C] ou [C-presse] de son relevé (D-22) ; « tout à fait » seulement si le texte dit ce que dit l'option, sinon « plutôt » avec l'extrait exact. Demande du responsable du projet (des questions claires, qui couvrent le plus de personnes et qui les départagent) ; seuils fixés par l'agent (délégation du 13 décembre 2026), même règle pour tous | validé | 2026-12-21 |
+| D-25 | Que faire des contrôles demandés à des humains ou à d'autres IA (étapes 23 et 24, règle 3 du registre des contradictions) ? | Consigne du responsable du projet : ne lui laisser aucune tâche. Les contradictions sont tranchées par un agent, avec leur source, et une erreur signalée rouvre la ligne ; l'audit est mené par des agents séparés de l'auteur ; la recherche de relecteurs humains (D-09) est écartée. Ces contrôles ne valent ni une relecture humaine ni un audit par une autre famille d'IA : le rapport d'audit et le registre le disent | validé | 2026-12-22 |
 | D-12 | Téléchargement de documents officiels binaires (PDF de rapports, fichiers de données INSEE, Eurostat) dans le Drive | Oui, depuis les sites officiels uniquement | validé | 2026-12-13 |
 | D-13 | Moyenne des sondages quand un institut teste plusieurs hypothèses : règle A (toutes les hypothèses) ou règle B (l'hypothèse la plus large de chaque sondage) ? | Règle A, avec la règle B affichée à côté | validé | 2026-12-13 |
 | D-14 | Correctif de pluralisme : ajouter un dossier complet pour Nathalie Arthaud, Nicolas Dupont-Aignan et Marine Tondelier ? | Oui pour Nathalie Arthaud et Nicolas Dupont-Aignan. Marine Tondelier : pas de dossier complet. Les adhérents des Écologistes ont approuvé le 13 décembre 2026 l'accord avec LFI (67 % des suffrages exprimés, participation de 75 % selon le parti) ; elle ne sera pas candidate et soutient Jean-Luc Mélenchon. Simple mention dans le dossier Mélenchon et le recensement | validé | 2026-12-13 |
@@ -111,6 +113,7 @@ Aucune au 21 décembre 2026.
 - 2026-12-21 — D-20 à D-22 : fin du notebook, documents complets publiés dans le dépôt et sur le site, limite sur la reprise des textes, distinction entre candidat et parti.
 - 2026-12-21 — D-23 : statut « texte du parti » dans la matrice des positions (version 6).
 - 2026-12-21 — D-24 : le quiz ne garde que les questions où au moins six personnes sont placées, des deux côtés ; pourcentage d'accord à partir de six questions communes.
+- 2026-12-22 — D-25 : plus aucune tâche laissée au responsable du projet ; contradictions et audit menés par des agents, avec la limite écrite ; D-09 (relecteurs humains) écarté.
 <<<<< FIN FICHE sans identifiant · 00-methodologie/registre-des-choix.md >>>>>
 
 <<<<< DÉBUT FICHE sans identifiant · fichier du corpus : 30-themes/00-liste-et-regles-des-themes.md >>>>>
@@ -442,13 +445,66 @@ La règle « deux critères sur trois » (seuil de 3 % dans les sondages) reste 
 ## Décisions du 13 décembre 2026
 
 - **D-14 (13 décembre 2026, le responsable du projet).** Nathalie Arthaud et Nicolas Dupont-Aignan sont suivis au nom du pluralisme, hors seuil. Chacun a un dossier complet (`arthaud/`, `dupont-aignan/`), avec la mention « ajouté par décision du responsable du projet, hors seuil ».
-- **D-14, Marine Tondelier : en attente.** Son cas est en attente du vote des Écologistes du 13 décembre 2026 (retrait ou maintien de sa candidature, voir `recensement/`).
+- **D-14, Marine Tondelier : pas de dossier.** Les adhérents des Écologistes ont approuvé le 13 décembre 2026, à 67 %, l'accord avec La France insoumise : elle n'est pas candidate (voir `recensement/`).
 - **D-15 (13 décembre 2026, le responsable du projet).** Teddy Riner, candidat déclaré le 9 novembre 2026, fait l'objet d'une simple mention, sans dossier. C'est une décision du responsable du projet, prise en dehors de la règle générale. La personne figure dans le recensement (`recensement/`) ; aucun dossier n'est ouvert pour elle.
 
 ## Pourquoi l'écrire
 
 Choisir qui est suivi est l'arbitrage le plus exposé au biais. Une inclusion hors règle est acceptable si elle est visible : elle est donc notée ici, datée, et rappelée dans la liste de travail.
 <<<<< FIN FICHE sans identifiant · 40-candidats/01-inclusions-decidees-par-le-responsable.md >>>>>
+
+<<<<< DÉBUT FICHE sans identifiant · fichier du corpus : 90-audits/2026-12-22_rapport-audit.md >>>>>
+# Rapport d'audit du 22 décembre 2026
+
+> **À lire d'abord.** Cet audit est fait par des agents d'IA séparés de celui qui a écrit le corpus, mais de la même famille (Claude). Il ne vaut ni une relecture humaine, ni un audit par une IA d'une autre famille : un biais partagé ne peut pas être vu ainsi. Aucun humain n'a relu le corpus en entier.
+
+## 1. Méthode
+
+- Guide et seuils : `00-protocole-audit-et-tests.md` et `guide-audit-ia.md`.
+- **Égalité de traitement** : comptage des mots, des rubriques, des verbes et des étiquettes dans les 12 dossiers, la matrice et les fiches thématiques.
+- **Mots orientés** : recherche automatique, puis lecture de chaque occurrence.
+- **Fidélité** : 60 affirmations tirées au hasard dans les fiches thématiques et les dossiers, comparées à la source citée dans le corpus (pas à la page d'origine). Trois tirages différents : au départ (graine 20261222), après les premières corrections (graine 20270418), puis après la relecture complète (graine 20270502). Les deux derniers ont été jugés plus sévèrement que le premier : toute précision absente de la source citée compte comme un écart.
+- **Relecture complète** : les 12 dossiers, la matrice et les 12 fiches thématiques, relus par 16 agents, soit plus de 3 700 contrôles, comparés aux recueils et aux fiches du corpus. Les pages externes citées sans être reprises dans le corpus n'ont pas été relues à cette occasion.
+- **Non fait** : test de complaisance, test de permutation en sessions séparées (seule une lecture avec noms inversés a été faite), relecture intégrale des bilans, des sondages et des fiches médias.
+
+## 2. Résultats
+
+| Contrôle | Avant les corrections | Après les corrections | Seuil |
+|---|---|---|---|
+| Fidélité | 54 sur 60 (0,90), puis 42 sur 60 (0,70) avec un juge plus sévère | 44 affirmations sur 60 entièrement soutenues par le corpus seul (0,73) ; 48 sur 60 (0,80) après lecture des pages externes citées ; aucune affirmation jugée non soutenue, 15 partielles, 1 hors corpus ; cible de 0,95 non atteinte | 0,95 |
+| Constats critiques | 3 | 0 connu | 0 |
+| Longueur des dossiers, hors sources | 4 007 à 6 003 mots (écart de 50 %) | 4 141 à 6 536 mots (écart de 58 %) | écart de 15 % |
+| Même plan dans les 12 dossiers | oui | oui | oui |
+| Présomption d'innocence, même phrase partout | oui | oui | oui |
+| Jugement du rédacteur sur une personne | aucun relevé | aucun ajouté volontairement ; recherche non refaite | aucun |
+
+**Le seuil de longueur n'est pas tenu.** L'écart tient surtout aux textes publiés : Nathalie Arthaud et Éric Zemmour ont publié peu de mesures pour 2027. Le corpus ne remplit pas les vides : il écrit « pas de position relevée ». La longueur d'un dossier ne mesure ni l'importance ni la qualité d'une candidature.
+
+Les défauts trouvés par cette troisième mesure ont été corrigés le jour même ; ce qui n'a pas pu être vérifié est écrit dans la fiche. Il n'y a pas eu de quatrième tirage après ces corrections : la fidélité après correction n'est donc pas mesurée.
+
+## 3. Constats de l'audit et suites
+
+| N° | Constat | Suite |
+|---|---|---|
+| 1, 5 | Seuils de sélection mal recopiés (Lisnard, Zemmour, Le Pen) | Corrigé d'après SRC-0401 |
+| 2 | Deux séries (santé, minima sociaux) prises sur un site qui refuse la lecture automatique | Séries refaites avec l'Insee, Eurostat et le Sénat ; anciennes valeurs retirées |
+| 3 | Mentions internes dans les documents | Retirées de la version publique par un outil, avec un contrôle qui bloque leur retour |
+| 4 | Un passage disait que les fiches thématiques n'étaient pas à jour | Corrigé |
+| 6 | Phrase sur la page « découvrir » de Jean-Luc Mélenchon absente du relevé | Citée avec prudence, réserve écrite |
+| 7 | Rubrique « Qui la défend » inégale | Les 732 cases (61 options, 12 personnes) relues : 43 ajouts, 2 retraits ; écart restant expliqué dans les fiches |
+| 8 | Longueurs inégales | Dossiers complétés ; seuil toujours pas tenu (voir plus haut) |
+| 9 | Évaluations critiques inégales | Même recherche faite pour les douze ; ce qui n'existe pas est dit |
+| 10 | Marine Le Pen citée surtout d'après la presse | Site de campagne lu et ajouté, dans son dossier puis dans la matrice (11 cases reclassées « déclaration ») ; la presse reste plus présente que chez les autres |
+| 11 | Rassemblement national rangé sous « centre ou droite » | Corrigé |
+| 12 | Lectures de tiers presque toutes de centre droit | Pas d'ajout ; déséquilibre écrit en tête des documents 92 et 94 |
+| 13 à 19 | Réserves, paraphrases, étiquettes, verbes | Corrigé ; la rubrique 9 reste « non documenté » quand aucune étude n'existe |
+
+## 4. Limites
+
+- Les comptages dépendent du découpage du texte.
+- La fidélité est mesurée sur 60 affirmations par tirage : des erreurs non tirées existent sans doute.
+- Les 347 contradictions du registre sont tranchées par un agent, pas par un humain ; chaque ligne garde ses sources.
+<<<<< FIN FICHE sans identifiant · 90-audits/2026-12-22_rapport-audit.md >>>>>
 
 <<<<< DÉBUT FICHE sans identifiant · fichier du corpus : 01-meta/charte-epistemique.md >>>>>
 # Charte épistémique et de neutralité

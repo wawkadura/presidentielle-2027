@@ -11,7 +11,7 @@
 | 3 | SRC-0647 | Recueil — Thème 08 : l'estimation du coût de l'immigration à 40 Md€ par l'Observatoire de l'immigration et de la démographie | NA | C | 2020-07-23 |
 | 4 | SRC-0646 | Recueil — Thème 08 : impact budgétaire de l'immigration selon l'OCDE (Perspectives des migrations internationales 2021, chapitre 4) | NA | A | 2021-10-01 |
 
-<<<<< DÉBUT FICHE SRC-0318 · fichier du corpus : 30-themes/A_FICHE_NA_IMMIGRATION_NA_2026-12-12_B_v6_Fiche-thematique-08-immigration-integration.md >>>>>
+<<<<< DÉBUT FICHE SRC-0318 · fichier du corpus : 30-themes/A_FICHE_NA_IMMIGRATION_NA_2026-12-12_B_v7_Fiche-thematique-08-immigration-integration.md >>>>>
 ---
 id: SRC-0318
 titre: "Fiche thématique 08 — Immigration et intégration"
@@ -26,16 +26,17 @@ auteur_ou_institution: "Projet présidentielle 2027 (synthèse)"
 date_des_donnees: "1995 à 2026 (dernier point : année 2025, valeurs provisoires pour les titres de séjour et l'asile)"
 date_de_collecte: 2026-12-12
 fiabilite: B
-version: 6
+version: 7
 statut: synthèse du projet
 sources_utilisees: [SRC-0001, SRC-0003, SRC-0004, SRC-0020, SRC-0043, SRC-0044, SRC-0104, SRC-0151, SRC-0152, SRC-0153, SRC-0154, SRC-0193, SRC-0194, SRC-0199, SRC-0300, SRC-0302, SRC-0430, SRC-0431, SRC-0432, SRC-0433, SRC-0434, SRC-0435, SRC-0437, SRC-0440, SRC-0636, SRC-0646, SRC-0647, SRC-0681, SRC-0720, SRC-0792, SRC-0793, SRC-0794, SRC-0795, SRC-0796, SRC-0797, SRC-0798, SRC-0799, SRC-0800, SRC-0801, SRC-0802, SRC-0803, SRC-0804, SRC-0805]
 confiance: "élevée pour les populations et l'asile (définitions multiples, exposées) ; moyenne pour l'éloignement (pas de série annuelle officielle, plusieurs comptages) ; moyenne pour les effets économiques (études divergentes, citées côte à côte) ; moyenne pour les positions des personnes suivies"
-date_de_mise_a_jour: 2026-12-21
+date_de_mise_a_jour: 2026-12-22
 modifications_v2: "Dénominateur du taux de 15 % sourcé : 23 549 éloignements pour 156 180 mesures (SRC-0636, SRC-0720). Titres de séjour par motif exacts (SRC-0636). Estimation de 40 Md€ de l'Observatoire lue : conversion d'un scénario du CEPII incluant les descendants, non un solde comptable (SRC-0647). Ajoute la loi n° 2025-796, le règlement européen sur les retours (SRC-0681) et le chapitre de l'OCDE (SRC-0646)."
 modifications_v3: "Étapes du projet de loi d'habilitation sur le pacte européen (Conseil des ministres du 8 avril, Sénat le 20 mai, décrets et circulaire de juin 2026) ; état après juin 2026 inconnu (SRC-0763, R-231)."
 modifications_v4: "Premiers titres de séjour 2025 : valeur de référence 384 230 (rapport au Parlement du 28 septembre 2026), arbitrage A-01."
 modifications_v5: "Ligne d'Édouard Philippe de la section 7 reprise du livret du volume 1 lu dans SRC-0792 (immigration légale, regroupement familial et accord de 1968), à la place du site de campagne et de la presse."
 modifications_v6: "« Qui la défend » (section 6) refait pour chaque option à partir de la matrice des positions version 6 (SRC-0440) et des relevés de programmes SRC-0793 à SRC-0805 : une personne n'est nommée que si sa position relevée dit ce que dit l'option (phrase de la matrice ou ligne de son relevé de programme) ; un texte du parti seul est signalé à part et ne fait pas de la personne un défenseur de l'option (choix D-22 et D-23). Tableau de la section 7 refait pour les douze personnes, avec la provenance de chaque position."
+modifications_v7: "22 décembre 2026 : Rubriques « Qui la défend » refaites avec la même recherche pour les douze : personnes ajoutées quand un texte de leur campagne propose l'option, mentions sans rapport retirées. Section 7, Dupont-Aignan : SRC-0791 ajouté (date de page du parti absente de SRC-0795). Le chiffre de 700 M€ sur l'AME vient de la page du parti, pas d'un propos du candidat. Ligne Villepin : date de lecture alignée sur le recueil (20 décembre 2026). Majorité, durées du règlement retours, lacunes périmées (OCDE, programme de Retailleau) ; matrice en version 7. Attal : une page du site est datée du 5 mars 2025. Sources différentes des deux valeurs de naturalisations dites. Programmes non publiés : formulation datée. Demande périmée sur les éloignements et les titres retirée. Titre de la rubrique des documents manquants reformulé. Mentions de copies de travail reformulées pour le lecteur. Marine Le Pen : statut « déclaration », des textes de son site de campagne étant lus. Raphaël Glucksmann ajouté à l'option « régulariser selon des critères »."
 ---
 
 # Fiche thématique 08 — Immigration et intégration
@@ -78,7 +79,7 @@ L'immigration est citée par 28 % des personnes interrogées en novembre 2026 (I
 
 ### Ce que le président peut faire seul
 
-La compétence est partagée entre l'Union et la loi (méthodologie du projet, tableau des thèmes). Sans majorité à l'Assemblée nationale, aucune loi sur le séjour ou la nationalité ne peut être votée (SRC-0004). Un référendum sur l'immigration suppose d'abord de réviser la Constitution ([H11]).
+La compétence est partagée entre l'Union et la loi (méthodologie du projet, tableau des thèmes). Sans majorité à l'Assemblée nationale, le président ne peut pas appliquer seul une loi sur le séjour ou la nationalité (SRC-0004). Un référendum sur l'immigration suppose d'abord de réviser la Constitution ([H11]).
 
 ## 3. Les chiffres de base
 
@@ -90,7 +91,7 @@ La compétence est partagée entre l'Union et la loi (méthodologie du projet, t
 | Premiers titres de séjour | 384 230 (provisoire, rapport au Parlement du 28 septembre 2026 ; 377 462 dans le classeur du 30 juin 2026) | 2025 | Autre champ : 171 907 en 2007 ; 277 466 en 2019 | Eurostat : 377 462 en 2025 ; 188 723 en 2008 | SRC-0193 |
 | Titres par motif | Étudiant 116 835 ; familial 90 959 ; humanitaire 88 001 ; économique 50 848 ; divers 30 819 | 2025 | 2011 : étudiant 65 137 ; familial 85 875 ; humanitaire 17 937 ; économique 17 737 ; divers 12 920 (France, pays tiers) | Non relevée | SRC-0193, SRC-0636 |
 | Entrées d'immigrés | 313 000 | 2024 | 234 000 en 2006 ; 375 000 en 2022 | Non relevée | SRC-0193 |
-| Acquisitions de la nationalité | 98 139 | 2025 | 147 522 en 1999 | Non relevée | SRC-0193 |
+| Acquisitions de la nationalité | 98 139 | 2025 | 147 522 en 1999 (Eurostat ; 98 139 vient de l’Insee : les deux sources concordent de 2008 à 2019 et de 2022 à 2024, sans valeur de l’Insee relevée pour 1999) | Non relevée | SRC-0193 |
 | Demandes d'asile | 116 944 premières demandes ; 152 904 avec les réexamens ; 145 270 enregistrées par l'Office | 2025 | Série de l'Office, autre champ : 20 415 en 1995 ; 101 841 en 2019 | Eurostat : France 116 370 ; Espagne 141 035 ; Italie 128 655 ; Allemagne 113 170 ; Union 671 895 | SRC-0194 |
 | Protections accordées | 78 783, dont 63 593 par l'Office ; taux de 41,2 % à l'Office, taux synthétique de 52,1 % | 2025 | 25,9 % et 39,2 % en 2021 | Non relevée | SRC-0194 |
 | Mesures d'éloignement prononcées | 156 058, dont 137 602 obligations de quitter le territoire | 2025 | Eurostat : 137 550 en 2025 ; 97 515 en 2008 | Allemagne 55 240 ; Espagne 53 700 ; Italie 21 295 | [H3], hors corpus ; SRC-0194 |
@@ -122,7 +123,7 @@ Textes présents dans les fiches de bilan (SRC-0151 à SRC-0154), sans apprécia
 | 26 janvier 2024 | Loi n° 2024-42 | Contrôler l'immigration, améliorer l'intégration ; censure partielle du 25 janvier 2024 | Macron |
 | 11 août 2025 | Loi n° 2025-796 | Rétention : prolongation renouvelable une fois dans la limite de 90 jours ; rétention de certains demandeurs d'asile ; censure partielle du 7 août 2025 (extension de la rétention jusqu'à 210 jours à de nouvelles catégories) | Macron (SRC-0681) |
 | 12 juin 2026 | Pacte européen sur la migration et l'asile (dix actes adoptés en 2024) | Filtrage, procédures à la frontière, solidarité entre États | Macron ([H9]) |
-| 1er octobre 2026 | Règlement européen établissant un système commun en matière de retour, adopté par le Conseil | Rétention de douze mois, vingt-quatre au plus ; abrogation de la directive 2008/115/CE ; application douze mois après l'entrée en vigueur | Macron (SRC-0681) |
+| 1er octobre 2026 | Règlement européen établissant un système commun en matière de retour, adopté par le Conseil | Rétention de douze mois, vingt-quatre au plus, puis six mois supplémentaires au plus sous conditions ; abrogation de la directive 2008/115/CE ; application de l'essentiel douze mois après l'entrée en vigueur | Macron (SRC-0681) |
 
 ## 5. Les contraintes
 
@@ -132,7 +133,7 @@ La Cour des comptes évalue à 602 € par jour le coût d'une personne retenue 
 
 ### Juridiques
 
-Le Conseil constitutionnel a jugé, le 11 avril 2024, que subordonner des prestations sociales à cinq ans de résidence ou trente mois d'activité portait une atteinte disproportionnée aux exigences constitutionnelles ([H8]). Les traités priment sur la loi et le droit de l'Union s'impose (articles 55 et 88-1, [H11]). Dans le régime de droit commun, la durée maximale de rétention est de 90 jours (article L. 742-4 du code de l'entrée et du séjour des étrangers, en vigueur depuis le 11 novembre 2025) ; un régime dérogatoire vise notamment les étrangers condamnés pour des actes de terrorisme (articles L. 742-6 et L. 742-7, non relus). Le Conseil constitutionnel a censuré, le 7 août 2025, l'extension à des étrangers condamnés pour certains crimes et délits, ou présentant une menace d'une particulière gravité, d'une rétention pouvant atteindre 210 jours (SRC-0681). Le règlement européen sur les retours, adopté par le Conseil le 1er octobre 2026 et directement applicable, fixe une durée maximale de douze mois, portée à vingt-quatre mois en cas de défaut de coopération ou de retard dans l'obtention des documents (SRC-0681).
+Le Conseil constitutionnel a jugé, le 11 avril 2024, que subordonner des prestations sociales à cinq ans de résidence ou trente mois d'activité portait une atteinte disproportionnée aux exigences constitutionnelles ([H8]). Les traités priment sur la loi et le droit de l'Union s'impose (articles 55 et 88-1, [H11]). Dans le régime de droit commun, la durée maximale de rétention est de 90 jours (article L. 742-4 du code de l'entrée et du séjour des étrangers, en vigueur depuis le 11 novembre 2025) ; un régime dérogatoire vise notamment les étrangers condamnés pour des actes de terrorisme (articles L. 742-6 et L. 742-7, non relus). Le Conseil constitutionnel a censuré, le 7 août 2025, l'extension à des étrangers condamnés pour certains crimes et délits, ou présentant une menace d'une particulière gravité, d'une rétention pouvant atteindre 210 jours (SRC-0681). Le règlement européen sur les retours, adopté par le Conseil le 1er octobre 2026 et directement applicable, fixe une durée maximale de douze mois, portée à vingt-quatre mois en cas de défaut de coopération, de retard dans l'obtention des documents ou d'autres circonstances exceptionnelles, puis six mois supplémentaires au plus en cas de risque de fuite et de perspective raisonnable d'éloignement (SRC-0681).
 
 ### Matérielles
 
@@ -149,7 +150,7 @@ Les cinq options sont présentées dans un ordre sans signification. Elles se co
 ### Option A — Immigration légale : fixer des plafonds, ou stabiliser et élargir le droit au séjour
 
 - **Ce que c'est** : voter des quotas par motif, métier ou pays et restreindre le regroupement familial ; ou garantir des titres longs et des voies d'entrée légales.
-- **Qui la défend** : plafonds pour Gabriel Attal (système à points, quotas révisés tous les deux ans et votés par le Parlement, regroupement familial durci à 24 mois de présence, SRC-0794), David Lisnard (immigration choisie par quotas, titres de séjour divisés par huit, regroupement familial réduit, SRC-0798), Édouard Philippe (immigration légale divisée par deux, quotas pour l'immigration de travail, regroupement familial suspendu pendant le quinquennat, SRC-0800) et Bruno Retailleau (quotas de visas et de titres de séjour fixés par la loi, deux ans de présence requis avant le regroupement familial, SRC-0801) ; titre de dix ans comme référence pour Jean-Luc Mélenchon (carte de séjour de dix ans, visas plus faciles à obtenir, SRC-0799). Raphaël Glucksmann renvoie à une convention citoyenne (propositions soumises au vote du Parlement, SRC-0796). Texte de parti, pas du candidat : Debout la France, que préside Nicolas Dupont-Aignan (regroupement familial strictement limité, quotas d'étudiants étrangers, SRC-0795) ; Parti communiste français, parti de Fabien Roussel (accueil par des voies internationales sécurisées, SRC-0802).
+- **Qui la défend** : plafonds pour Gabriel Attal (système à points, quotas révisés tous les deux ans et votés par le Parlement, regroupement familial durci à 24 mois de présence, SRC-0794), David Lisnard (immigration choisie par quotas, titres de séjour divisés par huit, regroupement familial réduit, SRC-0798), Édouard Philippe (immigration légale divisée par deux, quotas pour l'immigration de travail, regroupement familial suspendu pendant le quinquennat, SRC-0800) et Bruno Retailleau (quotas de visas et de titres de séjour fixés par la loi, deux ans de présence requis avant le regroupement familial, SRC-0801) ; titre de dix ans comme référence pour Jean-Luc Mélenchon (carte de séjour de dix ans, visas plus faciles à obtenir, SRC-0799). Texte de parti, pas du candidat : Debout la France, que préside Nicolas Dupont-Aignan (regroupement familial strictement limité, quotas d'étudiants étrangers, SRC-0795) ; Parti communiste français, parti de Fabien Roussel (accueil par des voies internationales sécurisées, SRC-0802).
 - **Arguments pour** : les plafonds rendent le niveau des entrées débattu et voté ; les titres longs facilitent l'emploi et le logement.
 - **Objections** : les motifs familial et humanitaire relèvent en partie de la Constitution et de conventions (textes non relus) ; un titre long réduit la marge de l'administration.
 - **Évaluations publiées** : devant une commission d'enquête, Lionel Ragot (CEPII) estime qu'une politique plus restrictive dégraderait les comptes sociaux ; Nicolas Pouvreau-Monti (Observatoire de l'immigration et de la démographie) estime que le profil actuel des arrivants entraîne une contribution inférieure aux dépenses ([H7]).
@@ -158,7 +159,7 @@ Les cinq options sont présentées dans un ordre sans signification. Elles se co
 ### Option B — Asile : traiter les demandes hors du territoire, ou garantir l'examen en France
 
 - **Ce que c'est** : déposer et instruire les demandes dans les consulats, à la frontière ou dans des pays tiers ; ou maintenir l'examen de chaque demande sur le territoire.
-- **Qui la défend** : Édouard Philippe veut une liste de pays sûrs votée chaque année par le Parlement (SRC-0800) ; Jean-Luc Mélenchon garantit le droit d'asile « sans concession », veut supprimer la liste des pays d'origine sûrs et refuse d'appliquer le pacte européen sur la migration et l'asile (SRC-0799) ; Raphaël Glucksmann a voté contre ce pacte (SRC-0796). Aucune personne suivie ne propose, dans les textes relevés, de traiter les demandes hors du territoire. Texte de parti, pas du candidat : Nouvelle Énergie, que préside David Lisnard (demandes d'asile traitées dans les consulats, SRC-0798) ; Parti communiste français, parti de Fabien Roussel (refus de la remise en cause du droit d'asile, SRC-0802).
+- **Qui la défend** : Édouard Philippe veut une liste de pays sûrs votée chaque année par le Parlement (SRC-0800) ; Jean-Luc Mélenchon garantit le droit d'asile « sans concession », veut supprimer la liste des pays d'origine sûrs et refuse d'appliquer le pacte européen sur la migration et l'asile (SRC-0799) ; Raphaël Glucksmann a voté contre ce pacte (SRC-0796). Bruno Retailleau propose de transférer les demandes d'asile vers des pays tiers sûrs et de retenir les demandeurs aux frontières (SRC-0801). Texte de parti, pas du candidat : Nouvelle Énergie, que préside David Lisnard (demandes d'asile traitées dans les consulats, SRC-0798) ; Parti communiste français, parti de Fabien Roussel (refus de la remise en cause du droit d'asile, SRC-0802).
 - **Arguments pour** : le traitement extérieur évite la présence durable de personnes déboutées ; l'examen en France assure l'accès à un juge.
 - **Objections** : au premier, la conformité aux conventions et l'accord des pays tiers ; au second, des délais et un hébergement sous tension.
 - **Évaluations publiées** : le Sénat (mai 2026) décrit le pacte, qui crée une procédure à la frontière ; le règlement sur les retours restait alors en négociation ([H10]). Le Conseil a adopté ce règlement le 1er octobre 2026 : 23 États pour, dont la France, l'Espagne contre, la Belgique abstenue, le Danemark et l'Irlande ne participant pas. L'essentiel s'applique douze mois après son entrée en vigueur ; la date de publication au Journal officiel n'est pas dans les pièces (SRC-0681). Aucune évaluation chiffrée n'a été lue.
@@ -167,7 +168,7 @@ Les cinq options sont présentées dans un ordre sans signification. Elles se co
 ### Option C — Éloignement : accroître la contrainte, ou réduire le recours à la rétention
 
 - **Ce que c'est** : allonger la rétention, ajouter des places, conditionner la coopération avec les pays d'origine ; ou fermer les centres et privilégier le retour aidé. La rétention de droit commun est aujourd'hui limitée à 90 jours, hors régime dérogatoire (terrorisme) ; le règlement européen adopté en 2026 autorise jusqu'à vingt-quatre mois dans un État membre, puis six mois supplémentaires au plus en cas de risque de fuite et de perspective raisonnable d'éloignement (SRC-0681).
-- **Qui la défend** : contrainte pour Gabriel Attal (3 000 places de rétention en plus d'ici 2030, interdiction du territoire pour tout délit commis par un étranger en situation irrégulière, aide au développement conditionnée aux retours, SRC-0794), David Lisnard (expulser systématiquement les étrangers délinquants ou criminels, SRC-0798), Édouard Philippe (« centres de retour » dans des pays tiers pour les éloignements depuis Mayotte, SRC-0800), Bruno Retailleau (départ forcé et immédiat comme règle, SRC-0801), Dominique de Villepin (traités bilatéraux liant visas et laissez-passer consulaires, priorité d'expulsion des OQTF troublant l'ordre public, SRC-0803) et Éric Zemmour (« remigrer » les étrangers en situation irrégulière, les délinquants et les chômeurs de longue durée, SRC-0804) ; fermeture des centres pour Jean-Luc Mélenchon (fermeture des centres de rétention administrative, remplacés par des alternatives, SRC-0799). Texte de parti, pas du candidat : Nouvelle Énergie, que préside David Lisnard (centres de rétention plus nombreux, durée portée à 24 mois, SRC-0798).
+- **Qui la défend** : contrainte pour Gabriel Attal (3 000 places de rétention en plus d'ici 2030, interdiction du territoire pour tout délit commis par un étranger en situation irrégulière, aide au développement conditionnée aux retours, SRC-0794), Marine Le Pen (expulsion automatique et définitive des étrangers délinquants, SRC-0797), David Lisnard (expulser systématiquement les étrangers délinquants ou criminels, SRC-0798), Édouard Philippe (« centres de retour » dans des pays tiers pour les éloignements depuis Mayotte, SRC-0800), Bruno Retailleau (départ forcé et immédiat comme règle, SRC-0801), Dominique de Villepin (traités bilatéraux liant visas et laissez-passer consulaires, priorité d'expulsion des OQTF troublant l'ordre public, SRC-0803) et Éric Zemmour (« remigrer » les étrangers en situation irrégulière, les délinquants et les chômeurs de longue durée, SRC-0804) ; fermeture des centres pour Jean-Luc Mélenchon (fermeture des centres de rétention administrative, remplacés par des alternatives, SRC-0799). Texte de parti, pas du candidat : Nouvelle Énergie, que préside David Lisnard (centres de rétention plus nombreux, durée portée à 24 mois, SRC-0798).
 - **Arguments pour** : environ 15 % des mesures prononcées en 2025 sont suivies d'un éloignement (23 549 pour 156 180 mesures, SRC-0636, SRC-0720) ; pour l'autre branche, la rétention coûte 602 € par jour et la France a peu développé le retour volontaire ([H4]).
 - **Objections** : à la contrainte, la dépendance aux pays d'origine et le contrôle du juge ; à la fermeture, l'absence de moyen d'exécution.
 - **Évaluations publiées** : Cour des comptes (janvier 2024) : 12 % des obligations exécutées ([H4]). Rapport parlementaire (septembre 2026) : 4,5 % d'exécution forcée vers les pays tiers ([H3]).
@@ -176,7 +177,7 @@ Les cinq options sont présentées dans un ordre sans signification. Elles se co
 ### Option D — Personnes sans titre de séjour : régulariser selon des critères, ou exclure la régularisation
 
 - **Ce que c'est** : délivrer un titre aux personnes qui travaillent, étudient ou ont des enfants scolarisés ; ou refuser toute régularisation et organiser le départ.
-- **Qui la défend** : régularisation pour Nathalie Arthaud (régulariser tous les sans-papiers, SRC-0793) et Jean-Luc Mélenchon (régulariser les travailleurs, les étudiants et les parents d'enfants scolarisés sans papiers, SRC-0799) ; départ pour Éric Zemmour (« remigrer » les étrangers en situation irrégulière, les délinquants et les chômeurs de longue durée, SRC-0804). Dominique de Villepin propose un statut d'enregistrement biométrique obligatoire des étrangers sans titre de séjour (SRC-0803). Texte de parti, pas du candidat : Parti communiste français, parti de Fabien Roussel (régularisation des travailleuses et travailleurs sans papiers et des familles dont les enfants sont scolarisés, SRC-0802) ; Nouvelle Énergie, que préside David Lisnard (suppression de toute possibilité de régularisation après entrée clandestine, SRC-0798).
+- **Qui la défend** : régularisation pour Nathalie Arthaud (régulariser tous les sans-papiers, SRC-0793), Raphaël Glucksmann (régulariser les travailleurs sans papiers, SRC-0796) et Jean-Luc Mélenchon (régulariser les travailleurs, les étudiants et les parents d'enfants scolarisés sans papiers, SRC-0799) ; départ pour Bruno Retailleau (fin de l'admission exceptionnelle au séjour et de la régularisation par les métiers en tension, départ forcé comme règle, SRC-0801) et Éric Zemmour (« remigrer » les étrangers en situation irrégulière, les délinquants et les chômeurs de longue durée, SRC-0804). Texte de parti, pas du candidat : Parti communiste français, parti de Fabien Roussel (régularisation des travailleuses et travailleurs sans papiers et des familles dont les enfants sont scolarisés, SRC-0802) ; Nouvelle Énergie, que préside David Lisnard (suppression de toute possibilité de régularisation après entrée clandestine, SRC-0798).
 - **Arguments pour** : la régularisation fait entrer dans l'emploi déclaré et les cotisations ; son refus évite de valider une entrée irrégulière.
 - **Objections** : à la première, un possible effet d'incitation ; au second, le maintien de personnes sans droits que l'on n'éloigne pas.
 - **Évaluations publiées** : Lettre du CEPII (avril 2023) : une régularisation italienne a réduit les infractions procurant un revenu parmi les personnes régularisées ([H6]). Aucune évaluation française n'a été lue.
@@ -189,25 +190,25 @@ Les cinq options sont présentées dans un ordre sans signification. Elles se co
 - **Arguments pour** : les conditions lient les droits à la durée de présence ; le maintien évite pauvreté et renoncement aux soins.
 - **Objections** : aux conditions, la décision constitutionnelle de 2024 ([H8]) ; au maintien, son coût.
 - **Évaluations publiées** : selon Jean-Christophe Dumont (OCDE), aligner le taux d'emploi des immigrés sur celui des non-immigrés rapporterait environ 0,2 point de PIB par an ([H7]) ; le chapitre de l'OCDE chiffre +0,22 point de PIB si les immigrés d'âge de forte activité avaient le taux d'emploi des natifs de même sexe et même niveau d'études (SRC-0646).
-- **Ce qu'on ne sait pas** : l'économie attendue d'une réforme de l'aide médicale d'État ; David Lisnard l'estime à 700 M€ ([H15]).
+- **Ce qu'on ne sait pas** : l'économie attendue d'une réforme de l'aide médicale d'État ; le parti que préside David Lisnard l'estime à 700 M€ ([H15]).
 
 ## 7. Positions des personnes suivies
 
-État au 21 décembre 2026, tiré de la matrice des positions (SRC-0440, version 6), elle-même tirée des relevés de programmes faits à la source les 20 et 21 décembre 2026 (SRC-0793 à SRC-0805). Le tableau donne la mesure mise en avant par chaque personne ; la position complète est dans la matrice et dans le dossier de la personne. Il ne déduit rien de l'étiquette partisane. Les chiffrages sont ceux des intéressés. « Texte du parti » : le texte est publié par le parti, ce n'est pas un engagement du candidat.
+État au 21 décembre 2026, tiré de la matrice des positions (SRC-0440, version 7), elle-même tirée des relevés de programmes faits à la source les 20 et 21 décembre 2026 (SRC-0793 à SRC-0805). Le tableau donne la mesure mise en avant par chaque personne ; la position complète est dans la matrice et dans le dossier de la personne. Il ne déduit rien de l'étiquette partisane. Les chiffrages sont ceux des intéressés. « Texte du parti » : le texte est publié par le parti, ce n'est pas un engagement du candidat.
 
 | Personne | Mesure mise en avant | D'où on la connaît | Source | Date |
 |---|---|---|---|---|
 | Nathalie Arthaud | Régularisation de tous les sans-papiers et liberté de circulation et d'installation | déclaration publique | SRC-0793 | 2026-06-26 ; 2026-05 ; 2026-11-03 ; 2026-09-26 |
-| Gabriel Attal | Système à points | programme publié | SRC-0794 ; SRC-0805 | 2026-12-02 (livret) ; pages du site publiées du 2026-05-23 au 2026-12-02 |
-| Nicolas Dupont-Aignan | Bloquer l'immigration (discours du 19 septembre 2026) | déclaration publique | SRC-0795 | 2026-09-19 ; 2026-12-15 (page du parti) |
-| Raphaël Glucksmann | Convention citoyenne sur l'immigration | presse seule | SRC-0796 ; SRC-0431 | 2026-05-26 ; 2026-08-24 |
-| Marine Le Pen | Priorité nationale : aides au logement et logement social réservés aux Français | presse seule | SRC-0797 ; SRC-0432 | 2026-10-06 |
+| Gabriel Attal | Système à points | programme publié | SRC-0794 ; SRC-0805 | 2026-12-02 (livret) ; pages du site publiées du 2026-05-23 au 2026-12-02, sauf une datée du 2025-03-05 |
+| Nicolas Dupont-Aignan | Bloquer l'immigration (discours du 19 septembre 2026) | déclaration publique | SRC-0795 ; SRC-0791 | 2026-09-19 ; 2026-12-15 (page du parti) |
+| Raphaël Glucksmann | Convention citoyenne sur l'immigration | presse seule | SRC-0796 ; SRC-0431 | 2026-05-26 ; 2026-08-24 ; 2026-10-05 |
+| Marine Le Pen | Priorité nationale : aides au logement et logement social réservés aux Français | déclaration publique | SRC-0797 ; SRC-0432 | 2026-09-13 ; 2026-10-06 ; 2026-10-25 ; 2026-12-13 |
 | David Lisnard | Immigration choisie par quotas : titres de séjour divisés par huit | déclaration publique | SRC-0798 ; SRC-0433 | 2026-12-13 |
 | Jean-Luc Mélenchon | Régularisation des travailleurs, étudiants et parents d'enfants scolarisés sans papiers | programme publié | SRC-0799, SRC-0434 | édition 2027 (parue le 2026-11-06) |
 | Édouard Philippe | Immigration légale divisée par deux | programme publié | SRC-0800 ; SRC-0792 | 2026-11-16 (PDF du livret) ; 2026-11-18 (site) |
 | Bruno Retailleau | Quotas migratoires fixés par la loi, suppression du droit du sol et fin de la régularisation par le travail | programme publié | SRC-0801 | 2026-09-22 ; 2026-09-24 ; 2026-11-12 ; 2026-11-30 |
 | Fabien Roussel | Aucune mesure du candidat relevée (parti : régularisation des travailleurs sans papiers) | texte du parti, pas du candidat | SRC-0802 | 2026-07 (texte du parti) |
-| Dominique de Villepin | Loi de programmation pluriannuelle de l'immigration après un livre blanc | programme publié | SRC-0803 ; SRC-0438 | non daté (lu le 2026-12-21) |
+| Dominique de Villepin | Loi de programmation pluriannuelle de l'immigration après un livre blanc | programme publié | SRC-0803 ; SRC-0438 | non daté (lu le 2026-12-20) |
 | Éric Zemmour | Départ des étrangers en situation irrégulière, délinquants ou chômeurs de longue durée | programme publié | SRC-0804 ; SRC-0439 | non daté (lu le 2026-12-21) ; 2026-11-10 |
 
 ## 8. Questions à se poser pour comparer des propositions
@@ -240,7 +241,7 @@ Les cinq options sont présentées dans un ordre sans signification. Elles se co
 
 Corpus : SRC-0001, SRC-0003, SRC-0004, SRC-0020, SRC-0043, SRC-0044 (socle) ; SRC-0193 (immigration et séjour), SRC-0194 (asile et éloignement), SRC-0199 (fiche de lecture), SRC-0104 (déficit) ; SRC-0151 à SRC-0154 (bilans, section 4) ; SRC-0300, SRC-0302 (préoccupations) ; SRC-0430 à SRC-0435, SRC-0437 (dossiers de personnes) ; SRC-0636 (DGEF, Ofpra, Insee), SRC-0646 (OCDE, impact budgétaire), SRC-0647 (Observatoire de l'immigration, coût), SRC-0681 (loi n° 2025-796 et règlement européen sur les retours), SRC-0720 (rapport au Parlement 2025).
 
-Relevés de programmes faits à la source les 20 et 21 décembre 2026, utilisés pour « Qui la défend » (section 6) et pour la section 7 : SRC-0793 à SRC-0805 ; matrice des positions, version 6 (SRC-0440). Les renvois [H…] ci-dessous qui visaient d'anciennes pages de campagne ne sont plus cités dans la section 6.
+Relevés de programmes faits à la source les 20 et 21 décembre 2026, utilisés pour « Qui la défend » (section 6) et pour la section 7 : SRC-0793 à SRC-0805 ; matrice des positions, version 7 (SRC-0440). Les renvois [H…] ci-dessous qui visaient d'anciennes pages de campagne ne sont plus cités dans la section 6.
 
 Hors corpus, lues le 12 décembre 2026 :
 
@@ -256,14 +257,14 @@ Hors corpus, lues le 12 décembre 2026 :
 - [H10] Sénat, rapport d'information n° 606 (2025-2026), synthèse, mai 2026. https://www.senat.fr/rap/r25-606/r25-606-syn.pdf
 - [H11] Public Sénat, analyse juridique du projet de référendum de Bruno Retailleau, 13 février 2026. https://www.publicsenat.fr/actualites/politique/referendum-sur-limmigration-primaute-du-droit-national-le-projet-de-bruno-retailleau-est-il-faisable
 - [H12] Site de campagne de Gabriel Attal, programme. https://attalpresident.fr/programme
-- [H13] Public Sénat, propositions de Raphaël Glucksmann, 24 août 2026, copie locale faite par un autre agent du projet. https://www.publicsenat.fr/actualites/politique/fiscalite-ecole-immigration-ce-que-propose-raphael-glucksmann
+- [H13] Public Sénat, propositions de Raphaël Glucksmann, 24 août 2026, copie enregistrée. https://www.publicsenat.fr/actualites/politique/fiscalite-ecole-immigration-ce-que-propose-raphael-glucksmann
 - [H14] Assemblée nationale, proposition de loi constitutionnelle n° 2120, 25 janvier 2024. https://www.assemblee-nationale.fr/dyn/docs/PIONANR5L16B2120.raw
-- [H15] Site de campagne de David Lisnard, page « immigration », copie locale. https://www.unenouvelleenergie.fr/notre-programme/immigration/
-- [H16] « L'Avenir en commun », édition 2027, copie locale. https://melenchon2027.fr/programme/livre/
-- [H17] Site de campagne d'Édouard Philippe, page « immigration », copie locale. https://www.edouardphilippe.fr/programme/immigration
+- [H15] Site de campagne de David Lisnard, page « immigration », copie enregistrée. https://www.unenouvelleenergie.fr/notre-programme/immigration/
+- [H16] « L'Avenir en commun », édition 2027, copie enregistrée. https://melenchon2027.fr/programme/livre/
+- [H17] Site de campagne d'Édouard Philippe, page « immigration », copie enregistrée. https://www.edouardphilippe.fr/programme/immigration
 - [H18] Public Sénat, projet de réforme constitutionnelle de Bruno Retailleau, 3 septembre 2026. https://www.publicsenat.fr/actualites/politique/presidentielle-2027-bruno-retailleau-veut-renverser-la-table-avec-une-profonde-reforme-constitutionnelle
-- [H19] Site de campagne de Fabien Roussel, « En 20 mesures », copie locale ; pour 2022, Public Sénat, 2 février 2022 (copie locale). https://www.fabienroussel2027.fr/pages/1rwsiNi7SAI0XvTGq0MO4N/nos-propositions
-- [H20] Dominique de Villepin, « Réussir à nouveau », propositions n° 053 à 059, copie locale. https://lafrancehumaniste.fr/programme/reussir-a-nouveau/
+- [H19] Site de campagne de Fabien Roussel, « En 20 mesures », copie enregistrée ; pour 2022, Public Sénat, 2 février 2022 (copie enregistrée). https://www.fabienroussel2027.fr/pages/1rwsiNi7SAI0XvTGq0MO4N/nos-propositions
+- [H20] Dominique de Villepin, « Réussir à nouveau », propositions n° 053 à 059, copie enregistrée. https://lafrancehumaniste.fr/programme/reussir-a-nouveau/
 - [H21] Public Sénat, candidature d'Éric Zemmour, 18 septembre 2026. https://www.publicsenat.fr/actualites/politique/eric-zemmour-officialise-sa-candidature-a-la-presidentielle-2027
 - [H22] Fondation Jean-Jaurès (classée à gauche), note critiquant une estimation de l'Observatoire de l'immigration et de la démographie ; lue, non utilisée pour un chiffre. https://www.jean-jaures.org/publication/le-cout-de-limmigration-en-france-une-fake-news-a-lepreuve-de-la-verite/
 
@@ -278,13 +279,12 @@ Hors corpus, lues le 12 décembre 2026 :
 - **Projet de loi d'habilitation sur le pacte** : état après le 12 juin 2026 inconnu (la page lue date de cette journée). La page de vie-publique.fr sur la loi du 26 janvier 2024 n'a pas été obtenue : la mention de « 35 dispositions censurées dont 32 pour absence de lien » n'est pas recoupée par cette pièce (SRC-0763, R-231).
 - **Articles de la Constitution et des traités** : renvois des fiches socle, non relus.
 
-### À récupérer à la main
+### Documents non obtenus ou non publiés
 
-- Ministère de l'intérieur, chiffres de l'immigration et mis en cause par nationalité (accès refusé, 403) : https://www.immigration.interieur.gouv.fr/ et https://www.interieur.gouv.fr/Interstats — noter éloignements par année et titres par motif.
-- OCDE, « Perspectives des migrations internationales », impact budgétaire (accès refusé, 403) : https://www.oecd.org/
+- Ministère de l'intérieur, mis en cause par nationalité : non obtenus (accès refusé) : https://www.immigration.interieur.gouv.fr/ et https://www.interieur.gouv.fr/Interstats.
 - Fiches de vie-publique.fr sur les lois de 2024 à 2026 (vérification anti-robot, non contournée).
-- Programmes de Marine Le Pen, Bruno Retailleau et Éric Zemmour dès leur publication.
-<<<<< FIN FICHE SRC-0318 · 30-themes/A_FICHE_NA_IMMIGRATION_NA_2026-12-12_B_v6_Fiche-thematique-08-immigration-integration.md >>>>>
+- Programmes de Marine Le Pen et Éric Zemmour : non publiés au 21 décembre 2026.
+<<<<< FIN FICHE SRC-0318 · 30-themes/A_FICHE_NA_IMMIGRATION_NA_2026-12-12_B_v7_Fiche-thematique-08-immigration-integration.md >>>>>
 
 <<<<< DÉBUT FICHE SRC-0681 · fichier du corpus : 30-themes/A_PRIM_NA_IMMIGRATION_NA_2026-10-01_A_v1_Recueil-theme-08-retention-administrative-et-reglement-retours.md >>>>>
 ---

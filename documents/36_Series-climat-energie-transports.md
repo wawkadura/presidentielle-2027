@@ -230,7 +230,7 @@ Ce recueil réunit les trois décrets relatifs aux budgets carbone nationaux et 
 - **Fiches du corpus concernées** : SRC-0220 (série des émissions de gaz à effet de serre et budgets carbone, absente de la copie locale) ; SRC-0316 (Fiche thématique 06 — Climat, énergie, environnement, v2).
 <<<<< FIN FICHE SRC-0609 · 20-bilans-1995-2026/series/A_PRIM_NA_ECOLOGIE_NA_2026-12-12_A_v1_Recueil-decrets-budgets-carbone-SNBC-1-2-3.md >>>>>
 
-<<<<< DÉBUT FICHE SRC-0220 · fichier du corpus : 20-bilans-1995-2026/series/A_STAT_NA_ECOLOGIE_NA_2026-10-13_A_v2_Citepa-SDES-Insee-Eurostat-emissions-gaz-a-effet-de-serre-secteurs-puits-empreinte-carbone-budgets-carbone-1990-2025.md >>>>>
+<<<<< DÉBUT FICHE SRC-0220 · fichier du corpus : 20-bilans-1995-2026/series/A_STAT_NA_ECOLOGIE_NA_2026-10-13_A_v3_Citepa-SDES-Insee-Eurostat-emissions-gaz-a-effet-de-serre-secteurs-puits-empreinte-carbone-budgets-carbone-1990-2025.md >>>>>
 ---
 id: SRC-0220
 strate: A
@@ -245,9 +245,10 @@ fiabilite: A
 date_des_donnees: 2026-10-13
 date_de_collecte: 2026-12-11
 statut: données
-version: 2
-date_de_mise_a_jour: 2026-12-13
+version: 3
+date_de_mise_a_jour: 2026-12-22
 modifications_v2: "Budgets carbone fixés par décret (2015, 2020, 2026) ajoutés et distingués de la valeur ajustée 424,6 ; SNBC 3 adoptée par décret du 16 juillet 2026 ; appréciation du Haut Conseil pour le climat sur le budget 2019-2023 (SRC-0609, SRC-0639)."
+modifications_v3: "22 décembre 2026 : Budget carbone 2024-2028 : 342 Mt par an (décret du 16 juillet 2026) au lieu de la valeur ajustée antérieure."
 ---
 
 # Émissions de gaz à effet de serre — France, 1990–2025 (inventaire territorial par secteur, puits, empreinte carbone, budgets carbone, comparaison UE et Allemagne)
@@ -306,8 +307,8 @@ Les années 1990 à 1994 sont données pour situer la situation héritée et par
 | 2021 | 422,4 | 128,2 | 81,8 | 79,0 | 74,7 | 42,9 | 15,7 | -50,9 | 371,5 | 424,6 | 624,8 | 9,2 | 77,2 | 70,9 | 60,9 |
 | 2022 | 405,8 | 132,4 | 78,9 | 71,6 | 62,6 | 44,6 | 15,7 | -48,8 | 357,0 | 424,6 | 629,7 | 9,2 | 74,2 | 69,0 | 59,8 |
 | 2023 | 378,2 | 126,9 | 78,1 | 63,9 | 57,0 | 36,7 | 15,6 | -50,2 | 328,1 | 424,6 | 590,4 | 8,6 | 69,2 | 63,5 | 53,4 |
-| 2024 | 367,0 | 125,4 | 77,5 | 61,6 | 56,1 | 31,2 | 15,3 | -52,0 | 315,1 | 362,2 | 574,7 | 8,4 | 67,1 | 62,0 | 51,9 |
-| 2025 (p) | 359,4 | 122,9 | 76,6 | 58,4 | 54,9 | 31,4 | 15,3 | -51,3 | 308,1 | 362,2 | 571,0 | 8,3 |  |  |  |
+| 2024 | 367,0 | 125,4 | 77,5 | 61,6 | 56,1 | 31,2 | 15,3 | -52,0 | 315,1 | 342 | 574,7 | 8,4 | 67,1 | 62,0 | 51,9 |
+| 2025 (p) | 359,4 | 122,9 | 76,6 | 58,4 | 54,9 | 31,4 | 15,3 | -51,3 | 308,1 | 342 | 571,0 | 8,3 |  |  |  |
 
 Sources : colonnes 2 à 10, Citepa, fichier « 01-Citepa_Emissions-par-substance_Secten-GES_2026-d.xlsx », onglet « CO2e-UE » (lu le 2026-12-11). Colonne « budget carbone » : même fichier, onglet « Objectifs-GES ». Empreinte : SDES et Insee, fichier de données de la publication du 13 octobre 2026, onglet « data_2 ». Indices : calcul du projet à partir d'Eurostat, env_air_gge, gaz « GHG », poste « TOTX4_MEMO » (total hors UTCATF et hors postes pour mémoire), en millions de tonnes ; les totaux Eurostat de la France sont identiques à ceux du Citepa (546,9 en 1990 ; 367,0 en 2024).
 
@@ -421,11 +422,11 @@ Convention de bornes (calculs du projet, statut « déduit »), identique à cel
 - **Budgets carbone d'origine** : les valeurs des décrets de 2015, 2020 et 2026 sont lues depuis le 13 décembre 2026 (SRC-0609, voir la section sur les budgets) ; l'acte d'ajustement qui donne 424,6 reste à citer. Ancien constat : seules les valeurs ajustées recopiées par le Citepa étaient lues. À relever dans les décrets fixant les budgets carbone (Légifrance, références non relevées) ou sur https://www.ecologie.gouv.fr/politiques-publiques/strategie-nationale-bas-carbone-snbc.
 - **Statut de la SNBC 3** : le fichier du Citepa parle d'un « projet de SNBC 3, juin 2026 ». La troisième stratégie est adoptée par le décret n° 2026-636 du 16 juillet 2026 (art. 1, JO du 18 juillet 2026, SRC-0609) ; le rapport annuel du Haut Conseil pour le climat, antérieur, la donnait encore en consultation (p. 262, SRC-0639). Le Haut Conseil chiffre le troisième budget du projet final de juin 2026 à 342 Mt éqCO2 par an (347 avec ajustement provisoire, contre 347 dans le projet précédent) ; il estime qu'une baisse de plus de 4 % par an en 2026-2028 (4,5 % en moyenne) est nécessaire pour le respecter (p. 16 et 136, SRC-0639).
 - **Appréciation du Haut Conseil pour le climat sur le respect du budget 2019–2023** : le Haut Conseil juge le deuxième budget carbone (2019-2023) atteint, « mais en partie du fait d'effets conjoncturels (Covid, inflation…) » (avis de mars 2026, p. 5) ; son rapport annuel ajoute que ce budget avait été rendu « beaucoup moins ambitieux » par la SNBC 2 après le dépassement du premier (p. 66) (SRC-0639). Deux estimations successives des baisses de 2024 et 2025 : −1,8 % et −1,6 % dans l'avis de mars 2026 (baromètre du Citepa de janvier 2026) ; −3,0 % et −2,1 % dans le rapport de juillet 2026, cohérent avec les niveaux de ce fichier (378,2 ; 367,0 ; 359,4 Mt). Ancien constat : non lue dans le rapport annuel 2026 (chapitre 4 lu par extraits). Rapport : https://www.hautconseilclimat.fr/publications/ ; avis sur le projet de SNBC 3 : https://www.hautconseilclimat.fr/wp-content/uploads/2026/03/HCC_2026_Avis-SNBC-3_web.pdf.
-- **Écart UTCATF Citepa / Eurostat** : cause à établir (rapport Secten 2026, chapitre UTCATF : https://www.citepa.org/wp-content/uploads/2026/06/Citepa_Secten-2026.pdf).
+- **Écart UTCATF Citepa / Eurostat** : le Citepa a révisé sa méthode en juin 2026 ; la part de l'écart qui en vient n'est pas chiffrée (rapport Secten 2026, chapitre UTCATF : https://www.citepa.org/wp-content/uploads/2026/06/Citepa_Secten-2026.pdf).
 - **Italie et Espagne** : non extraites (même table Eurostat).
 - **Agence européenne pour l'environnement** : estimations approchées de 2025 pour l'UE non recherchées (https://www.eea.europa.eu/en/analysis/indicators/total-net-greenhouse-gas-emission-trends).
 - Prochaine édition : Secten 2027 attendue au printemps ou à l'été 2027 (date **non confirmée**) ; elle révisera toute la série.
-<<<<< FIN FICHE SRC-0220 · 20-bilans-1995-2026/series/A_STAT_NA_ECOLOGIE_NA_2026-10-13_A_v2_Citepa-SDES-Insee-Eurostat-emissions-gaz-a-effet-de-serre-secteurs-puits-empreinte-carbone-budgets-carbone-1990-2025.md >>>>>
+<<<<< FIN FICHE SRC-0220 · 20-bilans-1995-2026/series/A_STAT_NA_ECOLOGIE_NA_2026-10-13_A_v3_Citepa-SDES-Insee-Eurostat-emissions-gaz-a-effet-de-serre-secteurs-puits-empreinte-carbone-budgets-carbone-1990-2025.md >>>>>
 
 <<<<< DÉBUT FICHE SRC-0638 · fichier du corpus : 20-bilans-1995-2026/series/A_STAT_NA_ECOLOGIE_NA_2026-11-01_A_v1_Recueil-RTE-SDES-production-electricite-bilan-energetique-2025.md >>>>>
 ---

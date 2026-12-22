@@ -12,7 +12,7 @@
 <<<<< DÉBUT FICHE sans identifiant · fichier du corpus : 01-meta/calendrier-electoral.md >>>>>
 # Calendrier électoral — présidentielle 2027
 
-Vérifié le **10 décembre 2026** sur sources officielles, puis le 12 décembre 2026 sur les textes de Légifrance (SRC-0600, SRC-0601). Niveau de certitude indiqué ligne par ligne : `confirmé` (écrit par une source officielle), `déduit` (calculé à partir d'une règle officielle), `à confirmer`.
+Vérifié le **10 décembre 2026** sur sources officielles, puis le 12 décembre 2026 sur les textes de Légifrance (SRC-0600, SRC-0601) et repris le 22 décembre 2026. Niveau de certitude indiqué ligne par ligne : `confirmé` (écrit par une source officielle), `déduit` (calculé à partir d'une règle officielle), `à confirmer`.
 
 **Réserve générale.** Les dates du scrutin reposent sur une communication en Conseil des ministres du 1er juillet 2026, pas encore sur un décret. Le décret de convocation doit paraître au plus tard dix semaines avant le scrutin, soit vers le 7 février 2027 (déduit). Tant qu'il n'est pas paru, tout le calendrier reste à recontrôler.
 
@@ -25,7 +25,7 @@ Vérifié le **10 décembre 2026** sur sources officielles, puis le 12 décembre
 | 15 septembre 2026 | La Commission des sondages contrôle aussi les enquêtes sur les thèmes et propositions de la campagne | confirmé | [Commission des sondages](https://www.commission-des-sondages.fr/communique/19) |
 | 1er octobre 2026 | Publicité politique interdite pour les créateurs de contenus concernés | confirmé | [Arcom](https://www.arcom.fr/actualites/createurs-de-contenus-les-regles-fixees-par-larcom-durant-la-presidentielle-2027) |
 | 4 novembre 2026 | Adoption de la recommandation de l'Arcom (publiée et présentée le 19 novembre ; parue au Journal officiel le 20 novembre 2026) | confirmé | [Arcom](https://www.arcom.fr/se-documenter/espace-juridique/decisions/recommandation-du-4-novembre-2026-de-larcom-aux-services-de-communication-audiovisuelle-en-vue-de-lelection-du-president-de-la-republique) |
-| 1er janvier 2027 | Transmission électronique des parrainages possible (loi organique de 2021, article 3, III ; info.gouv.fr) | confirmé | [Élysée, 9 décembre 2026](https://www.elysee.fr/emmanuel-macron/2026/12/09/compte-rendu-du-conseil-des-ministres-du-9-decembre-2026) |
+| 1er janvier 2027 | Transmission électronique des parrainages possible (loi organique de 2021, article 3, III ; décret n° 2026-1137 du 9 décembre 2026) | confirmé | [Élysée, 9 décembre 2026](https://www.elysee.fr/emmanuel-macron/2026/12/09/compte-rendu-du-conseil-des-ministres-du-9-decembre-2026) |
 | 4 janvier → 15 mars 2027 | Arcom : équité des temps de parole | confirmé | [Arcom](https://www.arcom.fr/temps-parole/election/presidentielle/2027) |
 | Vers le 7 février 2027 au plus tard | Décret de convocation des électeurs ; ouverture du recueil des parrainages | déduit | Loi organique de 2021, article 1 : décret publié au moins dix semaines avant le premier tour, soit au plus tard le dimanche 7 février 2027 (déduit) ; info.gouv.fr : « Au plus tard début février 2027 (date à confirmer) » ; SRC-0600 (R-005), SRC-0602 (R-014) |
 | **12 mars 2027, 18 h** | Date limite de réception des parrainages par le Conseil constitutionnel | confirmé (date et heure : « à dix-huit heures » dans la loi ; « 12 mars 2027 à 18 heures » sur info.gouv.fr) | [Vie publique](https://www.vie-publique.fr/eclairage/23872-parrainage-des-candidats-la-presidentielle-les-500-signatures) |
@@ -40,7 +40,7 @@ Vérifié le **10 décembre 2026** sur sources officielles, puis le 12 décembre
 | 30 avril 2027, minuit | Clôture de la campagne du second tour | déduit | Idem |
 | 1er mai 2027 | Vote anticipé le samedi dans les mêmes territoires, et ambassades et postes consulaires du continent américain ; même règle des sondages qu'au premier tour, à partir du samedi à zéro heure | confirmé | [Service-public](https://www.service-public.gouv.fr/particuliers/actualites/A15053) |
 | **2 mai 2027** | **Second tour** | confirmé (annoncé) | [info.gouv.fr](https://www.info.gouv.fr/actualite/presidentielle-2027-date-a-retenir-et-informations-cles) |
-| 13 mai 2027, minuit | Fin du mandat en cours (commencé le 14 mai 2022 à 0 heure) | confirmé (date : « fin du mandat … prévue le 13 mai 2027 », info.gouv.fr) ; déduit (heure) | [Conseil constitutionnel, proclamation de 2022](https://www.conseil-constitutionnel.fr/decision/2022/2022197PDR.htm) |
+| 13 mai 2027, minuit | Fin du mandat en cours (commencé le 14 mai 2022 à 0 heure) | confirmé (le mandat a pris effet le 14 mai 2022 à 0 heure, pour cinq ans) | [Conseil constitutionnel, proclamation de 2022](https://www.conseil-constitutionnel.fr/decision/2022/2022197PDR.htm) |
 
 Jalons complémentaires (tous `déduit` sauf mention ; SRC-0600 R-006 articles 9, 9-1, 17, 18, 19 ; SRC-0602 R-014 ; R-016 ; R-001, V ; R-004, article 11) :
 
@@ -48,7 +48,7 @@ Jalons complémentaires (tous `déduit` sauf mention ; SRC-0600 R-006 articles 9
 - 12 mars 2027 : fin des inscriptions sur les listes (`confirmé`), jusqu'au 8 avril 2027 pour certains cas (`confirmé`).
 - 26 mars 2027, 20 h : dépôt des affiches et professions de foi du premier tour.
 - 14 avril 2027 : envoi des professions de foi au plus tard (13 avril pour le samedi).
-- 16 et 30 avril 2027, minuit : date limite des procurations (annonce du 9 décembre 2026).
+- 16 et 30 avril 2027, minuit : date limite des procurations, le vendredi précédant chaque tour (décret n° 2026-1137 du 9 décembre 2026).
 - 22 avril 2027, 20 h : dépôt des affiches du second tour ; minuit : date limite des retraits.
 - 28 avril 2027 : envoi des professions de foi du second tour (27 avril pour le samedi).
 - 2 juillet 2027, 18 h : dépôt des comptes de campagne.
@@ -76,12 +76,12 @@ Jalons complémentaires (tous `déduit` sauf mention ; SRC-0600 R-006 articles 9
 
 1. **Liste officielle : réglé.** Le 16 mars 2027 (le mardi suivant la clôture des parrainages, décret n° 2001-213, article 7) ; la limite légale est le quatrième vendredi, soit le 26 mars (SRC-0600). Ancien constat : le Conseil constitutionnel n'avait rien annoncé.
 2. **Ouverture de la campagne du second tour : réglé.** Le 19 avril 2027, « le lendemain du premier tour » (article L. 47 A, SRC-0600) ; une fiche de Vie publique la faisait dépendre de la publication des noms des deux finalistes au Journal officiel.
-3. **Contestation des dates.** La presse rapporte une saisine du Conseil constitutionnel par Bruno Retailleau, datée du 4 décembre 2026, demandant les 11 et 25 avril. Aucune trace sur le site du Conseil constitutionnel au 10 décembre, aucune décision. Source secondaire seulement.
-4. **Décret de convocation.** Non paru. Sa publication fixera juridiquement les dates et ouvrira le recueil des parrainages.
+3. **Contestation des dates.** La presse rapporte une saisine du Conseil constitutionnel par Bruno Retailleau, datée du 4 décembre 2026, demandant les 11 et 25 avril. Aucune décision trouvée au 22 décembre 2026. Source secondaire seulement (franceinfo). Si le Conseil retenait d'autres dates, tout ce calendrier serait à refaire.
+4. **Décret de convocation.** Non paru au 22 décembre 2026. Sa publication fixera juridiquement les dates et ouvrira le recueil des parrainages.
 
 Prochaine vérification : à la parution du décret de convocation, puis le 15 mars 2027.
 
-*Version 2 du 13 décembre 2026. Points ouverts 1 et 2 réglés d'après les textes de Légifrance ; règle des sondages et plafonds de dépenses précisés ; jalons complémentaires ajoutés ; sources et certitudes de plusieurs lignes complétées (SRC-0600, SRC-0601, SRC-0602).*
+*Version 3 du 22 décembre 2026 : fin du mandat, parrainages électroniques et procurations confirmés ; points 3 et 4 repris. Version 2 du 13 décembre 2026. Points ouverts 1 et 2 réglés d'après les textes de Légifrance ; règle des sondages et plafonds de dépenses précisés ; jalons complémentaires ajoutés ; sources et certitudes de plusieurs lignes complétées (SRC-0600, SRC-0601, SRC-0602).*
 <<<<< FIN FICHE sans identifiant · 01-meta/calendrier-electoral.md >>>>>
 
 <<<<< DÉBUT FICHE sans identifiant · fichier du corpus : 01-meta/glossaire.md >>>>>

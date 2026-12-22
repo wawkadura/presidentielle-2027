@@ -23,7 +23,7 @@
 | 15 | — | Lire un sondage notice marges interdiction (tableau) | NA | A | 2026-12-10 |
 | 16 | SRC-0013 | Arcom temps de parole presidentielle 2022 (tableau) | NA | A | 2022-04-22 |
 
-<<<<< DÉBUT FICHE SRC-0024 · fichier du corpus : 10-socle-institutionnel/A_FICHE_NA_CAMPAGNE_NA_2026-06-11_A_v2_CNCCFP-financement-campagne-plafonds-remboursement.md >>>>>
+<<<<< DÉBUT FICHE SRC-0024 · fichier du corpus : 10-socle-institutionnel/A_FICHE_NA_CAMPAGNE_NA_2026-06-11_A_v3_CNCCFP-financement-campagne-plafonds-remboursement.md >>>>>
 ---
 id: SRC-0024
 strate: A
@@ -32,7 +32,7 @@ theme: CAMPAGNE
 candidat_ou_president: NA
 source_primaire: CNCCFP, « Guide à l'usage des candidats à l'élection du Président de la République et de leur mandataire », édition 2026-2027 (adopté le 26 mars 2026, version corrigée et mise à jour au 11 juin 2026) ; page « Élection du Président de la République 2027 » ; décisions du 14 décembre 2022 sur les comptes de campagne de l'élection de 2022
 url_origine: https://cnccfp.fr/wp-content/uploads/2026/04/Guide-a-lusage-des-candidats-a-lelection-du-President-de-la-Republique-2027.pdf ; https://cnccfp.fr/elections/election-du-president-de-la-republique-2027/ ; https://cnccfp.fr/wp-content/uploads/2023/02/cnccfp-decisions-presidentielle-2022.pdf
-auteur_ou_institution: Projet Présidentielle 2027 (synthèse rédigée par Claude, à relire), d'après la Commission nationale des comptes de campagne et des financements politiques (CNCCFP)
+auteur_ou_institution: Projet Présidentielle 2027 (synthèse rédigée par une IA, Claude ; sans relecture humaine), d'après la Commission nationale des comptes de campagne et des financements politiques (CNCCFP)
 orientation: NA
 fiabilite: A
 date_des_donnees: 2026-06-11 (version du guide) ; 2022-12-14 (décisions sur les comptes de 2022)
@@ -40,9 +40,10 @@ date_de_collecte: 2026-12-10
 statut: synthèse du projet
 sources_utilisees: guide CNCCFP 2026-2027 (PDF, 41 pages) ; SRC-0002 pour le renvoi à la loi de 1962
 confiance: élevée (guide et décisions lus dans le texte) ; les dates de 2027 dépendent du décret de convocation, non paru
-version: 2
-date_de_mise_a_jour: 2026-12-13
+version: 3
+date_de_mise_a_jour: 2026-12-22
 modifications_v2: "Seuil de remboursement tranché : « plus de 5 % » dans la loi (SRC-0600 R-001, CONTR-008) ; plafonds de 16,851 et 22,509 millions d'euros expliqués par le décret n° 2009-1730 (coefficient 1,23, R-003) ; base légale du début de la période de financement (R-001, R-006)."
+modifications_v3: "22 décembre 2026 : Fin de la période des dépenses : article L. 52-4 lu. Statut précisé : synthèse rédigée par une IA, sans relecture humaine."
 ---
 
 # Financement de la campagne présidentielle de 2027 : règles de la CNCCFP et comptes de 2022
@@ -67,7 +68,7 @@ Textes cités par le guide : article 3 (II et V) de la loi n° 62-1292 du 6 nove
 |---|---|---|---|
 | Durée | Un an | confirmé | [1] |
 | Début | 1er avril 2026 (base légale : « l'année précédant le premier jour du mois de l'élection » ; le mois de l'élection est celui du trente-cinquième jour avant le terme du mandat, le 13 mai 2027, soit avril 2027 ; SRC-0600, R-001, II, et R-006, article 12) | confirmé | [1], [2], [3] |
-| Fin pour les dépenses | « jusqu'à 0h la veille du tour de scrutin auquel le candidat est présent » (guide) ; « jusqu'à la date du tour de scrutin auquel le candidat est présent » (page internet) | confirmé, deux formulations | [1], [2] |
+| Fin pour les dépenses | « jusqu'à 0h la veille du tour de scrutin auquel le candidat est présent » (guide) ; « jusqu'à la date du tour de scrutin auquel le candidat est présent » (page internet) | confirmé, deux formulations ; la loi vise les dépenses antérieures au tour de scrutin où l'élection a été acquise (article L. 52-4) et ne fixe pas d'heure | [1], [2], code électoral |
 | Fin pour les recettes | Jusqu'à la date de dépôt du compte de campagne | confirmé | [1], [2] |
 | Dépenses antérieures au 1er avril 2026 | Non prises en compte, sauf si leurs effets ont lieu pendant la période ; elles sont alors inscrites, en tout ou partie, comme concours en nature du candidat | confirmé | [1] |
 | Primaires | Les frais d'organisation d'une primaire restent à la charge des partis. Les dépenses du candidat désigné faites pour sa promotion auprès d'un public plus large que les adhérents entrent dans son compte. Les dépenses des autres « pré-candidats » n'y entrent pas | confirmé | [1] |
@@ -235,8 +236,8 @@ Toutes lues le 2026-12-10.
 
 ## Lacunes et points à revérifier
 
-- **Texte exact fixant les plafonds** : le guide cite l'article L. 52-11 du code électoral et le décret n° 2009-1730 du 30 décembre 2009 ; ni l'un ni l'autre n'a été lu (Légifrance inaccessible aux robots). Le lien entre les montants de la loi de 1962 et les plafonds de 16,851 et 22,509 millions d'euros est établi par le décret n° 2009-1730 (coefficient 1,23 ; SRC-0600, R-003) ; l'article L. 52-4, qui définit la période de prise en compte des dépenses, n'a pas été fourni (CONTR-007 reste ouvert). https://www.legifrance.gouv.fr/
-- **Fin de la période pour les dépenses** : « 0h la veille du tour de scrutin » (guide) ou « date du tour de scrutin » (page internet). Les deux formulations sont de la CNCCFP ; à trancher par le texte de loi.
+- **Texte exact fixant les plafonds** : le guide cite l'article L. 52-11 du code électoral et le décret n° 2009-1730 du 30 décembre 2009 ; ni l'un ni l'autre n'a été lu (Légifrance inaccessible aux robots). Le lien entre les montants de la loi de 1962 et les plafonds de 16,851 et 22,509 millions d'euros est établi par le décret n° 2009-1730 (coefficient 1,23 ; SRC-0600, R-003) ; l'article L. 52-4, qui définit la période de prise en compte des dépenses, a été lu le 22 décembre 2026 dans une copie des données de Légifrance (codes.droit.org, édition du 11 décembre 2026 ; CONTR-007). https://www.legifrance.gouv.fr/
+- **Fin de la période pour les dépenses** : « 0h la veille du tour de scrutin » (guide) ou « date du tour de scrutin » (page internet). Les deux formulations sont de la CNCCFP ; l'article L. 52-4 parle des dépenses « antérieures au tour de scrutin où elle a été acquise », sans fixer d'heure.
 - **Seuil de 5 %** : tranché par le texte de la loi (« plus de 5 % », SRC-0600, R-001, V, p. 5) ; le guide écrit « au moins 5 % » ; sans effet pratique sauf score exactement égal à 5 % (CONTR-008).
 - **Recours contre les décisions de 2022** : un seul recours trouvé. Marine Le Pen a saisi le Conseil constitutionnel le 18 janvier 2023 pour demander que son remboursement soit porté de 10 220 842 à 10 552 508 euros, puis s'est désistée le 8 février 2023 ; le Conseil en a donné acte (décision n° 2023-199 PDR du 23 février 2023, Journal officiel du 24 février 2023) — confirmé [6]. Cela explique la publication plus tardive de la décision la concernant. Absence d'autre recours : déduit (le 2026-12-10, la décision n° 2023-199 PDR est la plus récente de la série « PDR » affichée par le site du Conseil, juste après les observations n° 2022-198 PDR).
 - **Scores exacts de 2022** : les décisions ne donnent que « moins de 5 % », « plus de 5 % » ou le score du second tour. Résultats officiels : https://www.conseil-constitutionnel.fr/decision/2022/2022195PDR.htm (non repris ici).
@@ -244,9 +245,9 @@ Toutes lues le 2026-12-10.
 - **Comptes de 2017, 2012 et 2007** : décisions disponibles sur la page d'archives [4], non dépouillées.
 - **Sanctions pénales et inéligibilité** : le guide n'en donne qu'un aperçu ; à compléter par la lecture de la loi de 1962 (article 3, II et V) et du code électoral.
 - Les dates de 2027 reposent sur un premier tour le 18 avril 2027, annoncé mais pas encore fixé par décret.
-<<<<< FIN FICHE SRC-0024 · 10-socle-institutionnel/A_FICHE_NA_CAMPAGNE_NA_2026-06-11_A_v2_CNCCFP-financement-campagne-plafonds-remboursement.md >>>>>
+<<<<< FIN FICHE SRC-0024 · 10-socle-institutionnel/A_FICHE_NA_CAMPAGNE_NA_2026-06-11_A_v3_CNCCFP-financement-campagne-plafonds-remboursement.md >>>>>
 
-<<<<< DÉBUT FICHE SRC-0023 · fichier du corpus : 10-socle-institutionnel/A_FICHE_NA_CAMPAGNE_NA_2026-12-10_A_v2_Lire-un-sondage-notice-marges-interdiction.md >>>>>
+<<<<< DÉBUT FICHE SRC-0023 · fichier du corpus : 10-socle-institutionnel/A_FICHE_NA_CAMPAGNE_NA_2026-12-10_A_v3_Lire-un-sondage-notice-marges-interdiction.md >>>>>
 ---
 id: SRC-0023
 strate: A
@@ -255,7 +256,7 @@ theme: CAMPAGNE
 candidat_ou_president: NA
 source_primaire: Loi n° 77-808 du 19 juillet 1977 ; pages et communiqués de la Commission des sondages
 url_origine: https://www.commission-des-sondages.fr/lois/lois.htm ; https://www.commission-des-sondages.fr/communiques/2026 ; https://www.commission-des-sondages.fr/notices/ (liste complète en fin de fiche)
-auteur_ou_institution: Projet Présidentielle 2027 (synthèse rédigée par Claude, à relire)
+auteur_ou_institution: Projet Présidentielle 2027 (synthèse rédigée par une IA, Claude ; sans relecture humaine)
 orientation: NA
 fiabilite: A
 date_des_donnees: 2026-12-10
@@ -263,9 +264,10 @@ date_de_collecte: 2026-12-10
 statut: synthèse du projet
 sources_utilisees: SRC-0021, SRC-0022
 confiance: élevée pour les règles (texte de loi et communiqués lus) ; le tableau des marges est un calcul du projet, pas un document officiel
-version: 2
-date_de_mise_a_jour: 2026-12-13
+version: 3
+date_de_mise_a_jour: 2026-12-22
 modifications_v2: "Portée de l'article 6 de la loi organique de 2021 corrigée : règle valable pour 2022 seulement ; en 2027, article 2 de la loi de 1977 (SRC-0600 R-005, SRC-0601 R-004). Précision outre-mer pour l'interdiction de veille (R-004, art. 14)."
+modifications_v3: "22 décembre 2026 : Statut précisé : synthèse rédigée par une IA, sans relecture humaine."
 ---
 
 # Lire un sondage : notice, marge d'erreur, redressement, mentions obligatoires, interdiction de veille de scrutin
@@ -444,9 +446,9 @@ Toutes lues le 2026-12-10.
 - **Heures de fermeture des bureaux de vote** en 2027 : fixées par le décret de convocation, non paru ; elles déterminent la fin exacte de l'interdiction.
 - **Erreur relevée sur une page source** : l'espace des notices écrit « loi du 19 mars 1977 » ; la loi est du 19 juillet 1977.
 - Le commentaire de la Commission placé sous le texte de la loi (page « Lois ») évoque, à propos de la loi de 2002, des obligations renforcées « pendant la période de deux mois précédant le scrutin » pour les mises au point ; l'article 9 affiché sur la même page parle de « la semaine précédant un tour de scrutin ». Le texte de l'article 9 est retenu ici.
-<<<<< FIN FICHE SRC-0023 · 10-socle-institutionnel/A_FICHE_NA_CAMPAGNE_NA_2026-12-10_A_v2_Lire-un-sondage-notice-marges-interdiction.md >>>>>
+<<<<< FIN FICHE SRC-0023 · 10-socle-institutionnel/A_FICHE_NA_CAMPAGNE_NA_2026-12-10_A_v3_Lire-un-sondage-notice-marges-interdiction.md >>>>>
 
-<<<<< DÉBUT FICHE SRC-0029 · fichier du corpus : 10-socle-institutionnel/A_FICHE_NA_CAMPAGNE_NA_2026-12-10_A_v2_Organisation-du-vote-inscription-procuration-scrutin.md >>>>>
+<<<<< DÉBUT FICHE SRC-0029 · fichier du corpus : 10-socle-institutionnel/A_FICHE_NA_CAMPAGNE_NA_2026-12-10_A_v3_Organisation-du-vote-inscription-procuration-scrutin.md >>>>>
 ---
 id: SRC-0029
 strate: A
@@ -455,7 +457,7 @@ theme: CAMPAGNE
 candidat_ou_president: NA
 source_primaire: Fiches de service-public.gouv.fr (Direction de l'information légale et administrative, ministère chargé de l'intérieur) ; compte rendu du Conseil des ministres du 9 décembre 2026 ; décret n° 2001-213 du 8 mars 2001 (version reproduite par le Conseil constitutionnel pour 2022) ; pages du Conseil constitutionnel pour l'élection de 2022 ; texte définitif de la loi du 2 décembre 2019 (Sénat)
 url_origine: https://www.service-public.gouv.fr/particuliers/vosdroits/F1940 ; https://www.service-public.gouv.fr/particuliers/vosdroits/F34240 ; https://www.elysee.fr/emmanuel-macron/2026/12/09/compte-rendu-du-conseil-des-ministres-du-9-decembre-2026 (liste complète en fin de fiche)
-auteur_ou_institution: Projet Présidentielle 2027 (synthèse rédigée par Claude, à relire)
+auteur_ou_institution: Projet Présidentielle 2027 (synthèse rédigée par une IA, Claude ; sans relecture humaine)
 orientation: NA
 fiabilite: A
 date_des_donnees: 2026-12-10 (fiches de service-public vérifiées entre le 13 octobre 2025 et le 27 novembre 2026 ; annonce du 9 décembre 2026)
@@ -463,9 +465,10 @@ date_de_collecte: 2026-12-10
 statut: synthèse du projet
 sources_utilisees: SRC-0002, SRC-0021, SRC-0024, SRC-0025, SRC-0030, SRC-0031
 confiance: moyenne à élevée. Les règles pratiques viennent de fiches officielles à jour ; les dates de 2027 restent suspendues au décret de convocation ; plusieurs fiches n'intègrent pas encore le décret présenté le 9 décembre 2026
-version: 2
-date_de_mise_a_jour: 2026-12-13
+version: 3
+date_de_mise_a_jour: 2026-12-22
 modifications_v2: "Dépôt des affiches et professions de foi au quatrième vendredi (26 mars 2027) et au deuxième jeudi avant le second tour (22 avril), réception des professions de foi, bulletins envoyés aux mairies (SRC-0600 R-006, art. 17 et 19, en vigueur depuis le 11 décembre 2026 ; SRC-0602 R-016) ; ouverture de la campagne rattachée à l'article L. 47 A (R-002)."
+modifications_v3: "22 décembre 2026 : Procurations : décret du 9 décembre 2026. Statut précisé : synthèse rédigée par une IA, sans relecture humaine."
 ---
 
 # Organisation du vote : fiche pratique pour l'élection présidentielle de 2027
@@ -605,7 +608,7 @@ Voir SRC-0024. Rappel : période de financement ouverte le 1er avril 2026 ; plaf
 
 | Sujet | Source A | Source B | Lecture proposée |
 |---|---|---|---|
-| Date limite des procurations | Fiche de service-public (2 février 2026) : pas de date fixe | Compte rendu du 9 décembre 2026 : vendredi précédant le scrutin à minuit | La fiche est antérieure à l'annonce ; à relire après parution du décret |
+| Date limite des procurations | Fiche de service-public (2 février 2026) : pas de date fixe | Compte rendu du 9 décembre 2026 : vendredi précédant le scrutin à minuit | Décret n° 2026-1137 du 9 décembre 2026 : au plus tard le vendredi précédant chaque tour, à minuit |
 | Bulletins à domicile | Fiche « déroulement du scrutin » (13 octobre 2025) : l'électeur peut utiliser un bulletin reçu à domicile | Compte rendu du 9 décembre 2026 : suppression de cet envoi | La fiche est générale et antérieure ; même remarque ; l'article 19 du décret en vigueur depuis le 11 décembre 2026 confirme que les bulletins sont envoyés aux mairies (SRC-0600, R-006, p. 9) |
 | Dépôt des affiches et déclarations | Décret, version de 2022 : troisième vendredi avant le premier tour | Compte rendu du 9 décembre 2026 : quatrième vendredi | Changement confirmé par l'article 17 du décret de 2001 en vigueur depuis le 11 décembre 2026 : quatrième vendredi (26 mars 2027), deuxième jeudi avant le second tour (22 avril 2027) (SRC-0600, R-006 ; CONTR-009) |
 | Ouverture de la campagne du second tour en 2022 | Page « calendrier » du Conseil constitutionnel : lundi 11 avril 2022 | Page « affichage » du même site : affichage officiel à compter du vendredi 15 avril 2022 | Deux objets différents possibles (campagne au sens de l'article L. 47 A ; affichage après proclamation des résultats du premier tour) ; l'article L. 47 A (SRC-0600, R-002) tranche : la campagne du second tour s'ouvre « le lendemain du premier tour » et la campagne du premier tour « à partir du deuxième lundi qui précède la date du scrutin » ; le premier tour de 2022 ayant eu lieu le dimanche 10 avril, la campagne du second tour s'est ouverte le lundi 11 avril 2022 (`déduit`) ; le 15 avril concerne l'affichage. En 2027 : 5 avril - 16 avril à minuit, puis 19 avril - 30 avril à minuit (`déduit`, mêmes dates sur info.gouv.fr) |
@@ -646,9 +649,9 @@ Toutes lues le 2026-12-10.
 - **Date limite des procurations dans les territoires votant le samedi** : non précisée par le compte rendu.
 - **Fin de la campagne dans les territoires votant le samedi en 2027** et **ouverture de la campagne du second tour** : à confirmer (voir SRC-0031).
 - **Version en vigueur du décret du 8 mars 2001** : la version lue pour les sections ci-dessus est celle de 2022 ; la version consolidée au 12 décembre 2026 (modifiée par les décrets n° 2026-273 et n° 2026-1137) est dans SRC-0600 (R-006) et a servi aux corrections du 13 décembre 2026.
-<<<<< FIN FICHE SRC-0029 · 10-socle-institutionnel/A_FICHE_NA_CAMPAGNE_NA_2026-12-10_A_v2_Organisation-du-vote-inscription-procuration-scrutin.md >>>>>
+<<<<< FIN FICHE SRC-0029 · 10-socle-institutionnel/A_FICHE_NA_CAMPAGNE_NA_2026-12-10_A_v3_Organisation-du-vote-inscription-procuration-scrutin.md >>>>>
 
-<<<<< DÉBUT FICHE SRC-0011 · fichier du corpus : 10-socle-institutionnel/A_FICHE_NA_CAMPAGNE_NA_2026-12-11_A_v2_Arcom-regles-temps-de-parole-presidentielle-2027.md >>>>>
+<<<<< DÉBUT FICHE SRC-0011 · fichier du corpus : 10-socle-institutionnel/A_FICHE_NA_CAMPAGNE_NA_2026-12-11_A_v3_Arcom-regles-temps-de-parole-presidentielle-2027.md >>>>>
 ---
 id: SRC-0011
 strate: A
@@ -657,7 +660,7 @@ theme: CAMPAGNE
 candidat_ou_president: NA
 source_primaire: Recommandation de l'Arcom du 4 novembre 2026 ; pages, foire aux questions et dossier de presse de l'Arcom sur la présidentielle 2027 ; recommandation du CSA du 6 octobre 2021 (pour la comparaison)
 url_origine: https://www.arcom.fr/temps-parole/election/presidentielle/2027 ; https://www.arcom.fr/se-documenter/espace-juridique/decisions/recommandation-du-4-novembre-2026-de-larcom-aux-services-de-communication-audiovisuelle-en-vue-de-lelection-du-president-de-la-republique (liste complète en fin de fiche)
-auteur_ou_institution: Projet Présidentielle 2027 (synthèse rédigée par Claude, à relire)
+auteur_ou_institution: Projet Présidentielle 2027 (synthèse rédigée par une IA, Claude ; sans relecture humaine)
 orientation: NA
 fiabilite: A
 date_des_donnees: 2026-12-11
@@ -665,9 +668,10 @@ date_de_collecte: 2026-12-11
 statut: synthèse du projet
 sources_utilisees: SRC-0010, SRC-0013
 confiance: élevée pour les règles (texte de la recommandation lu en entier) ; la section « ce qui change par rapport à 2022 » est une comparaison des deux textes faite par le projet
-version: 2
-date_de_mise_a_jour: 2026-12-13
+version: 3
+date_de_mise_a_jour: 2026-12-22
 modifications_v2: "Durée de suspension corrigée (« un mois au plus », et non « un mois ou plus », SRC-0601 R-007) ; procédure de sanction, rapporteur, prescription et recours précisés d'après la loi de 1986 ; version du Journal officiel du second tour (« 19 au 25 avril », R-008) ; interdiction de sondages précisée (R-004) ; date du 16 mars rattachée au décret de 2001 (R-006). Recueils SRC-0600 et SRC-0601."
+modifications_v3: "22 décembre 2026 : Statut précisé : synthèse rédigée par une IA, sans relecture humaine."
 ---
 
 # Temps de parole à la télévision et à la radio : les règles de l'Arcom pour la présidentielle 2027
@@ -868,9 +872,9 @@ L'Arcom n'a pas publié, dans les documents lus, de tableau officiel « ce qui c
 - **Campagne officielle radiotélévisée** (clips des candidats sur le service public, durées, tirage au sort) : hors du périmètre de cette fiche ; aucune décision de l'Arcom pour 2027 n'a été trouvée le 2026-12-11.
 - **Débats entre candidats** : aucune règle spécifique dans la recommandation ; non traité.
 - **Page de l'Arcom [10]** : elle nomme un rapporteur indépendant désigné en 2018 ; l'identité du rapporteur actuel n'a pas été vérifiée et n'est pas reprise ici.
-<<<<< FIN FICHE SRC-0011 · 10-socle-institutionnel/A_FICHE_NA_CAMPAGNE_NA_2026-12-11_A_v2_Arcom-regles-temps-de-parole-presidentielle-2027.md >>>>>
+<<<<< FIN FICHE SRC-0011 · 10-socle-institutionnel/A_FICHE_NA_CAMPAGNE_NA_2026-12-11_A_v3_Arcom-regles-temps-de-parole-presidentielle-2027.md >>>>>
 
-<<<<< DÉBUT FICHE SRC-0012 · fichier du corpus : 10-socle-institutionnel/A_FICHE_NA_CAMPAGNE_NA_2026-12-11_A_v3_Arcom-plateformes-createurs-de-contenus-publicite-politique.md >>>>>
+<<<<< DÉBUT FICHE SRC-0012 · fichier du corpus : 10-socle-institutionnel/A_FICHE_NA_CAMPAGNE_NA_2026-12-11_A_v4_Arcom-plateformes-createurs-de-contenus-publicite-politique.md >>>>>
 ---
 id: SRC-0012
 strate: A
@@ -879,7 +883,7 @@ theme: CAMPAGNE
 candidat_ou_president: NA
 source_primaire: Arcom, « Préconisations aux plateformes et moteurs de recherche en ligne en vue de l'élection présidentielle des 18 avril et 2 mai 2027 » (novembre 2026) ; pages de l'Arcom sur les créateurs de contenus, l'intelligence artificielle et la publicité politique ; recommandation du 4 novembre 2026
 url_origine: https://www.arcom.fr/sites/default/files/2026-11/Arcom-Preconisations-aux-plateformes-et-moteurs-de-recherche-en-ligne-en-vue-de-election-presidentielle-des-18-avril-et-2-mai-2027.pdf ; https://www.arcom.fr/espace-professionnel/presidentielle-2027-les-createurs-de-contenus-sont-ils-aussi-concernes (liste complète en fin de fiche)
-auteur_ou_institution: Projet Présidentielle 2027 (synthèse rédigée par Claude, à relire)
+auteur_ou_institution: Projet Présidentielle 2027 (synthèse rédigée par une IA, Claude ; sans relecture humaine)
 orientation: NA
 fiabilite: A
 date_des_donnees: 2026-12-11
@@ -887,10 +891,11 @@ date_de_collecte: 2026-12-11
 statut: synthèse du projet
 sources_utilisees: SRC-0010, SRC-0011
 confiance: élevée pour ce que l'Arcom a écrit (documents lus en entier) ; les règlements européens sont décrits d'après les documents de l'Arcom, pas d'après leur texte
-version: 3
-date_de_mise_a_jour: 2026-12-13
+version: 4
+date_de_mise_a_jour: 2026-12-22
 modifications_v2: "Date du 16 mars 2027 pour les services à la demande confirmée par la version du Journal officiel (SRC-0601, R-008) ; codes relus en partie (SRC-0600 R-002, SRC-0601 R-004)."
 modifications_v3: "Référence du code pénal corrigée en « article 226-8 » (sans « L. »), avec les peines ; ajout des articles L. 163-1 et L. 163-2 du code électoral ; lacune sur la désignation de l'Arcom réduite après lecture de Légifrance (SRC-0760, R-009)."
+modifications_v4: "22 décembre 2026 : Statut précisé : synthèse rédigée par une IA, sans relecture humaine."
 ---
 
 # Plateformes en ligne, réseaux sociaux et créateurs de contenus : ce que l'Arcom a publié pour la présidentielle 2027
@@ -1102,7 +1107,7 @@ Lecture du projet (`déduit` des deux lignes précédentes) : pendant la périod
 - **Date de départ de l'obligation de mesure et d'honnêteté pour les créateurs** : 16 mars 2027 selon le texte, y compris dans la version du Journal officiel (SRC-0601, R-008, p. 1 et 4) ; janvier 2027 selon d'autres documents de l'Arcom, qui sont des annonces (section 2.3).
 - **Nombre de critères du SMAD** : sept sur la page professionnelle, cinq sur la page d'actualité.
 - **Codes cités** (code électoral, code pénal, loi de 1881) : article L. 47 A du code électoral et loi de 1977 relus (SRC-0600, R-002 ; SRC-0601, R-004) ; les articles L. 48-1, L. 52-1, L. 52-2, L. 97, L. 163-1, L. 163-2, l'article 226-8 du code pénal, l'article 27 de la loi de 1881 et l'article 14 de la loi de 1986 ont été relus sur Légifrance le 2026-12-13 (SRC-0760, R-009) ; l'article L. 49 reste cité d'après l'Arcom.
-<<<<< FIN FICHE SRC-0012 · 10-socle-institutionnel/A_FICHE_NA_CAMPAGNE_NA_2026-12-11_A_v3_Arcom-plateformes-createurs-de-contenus-publicite-politique.md >>>>>
+<<<<< FIN FICHE SRC-0012 · 10-socle-institutionnel/A_FICHE_NA_CAMPAGNE_NA_2026-12-11_A_v4_Arcom-plateformes-createurs-de-contenus-publicite-politique.md >>>>>
 
 <<<<< DÉBUT FICHE SRC-0022 · fichier du corpus : 10-socle-institutionnel/A_INST_NA_CAMPAGNE_NA_2026-11-05_A_v1_Commission-des-sondages-communiques-2026.md >>>>>
 ---

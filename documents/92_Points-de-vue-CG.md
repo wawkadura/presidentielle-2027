@@ -2,6 +2,8 @@
 
 > **Ce document porte sur le fond.** Il réunit 1 fiches : faits, chiffres, textes, positions et propositions, chacun avec sa source et sa date. C'est ce contenu qui sert à répondre aux questions sur l'élection, les candidats, les bilans et les grands sujets. Les en-têtes des fiches (identifiant, orientation, fiabilité) servent à citer et à pondérer les sources ; ils ne sont pas le sujet.
 
+> **Déséquilibre à connaître.** Le corpus ne contient pas autant de lectures de tiers pour chaque sensibilité : une fiche de centre gauche et cinq de centre droit, et aucun document propre aux autres sensibilités. Ces textes donnent le point de vue de leur auteur ; ils ne servent pas à juger un candidat.
+
 ## Contenu
 
 | N° | Identifiant | Titre | Orientation | Fiabilité | Date des données |

@@ -307,6 +307,8 @@ Le découpage thématique est un biais d'agenda invisible : sur-représenter un 
 
 ### 6.2 Les douze thèmes de premier niveau [CHOIX]
 
+> **Numérotation des fiches.** Les fichiers de `30-themes/` ne suivent pas exactement cette liste ; pour les citer, c'est le numéro de la fiche qui compte. Correspondance (thème de cette liste → fiche) : 1 → 01 ; 2 → 02 ; 3 → 03 et 04 ; 4 → 05 ; 5 → 09 ; 6 → 06 ; 7 → 07 ; 8 → 08 ; 9 → 11 ; 10 et 11 → 10 ; 12 → 12. (Ajout du 22 décembre 2026.)
+
 | N° | Thème | Compétence présidentielle | Indicateurs primaires | Angle mort fréquent à gauche | Angle mort fréquent à droite |
 |---|---|---|---|---|---|
 | 1 | Finances publiques, dette, fiscalité | Indirecte (budget, cadre européen) | Dette Maastricht, solde public et structurel, prélèvements obligatoires, charge d'intérêts | Soutenabilité des taux, charge d'intérêts, mobilité des assiettes | Effets récessifs d'un ajustement brutal, coût des niches, impôts indirects régressifs |

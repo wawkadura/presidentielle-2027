@@ -14,7 +14,7 @@
 | 6 | SRC-0104 | Dépenses publiques, recettes publiques, prélèvements obligatoires et dépenses par fonction — France, 1995–2025 | NA | A | 2026-12-03 |
 | 7 | SRC-0105 | Charge d'intérêts, taux à 10 ans, écart avec l'Allemagne et notations souveraines — France, 1995–2026 | NA | A | 2026-12-08 |
 | 8 | SRC-0103 | INSEE deficit public solde primaire structurel 1995 2025 (tableau) | NA | A | 2026-08-28 |
-| 9 | SRC-0102 | INSEE dette publique Maastricht 1995 2026 (tableau) | NA | A | 2026-09-29 |
+| 9 | — | INSEE dette publique Maastricht 1995 2026 (tableau) | NA | A | 2026-09-29 |
 | 10 | SRC-0131 | Eurostat comparaison europeenne dette solde depenses recettes fiscales 1995 2025 (tableau) | NA | A | 2026-11-05 |
 | 11 | SRC-0104 | INSEE depenses recettes prelevements obligatoires COFOG 1995 2025 (tableau) | NA | A | 2026-12-03 |
 | 12 | — | INSEE Eurostat charge interets taux 10 ans ecart Allemagne notations 1995 2026 (tableau) | NA | A | 2026-12-08 |
@@ -235,7 +235,7 @@ Dans le dernier tableau, la colonne « variation » est en milliards d'euros (et
 - Fin mars 2027 : première estimation Insee du solde public 2026.
 <<<<< FIN FICHE SRC-0103 · 20-bilans-1995-2026/series/A_STAT_NA_FINANCES_NA_2026-08-28_A_v1_INSEE-deficit-public-solde-primaire-structurel-1995-2025.md >>>>>
 
-<<<<< DÉBUT FICHE SRC-0102 · fichier du corpus : 20-bilans-1995-2026/series/A_STAT_NA_FINANCES_NA_2026-09-29_A_v1_INSEE-dette-publique-Maastricht-1995-2026.md >>>>>
+<<<<< DÉBUT FICHE SRC-0102 · fichier du corpus : 20-bilans-1995-2026/series/A_STAT_NA_FINANCES_NA_2026-09-29_A_v2_INSEE-dette-publique-Maastricht-1995-2026.md >>>>>
 ---
 id: SRC-0102
 strate: A
@@ -250,6 +250,9 @@ fiabilite: A
 date_des_donnees: 2026-09-29
 date_de_collecte: 2026-12-10
 statut: données
+version: 2
+date_de_mise_a_jour: 2026-12-22
+modifications_v2: "22 décembre 2026 : Dette au troisième trimestre 2026 ajoutée ; deux trimestres révisés par l'Insee le 18 décembre 2026."
 ---
 
 # Dette publique au sens de Maastricht — France, 1995–2025 et dernier trimestre publié (T2 2026)
@@ -275,7 +278,7 @@ statut: données
 
 Répartition à la fin juin 2026 (même publication) : État 2 942,1 Md€ ; organismes divers d'administration centrale 69,2 Md€ ; administrations publiques locales 274,9 Md€ ; administrations de sécurité sociale 309,4 Md€. Dette nette : 3 366,8 Md€, soit 111,4 % du PIB.
 
-**Prochaine publication : 18 décembre 2026 à 8 h 45** (dette à la fin du troisième trimestre 2026), date indiquée sur la page de l'Insee. Le chiffre de fin juin sera alors dépassé et pourra être révisé.
+**Mise à jour du 18 décembre 2026.** Dette à la fin du troisième trimestre 2026 : 3 631,2 Md€, soit 119,6 % du PIB (Insee, https://www.insee.fr/fr/statistiques/9203481). L'Insee a révisé le deuxième trimestre à 3 593,8 Md€ et 118,9 % du PIB (dette nette 3 365,1 Md€), et le premier à 117,6 % du PIB. La vérification ci-dessus porte sur les valeurs publiées le 29 septembre.
 
 ## Derniers trimestres publiés
 
@@ -289,8 +292,9 @@ Répartition à la fin juin 2026 (même publication) : État 2 942,1 Md€ ; org
 | 2025-Q2 | 3 417,2 | 115,2 | 3 175,7 |
 | 2025-Q3 | 3 484,1 | 117,0 | 3 237,5 |
 | 2025-Q4 | 3 460,1 | 115,7 | 3 242,8 |
-| 2026-Q1 | 3 535,9 | 117,5 | 3 298,6 |
-| 2026-Q2 | 3 595,5 | 119,0 | 3 366,8 |
+| 2026-Q1 | 3 535,9 | 117,6 | 3 298,6 |
+| 2026-Q2 | 3 593,8 | 118,9 | 3 365,1 |
+| 2026-Q3 | 3 631,2 | 119,6 |  |
 
 Source : Insee, BDM, idbank 010777616, 010777608 et 010777611. Le ratio trimestriel rapporte la dette au PIB des quatre derniers trimestres.
 
@@ -410,7 +414,7 @@ Pour un encours de fin d'année, la variation N→N′ compare le 31 décembre d
 - Fin mars 2027 : première estimation de la dette à fin 2026 (compte provisoire des administrations publiques). La prévision du Gouvernement dans le projet de loi de finances pour 2027 est de 119,3 % fin 2026 (voir SRC-0103) : ce n'est pas une donnée observée.
 - Comparaison européenne (Allemagne, Italie, Espagne, zone euro) non faite ici : table Eurostat `gov_10dd_edpt1`.
 - Détention de la dette par les non-résidents et maturité moyenne : non collectées (Agence France Trésor, https://www.aft.gouv.fr).
-<<<<< FIN FICHE SRC-0102 · 20-bilans-1995-2026/series/A_STAT_NA_FINANCES_NA_2026-09-29_A_v1_INSEE-dette-publique-Maastricht-1995-2026.md >>>>>
+<<<<< FIN FICHE SRC-0102 · 20-bilans-1995-2026/series/A_STAT_NA_FINANCES_NA_2026-09-29_A_v2_INSEE-dette-publique-Maastricht-1995-2026.md >>>>>
 
 <<<<< DÉBUT FICHE SRC-0724 · fichier du corpus : 20-bilans-1995-2026/series/A_STAT_NA_FINANCES_NA_2026-10-30_B_v1_Recueil-Fitch-communiques-2024-2026-AFT-calendrier-notations-13-decembre-2026.md >>>>>
 ---
@@ -1407,7 +1411,7 @@ Pièces ajoutées le 13 décembre 2026 : SRC-0630 (calendrier des notations de l
 | 2025 | -151.592 | -5.1 | 65.7209 | -85.8711 | -2.8709 | -4.6914 | -4.6914 | -2.4941 | -0.3768 | -128.103 | -2.152 | -15.555 | -5.783 |
 <<<<< FIN FICHE SRC-0103 · 20-bilans-1995-2026/series/A_STAT_NA_FINANCES_NA_2026-08-28_A_v1_INSEE-deficit-public-solde-primaire-structurel-1995-2025.csv >>>>>
 
-<<<<< DÉBUT FICHE SRC-0102 · fichier du corpus : 20-bilans-1995-2026/series/A_STAT_NA_FINANCES_NA_2026-09-29_A_v1_INSEE-dette-publique-Maastricht-1995-2026.csv >>>>>
+<<<<< DÉBUT FICHE sans identifiant · fichier du corpus : 20-bilans-1995-2026/series/A_STAT_NA_FINANCES_NA_2026-09-29_A_v1_INSEE-dette-publique-Maastricht-1995-2026.csv >>>>>
 | annee | Dette Maastricht (Md€) | Dette Maastricht (% du PIB) | dont État (Md€) | dont ODAC (Md€) | dont APUL (Md€) | dont ASSO (Md€) | PIB en valeur (Md€) | Contrôle Eurostat (% du PIB) |
 |---|---|---|---|---|---|---|---|---|
 | 1992 | 467.7 | 41.7 | 322.5 | 27.5 | 99.6 | 18.1 | 1121.458 |  |
@@ -1444,7 +1448,7 @@ Pièces ajoutées le 13 décembre 2026 : SRC-0630 (calendrier des notations de l
 | 2023 | 3103.248 | 109.5 | 2516.153 | 73.015 | 248.539 | 265.541 | 2833.826 | 109.5 |
 | 2024 | 3306.097 | 112.6 | 2686.511 | 69.618 | 262.573 | 287.394 | 2935.236 | 112.6 |
 | 2025 | 3460.1 | 115.7 | 2822.7 | 69.0 | 275.7 | 292.6 | 2991.056 | 115.7 |
-<<<<< FIN FICHE SRC-0102 · 20-bilans-1995-2026/series/A_STAT_NA_FINANCES_NA_2026-09-29_A_v1_INSEE-dette-publique-Maastricht-1995-2026.csv >>>>>
+<<<<< FIN FICHE sans identifiant · 20-bilans-1995-2026/series/A_STAT_NA_FINANCES_NA_2026-09-29_A_v1_INSEE-dette-publique-Maastricht-1995-2026.csv >>>>>
 
 <<<<< DÉBUT FICHE SRC-0131 · fichier du corpus : 20-bilans-1995-2026/series/A_STAT_NA_FINANCES_NA_2026-11-05_A_v1_Eurostat-comparaison-europeenne-dette-solde-depenses-recettes-fiscales-1995-2025.csv >>>>>
 | indicateur | table_eurostat | annee | pays | valeur | drapeau |

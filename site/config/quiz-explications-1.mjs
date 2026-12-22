@@ -175,7 +175,7 @@ export const EXPLICATIONS_1 = {
       ["ticket modérateur, franchise", "Des petites sommes que le patient paie lui-même sur certains soins ou médicaments."],
     ],
     aujourdhui: [
-      { texte: "En 2025, les ménages paient eux-mêmes 7,7 % de leurs dépenses de soins, contre 10,3 % en 2010.", preuve: "7,7 % de la consommation de soins" },
+      { texte: "En 2024, les ménages paient eux-mêmes 7,8 % de leurs dépenses de soins, contre 8,5 % en 2019 (Insee).", preuve: "| Reste à charge des ménages | 7,8 % de la consommation de soins | 2024 | 8,5 % en 2019 (Insee)" },
       { texte: "Plus de 95 % des habitants ont une complémentaire santé ; 4 % n'en ont pas.", preuve: "Plus de 95 % de la population a une complémentaire, 4 % n'en ont pas, 13 % chez les chômeurs" },
       { texte: "La loi fixe les principes de la Sécurité sociale, et une loi de financement vote chaque année les dépenses d'assurance maladie.", preuve: "Les principes de la sécurité sociale relèvent de la loi, l'équilibre et l'ONDAM de la loi de financement annuelle" },
     ],
@@ -202,7 +202,7 @@ export const EXPLICATIONS_1 = {
     ],
     aujourdhui: [
       { texte: "Les minima sociaux sont versés sous condition de ressources : le RSA, l'aide aux adultes handicapés et le minimum vieillesse.", preuve: "Minima sociaux : prestations versées sous condition de ressources, dont le revenu de solidarité active (RSA), l'allocation aux adultes handicapés (AAH) et le minimum vieillesse" },
-      { texte: "En 2024, le Conseil constitutionnel a jugé qu'exiger cinq ans de résidence pour certaines aides allait trop loin.", preuve: "Le Conseil constitutionnel a jugé en 2024 qu'exiger cinq ans de résidence pour certaines prestations portait une atteinte disproportionnée aux exigences constitutionnelles" },
+      { texte: "En 2024, le Conseil constitutionnel a jugé qu'exiger cinq ans de résidence, ou trente mois d'activité, pour certaines aides allait trop loin.", preuve: "Le Conseil constitutionnel a jugé en 2024 qu'exiger cinq ans de résidence (ou trente mois d’activité) pour certaines prestations portait une atteinte disproportionnée aux exigences constitutionnelles" },
       { texte: "En 2024, 15,4 % de la population vit sous le seuil de pauvreté.", preuve: "recul de la pauvreté, qui touche 15,4 % de la population en 2024" },
     ],
     a: {

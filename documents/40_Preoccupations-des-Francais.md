@@ -434,7 +434,7 @@ Autres résultats du rapport national France de la vague 104 (SRC-0762, R-170, p
 - Annexes de données (« Data Annex ») des vagues ST97 à ST104 et de l'automne 2026 (ST106, à paraître) sur le même site ; l'annexe de presse de la vague 101 (https://ec.europa.eu/commission/presscorner/api/files/attachment/878597/Annex%20-%20Standard%20EB%20101%20(EN).pdf, lue) ne contient que des infographies, sans tableaux par pays.
 <<<<< FIN FICHE SRC-0301 · 30-themes/D_SOND_NA_TRANSVERSAL_NA_2026-04-05_B_v4_Eurobarometre-France-problemes-les-plus-importants.md >>>>>
 
-<<<<< DÉBUT FICHE SRC-0672 · fichier du corpus : 30-themes/D_SOND_NA_TRANSVERSAL_NA_2026-11-03_B_v1_Recueil-preoccupations-Fractures-francaises-Cevipof-Priorites-francaises.md >>>>>
+<<<<< DÉBUT FICHE SRC-0672 · fichier du corpus : 30-themes/D_SOND_NA_TRANSVERSAL_NA_2026-11-03_B_v2_Recueil-preoccupations-Fractures-francaises-Cevipof-Priorites-francaises.md >>>>>
 ---
 id: SRC-0672
 strate: D
@@ -449,6 +449,9 @@ fiabilite: B
 date_des_donnees: 2026-11-03
 date_de_collecte: 2026-12-12
 statut: extrait
+version: 2
+date_de_mise_a_jour: 2026-12-22
+modifications_v2: "22 décembre 2026 : Environnement en juin 2026 : 23 % ; item sur la dette daté de septembre 2023."
 ---
 
 # Recueil — Préoccupations des Français : Fractures françaises 2022-2026, baromètre de la confiance politique du Cevipof 2026, baromètre « Priorités françaises » 2025-2026
@@ -492,7 +495,7 @@ Ce recueil rassemble trois enquêtes françaises sur les préoccupations. La pre
   - Changements de liste, selon les notes des graphiques : la guerre en Ukraine a remplacé la situation en Europe et dans le monde en septembre 2023 ; jusqu'en novembre 2024, la liste contenait un seul item sur l'avenir du système social (santé, retraites), et ce renvoi est porté devant les items sur la santé, la dette et les retraites ; la guerre au Moyen-Orient est un item nouveau en 2024 (pièce 2 p. 6 ; pièce 3 p. 13).
 - **Réserves** :
   - La vague de 2023 ne figure pas dans les pièces ; SRC-0300 la donne déjà.
-  - Le renvoi sur l'ancien item du système social est aussi porté devant l'item sur la dette et les déficits. Or SRC-0300 relève cet item dès 2023, à 8 %. Les pièces ne permettent pas de trancher.
+  - Le renvoi sur l'ancien item du système social est aussi porté devant l'item sur la dette et les déficits. Or le rapport de septembre 2023 le signale déjà comme « nouvel item », à 8 % : l'item date de 2023 et le renvoi de 2024 ne peut pas en dater la création.
   - Les résultats par proximité partisane, présents sur les mêmes pages, ne sont pas reproduits ici.
   - D'autres questions des rapports touchent aux préoccupations sans être relevées ici : inquiétude face au changement climatique (pièce 2 p. 87 ; pièce 3 p. 92 ; pièce 4 p. 101) et inquiétude face à la situation politique (pièce 3 p. 128 ; pièce 4 p. 142).
   - L'échantillon de 2022 (12 044 personnes) est quatre fois plus grand que celui des vagues suivantes ; le mode de recueil et les quotas sont les mêmes.
@@ -569,13 +572,13 @@ Ce recueil rassemble trois enquêtes françaises sur les préoccupations. La pre
   - Le tableau CSV de la collecte n'indique pas sa source ; ses valeurs sont celles du graphique de la pièce 3 p. 10, vérifiées sur l'image.
   - Les tableaux complets de mars, juin et septembre 2026 et les données brutes du Dataverse manquent. Les valeurs de 2026 sont celles que les notes citent dans leur texte.
   - Budget et dette : la pièce 5 donne une hausse de 13 % à 19 % sur une période dont elle ne date pas le point de départ ; la valeur de 13 % est celle de mars 2026 dans SRC-0300.
-  - Valeurs divergentes entre notes : budget et dette en septembre 2025, 21 % (pièce 1 ligne 6 ; pièce 2 p. 9) contre 20 % (pièce 5 p. 6) ; inflation en décembre 2025, 27 % (pièce 3 p. 2 et p. 10) contre 26 % (pièce 4 p. 4) ; environnement en juin 2026, 17 % (pièce 4 p. 3) contre 23 % (pièce 4 p. 6 ; pièce 5 p. 3 et 8).
+  - Valeurs divergentes entre notes : budget et dette en septembre 2025, 21 % (pièce 1 ligne 6 ; pièce 2 p. 9) contre 20 % (pièce 5 p. 6) ; inflation en décembre 2025, 27 % (pièce 3 p. 2 et p. 10) contre 26 % (pièce 4 p. 4) ; environnement en juin 2026, 23 % (pièce 4 p. 6 ; pièce 5 p. 3 et 8) ; les 17 % de la pièce 4 p. 3 sont très probablement la hausse en points, et non le niveau.
   - Le libellé de la question varie légèrement d'une note à l'autre : problème le plus important pour la France (pièce 2 p. 2) ou problème le plus important auquel le pays est confronté (pièce 2 p. 3 ; pièce 4 p. 13).
   - Retraites et aide aux personnes défavorisées en septembre 2025 : 2,2 % et 2,8 % dans la pièce 2 (p. 11), arrondis à 2 % et 3 % dans le graphique.
 - **Fiches du corpus concernées** : SRC-0300, SRC-0302.
-<<<<< FIN FICHE SRC-0672 · 30-themes/D_SOND_NA_TRANSVERSAL_NA_2026-11-03_B_v1_Recueil-preoccupations-Fractures-francaises-Cevipof-Priorites-francaises.md >>>>>
+<<<<< FIN FICHE SRC-0672 · 30-themes/D_SOND_NA_TRANSVERSAL_NA_2026-11-03_B_v2_Recueil-preoccupations-Fractures-francaises-Cevipof-Priorites-francaises.md >>>>>
 
-<<<<< DÉBUT FICHE SRC-0300 · fichier du corpus : 30-themes/D_SOND_NA_TRANSVERSAL_NA_2026-11-12_B_v5_Tableau-enquetes-preoccupations-2022-2026.md >>>>>
+<<<<< DÉBUT FICHE SRC-0300 · fichier du corpus : 30-themes/D_SOND_NA_TRANSVERSAL_NA_2026-11-12_B_v6_Tableau-enquetes-preoccupations-2022-2026.md >>>>>
 ---
 id: SRC-0300
 titre: Tableau des enquêtes de préoccupations des Français, 2022-2026
@@ -591,18 +594,19 @@ fiabilite: B
 date_des_donnees: 2026-11-12
 date_de_collecte: 2026-12-12
 statut: données
-version: 5
+version: 6
 terrain: voir tableau « Enquêtes » ci-dessous (de sept. 2023 à nov. 2026)
 echantillon: de 1 000 à 3 000 personnes selon l'enquête (2 000 pour L'ObSoCo-Cevipof ; Eurobaromètre : 1 024 entretiens en France)
 methode: listes fermées (2 ou 3 réponses) ou question ouverte recodée ; en ligne ou face à face selon l'enquête
 scenario: NA
 notice: aucune notice de la Commission des sondages consultée (enquêtes d'opinion non électorales)
 sources: voir section Sources
-date_de_mise_a_jour: 2026-12-13
+date_de_mise_a_jour: 2026-12-22
 modifications_v2: "Corrige le libellé de Fractures 2026 : deux enjeux, liste fermée de 14 items, tous chiffrés (et non sept items) (SRC-0672). Eurobaromètre : taille France et dates confirmées (SRC-0671). Refait le tableau Fractures 2022-2026 et le tableau Priorités françaises (sept. 2025 à sept. 2026) ; ajoute les valeurs françaises d'Ipsos What Worries the World 2023-2024 (SRC-0673) et le VRS du SSMSI (SRC-0634)."
 modifications_v3: "Eurobaromètre ST104 : sept valeurs passées de « déduit » à « confirmé » et terrain France du 9 oct. au 3 nov. 2025 ; QA3 France pour 2022-2024 ; Ipsos baromètre politique 2024 (quatre vagues, non What Worries the World) ; baromètre Ademe, vague 26 ; notes 2 et 3 de Priorités françaises (SRC-0762, R-170, R-173, R-266, R-267). CSV jumeau : statuts de ST104 mis à jour."
 modifications_v4: "Valeurs de la France pour novembre 2022 ajoutées à la section 6 (huit sujets, climat à 31 % derrière l'inflation à 43 %, bonne voie 26 % et mauvaise voie 74 %) ; le fichier de novembre 2022 n'est plus signalé comme non déposé (SRC-0784, R-267)."
 modifications_v5: "Fichier .csv jumeau complété (350 à 509 lignes) : lignes du texte absentes du CSV ajoutées (Eurobaromètre QA3 des vagues 97, 99 et 101, baromètre Ipsos 2024, What Worries the World 2022-2024, Ademe vague 26, Fractures 2022-2026, Priorités françaises, SSMSI) ; arbitrage A-04."
+modifications_v6: "22 décembre 2026 : Environnement en juin 2026 : 23 %."
 ---
 
 # Enquêtes sur les préoccupations des Français, 2022-2026
@@ -840,11 +844,11 @@ Toutes lues le 2026-12-11 et 2026-12-12.
 
 ## Contradictions relevées
 
-- Priorités françaises, juin 2026 : la note donne 17 % puis 23 % pour « Environnement, pollution et climat » (premier paragraphe et corps du texte). La note d'octobre 2026 retient 23 % (SRC-0672).
+- Priorités françaises, juin 2026 : la valeur est 23 % pour « Environnement, pollution et climat » (corps de la note et note d'octobre 2026, SRC-0672) ; les 17 % du premier paragraphe sont très probablement la hausse en points.
 - Priorités françaises, budget et dette en septembre 2025 : 21 % (graphique de janvier 2026, note de novembre 2025) ; 20 % dans la note d'octobre 2026 (SRC-0672).
 - Priorités françaises, inflation fin 2025 : 27 % dans la note de janvier 2026 ; 26 % « en décembre » dans celle de juillet 2026. Les deux notes nomment aussi différemment la vague (janvier 2026 ou décembre 2025).
 - Eurobaromètre ST105 : titre de projet « Autumn 2026 » contre couverture « March - April 2026 ».
-<<<<< FIN FICHE SRC-0300 · 30-themes/D_SOND_NA_TRANSVERSAL_NA_2026-11-12_B_v5_Tableau-enquetes-preoccupations-2022-2026.md >>>>>
+<<<<< FIN FICHE SRC-0300 · 30-themes/D_SOND_NA_TRANSVERSAL_NA_2026-11-12_B_v6_Tableau-enquetes-preoccupations-2022-2026.md >>>>>
 
 <<<<< DÉBUT FICHE SRC-0762 · fichier du corpus : 30-themes/D_SOND_NA_TRANSVERSAL_NA_2026-12-13_B_v2_Recueil-preoccupations-Eurobarometre-ADEME-Priorites-francaises-Ipsos-complements.md >>>>>
 ---

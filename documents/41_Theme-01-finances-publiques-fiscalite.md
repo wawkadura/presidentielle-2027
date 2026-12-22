@@ -9,7 +9,7 @@
 | 1 | SRC-0311 | Fiche thématique 01 — Finances publiques et fiscalité | NA | B | 2026-12-12 |
 | 2 | SRC-0674 | Recueil — Thème 01 — Cour des comptes (novembre 2026) et dépenses fiscales | NA | A | 2026-11-04 |
 
-<<<<< DÉBUT FICHE SRC-0311 · fichier du corpus : 30-themes/A_FICHE_NA_FINANCES_NA_2026-12-12_B_v5_Fiche-thematique-01-finances-publiques-fiscalite.md >>>>>
+<<<<< DÉBUT FICHE SRC-0311 · fichier du corpus : 30-themes/A_FICHE_NA_FINANCES_NA_2026-12-12_B_v6_Fiche-thematique-01-finances-publiques-fiscalite.md >>>>>
 ---
 id: SRC-0311
 titre: "Fiche thématique 01 — Finances publiques et fiscalité"
@@ -24,15 +24,16 @@ auteur_ou_institution: "Projet présidentielle 2027 (synthèse)"
 date_des_donnees: "1995 à 2026 (dernier point : fin du deuxième trimestre 2026 pour la dette)"
 date_de_collecte: 2026-12-12
 fiabilite: B
-version: 5
+version: 6
 statut: synthèse du projet
 sources_utilisees: [SRC-0001, SRC-0003, SRC-0004, SRC-0020, SRC-0040, SRC-0043, SRC-0044, SRC-0102, SRC-0103, SRC-0104, SRC-0105, SRC-0131, SRC-0150, SRC-0151, SRC-0152, SRC-0153, SRC-0154, SRC-0300, SRC-0302, SRC-0430, SRC-0431, SRC-0432, SRC-0433, SRC-0434, SRC-0440, SRC-0605, SRC-0620, SRC-0630, SRC-0661, SRC-0674, SRC-0704, SRC-0792, SRC-0793, SRC-0794, SRC-0795, SRC-0796, SRC-0797, SRC-0798, SRC-0799, SRC-0800, SRC-0801, SRC-0802, SRC-0803, SRC-0804, SRC-0805]
 confiance: "élevée pour les chiffres de comptabilité nationale ; moyenne pour les positions des personnes suivies (plusieurs sources secondaires) ; faible pour les chiffrages annoncés par les candidats (non évalués par un organisme indépendant)"
-date_de_mise_a_jour: 2026-12-21
+date_de_mise_a_jour: 2026-12-22
 modifications_v2: "Modifications v2 : compétence présidentielle de la section 2 sourcée à la méthodologie du projet (tableau des thèmes) au lieu de SRC-0302 ; ligne Lisnard de la section 7 reprise du dossier SRC-0433 (programme en ligne de Nouvelle Énergie, non daté, lu le 12 décembre 2026) ; SRC-0433 ajouté aux sources ; site de Nouvelle Énergie marqué sans objet dans « À récupérer à la main »."
 modifications_v3: "Retailleau : 197 Md€ est un niveau annuel atteint en 2032, non un cumul sur cinq ans ; 56 Md€ sont des économies de fonctionnement, 51 Md€ des allègements (SRC-0704). Notations sourcées à l'Agence France Trésor (SRC-0630). Ajoute les dépenses fiscales, la recommandation européenne et les évaluations de France Stratégie (SRC-0605, SRC-0661, SRC-0674)."
 modifications_v4: "Ligne d'Édouard Philippe de la section 7 reprise du livret du volume 1 lu dans SRC-0792 (règle d'or, déficit et postes), à la place du site de campagne et de la presse."
 modifications_v5: "« Qui la défend » (section 6) refait pour chaque option à partir de la matrice des positions version 6 (SRC-0440) et des relevés de programmes SRC-0793 à SRC-0805 : une personne n'est nommée que si sa position relevée dit ce que dit l'option (phrase de la matrice ou ligne de son relevé de programme) ; un texte du parti seul est signalé à part et ne fait pas de la personne un défenseur de l'option (choix D-22 et D-23). Tableau de la section 7 refait pour les douze personnes, avec la provenance de chaque position."
+modifications_v6: "22 décembre 2026 : Dernier point de la dette : troisième trimestre 2026. Rubriques « Qui la défend » refaites avec la même recherche pour les douze : personnes ajoutées quand un texte de leur campagne propose l'option, mentions sans rapport retirées. Postes publics de David Lisnard : les trois chiffres de la presse sont expliqués. Attal : période des 8 Md€. Fiche 01, Le Pen : « environ » 30 Md€ de baisses d'impôts. Ligne Villepin : date de lecture alignée sur le recueil (20 décembre 2026) ; niches « fiscales et sociales ». Matrice citée en version 7 ; lacune Villepin périmée remplacée par la comparaison du 22 décembre (SRC-0803). Attal : une page du site est datée du 5 mars 2025. Zemmour : mention non retrouvée retirée. Programmes non publiés : formulation datée. Note sur une adresse abandonnée retirée. Titre de la rubrique des documents manquants reformulé. Mentions de copies de travail reformulées pour le lecteur. Marine Le Pen : statut « déclaration », des textes de son site de campagne étant lus. Article 11 : la condition d'une proposition du Gouvernement ou des assemblées est ajoutée."
 ---
 
 # Fiche thématique 01 — Finances publiques et fiscalité
@@ -65,7 +66,7 @@ Le financement des retraites et de l'assurance maladie, le pouvoir d'achat, la p
 
 | Acteur | Ce qu'il décide | Outil | Délai indicatif | Renvoi |
 |---|---|---|---|---|
-| Président seul | Ni un impôt ni une dépense ; il nomme le Premier ministre, peut dissoudre, peut soumettre certains projets au référendum | Articles 8, 11, 12 | Immédiat pour l'acte, sans effet budgétaire direct | SRC-0001, SRC-0004 |
+| Président seul | Ni un impôt ni une dépense ; il nomme le Premier ministre, peut dissoudre, peut soumettre certains projets au référendum, sur proposition du Gouvernement ou des assemblées | Articles 8, 11, 12 | Immédiat pour l'acte, sans effet budgétaire direct | SRC-0001, SRC-0004 |
 | Gouvernement et Parlement | Assiette et taux des impôts, budget de l'État et de la sécurité sociale, lois de programmation | Article 34, lois de finances, article 47, article 40 | Projet déposé au plus tard le premier mardi d'octobre ; 70 jours d'examen ; une mesure fiscale attend la loi de finances d'automne ou une loi rectificative | SRC-0020, SRC-0043 |
 | Union européenne | Seuils de 3 % de déficit et de 60 % de dette, trajectoire de dépenses nettes, procédure pour déficit excessif ; politique monétaire (zone euro) | Traités, recommandations du Conseil | Projet de budget transmis avant le 15 octobre, avis avant le 30 novembre | SRC-0003, SRC-0040, SRC-0043 |
 | Collectivités locales | Leurs budgets, dans le cadre fixé par la loi | Article 72 | Annuel | SRC-0020 |
@@ -81,7 +82,7 @@ La compétence présidentielle est indirecte sur ce thème (méthodologie du pro
 | Indicateur | Dernière valeur | Date | Tendance depuis 1995 | Comparaison européenne | Source |
 |---|---|---|---|---|---|
 | Dette publique | 115,7 % du PIB (3 460,1 Md€, provisoire) | fin 2025 | 57,8 % en 1995 ; 98,8 % en 2017 ; 114,9 % en 2020 | Allemagne 62,8 ; Italie 136,7 ; zone euro 87,7 | SRC-0102, SRC-0131 |
-| Dette, dernier point trimestriel | 119,0 % (3 595,5 Md€) | fin juin 2026 | En hausse depuis fin 2023 | Non disponible au même trimestre | SRC-0102 |
+| Dette, dernier point trimestriel | 119,6 % (3 631,2 Md€) | fin septembre 2026 | En hausse depuis fin 2023 | Non disponible au même trimestre | SRC-0102 |
 | Solde public | −5,1 % du PIB (−151,6 Md€) | 2025 | −5,1 % en 1995 ; −2,4 % en 2019 ; −5,8 % en 2024 | Allemagne −2,9 ; Italie −3,1 ; zone euro −3,0 | SRC-0103, SRC-0131 |
 | Solde par sous-secteur | État −128,1 Md€ ; collectivités −15,6 ; sécurité sociale −5,8 | 2025 | Série non résumée ici | Non comparé | SRC-0103 |
 | Solde structurel (Commission) | −4,7 % du PIB potentiel | 2025 | −4,2 % en 2012 ; −3,1 % en 2017 (série depuis 2010) | Non relevé | SRC-0103 |
@@ -163,7 +164,7 @@ Les cinq options sont présentées dans un ordre sans signification. Elles se co
 ### Option C — Baisser les prélèvements obligatoires
 
 - **Ce que c'est** : réduire les impôts de production, les cotisations ou les droits de succession pour soutenir l'activité et le revenu.
-- **Qui la défend** : Nicolas Dupont-Aignan (« baisser les taxes », suppression de tout droit de succession sur la résidence principale, SRC-0795) ; Marine Le Pen (30 Md€ de baisses d'impôts, SRC-0797) ; David Lisnard (CSG sur le travail ramenée de 9,2 % à 6,2 %, ou à 6,6 % selon la date, SRC-0798) ; Édouard Philippe (baisse de 50 Md€ des impôts de production, financée par 50 Md€ d'aides publiques en moins, SRC-0800) ; Bruno Retailleau (51 Md€ rendus aux ménages et aux entreprises, report des droits de mutation sur la transmission d'entreprises tant que l'activité continue, SRC-0801) ; Dominique de Villepin (suppression des impôts de production, SRC-0803) ; Éric Zemmour (suppression de la CSG, des droits de succession et de l'impôt sur la fortune, 40 centimes de taxes en moins sur les carburants, SRC-0804).
+- **Qui la défend** : Gabriel Attal (suppression de la CSG sur les 3 000 premiers euros bruts de chaque salaire, environ 40 Md€, et poursuite de la baisse des impôts de production, SRC-0794) ; Nicolas Dupont-Aignan (« baisser les taxes », suppression de tout droit de succession sur la résidence principale, SRC-0795) ; Raphaël Glucksmann (CSG rendue progressive, avec une baisse pour les salaires jusqu'à 4 000 € net par mois, SRC-0796) ; Marine Le Pen (environ 30 Md€ de baisses d'impôts, SRC-0797) ; David Lisnard (CSG sur le travail ramenée de 9,2 % à 6,2 %, ou à 6,6 % selon la date, SRC-0798) ; Édouard Philippe (baisse de 50 Md€ des impôts de production, financée par 50 Md€ d'aides publiques en moins, SRC-0800) ; Bruno Retailleau (51 Md€ rendus aux ménages et aux entreprises, report des droits de mutation sur la transmission d'entreprises tant que l'activité continue, SRC-0801) ; Dominique de Villepin (suppression des impôts de production, SRC-0803) ; Éric Zemmour (suppression de la CSG, des droits de succession et de l'impôt sur la fortune, 40 centimes de taxes en moins sur les carburants, SRC-0804).
 - **Arguments pour** : les impôts et cotisations atteignent 46,0 % du PIB contre 41,3 % en zone euro, définition Eurostat (SRC-0131).
 - **Objections** : avec un déficit de 5,1 %, une baisse non financée accroît la dette ; le Haut Conseil juge le déficit presque entièrement structurel ([H1]).
 - **Évaluations publiées** : France Stratégie (octobre 2023) : les dividendes déclarés par les ménages sont passés de 14 Md€ (2013-2017) à environ 23 Md€ (2018-2020) ; le coût du remplacement de l'ISF serait probablement supérieur à 4 Md€ en 2022 (estimation : 4,5 Md€) ; aucun impact du prélèvement forfaitaire unique n'a été détecté sur l'investissement et les salaires des entreprises les plus exposées (SRC-0605 ; [H5]).
@@ -181,7 +182,7 @@ Les cinq options sont présentées dans un ordre sans signification. Elles se co
 ### Option E — Réduire les niches fiscales et sociales et lutter contre la fraude
 
 - **Ce que c'est** : supprimer ou plafonner des dérogations, revoir les allègements de cotisations, renforcer le recouvrement.
-- **Qui la défend** : Bruno Retailleau (lutte contre la fraude fiscale et aux aides publiques, 5 Md€ attendus, SRC-0801) ; Dominique de Villepin (abolition des niches fiscales, environ 175 Md€ par an éteintes en cinq ans, et fraude +2,5 Md€, SRC-0803) ; Fabien Roussel (lutte contre la fraude fiscale, sans chiffre, SRC-0802) ; la Cour des comptes ([H2]).
+- **Qui la défend** : Gabriel Attal (lutte contre les fraudes sociales et fiscales, 8 Md€ cumulés sur 2029-2032, SRC-0794) ; Raphaël Glucksmann (fin des exonérations fiscales sur le carburant des vols intérieurs, pacte Dutreil rendu dégressif, SRC-0796) ; Jean-Luc Mélenchon (suppression des niches fiscales injustes, inefficaces ou nuisibles, moyens massifs pour le contrôle fiscal, SRC-0799) ; Bruno Retailleau (lutte contre la fraude fiscale et aux aides publiques, 5 Md€ attendus, SRC-0801) ; Dominique de Villepin (abolition des niches fiscales et sociales, environ 175 Md€ par an éteintes en cinq ans, et fraude +2,5 Md€, SRC-0803) ; Fabien Roussel (lutte contre la fraude fiscale, sans chiffre, SRC-0802) ; la Cour des comptes ([H2]).
 - **Arguments pour** : la mesure élargit l'assiette sans relever les taux ; près du tiers du montant des mesures de la Cour, et six de ses 18 mesures, portent sur ces dérogations (SRC-0674).
 - **Objections** : réduire une niche revient à augmenter un prélèvement, ce que la Cour écrit elle-même ; chaque dispositif a ses bénéficiaires.
 - **Évaluations publiées** : la Cour chiffre le relèvement de 10 % à 13 % du taux intermédiaire de TVA à 4,3 Md€ et la maîtrise des allègements sociaux à 3,5 Md€ ([H2]). Le Haut Conseil a qualifié d'optimiste un rendement de 1,5 Md€ attendu de la lutte contre la fraude ([H1]).
@@ -189,21 +190,21 @@ Les cinq options sont présentées dans un ordre sans signification. Elles se co
 
 ## 7. Positions des personnes suivies
 
-État au 21 décembre 2026, tiré de la matrice des positions (SRC-0440, version 6), elle-même tirée des relevés de programmes faits à la source les 20 et 21 décembre 2026 (SRC-0793 à SRC-0805). Le tableau donne la mesure mise en avant par chaque personne ; la position complète est dans la matrice et dans le dossier de la personne. Il ne déduit rien de l'étiquette partisane. Les chiffrages sont ceux des intéressés. « Texte du parti » : le texte est publié par le parti, ce n'est pas un engagement du candidat.
+État au 21 décembre 2026, tiré de la matrice des positions (SRC-0440, version 7), elle-même tirée des relevés de programmes faits à la source les 20 et 21 décembre 2026 (SRC-0793 à SRC-0805). Le tableau donne la mesure mise en avant par chaque personne ; la position complète est dans la matrice et dans le dossier de la personne. Il ne déduit rien de l'étiquette partisane. Les chiffrages sont ceux des intéressés. « Texte du parti » : le texte est publié par le parti, ce n'est pas un engagement du candidat.
 
 | Personne | Mesure mise en avant | D'où on la connaît | Source | Date |
 |---|---|---|---|---|
 | Nathalie Arthaud | Rendre publics les comptes des grandes entreprises, des banques et des fortunes privées | déclaration publique | SRC-0793 | 2026-11-03 ; 2026-06-26 ; 2026-09-26 |
-| Gabriel Attal | Double règle d'or inscrite dans la Constitution | programme publié | SRC-0794 ; SRC-0805 ; SRC-0430 | 2026-12-02 (livret) ; pages du site publiées du 2026-05-23 au 2026-12-02 |
+| Gabriel Attal | Double règle d'or inscrite dans la Constitution | programme publié | SRC-0794 ; SRC-0805 ; SRC-0430 | 2026-12-02 (livret) ; pages du site publiées du 2026-05-23 au 2026-12-02, sauf une datée du 2025-03-05 |
 | Nicolas Dupont-Aignan | Projet d'assainissement des comptes publics et baisse des taxes | déclaration publique | SRC-0795 | 2026-09-19 ; 2026-11-19 ; 2026-12-15 (page du parti) |
 | Raphaël Glucksmann | Contribution exceptionnelle de 50 Md€ sur les plus hauts patrimoines, une seule année | programme publié | SRC-0796 ; SRC-0694 ; SRC-0431 | 2026-11-09 ; 2026-08-27 |
-| Marine Le Pen | Règle d'or inscrite dans la Constitution par référendum | presse seule | SRC-0797 ; SRC-0432 | 2026-10-06 |
+| Marine Le Pen | Règle d'or inscrite dans la Constitution par référendum | déclaration publique | SRC-0797 ; SRC-0432 | 2026-10-06 |
 | David Lisnard | 80 Md€ d'économies dès la première année | déclaration publique | SRC-0798 ; SRC-0433 | 2026-12-13 ; 2026-12-10 ; 2026-07-03 |
 | Jean-Luc Mélenchon | Impôt sur le revenu à 14 tranches et ISF rétabli | programme publié | SRC-0799, SRC-0434 | édition 2027 (parue le 2026-11-06) ; 2026-10 (document budgétaire) |
 | Édouard Philippe | Règle d'or budgétaire adoptée par référendum | programme publié | SRC-0800 ; SRC-0792 | 2026-11-16 (PDF du livret) ; 2026-11-18 (site) |
 | Bruno Retailleau | Plan de 197 Md€ d'économies en 2032 et règle d'or soumise à référendum | programme publié | SRC-0801 | 2026-10-15 ; 2026-11-12 |
 | Fabien Roussel | Fonds public de 500 Md€ sur cinq ans pour l'industrie | programme publié | SRC-0802 ; SRC-0437 | non daté (lu le 2026-12-21) ; 2026-12-01 |
-| Dominique de Villepin | Règle pluriannuelle de déficit par loi organique ; déficit sous 3 % en 2031 | programme publié | SRC-0803 ; SRC-0438 | non daté (lu le 2026-12-21) ; chronique du 2026-08-28 |
+| Dominique de Villepin | Règle pluriannuelle de déficit par loi organique ; déficit sous 3 % en 2031 | programme publié | SRC-0803 ; SRC-0438 | non daté (lu le 2026-12-20) ; chronique du 2026-08-28 |
 | Éric Zemmour | Suppression de la CSG | programme publié | SRC-0804 ; SRC-0439 | non daté (lu le 2026-12-21) ; 2026-11-12 |
 
 ## 8. Questions à se poser pour comparer des propositions
@@ -236,7 +237,7 @@ Les cinq options sont présentées dans un ordre sans signification. Elles se co
 
 Corpus : SRC-0001, SRC-0003, SRC-0004, SRC-0020, SRC-0040, SRC-0043, SRC-0044 (socle) ; SRC-0102 (dette), SRC-0103 (solde), SRC-0104 (dépenses et prélèvements), SRC-0105 (charge d'intérêts et taux), SRC-0131 (Eurostat), SRC-0150 (tableau de bord) ; SRC-0151 à SRC-0154 (bilans, section 4) ; SRC-0300, SRC-0302 (préoccupations) ; SRC-0430, SRC-0431, SRC-0432, SRC-0433, SRC-0434 (dossiers de personnes) ; SRC-0605 (France Stratégie, fiscalité du capital), SRC-0620 (site de Nouvelle Énergie), SRC-0630 (calendrier des notations), SRC-0661 (recommandation du Conseil et avis de la Commission), SRC-0674 (Cour des comptes, dépenses fiscales et rétablissement des finances publiques), SRC-0704 (plan de Bruno Retailleau).
 
-Relevés de programmes faits à la source les 20 et 21 décembre 2026, utilisés pour « Qui la défend » (section 6) et pour la section 7 : SRC-0793 à SRC-0805 ; matrice des positions, version 6 (SRC-0440). Les renvois [H…] ci-dessous qui visaient d'anciennes pages de campagne ne sont plus cités dans la section 6.
+Relevés de programmes faits à la source les 20 et 21 décembre 2026, utilisés pour « Qui la défend » (section 6) et pour la section 7 : SRC-0793 à SRC-0805 ; matrice des positions, version 7 (SRC-0440). Les renvois [H…] ci-dessous qui visaient d'anciennes pages de campagne ne sont plus cités dans la section 6.
 
 Hors corpus, lues le 12 décembre 2026 sauf mention :
 
@@ -251,8 +252,8 @@ Hors corpus, lues le 12 décembre 2026 sauf mention :
 - [H9] AFP reprise par La Gazette France, David Lisnard sur France 2, 10 décembre 2026. https://www.lagazettefrance.fr/article/presidentielle-lisnard-se-pose-en-meilleur-antidote-contre-les-extremes
 - [H10] franceinfo, Éric Zemmour sur l'emploi public, 12 novembre 2026. https://www.franceinfo.fr/elections/presidentielle/presidentielle-eric-zemmour-souhaite-supprimer-800-000-postes-dans-la-fonction-publique_8279303.html
 - [H12] « L'Avenir en commun », édition 2027. https://melenchon2027.fr/programme/livre/
-- [H13] Site de campagne d'Édouard Philippe, page « comptes publics », copie locale du 12 décembre 2026 faite par un autre agent du projet. https://www.edouardphilippe.fr/programme/comptes-publics
-- [H14] Site de campagne de Fabien Roussel, « En 20 mesures », copie locale du 12 décembre 2026. https://www.fabienroussel2027.fr/pages/1rwsiNi7SAI0XvTGq0MO4N/nos-propositions
+- [H13] Site de campagne d'Édouard Philippe, page « comptes publics », copie enregistrée le 12 décembre 2026. https://www.edouardphilippe.fr/programme/comptes-publics
+- [H14] Site de campagne de Fabien Roussel, « En 20 mesures », copie enregistrée le 12 décembre 2026. https://www.fabienroussel2027.fr/pages/1rwsiNi7SAI0XvTGq0MO4N/nos-propositions
 - [H15] Dominique de Villepin, « Réussir à nouveau », 258 propositions. https://lafrancehumaniste.fr/programme/reussir-a-nouveau/
 - [H16] franceinfo, séquences de « L'Heure de vérité » avec David Lisnard, 10 décembre 2026. https://www.franceinfo.fr/elections/je-suis-le-meilleur-antidote-a-tous-les-extremes-les-sequences-a-retenir-du-passage-de-david-lisnard-dans-l-heure-de-verite-sur-france-2_8324166.html
 
@@ -262,20 +263,19 @@ Le programme en ligne de Gabriel Attal (https://attalpresident.fr/programme) est
 
 - **Chiffrages des candidats** : aucun n'est évalué par un organisme indépendant relevé ; ils sont rapportés tels qu'annoncés.
 - **Retailleau** : l'écart est levé par les fiches de presse : 51 Md€ d'allègements financés par des économies (65 avec les 14 Md€ dits autofinancés) ; 56 Md€ d'économies sur le fonctionnement de l'État (SRC-0704).
-- **Lisnard** : le nombre de postes publics supprimés varie selon les sources de presse (400 000, 450 000 ou 500 000) ; non confirmé, non repris au tableau.
-- **Zemmour** : un plan de « 200 milliards par an » figure sur la page d'une fédération départementale de son parti datée d'octobre 2025, un autre chiffre dans un seul média ; non confirmé.
-- **Villepin** : les propositions ont été lues par un outil qui reformule ; le libellé exact reste à recopier.
+- **Lisnard** : 450 000 postes publics en moins sur cinq ans (10 et 13 décembre 2026) ; 400 000 à 450 000 le 22 novembre ; les 500 000 de la presse sont les départs annuels à ne plus remplacer, et non des postes supprimés.
+- **Zemmour** : un plan de « 200 milliards par an », attribué à la page d'une fédération départementale de son parti datée d'octobre 2025, n'a pas été retrouvé à la source (SRC-0450).
+- **Villepin** : les 258 propositions ont été comparées au texte officiel le 22 décembre 2026 par un outil d'intelligence artificielle, sans second relecteur humain ; 256 concordent, 2 ont été précisées (SRC-0803).
 - **Comparaison européenne de la charge d'intérêts** : non relevée à la source. **Détail de la recommandation européenne** : texte officiel non lu ; la note du Conseil du 17 janvier 2025 (en anglais, SRC-0661) et la lecture de la Cour (SRC-0674) sont lues.
 - **Rapport France Stratégie** : le rapport complet (316 pages, version française) et l'avis sont versés au corpus (SRC-0605) ; seul l'avis y est résumé.
 - **Notations** : historique avant 2024 non documenté.
 - **Numérotation des thèmes** : celle de SRC-0302 est suivie ici ; la méthodologie du projet en utilise une autre.
 
-### À récupérer à la main
+### Documents non obtenus ou non publiés
 
-- Site de David Lisnard (nom de domaine introuvable) : https://www.nouvelle-energie.fr/ — sans objet depuis la v2 : le site officiel du parti, https://www.unenouvelleenergie.fr/, a été consulté le 12 décembre 2026 et versé au corpus (SRC-0620).
 - Recommandation du Conseil du 21 janvier 2025 (texte officiel, version publiée au Journal officiel de l'Union et version française ; le corpus a la note du Conseil du 17 janvier 2025, en anglais, SRC-0661).
-- Programme de Marine Le Pen et d'Éric Zemmour dès leur publication.
-<<<<< FIN FICHE SRC-0311 · 30-themes/A_FICHE_NA_FINANCES_NA_2026-12-12_B_v5_Fiche-thematique-01-finances-publiques-fiscalite.md >>>>>
+- Programme de Marine Le Pen et d'Éric Zemmour : non publiés au 21 décembre 2026.
+<<<<< FIN FICHE SRC-0311 · 30-themes/A_FICHE_NA_FINANCES_NA_2026-12-12_B_v6_Fiche-thematique-01-finances-publiques-fiscalite.md >>>>>
 
 <<<<< DÉBUT FICHE SRC-0674 · fichier du corpus : 30-themes/A_INST_NA_FINANCES_NA_2026-11-04_A_v1_Recueil-theme-01-Cour-des-comptes-2026-et-depenses-fiscales.md >>>>>
 ---

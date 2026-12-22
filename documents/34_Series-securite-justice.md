@@ -113,9 +113,9 @@ Cette fiche dit, pour chaque indicateur des séries SRC-0190 à SRC-0194, ce qu'
 ## Sources
 
 1. SRC-0190 — `A_STAT_NA_SECURITE_NA_2026-12-08_A_v2_SSMSI-delinquance-enregistree-etat-4001-homicides-violences-vols-cambriolages-escroqueries-stupefiants-1996-2025.md`
-2. SRC-0191 — `A_STAT_NA_SECURITE_NA_2026-11-18_A_v2_Insee-SSMSI-victimation-enquetes-CVS-VRS-victimes-declarees-taux-de-plainte-2006-2023.md`
-3. SRC-0192 — `A_STAT_NA_SECURITE_NA_2026-11-18_A_v3_Justice-Cour-des-comptes-Eurostat-forces-de-securite-justice-detenus-budgets-effectifs-condamnations-1995-2026.md`
-4. SRC-0193 — `A_STAT_NA_IMMIGRATION_NA_2026-11-26_A_v3_Insee-DGEF-Eurostat-immigration-sejour-premiers-titres-immigres-etrangers-acquisitions-nationalite-1995-2025.md`
+2. SRC-0191 — `A_STAT_NA_SECURITE_NA_2026-11-18_A_v3_Insee-SSMSI-victimation-enquetes-CVS-VRS-victimes-declarees-taux-de-plainte-2006-2023.md`
+3. SRC-0192 — `A_STAT_NA_SECURITE_NA_2026-11-18_A_v4_Justice-Cour-des-comptes-Eurostat-forces-de-securite-justice-detenus-budgets-effectifs-condamnations-1995-2026.md`
+4. SRC-0193 — `A_STAT_NA_IMMIGRATION_NA_2026-11-26_A_v4_Insee-DGEF-Eurostat-immigration-sejour-premiers-titres-immigres-etrangers-acquisitions-nationalite-1995-2025.md`
 5. SRC-0194 — `A_STAT_NA_IMMIGRATION_NA_2026-12-08_A_v2_Ofpra-DGEF-Eurostat-asile-eloignement-demandes-protection-OQTF-eloignements-1995-2025.md`
 6. SRC-0111 (démographie, solde migratoire) — `A_STAT_NA_BILAN_NA_2026-10-30_A_v1_INSEE-demographie-population-naissances-deces-fecondite-esperance-de-vie-1995-2026.md`
 
@@ -635,7 +635,7 @@ Ce recueil complète SRC-0635 (Cour des comptes, Références statistiques Justi
 - **Fiches du corpus concernées** : SRC-0192 (tableaux A et D, rupture « Deux valeurs au 1er janvier 2026 ») ; SRC-0150 (ligne « détenus ») ; SRC-0635.
 <<<<< FIN FICHE SRC-0722 · 20-bilans-1995-2026/series/A_STAT_NA_SECURITE_NA_2026-11-01_A_v2_Recueil-RAP-PLR-missions-Securites-Justice-2014-2025-DAP-SSER-detenus-condamnations-2026.md >>>>>
 
-<<<<< DÉBUT FICHE SRC-0191 · fichier du corpus : 20-bilans-1995-2026/series/A_STAT_NA_SECURITE_NA_2026-11-18_A_v2_Insee-SSMSI-victimation-enquetes-CVS-VRS-victimes-declarees-taux-de-plainte-2006-2023.md >>>>>
+<<<<< DÉBUT FICHE SRC-0191 · fichier du corpus : 20-bilans-1995-2026/series/A_STAT_NA_SECURITE_NA_2026-11-18_A_v3_Insee-SSMSI-victimation-enquetes-CVS-VRS-victimes-declarees-taux-de-plainte-2006-2023.md >>>>>
 ---
 id: SRC-0191
 strate: A
@@ -650,9 +650,10 @@ fiabilite: A
 date_des_donnees: 2026-11-18
 date_de_collecte: 2026-12-11
 statut: données
-version: 2
-date_de_mise_a_jour: 2026-12-13
+version: 3
+date_de_mise_a_jour: 2026-12-22
 modifications_v2: "Ligne VRS corrigée (avec ou sans effraction : 2,9 % ; avec effraction seule : 1,9 %), écart 2,9 % / 1,8 % expliqué, série raccordée CVS-VRS 2006-2024 (SRC-0634)."
+modifications_v3: "22 décembre 2026 : Taux de plainte pour les violences : changement de méthode du service statistique signalé."
 ---
 
 # Victimation déclarée dans les enquêtes — France, faits de 2006 à 2023
@@ -799,6 +800,7 @@ Sentiment d'insécurité, VRS 2024 : 22 % des 18 ans ou plus dans leur quartier 
 
 - Les enquêtes ne couvrent ni les personnes vivant hors logement ordinaire, ni les mineurs de moins de 14 ans (CVS) ou de 18 ans (VRS), ni les entreprises, ni les homicides.
 - Un taux de plainte se lit par type d'atteinte : il va de 3 % (violences sexuelles, VRS) à 46 % (vols avec effraction, VRS). Une variation du nombre de faits enregistrés (SRC-0190) peut venir d'une variation du taux de plainte.
+- Le service statistique du ministère de l'Intérieur a changé sa méthode d'estimation des taux de plainte : pour une même atteinte, l'ancienne méthode donnait 42 % puis 41 % (faits de 2022 et de 2023), la nouvelle donne 47 % puis 46 %. Ne pas comparer un taux publié avant ce changement avec un taux publié après.
 - Aucune moyenne par mandat n'est calculée : la série commence aux faits de 2006 et change d'enquête après 2020.
 
 ## Sources
@@ -815,9 +817,9 @@ Sentiment d'insécurité, VRS 2024 : 22 % des 18 ans ou plus dans leur quartier 
 - **Taux de plainte CVS pour les violences sexuelles et les violences au sein du ménage** : non lus.
 - **Faits antérieurs à 2006** : hors du champ de CVS. Des enquêtes de l'Insee antérieures comportaient des questions de victimation ; elles n'ont pas été lues (à chercher sur insee.fr, sources « conditions de vie des ménages »).
 - Les proportions du tableau B sont celles du cube (`PROP_ENSEMBLE`) ; les nombres du tableau A sont ceux de la base chronologique, arrondis au millier. Exemple de concordance : faits de 2006, cambriolages, 419 300 ménages dans le cube, 419 000 dans la base.
-<<<<< FIN FICHE SRC-0191 · 20-bilans-1995-2026/series/A_STAT_NA_SECURITE_NA_2026-11-18_A_v2_Insee-SSMSI-victimation-enquetes-CVS-VRS-victimes-declarees-taux-de-plainte-2006-2023.md >>>>>
+<<<<< FIN FICHE SRC-0191 · 20-bilans-1995-2026/series/A_STAT_NA_SECURITE_NA_2026-11-18_A_v3_Insee-SSMSI-victimation-enquetes-CVS-VRS-victimes-declarees-taux-de-plainte-2006-2023.md >>>>>
 
-<<<<< DÉBUT FICHE SRC-0192 · fichier du corpus : 20-bilans-1995-2026/series/A_STAT_NA_SECURITE_NA_2026-11-18_A_v3_Justice-Cour-des-comptes-Eurostat-forces-de-securite-justice-detenus-budgets-effectifs-condamnations-1995-2026.md >>>>>
+<<<<< DÉBUT FICHE SRC-0192 · fichier du corpus : 20-bilans-1995-2026/series/A_STAT_NA_SECURITE_NA_2026-11-18_A_v4_Justice-Cour-des-comptes-Eurostat-forces-de-securite-justice-detenus-budgets-effectifs-condamnations-1995-2026.md >>>>>
 ---
 id: SRC-0192
 strate: A
@@ -832,10 +834,11 @@ fiabilite: A
 date_des_donnees: 2026-11-18
 date_de_collecte: 2026-12-11
 statut: données
-version: 3
-date_de_mise_a_jour: 2026-12-13
+version: 4
+date_de_mise_a_jour: 2026-12-22
 modifications_v2: "Crédits et effectifs des missions Sécurités et Justice pour 2014, 2015, 2017 et 2025 (SRC-0722) ; origine des deux valeurs de détenus documentée, écart non expliqué ; repères de 2002 à 2006 (annuaire 2008)."
 modifications_v3: "Ajoute, d'après la version PDF de la publication de la direction de l'administration pénitentiaire (SRC-0780, R-144) : milieu ouvert et total des personnes sous main de justice, prévenus et condamnés, aménagements de peine 2026 et taux pour 100 000 habitants ; deux écarts internes de la source enregistrés sans être corrigés ; écart 86 140 / 84 741 mieux documenté, règle toujours non écrite."
+modifications_v4: "22 décembre 2026 : Écart entre les deux comptes de détenus expliqué : l'un comprend les collectivités d'outre-mer, l'autre non."
 ---
 
 # Forces de sécurité et justice : détenus, dépenses, effectifs, condamnations — France, 1995–2026
@@ -1014,8 +1017,8 @@ Les « condamnés-prévenus » (condamnés dans une affaire et prévenus dans un
 ## Ruptures de série et changements de périmètre
 
 - **Détention.** Avant 2005, la source ne distingue pas les écroués non détenus : les colonnes « détenus » et « ensemble » sont égales de 1995 à 2004. La densité carcérale est une moyenne nationale ; elle ne dit rien de la répartition entre maisons d'arrêt et établissements pour peine. Le 1er janvier 2021 suit l'année 2020 (crise sanitaire) : 62 673 détenus contre 70 739 un an plus tôt.
-- **Deux valeurs au 1er janvier 2026.** Séries PPSMJ (mars 2026) : 86 140 écroués détenus, 63 411 places, 103 989 écroués. Chiffres clés de la Justice 2026 (octobre 2026) : « 84 741 détenus », 62 284 places disponibles, 102 347 personnes prises en charge par un établissement pénitentiaire. Les deux jeux sont conservés. 86 140 vient de la publication mensuelle de la direction de l'administration pénitentiaire (sources Genesis et Infocentre pénitentiaire) ; 84 741 vient du SSER (fichier statistique Genésis) et se décompose en 22 131 prévenus et 62 610 condamnés détenus (SRC-0722). Même nature d'écart au 1er janvier 2025 : 79 337 détenus et 95 376 écroués selon le SSER, contre 80 669 et 96 923 dans la série de l'administration pénitentiaire ; places : 61 264 contre 62 385 (SRC-0635). Écart systématique d'environ 1 300 détenus ; les pièces ne donnent pas la règle qui sépare les deux comptes. La version PDF complète de la publication de la direction de l'administration pénitentiaire (mars 2026) retient 86 140 détenus ; elle indique que le SSER produit depuis 2022 les statistiques trimestrielles de milieu fermé à partir de GENESIS, complétées par la direction de l'administration pénitentiaire, et elle ne cite pas la valeur 84 741 (SRC-0780, R-144, p. 4 et p. 32) : la règle de l'écart reste non écrite. Sur les condamnés détenus au 1er janvier 2026, la direction de l'administration pénitentiaire compte 59 813 (tableau 21, p. 32) et le SSER 62 610 (SRC-0722) : constat de calcul, sans cause établie. Valeur du 1er novembre 2026 (administration pénitentiaire) : 91 511 détenus, 63 434 places, densité 144,3 %.
-- **Écarts internes à la publication de la direction de l'administration pénitentiaire (SRC-0780, R-144, tableau 4, p. 12).** Au 1er janvier 2020 et 2021, le tableau 4 donne 83 001 et 75 109 écroués, alors que les tableaux 1 et 3 (repris dans le tableau A) donnent 82 923 et 75 021. Dans ce même tableau 4, la colonne « total aménagés » dépasse la somme des quatre types d'aménagement de 78 en 2020 et de 88 en 2021. La source n'explique pas ces écarts ; la source n'est pas corrigée et les valeurs des tableaux 1 et 3 restent celles de la fiche.
+- **Deux valeurs au 1er janvier 2026.** Séries PPSMJ (mars 2026) : 86 140 écroués détenus, 63 411 places, 103 989 écroués. Chiffres clés de la Justice 2026 (octobre 2026) : « 84 741 détenus », 62 284 places disponibles, 102 347 personnes prises en charge par un établissement pénitentiaire. Les deux jeux sont conservés. 86 140 vient de la publication mensuelle de la direction de l'administration pénitentiaire (sources Genesis et Infocentre pénitentiaire) ; 84 741 vient du SSER (fichier statistique Genésis) et se décompose en 22 131 prévenus et 62 610 condamnés détenus (SRC-0722). Même nature d'écart au 1er janvier 2025 : 79 337 détenus et 95 376 écroués selon le SSER, contre 80 669 et 96 923 dans la série de l'administration pénitentiaire ; places : 61 264 contre 62 385 (SRC-0635). Écart systématique d'environ 1 300 détenus : la série de l'administration pénitentiaire comprend les collectivités d'outre-mer, celle du SSER les exclut. La version PDF complète de la publication de la direction de l'administration pénitentiaire (mars 2026) retient 86 140 détenus ; elle indique que le SSER produit depuis 2022 les statistiques trimestrielles de milieu fermé à partir de GENESIS, complétées par la direction de l'administration pénitentiaire, et elle ne cite pas la valeur 84 741 (SRC-0780, R-144, p. 4 et p. 32) : la règle de l'écart reste non écrite. Sur les condamnés détenus au 1er janvier 2026, la direction de l'administration pénitentiaire compte 59 813 (tableau 21, p. 32) et le SSER 62 610 (SRC-0722) : constat de calcul, sans cause établie. Valeur du 1er novembre 2026 (administration pénitentiaire) : 91 511 détenus, 63 434 places, densité 144,3 %.
+- **Écarts internes à la publication de la direction de l'administration pénitentiaire (SRC-0780, R-144, tableau 4, p. 12).** Au 1er janvier 2020 et 2021, le tableau 4 donne 83 001 et 75 109 écroués, alors que les tableaux 1 et 3 (repris dans le tableau A) donnent 82 923 et 75 021. Dans ce même tableau 4, la colonne « total aménagés » dépasse la somme des quatre types d'aménagement de 78 en 2020 et de 88 en 2021. Les valeurs 83 001 et 75 109 viennent de la colonne de total du tableau 4 ; celles des tableaux 1 et 3 (82 923 et 75 021) restent celles de la fiche.
 - **Mission Sécurités, emplois.** Transferts d'effectifs en loi de finances pour 2020 : la Cour des comptes donne pour 2019 une valeur « format 2020 » de 246 166 ETPT pour la mission (144 792 pour la police, 98 921 pour la gendarmerie), à comparer à 250 381 dans le format d'origine repris dans le tableau. Pour 2024, le graphique 5 de la même note indique 254 425 et le tableau 7 indique 254 899.
 - **Mission Justice.** Les Chiffres clés 2026 précisent que les éditions précédentes présentaient les crédits des lois de finances initiales et que les montants sont désormais ceux des rapports annuels de performance (crédits consommés).
 - **Eurostat, policiers.** La série française change de niveau en 2013 (185 482 en 2012, 214 128 en 2013) et en 2019 (215 948 en 2018, 239 838 en 2019) : changements de périmètre probables, **non documentés dans les données lues**. Elle ne se compare pas aux ETPT de la mission Sécurités.
@@ -1052,7 +1055,7 @@ Les « condamnés-prévenus » (condamnés dans une affaire et prévenus dans un
 - **Eurostat `crim_pris_cap`** (mise à jour du 2026-04-29) : mêmes ordres de grandeur que le tableau A avec un décalage d'un an (valeur « 2024 » = 80 669 détenus, 62 385 places) ; deux valeurs diffèrent de la série nationale (62 543 contre 62 673 ; 75 913 contre 75 897). Non repris.
 - **Cour des comptes, rapport public annuel 2026**, chapitre sur l'organisation de la sécurité (https://www.ccomptes.fr/sites/default/files/2026-03/20260325-RPA-2026-II-5-Adapter-l-organisation-de-la-securite_0.pdf) : téléchargé, non exploité ; les effectifs de policiers et de gendarmes qui lui sont attribués dans les résumés de recherche ne sont pas repris.
 - Prochaine mise à jour : statistique des personnes écrouées au 1er janvier 2027 (ministère de la Justice, début 2027, date **non confirmée**).
-<<<<< FIN FICHE SRC-0192 · 20-bilans-1995-2026/series/A_STAT_NA_SECURITE_NA_2026-11-18_A_v3_Justice-Cour-des-comptes-Eurostat-forces-de-securite-justice-detenus-budgets-effectifs-condamnations-1995-2026.md >>>>>
+<<<<< FIN FICHE SRC-0192 · 20-bilans-1995-2026/series/A_STAT_NA_SECURITE_NA_2026-11-18_A_v4_Justice-Cour-des-comptes-Eurostat-forces-de-securite-justice-detenus-budgets-effectifs-condamnations-1995-2026.md >>>>>
 
 <<<<< DÉBUT FICHE SRC-0190 · fichier du corpus : 20-bilans-1995-2026/series/A_STAT_NA_SECURITE_NA_2026-12-08_A_v2_SSMSI-delinquance-enregistree-etat-4001-homicides-violences-vols-cambriolages-escroqueries-stupefiants-1996-2025.md >>>>>
 ---

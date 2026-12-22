@@ -9,7 +9,7 @@
 | 1 | SRC-0316 | Fiche thématique 06 — Climat, énergie, environnement | NA | B | 2026-12-12 |
 | 2 | SRC-0679 | Recueil — Thème 06 — Transition écologique, filière EPR et règle européenne de 2035 sur les véhicules neufs | NA | A | 2026-11-23 |
 
-<<<<< DÉBUT FICHE SRC-0316 · fichier du corpus : 30-themes/A_FICHE_NA_CLIMAT_NA_2026-12-12_B_v8_Fiche-thematique-06-climat-energie-environnement.md >>>>>
+<<<<< DÉBUT FICHE SRC-0316 · fichier du corpus : 30-themes/A_FICHE_NA_CLIMAT_NA_2026-12-12_B_v9_Fiche-thematique-06-climat-energie-environnement.md >>>>>
 ---
 id: SRC-0316
 titre: "Fiche thématique 06 — Climat, énergie, environnement"
@@ -24,11 +24,11 @@ auteur_ou_institution: "Projet présidentielle 2027 (synthèse)"
 date_des_donnees: "1990 à 2026 (dernier point : année 2025, valeurs provisoires ; 1er janvier 2026 pour les logements)"
 date_de_collecte: 2026-12-12
 fiabilite: B
-version: 8
+version: 9
 statut: synthèse du projet
 sources_utilisees: [SRC-0001, SRC-0003, SRC-0004, SRC-0020, SRC-0043, SRC-0044, SRC-0104, SRC-0151, SRC-0152, SRC-0153, SRC-0154, SRC-0220, SRC-0221, SRC-0222, SRC-0223, SRC-0229, SRC-0300, SRC-0302, SRC-0430, SRC-0431, SRC-0432, SRC-0433, SRC-0434, SRC-0435, SRC-0437, SRC-0439, SRC-0440, SRC-0609, SRC-0638, SRC-0639, SRC-0640, SRC-0641, SRC-0679, SRC-0792, SRC-0793, SRC-0794, SRC-0795, SRC-0796, SRC-0797, SRC-0798, SRC-0799, SRC-0800, SRC-0801, SRC-0802, SRC-0803, SRC-0804, SRC-0805]
 confiance: "élevée pour les séries d'émissions et d'énergie (valeurs 2025 provisoires) ; moyenne pour les coûts et les évaluations (rapports du Haut Conseil pour le climat et de la Cour des comptes lus à la source) ; moyenne pour les positions des personnes suivies (programmes incomplets, plusieurs sources secondaires)"
-date_de_mise_a_jour: 2026-12-21
+date_de_mise_a_jour: 2026-12-22
 modifications_v2: "Modifications v2 : ligne Zemmour de la section 7 reprise du dossier SRC-0439 ; la mesure vient du plan budgétaire signé de Sarah Knafo publié par Reconquête (source de parti, lue directement, pas la presse), non d'un texte signé du candidat ; SRC-0439 ajouté aux sources."
 modifications_v3: "Corrige le budget carbone 2024-2028 : 342 Mt par an depuis le décret n° 2026-636 (et non 362,17 ; le décret de 2020 fixait 359) (SRC-0609). Ajoute les rapports du Haut Conseil pour le climat (SRC-0639), de la Cour des comptes (SRC-0679), de RTE (SRC-0638), les numéros du décret 2026-76 et de la loi 2026-403, la règle de 2035 sur les voitures neuves."
 modifications_v4: "Références du décret 2026-76 (JORF, NOR, entrée en vigueur, articles 2 à 4) et chiffres de la loi 2026-403 (84 articles, 25 articles censurés selon vie-publique.fr) ajoutés au tableau chronologique (SRC-0763, R-231)."
@@ -36,6 +36,7 @@ modifications_v5: "Budget carbone 2024-2028 : 342 Mt CO2e par an hors puits de c
 modifications_v6: "Place dans les préoccupations : baromètre de l'Ademe 2026 ajouté (82 % d'inquiets, 34 % de très inquiets, 55 % ayant subi des conséquences ; enquête du 15 au 25 juillet 2026, 2 360 personnes), d'après Maire-info [H21] ; rapport non lu, inscrit aux lacunes."
 modifications_v7: "Ligne d'Édouard Philippe de la section 7 reprise du livret du volume 1 lu dans SRC-0792 (réacteurs, fret et fonds d'adaptation), à la place du site de campagne et de la presse."
 modifications_v8: "« Qui la défend » (section 6) refait pour chaque option à partir de la matrice des positions version 6 (SRC-0440) et des relevés de programmes SRC-0793 à SRC-0805 : une personne n'est nommée que si sa position relevée dit ce que dit l'option (phrase de la matrice ou ligne de son relevé de programme) ; un texte du parti seul est signalé à part et ne fait pas de la personne un défenseur de l'option (choix D-22 et D-23). Tableau de la section 7 refait pour les douze personnes, avec la provenance de chaque position."
+modifications_v9: "22 décembre 2026 : Baromètre de l'Ademe 2026 : date de mise en ligne corrigée ; échantillon et dates d'enquête, qu'aucune source lue ne donne, retirés. Rubriques « Qui la défend » refaites avec la même recherche pour les douze : personnes ajoutées quand un texte de leur campagne propose l'option, mentions sans rapport retirées. Philippe : la source dit « réacteurs », pas « EPR ». Ligne Villepin : date de lecture alignée sur le recueil (20 décembre 2026). Condition du référendum, 57 réacteurs non sourcé, condition EPR2 omise, budget carbone dit abaissé à tort, Zemmour, matrice version 7. Attal : une page du site est datée du 5 mars 2025. Section 6 : statut des arguments et objections sans source précisé. Liste des programmes non publiés remise à jour. Note de travail reformulée. Titre de la rubrique des documents manquants reformulé. Mentions de copies de travail reformulées pour le lecteur. Marine Le Pen : statut « déclaration », des textes de son site de campagne étant lus. Les 45,8 Md€ sont la facture énergétique totale, pas les seules importations d'hydrocarbures."
 ---
 
 # Fiche thématique 06 — Climat, énergie, environnement
@@ -63,7 +64,7 @@ Le revenu agricole et la politique agricole commune, la politique du logement ho
 
 L'environnement est cité par 26 % des personnes interrogées en novembre 2026 (Ipsos bva), 19 % dans Fractures françaises 2026 et 6 % dans l'Eurobaromètre ; 9 % comme problème personnel (SRC-0300, SRC-0302). Les questions posées diffèrent d'une enquête à l'autre.
 
-Baromètre de l'Ademe 2026 (« Les Français et le changement climatique », publié le 13 novembre 2026) : 82 % des personnes interrogées se disent inquiètes face au changement climatique (72 % en 2025), dont 34 % très inquiètes (27 % en 2025) ; 55 % disent en avoir déjà subi les conséquences. Enquête menée du 15 au 25 juillet 2026 auprès de 2 360 personnes, selon le communiqué de l'Ademe. Chiffres de presse [H21] ; rapport de l'Ademe non lu.
+Baromètre de l'Ademe 2026 (« Les Français et le changement climatique », mis en ligne le 9 novembre 2026) : 82 % des personnes interrogées se disent inquiètes face au changement climatique (72 % en 2025), dont 34 % très inquiètes (27 % en 2025) ; 55 % disent en avoir déjà subi les conséquences. Taille de l'échantillon et dates d'enquête : non lues. Chiffres de presse [H21] ; rapport de l'Ademe non lu.
 
 ## 2. Qui décide
 
@@ -71,7 +72,7 @@ Baromètre de l'Ademe 2026 (« Les Français et le changement climatique », pub
 
 | Acteur | Ce qu'il décide | Outil | Délai indicatif | Renvoi |
 |---|---|---|---|---|
-| Président seul | Ni un mix énergétique ni un objectif d'émissions ; il négocie au Conseil européen et dans les conférences internationales, et peut soumettre un projet de loi au référendum sur proposition du gouvernement | Articles 52 et 11 | Immédiat pour l'acte, sans effet direct sur les émissions | SRC-0001, SRC-0004, SRC-0020 |
+| Président seul | Ni un mix énergétique ni un objectif d'émissions ; il négocie au Conseil européen et dans les conférences internationales, et peut soumettre un projet de loi au référendum sur proposition du Gouvernement ou des deux assemblées | Articles 52 et 11 | Immédiat pour l'acte, sans effet direct sur les émissions | SRC-0001, SRC-0004, SRC-0020 |
 | Gouvernement et Parlement | Lois sur l'énergie et le climat, fiscalité de l'énergie, crédits ; programmation de l'énergie et stratégie bas-carbone, adoptées par décret | Article 34, lois de finances, décrets | 177 à 240 jours pour une loi ; la programmation de 2026 a été attendue plus de deux ans et demi ([H5]) | SRC-0020, SRC-0043 |
 | Union européenne | Objectifs de réduction, marché du carbone, normes des véhicules ; compétence partagée pour l'environnement et l'énergie | Article 4 du traité sur le fonctionnement de l'Union ; règlements et directives | Plusieurs années par texte | SRC-0003 ; [H7] |
 | Collectivités locales | Urbanisme et usage des sols, transports locaux, zones à faibles émissions, réseaux de chaleur | Article 72 ; documents d'urbanisme | Annuel à pluriannuel | SRC-0020 ; détail hors corpus |
@@ -148,22 +149,22 @@ La programmation de l'énergie comporte un réexamen en 2027 ([H4]). L'analyse �
 
 ## 6. Les grandes options en débat
 
-Les cinq options sont présentées dans un ordre sans signification. Elles se combinent dans la plupart des projets.
+Les cinq options sont présentées dans un ordre sans signification. Elles se combinent dans la plupart des projets. Les arguments et les objections donnés sans source sont des formulations de la fiche : ils ne sont pas à attribuer à une pièce du corpus.
 
 ### Option A — Nucléaire : construire de nouveaux réacteurs, ou programmer la sortie
 
-- **Ce que c'est** : prolonger les 57 réacteurs et en construire de nouveaux ; ou fermer progressivement le parc et renoncer aux nouveaux réacteurs.
-- **Qui la défend** : construction pour Gabriel Attal (commande de 14 EPR 2 confirmée, objectif d'un réacteur construit par an, SRC-0794), David Lisnard (développement du nucléaire présenté comme un fondement de sa politique énergétique, opposition à la fermeture de Fessenheim et de quatorze réacteurs, SRC-0798), Édouard Philippe (8 EPR supplémentaires en plus des 6 déjà prévus, soit 14 nouveaux réacteurs, SRC-0800), Bruno Retailleau (six EPR2, puis huit de plus si l'avancement est satisfaisant, horizon de 80 ans pour les centrales, SRC-0801), Fabien Roussel (20 EPR2 et 12 petits réacteurs d'ici 2050, SRC-0802) et Dominique de Villepin (poursuite du programme de six EPR2, coûts et options à examiner avant les tranches suivantes, SRC-0803) ; sortie pour Jean-Luc Mélenchon (fermeture progressive des centrales existantes, sans prolongation au-delà de 60 ans de durée de vie, arrêt du programme EPR2, SRC-0799).
+- **Ce que c'est** : prolonger les réacteurs existants et en construire de nouveaux ; ou fermer progressivement le parc et renoncer aux nouveaux réacteurs.
+- **Qui la défend** : construction pour Gabriel Attal (commande de 14 EPR 2 confirmée, objectif d'un réacteur construit par an, SRC-0794), David Lisnard (développement du nucléaire présenté comme un fondement de sa politique énergétique, opposition à la fermeture de Fessenheim et de quatorze réacteurs, SRC-0798), Édouard Philippe (8 réacteurs supplémentaires en plus des 6 déjà prévus, soit 14 nouveaux réacteurs, SRC-0800), Bruno Retailleau (six EPR2, puis huit de plus si l'avancement est satisfaisant, horizon de 80 ans pour les centrales, SRC-0801), Fabien Roussel (20 EPR2 et 12 petits réacteurs d'ici 2050, SRC-0802) et Dominique de Villepin (poursuite du programme de six EPR2, coûts et options à examiner avant les tranches suivantes, SRC-0803) ; sortie pour Jean-Luc Mélenchon (fermeture progressive des centrales existantes, sans prolongation au-delà de 60 ans de durée de vie, arrêt du programme EPR2, SRC-0799).
 - **Arguments pour** : la construction s'appuie sur une filière qui fournit 67,7 % de la production sans carbone (SRC-0221) ; la sortie écarte le risque d'accident et les déchets.
 - **Objections** : à la construction, des coûts et des délais non maîtrisés ; à la sortie, la perte d'une production pilotable alors que la consommation doit croître.
-- **Évaluations publiées** : la Cour des comptes (14 janvier 2025) juge possible un échec du programme, faute de coût et de financement arrêtés ([H9]). Dans le chiffrage d'EDF de fin 2023, le coût de construction des trois paires d'EPR2 passe de 51,7 à 67,4 Md€ de 2020 (+30 %) ; la Cour recommande de retenir la décision finale d'investissement jusqu'à la sécurisation du financement (SRC-0679). Le réseau de transport (2026) estime que la prolongation au-delà de soixante ans réduit le besoin de nouveaux moyens ([H8]).
+- **Évaluations publiées** : la Cour des comptes (14 janvier 2025) juge possible un échec du programme, faute de coût et de financement arrêtés ([H9]). Dans le chiffrage d'EDF de fin 2023, le coût de construction des trois paires d'EPR2 passe de 51,7 à 67,4 Md€ de 2020 (+30 %) ; la Cour recommande de retenir la décision finale d'investissement jusqu'à la sécurisation du financement et l'avancement des études de conception détaillée (SRC-0679). Le réseau de transport (2026) estime que la prolongation au-delà de soixante ans réduit le besoin de nouveaux moyens ([H8]).
 - **Ce qu'on ne sait pas** : le coût final des EPR2 et leur date de mise en service (première tranche de Penly prévue en juillet 2038 dans le chiffrage de fin 2023, SRC-0679).
 
 ### Option B — Renouvelables : accélérer le déploiement, ou suspendre les soutiens publics
 
 - **Ce que c'est** : multiplier les parcs solaires et éoliens ; ou arrêter les aides, voire les nouvelles installations.
 - **Qui la défend** : accélération pour Gabriel Attal (hydraulique, solaire, éolien, gaz renouvelables et géoénergie à accélérer aussi, sans objectif chiffré pour le solaire et l'éolien, SRC-0794), Raphaël Glucksmann (au moins doubler d'ici 2035 les capacités installées de production d'énergie renouvelable, SRC-0796), Jean-Luc Mélenchon (100 % d'énergies renouvelables au plus tard en 2060, SRC-0799), Fabien Roussel (doublement de la production d'électricité décarbonée d'ici 2050, autant par les renouvelables que par le nucléaire, SRC-0802), Dominique de Villepin (« nucléaire et renouvelable contre les fossiles », éolien en mer industrialisé, SRC-0803) et, à un rythme moindre, pour le gouvernement (48 GW de solaire en 2030, [H4]) ; arrêt des aides pour Nicolas Dupont-Aignan (arrêt des projets éoliens, SRC-0795), Marine Le Pen (cesser les subventionnements à perte des énergies intermittentes, SRC-0797) et Bruno Retailleau (plus d'appels d'offres photovoltaïques et éoliens en mer tant que la demande n'augmente pas nettement, fin des avantages fiscaux et tarifaires des nouvelles installations photovoltaïques, SRC-0801). Édouard Philippe les retient là où elles sont efficaces, aux côtés du nucléaire, avec une obligation de stockage pour le photovoltaïque (SRC-0800). Texte de parti, pas du candidat : le parti que préside David Lisnard (énergies renouvelables remises au droit commun, SRC-0798) ; Debout la France, que préside Nicolas Dupont-Aignan (suppression des aides à l'éolien et au solaire, SRC-0795) ; le plan du parti d'Éric Zemmour, signé de Sarah Knafo (fin du soutien public aux énergies renouvelables, 8 Md€ d'économies en 2032, SRC-0804).
-- **Arguments pour** : l'accélération apporte des capacités en quelques années et réduit les importations d'hydrocarbures (45,8 Md€ en 2025, SRC-0221) ; l'arrêt des aides allège la dépense alors que la France exporte déjà 93,5 TWh.
+- **Arguments pour** : l'accélération apporte des capacités en quelques années et réduit les importations d'hydrocarbures (facture énergétique totale : 45,8 Md€ en 2025, SRC-0221) ; l'arrêt des aides allège la dépense alors que la France exporte déjà 93,5 TWh.
 - **Objections** : à l'accélération, une production variable qui demande des moyens de stockage et de réseau ; à l'arrêt, la fragilisation d'une filière et de ses emplois.
 - **Évaluations publiées** : le réseau de transport (2026) juge les difficultés plus fortes dans les scénarios fondés sur un seul type de production ([H8]).
 - **Ce qu'on ne sait pas** : le coût par filière, réseau compris, attendu en 2027 ([H8]).
@@ -171,7 +172,7 @@ Les cinq options sont présentées dans un ordre sans signification. Elles se co
 ### Option C — Demande d'énergie : organiser la sobriété, ou produire davantage pour électrifier
 
 - **Ce que c'est** : réduire les consommations par des règles et des changements d'usage ; ou accroître l'offre d'électricité décarbonée pour remplacer pétrole et gaz sans restreindre les usages.
-- **Qui la défend** : sobriété pour Jean-Luc Mélenchon (sobriété et efficacité, interdiction réelle de la location des passoires thermiques, au moins 700 000 logements isolés par an, SRC-0799) ; offre abondante pour Raphaël Glucksmann (au moins doubler d'ici 2035 les capacités de production d'énergie renouvelable, SRC-0796), Fabien Roussel (doublement de la production d'électricité décarbonée d'ici 2050, SRC-0802) et Dominique de Villepin (« électricité abondante et décarbonée », SRC-0803).
+- **Qui la défend** : sobriété pour Jean-Luc Mélenchon (sobriété et efficacité, interdiction réelle de la location des passoires thermiques, au moins 700 000 logements isolés par an, SRC-0799) ; offre abondante pour Gabriel Attal (consommation d'électricité en hausse de 10 % d'ici 2028 en remplacement du pétrole et du gaz, commande de 14 EPR 2 confirmée, SRC-0794), Raphaël Glucksmann (au moins doubler d'ici 2035 les capacités de production d'énergie renouvelable, SRC-0796), Édouard Philippe (électrification des usages, 8 réacteurs supplémentaires en plus des 6 déjà prévus, SRC-0800), Fabien Roussel (doublement de la production d'électricité décarbonée d'ici 2050, SRC-0802) et Dominique de Villepin (« électricité abondante et décarbonée », SRC-0803).
 - **Arguments pour** : la sobriété agit vite et sans chantier, et la consommation finale a déjà reculé de 156,0 à 129,1 Mtep depuis 2005 (SRC-0221) ; l'offre abondante évite de contraindre les ménages.
 - **Objections** : à la sobriété, des restrictions inégalement supportées ; à l'offre, une consommation d'électricité qui ne progresse pas au rythme prévu ([H8]).
 - **Évaluations publiées** : le réseau de transport (2026) évalue la consommation d'électricité compatible avec la neutralité entre 650 et 920 TWh en 2050 ([H8]).
@@ -189,7 +190,7 @@ Les cinq options sont présentées dans un ordre sans signification. Elles se co
 ### Option E — Financement : prix du carbone, investissement public, ou aides ciblées
 
 - **Ce que c'est** : renchérir les énergies fossiles par une taxe ou un marché ; financer par le budget ou l'emprunt ; ou réserver les aides aux ménages et aux équipements choisis.
-- **Qui la défend** : prix du carbone pour Dominique de Villepin (prix du carbone encadré, carburant plafonné à 2,50 € le litre, SRC-0803) ; investissement public pour Raphaël Glucksmann (200 Md€ d'argent public sur cinq ans, SRC-0796), Édouard Philippe (fonds d'adaptation de 2 Md€ par an, SRC-0800) et Fabien Roussel (pôle public de l'énergie financé par l'État, plan de relance de 500 Md€ sur cinq ans, SRC-0802) ; aides ciblées pour Gabriel Attal (voiture électrique à 10 000 €, SRC-0794) et Raphaël Glucksmann (leasing social d'un million de voitures électriques à 100 € par mois, chèque énergie de 500 € pour 6 millions de familles, SRC-0796). Texte de parti, pas du candidat : Nouvelle Énergie, que préside David Lisnard (prix du carbone à taxation totale constante, SRC-0798).
+- **Qui la défend** : prix du carbone pour Dominique de Villepin (prix du carbone encadré, carburant plafonné à 2,50 € le litre, SRC-0803) ; investissement public pour Raphaël Glucksmann (200 Md€ d'argent public sur cinq ans, SRC-0796), Édouard Philippe (fonds d'adaptation de 2 Md€ par an, SRC-0800) et Fabien Roussel (pôle public de l'énergie financé par l'État, plan de relance de 500 Md€ sur cinq ans, SRC-0802) ; aides ciblées pour Gabriel Attal (voiture électrique à 10 000 €, SRC-0794), Raphaël Glucksmann (leasing social d'un million de voitures électriques à 100 € par mois, chèque énergie de 500 € pour 6 millions de familles, SRC-0796) et Jean-Luc Mélenchon (voitures électriques légères par commande publique et leasing social, bonus exclu au-delà de 30 000 €, SRC-0799). Texte de parti, pas du candidat : Nouvelle Énergie, que préside David Lisnard (prix du carbone à taxation totale constante, SRC-0798).
 - **Arguments pour** : le prix oriente tous les choix sans dépense publique ; l'investissement public finance ce que le marché ne finance pas ; les aides ciblées limitent le coût budgétaire.
 - **Objections** : le prix pèse davantage sur les ménages dépendants de la voiture ; l'investissement public s'ajoute au déficit ; les aides profitent en partie à des ménages qui auraient investi sans elles.
 - **Évaluations publiées** : la Cour des comptes (7 octobre 2026) demande des aides mieux ciblées et une programmation pluriannuelle ([H6]).
@@ -197,21 +198,21 @@ Les cinq options sont présentées dans un ordre sans signification. Elles se co
 
 ## 7. Positions des personnes suivies
 
-État au 21 décembre 2026, tiré de la matrice des positions (SRC-0440, version 6), elle-même tirée des relevés de programmes faits à la source les 20 et 21 décembre 2026 (SRC-0793 à SRC-0805). Le tableau donne la mesure mise en avant par chaque personne ; la position complète est dans la matrice et dans le dossier de la personne. Il ne déduit rien de l'étiquette partisane. Les chiffrages sont ceux des intéressés. « Texte du parti » : le texte est publié par le parti, ce n'est pas un engagement du candidat.
+État au 21 décembre 2026, tiré de la matrice des positions (SRC-0440, version 7), elle-même tirée des relevés de programmes faits à la source les 20 et 21 décembre 2026 (SRC-0793 à SRC-0805). Le tableau donne la mesure mise en avant par chaque personne ; la position complète est dans la matrice et dans le dossier de la personne. Il ne déduit rien de l'étiquette partisane. Les chiffrages sont ceux des intéressés. « Texte du parti » : le texte est publié par le parti, ce n'est pas un engagement du candidat.
 
 | Personne | Mesure mise en avant | D'où on la connaît | Source | Date |
 |---|---|---|---|---|
 | Nathalie Arthaud | Planifier la production d'énergie après l'expropriation des capitalistes | déclaration publique | SRC-0793 | 2026-09-26 ; 2026-06-26 |
-| Gabriel Attal | Plan nucléaire « Messmer II » | programme publié | SRC-0794 ; SRC-0805 | 2026-12-02 (livret) ; pages du site publiées du 2026-05-23 au 2026-12-02 |
+| Gabriel Attal | Plan nucléaire « Messmer II » | programme publié | SRC-0794 ; SRC-0805 | 2026-12-02 (livret) ; pages du site publiées du 2026-05-23 au 2026-12-02, sauf une datée du 2025-03-05 |
 | Nicolas Dupont-Aignan | Électricité moins chère en s'appuyant sur les centrales nucléaires et sortie du marché européen | déclaration publique | SRC-0795 | 2026-09-19 ; 2026-11-27 ; 2025-10-29 (page du parti) |
 | Raphaël Glucksmann | Plan de 200 Md€ sur cinq ans | programme publié | SRC-0796 ; SRC-0694 ; SRC-0431 | 2026-11-09 |
-| Marine Le Pen | Cesser les subventionnements à perte des énergies intermittentes | presse seule | SRC-0797 ; SRC-0432 | 2026-10-06 |
+| Marine Le Pen | Cesser les subventionnements à perte des énergies intermittentes | déclaration publique | SRC-0797 ; SRC-0432 | 2026-10-06 ; 2026-10-14 ; 2026-10-25 ; 2026-11-19 |
 | David Lisnard | Développement du nucléaire et suppression des zones à faibles émissions | déclaration publique | SRC-0798 ; SRC-0433 | 2026-12-13 ; 2026-12-15 ; 2026-05-21 |
 | Jean-Luc Mélenchon | « Règle verte » inscrite dans la Constitution | programme publié | SRC-0799, SRC-0434 | édition 2027 (parue le 2026-11-06) |
 | Édouard Philippe | 14 nouveaux réacteurs nucléaires (8 en plus des 6 prévus) | programme publié | SRC-0800 ; SRC-0792 | 2026-11-16 (PDF du livret) ; 2026-11-18 ; 2026-11-20 (site) |
 | Bruno Retailleau | Horizon de 80 ans pour le parc nucléaire et fin des aides publiques aux nouveaux projets éoliens et solaires | programme publié | SRC-0801 | 2026-09-11 ; 2026-09-22 ; 2026-09-24 |
 | Fabien Roussel | Vingt réacteurs EPR2 et douze petits réacteurs d'ici 2050 | programme publié | SRC-0802 ; SRC-0437 | non daté (lu le 2026-12-21) ; 2026-11-12 ; 2026-12-08 ; 2026-12-14 |
-| Dominique de Villepin | Programme de six EPR2 poursuivi | programme publié | SRC-0803 ; SRC-0438 | non daté (lu le 2026-12-21) |
+| Dominique de Villepin | Programme de six EPR2 poursuivi | programme publié | SRC-0803 ; SRC-0438 | non daté (lu le 2026-12-20) |
 | Éric Zemmour | Pas de position du candidat relevée ; un texte du parti existe (voir la matrice) | texte du parti, pas du candidat | SRC-0804 ; SRC-0439 | non daté (lu le 2026-12-21) |
 
 ## 8. Questions à se poser pour comparer des propositions
@@ -232,7 +233,7 @@ Les cinq options sont présentées dans un ordre sans signification. Elles se co
 
 1. **« Les renouvelables peuvent déjà remplacer le nucléaire. »** En 2025, le nucléaire produit 392,7 TWh ; l'éolien et le solaire réunis 83,8 TWh (SRC-0221, addition faite ici).
 2. **« La transition ne coûte rien aux ménages. »** Le prix de l'électricité pour les ménages passe de 0,1317 à 0,2616 € par kWh entre 2010 et 2025 (SRC-0221), toutes causes confondues ; la Cour des comptes demande des aides mieux ciblées ([H6]).
-3. **« La France ne tient aucun de ses objectifs. »** Le budget carbone 2019-2023 a été respecté, avec 408,4 Mt par an pour un plafond ajusté de 424,6 (SRC-0220) et un budget fixé par décret de 422 (décret n° 2020-457) ; le Haut Conseil juge ce budget atteint « en partie du fait d'effets conjoncturels », et il avait été abaissé par la SNBC 2 ; pour le budget suivant, il estime nécessaire une baisse de plus de 4 % par an en 2026-2028 (SRC-0639). C'est le rythme requis pour 2030 qui n'est pas atteint ([H1]).
+3. **« La France ne tient aucun de ses objectifs. »** Le budget carbone 2019-2023 a été respecté, avec 408,4 Mt par an pour un plafond ajusté de 424,6 (SRC-0220) et un budget fixé par décret de 422 (décret n° 2020-457) ; le Haut Conseil juge ce budget atteint « en partie du fait d'effets conjoncturels », et il avait été rendu « beaucoup moins ambitieux » par la SNBC 2 ; pour le budget suivant, il estime nécessaire une baisse de plus de 4 % par an en 2026-2028 (SRC-0639). C'est le rythme requis pour 2030 qui n'est pas atteint ([H1]).
 
 ### Trois idées plutôt entendues à droite
 
@@ -244,7 +245,7 @@ Les cinq options sont présentées dans un ordre sans signification. Elles se co
 
 Corpus : SRC-0001, SRC-0003, SRC-0004, SRC-0020, SRC-0043, SRC-0044 (socle) ; SRC-0220 (émissions et empreinte), SRC-0221 (énergie), SRC-0222 (logement, compléments), SRC-0223 (transports et artificialisation), SRC-0229 (fiche de lecture climat et énergie), SRC-0104 (dépenses et déficit) ; SRC-0151 à SRC-0154 (bilans, section 4) ; SRC-0300, SRC-0302 (préoccupations) ; SRC-0609 (décrets sur les budgets carbone), SRC-0638 (RTE, énergie), SRC-0639 (Haut Conseil pour le climat), SRC-0640 (SDES, fret et artificialisation), SRC-0641 (SDES et Anah), SRC-0679 (Cour des comptes, climat, EPR, programmation de l'énergie) ; SRC-0430 à SRC-0435, SRC-0437, SRC-0439 (dossiers de personnes).
 
-Relevés de programmes faits à la source les 20 et 21 décembre 2026, utilisés pour « Qui la défend » (section 6) et pour la section 7 : SRC-0793 à SRC-0805 ; matrice des positions, version 6 (SRC-0440). Les renvois [H…] ci-dessous qui visaient d'anciennes pages de campagne ne sont plus cités dans la section 6.
+Relevés de programmes faits à la source les 20 et 21 décembre 2026, utilisés pour « Qui la défend » (section 6) et pour la section 7 : SRC-0793 à SRC-0805 ; matrice des positions, version 7 (SRC-0440). Les renvois [H…] ci-dessous qui visaient d'anciennes pages de campagne ne sont plus cités dans la section 6.
 
 Hors corpus, lues le 12 décembre 2026 :
 
@@ -259,12 +260,12 @@ Hors corpus, lues le 12 décembre 2026 :
 - [H9] Connaissance des Énergies avec AFP, sur le rapport de la Cour des comptes consacré à la filière EPR, 14 janvier 2025 (source secondaire). https://www.connaissancedesenergies.org/afp/programme-depr-la-cour-des-comptes-publie-un-rapport-critique-et-recalcule-le-cout-de-flamanville-3-250114
 - [H10] Public Sénat, décision du Conseil constitutionnel sur la loi de simplification, 21 mai 2026. https://www.publicsenat.fr/actualites/politique/loi-de-simplification-le-conseil-constitutionnel-censure-la-suppression-des-zfe-et-lassouplissement-du-zan
 - [H11] Site de campagne de Gabriel Attal, programme. https://attalpresident.fr/programme
-- [H12] Public Sénat, propositions écologiques de Raphaël Glucksmann, 9 novembre 2026, copie locale faite par un autre agent du projet. https://www.publicsenat.fr/actualites/politique/presidentielle-2027-raphael-glucksmann-met-200-milliards-sur-la-table-et-invite-le-senat-a-voter-en-faveur-dune-future-republique-ecologique
-- [H13] « L'Avenir en commun », édition 2027, copie locale. https://melenchon2027.fr/programme/livre/
-- [H14] Site de campagne d'Édouard Philippe, pages « énergie » et « adaptation climatique », copies locales. https://www.edouardphilippe.fr/programme/energie et https://www.edouardphilippe.fr/programme/adaptation-climatique
-- [H15] Site de campagne de Fabien Roussel, « En 20 mesures », copie locale. https://www.fabienroussel2027.fr/pages/1rwsiNi7SAI0XvTGq0MO4N/nos-propositions
-- [H16] Dominique de Villepin, « Réussir à nouveau », 258 propositions, copie locale. https://lafrancehumaniste.fr/programme/reussir-a-nouveau/
-- [H17] Site de campagne de David Lisnard, page « Générer un renouveau civique », copie locale. https://www.unenouvelleenergie.fr/notre-programme/generer-un-renouveau-civique/
+- [H12] Public Sénat, propositions écologiques de Raphaël Glucksmann, 9 novembre 2026, copie enregistrée. https://www.publicsenat.fr/actualites/politique/presidentielle-2027-raphael-glucksmann-met-200-milliards-sur-la-table-et-invite-le-senat-a-voter-en-faveur-dune-future-republique-ecologique
+- [H13] « L'Avenir en commun », édition 2027, copie enregistrée. https://melenchon2027.fr/programme/livre/
+- [H14] Site de campagne d'Édouard Philippe, pages « énergie » et « adaptation climatique », copies enregistrées. https://www.edouardphilippe.fr/programme/energie et https://www.edouardphilippe.fr/programme/adaptation-climatique
+- [H15] Site de campagne de Fabien Roussel, « En 20 mesures », copie enregistrée. https://www.fabienroussel2027.fr/pages/1rwsiNi7SAI0XvTGq0MO4N/nos-propositions
+- [H16] Dominique de Villepin, « Réussir à nouveau », 258 propositions, copie enregistrée. https://lafrancehumaniste.fr/programme/reussir-a-nouveau/
+- [H17] Site de campagne de David Lisnard, page « Générer un renouveau civique », copie enregistrée. https://www.unenouvelleenergie.fr/notre-programme/generer-un-renouveau-civique/
 - [H18] La Gazette France avec AFP, déplacement de Marine Le Pen à Hénin-Beaumont, 13 septembre 2026. https://www.lagazettefrance.fr/article/le-pen-a-henin-beaumont-pour-reprendre-le-fil-d-une-campagne-a-deux-visages
 - [H19] Reporterre (média engagé, écologiste), sur les positions de Marine Le Pen, 9 juillet 2026. https://reporterre.net/Clim-fossiles-et-agro-industrie-l-ecologie-selon-Marine-Le-Pen
 - [H20] Public Sénat, premier meeting de Bruno Retailleau, 20 juin 2026. https://www.publicsenat.fr/actualites/politique/presidentielle-jirai-jusquau-bout-de-lelection-pour-remettre-la-france-a-lendroit-clame-bruno-retailleau-a-son-premier-grand-meeting
@@ -272,25 +273,25 @@ Hors corpus, lues le 12 décembre 2026 :
 
 ## Lacunes et points à revérifier
 
-- Baromètre de l'Ademe 2026 : chiffres repris de Maire-info [H21] ; à vérifier sur le rapport de l'Ademe dès qu'il sera déposé.
+- Baromètre de l'Ademe 2026 : chiffres repris de Maire-info [H21] ; le rapport de l’Ademe n’a pas été lu.
 - **Rapports lus par des dépêches**, non ouverts : aucun. Rapport annuel 2026 et avis sur la SNBC 3 du Haut Conseil pour le climat lus (SRC-0639) ; baisse de plus de 4 % par an des émissions brutes recommandée en 2026-2028, recommandations détaillées (p. 27 et suivantes) non relevées. Les deux rapports de la Cour des comptes sont lus (SRC-0679).
 - **Baisse des émissions** : 2,1 % en 2025 selon le ministère, environ 1,6 % selon un baromètre antérieur ; 5,2 % ou 4,8 % au premier trimestre 2026 selon la source.
 - **Puits de carbone 2024** : −52,0 Mt (Citepa) ou −41,2 Mt (Eurostat) selon la méthode (SRC-0220).
 - **Coût des EPR2** : chiffrage d'EDF de fin 2023 relevé par la Cour (SRC-0679) ; pas de devis final. **Coût par filière** (nucléaire, éolien, solaire) : absent du rapport de la Cour de 2026 ; seul le coût des EPR2 est relevé (SRC-0679).
-- **Règle européenne de 2035** : proposition à 90 % en attente de la position du Parlement au 12 décembre 2026 (SRC-0679) ; texte final à relever.
+- **Règle européenne de 2035** : proposition à 90 % en attente de la position du Parlement au 12 décembre 2026 (SRC-0679) ; texte final non relevé.
 - **Stratégie nationale bas-carbone** : troisième stratégie adoptée par le décret n° 2026-636 du 16 juillet 2026 (JO du 18 juillet 2026), budgets 342, 262 et 194 Mt CO2e par an, hors puits de carbone, pour 2024-2028, 2029-2033 et 2034-2038 (SRC-0609). Avant la publication du décret, le baromètre du Citepa d'avril 2026 (https://www.citepa.org/wp-content/uploads/2026/04/CP-Citepa_Barometre_avril2026.pdf) citait 347 Mt pour 2024-2028 ; le Haut Conseil pour le climat donne aussi 347 pour le budget avant l'ajustement du projet de stratégie (SRC-0639).
 - **Zones à faibles émissions, rénovation des logements, taxe carbone** : aucune évaluation lue ; données d'activité (pas une évaluation) : 307 731 logements aidés en 2025 pour 3,81 Md€, dont 120 306 rénovations d'ampleur ; 644 073 logements aidés par MaPrimeRénov' en 2021 ; objectif du plan de relance de 400 000 primes en 2021, pour 658 464 dossiers engagés (SRC-0641). Part du rail dans le fret terrestre (SDES) : 17,1 % en 1995, 11,2 % en 2005, 10,2 % en 2025 (SRC-0640). Artificialisation : forfait de 12 500 ha et garantie d'un hectare par commune pour la première décennie, échéances 2024, 2027 et 2028 ; l'article 194 de la loi climat et résilience a été modifié par la loi n° 2026-797 du 18 août 2026, contenu non lu (SRC-0640).
 - **Adaptation, eau, biodiversité, agriculture, marché européen de l'électricité** : non traités faute de séries ou de textes lus.
 - **Articles de la Constitution et des traités** : renvois repris des fiches socle, non relus pour cette fiche.
-- **Zemmour** : construction de réacteurs mentionnée par un site agrégateur seulement ; non confirmé.
+- **Zemmour** : pas de position du candidat relevée sur le nucléaire ; le programme de 2022 prévoyait au moins 14 nouveaux EPR2 à l'horizon 2050 (SRC-0439).
 
-### À récupérer à la main
+### Documents non obtenus ou non publiés
 
 - Contenu du décret n° 2026-76 et de la loi n° 2026-403 : les articles 1 à 4 du décret ont été lus sur Légifrance et la loi sur vie-publique.fr (SRC-0763, R-231) ; l'annexe du décret (le document de la PPE 3) et le texte de la décision du Conseil constitutionnel du 21 mai 2026 ne sont pas lus.
-- Programmes de Marine Le Pen, Bruno Retailleau et Éric Zemmour dès leur publication.
-<<<<< FIN FICHE SRC-0316 · 30-themes/A_FICHE_NA_CLIMAT_NA_2026-12-12_B_v8_Fiche-thematique-06-climat-energie-environnement.md >>>>>
+- Programmes de Marine Le Pen et Éric Zemmour : non publiés au 21 décembre 2026.
+<<<<< FIN FICHE SRC-0316 · 30-themes/A_FICHE_NA_CLIMAT_NA_2026-12-12_B_v9_Fiche-thematique-06-climat-energie-environnement.md >>>>>
 
-<<<<< DÉBUT FICHE SRC-0679 · fichier du corpus : 30-themes/A_INST_NA_ECOLOGIE_NA_2026-11-23_A_v1_Recueil-theme-06-transition-ecologique-EPR2-vehicules-2035.md >>>>>
+<<<<< DÉBUT FICHE SRC-0679 · fichier du corpus : 30-themes/A_INST_NA_ECOLOGIE_NA_2026-11-23_A_v2_Recueil-theme-06-transition-ecologique-EPR2-vehicules-2035.md >>>>>
 ---
 id: SRC-0679
 strate: A
@@ -305,6 +306,9 @@ fiabilite: A
 date_des_donnees: 2026-11-23
 date_de_collecte: 2026-12-12
 statut: extrait
+version: 2
+date_de_mise_a_jour: 2026-12-22
+modifications_v2: "22 décembre 2026 : Règlement sur les voitures neuves : lecture « 90 % plus crédits » confirmée par le texte."
 ---
 
 # Recueil — Thème 06 — Transition écologique, filière EPR et règle européenne de 2035 sur les véhicules neufs
@@ -364,11 +368,11 @@ Ce recueil réunit les pièces demandées pour la fiche thématique 06 (climat, 
   - Proposition publiée le 16 décembre 2025 ; renvoi en commission annoncé le 9 février 2026 (pièce 3, p. 2).
 - **Réserves** :
   - Aucune révision n'est adoptée dans les pièces : au 12 décembre 2026, le Parlement n'a pas arrêté sa position en première lecture et aucun événement du Conseil n'est enregistré dans la fiche de procédure.
-  - La proposition se contredit dans ses propres termes : l'exposé des motifs (p. 4) et la fiche financière (p. 13) parlent de « maintenir les objectifs de réduction de 100 % » pour 2035, alors que l'article proposé fixe 90 % (p. 8). La lecture compatible, que les pièces n'écrivent pas, serait 90 % plus 10 % de crédits.
+  - La proposition se contredit dans ses propres termes : l'exposé des motifs (p. 4) et la fiche financière (p. 13) parlent de « maintenir les objectifs de réduction de 100 % » pour 2035, alors que l'article proposé fixe 90 % (p. 8). Le considérant 10 de la proposition donne la lecture : 90 % de réduction, et des crédits pour compenser jusqu'à 10 %.
   - La version consolidée est un outil de documentation qui « n'a aucun effet juridique » ; seules les versions publiées au Journal officiel font foi (pièce 1, p. 1).
   - La fiche de procédure est en anglais ; les intitulés sont traduits ici.
 - **Fiches du corpus concernées** : SRC-0316 (fiche 06, v2), § 6 (option sur les échéances) et Lacunes.
-<<<<< FIN FICHE SRC-0679 · 30-themes/A_INST_NA_ECOLOGIE_NA_2026-11-23_A_v1_Recueil-theme-06-transition-ecologique-EPR2-vehicules-2035.md >>>>>
+<<<<< FIN FICHE SRC-0679 · 30-themes/A_INST_NA_ECOLOGIE_NA_2026-11-23_A_v2_Recueil-theme-06-transition-ecologique-EPR2-vehicules-2035.md >>>>>
 
 ---
 

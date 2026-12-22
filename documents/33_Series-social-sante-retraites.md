@@ -9,21 +9,21 @@
 | 1 | SRC-0169 | Fiche de lecture — séries « social et santé » (SRC-0160 à SRC-0164) | NA | A | 2026-12-11 |
 | 2 | SRC-0161 | Retraites — dépenses, retraités, pension moyenne, âge de départ, rapport cotisants/retraités, France, 1995–2025 | NA | A | 2026-10-14 |
 | 3 | SRC-0781 | Recueil — Professionnels de santé autres que les médecins, 1999 à 2011 (répertoire ADELI, DREES) | NA | A | 2011-01-01 |
-| 4 | SRC-0725 | Recueil — Dépenses de santé en 2025 (DREES), séries de remplacement 1995-2025 : dépense de santé, médecins et lits (OCDE, Eurostat), RSA et AAH (CNAF), minima sociaux | NA | A | 2026-09-30 |
-| 5 | SRC-0162 | Santé — dépense de santé, reste à charge, médecins, lits, urgences, France, 1995–2026 | NA | A | 2026-11-26 |
+| 4 | SRC-0725 | Recueil — Dépenses de santé en 2025 (DREES), séries de remplacement 1995-2025 : dépense de santé, médecins et lits (OCDE, Eurostat), minima sociaux | NA | A | 2026-09-30 |
+| 5 | SRC-0162 | Santé — dépense de santé, reste à charge, médecins, lits, France, 1995–2026 | NA | A | 2026-11-26 |
 | 6 | SRC-0637 | Recueil — Soldes du régime général et du FSV (1997-2004), ONDAM voté et réalisé (1999-2004), médecins en activité (1999-2011) | NA | A | 2011-01-01 |
 | 7 | SRC-0112 | Pauvreté monétaire, niveau de vie et inégalités — France métropolitaine, 1996–2024 | NA | A | 2026-07-09 |
 | 8 | SRC-0160 | Comptes de la Sécurité sociale — soldes du régime général et du FSV, soldes par branche, ONDAM, dette sociale (Cades), 1995–2026 | NA | A | 2026-10-20 |
 | 9 | SRC-0163 | Minima sociaux et prestations — allocataires, montants, dépenses de protection sociale, France, 1995–2025 | NA | A | 2026-12-09 |
 | 10 | SRC-0134 | Social — pauvreté, inégalités, protection sociale, France, Allemagne, Italie, Espagne, Pays-Bas, zone euro, UE à 27 (Eurostat) | NA | A | 2026-12-10 |
 | 11 | SRC-0161 | DREES COR retraites depenses PIB retraites pension moyenne age depart cotisants reformes 1995 2025 (tableau) | NA | A | 2026-10-14 |
-| 12 | — | DREES sante depense courante CSBM reste a charge medecins lits urgences 1995 2026 (tableau) | NA | A | 2026-11-26 |
+| 12 | SRC-0162 | Insee Eurostat sante depense CSBM reste a charge medecins lits 1995 2026 (tableau) | NA | A | 2026-11-26 |
 | 13 | SRC-0112 | INSEE pauvrete niveau de vie inegalites Gini D9 D1 S80 S20 1996 2024 (tableau) | NA | A | 2026-07-09 |
 | 14 | — | CCSS comptes Securite sociale soldes regime general FSV branches ONDAM dette Cades 1995 2026 (tableau) | NA | A | 2026-10-20 |
-| 15 | — | DREES minima sociaux RMI RSA AAH minimum vieillesse montants protection sociale 1995 2025 (tableau) | NA | A | 2026-12-09 |
+| 15 | SRC-0163 | Insee Senat Eurostat minima sociaux montants protection sociale 1995 2025 (tableau) | NA | A | 2026-12-09 |
 | 16 | SRC-0134 | Eurostat comparaison europeenne pauvrete Gini protection sociale 1995 2025 (tableau) | NA | A | 2026-12-10 |
 
-<<<<< DÉBUT FICHE SRC-0169 · fichier du corpus : 20-bilans-1995-2026/series/A_FICHE_NA_SOCIAL_NA_2026-12-11_A_v1_Fiche-de-lecture-social-sante-Securite-sociale-retraites-sante-minima-demandeurs-emploi.md >>>>>
+<<<<< DÉBUT FICHE SRC-0169 · fichier du corpus : 20-bilans-1995-2026/series/A_FICHE_NA_SOCIAL_NA_2026-12-11_A_v2_Fiche-de-lecture-social-sante-Securite-sociale-retraites-sante-minima-demandeurs-emploi.md >>>>>
 ---
 id: SRC-0169
 strate: A
@@ -38,6 +38,9 @@ fiabilite: A
 date_des_donnees: 2026-12-09
 date_de_collecte: 2026-12-11
 statut: synthèse du projet
+version: 2
+date_de_mise_a_jour: 2026-12-22
+modifications_v2: "22 décembre 2026 : Santé et minima sociaux : sources Insee, Eurostat, Sénat et service-public."
 ---
 
 # Fiche de lecture — séries « social et santé » (SRC-0160 à SRC-0164)
@@ -46,11 +49,11 @@ Cette fiche dit, pour chaque indicateur des séries SRC-0160 à SRC-0164, ce qu'
 
 ## Pièges communs aux cinq séries
 
-- **Aucune série ne couvre 1995–2026 d'un seul tenant.** Début des données lues : soldes de la Sécurité sociale 2002 (sauf 2004) ; dette Cades 1996 ; pensions en % du PIB 1990 ; retraités, pension moyenne, âge de départ 2004 ; comptes de la santé 2010 ; médecins 2012 ; lits 2013 ; urgences 1996 ; minima sociaux 1990 (métropole) ou 1999 (France) ; demandeurs d'emploi 1996 (catégorie A) ou 1991 (A, B, C).
-- **2020–2021, crise sanitaire.** Les ratios au PIB montent en 2020 parce que le PIB baisse autant que parce que les dépenses montent ; ils redescendent ensuite. Les passages aux urgences baissent en 2020, le nombre d'allocataires du RSA et le déficit de la Sécurité sociale atteignent un pic.
+- **Aucune série ne couvre 1995–2026 d'un seul tenant.** Début des données lues : soldes de la Sécurité sociale 2002 (sauf 2004) ; dette Cades 1996 ; pensions en % du PIB 1990 ; retraités, pension moyenne, âge de départ 2004 ; dépense de santé 2006 (Eurostat) ; médecins 2012 ; lits 1997 ; minima sociaux 2005 (métropole, Sénat) ou 2011 (France), avec des trous ; demandeurs d'emploi 1996 (catégorie A) ou 1991 (A, B, C).
+- **2020–2021, crise sanitaire.** Les ratios au PIB montent en 2020 parce que le PIB baisse autant que parce que les dépenses montent ; ils redescendent ensuite. Le déficit de la Sécurité sociale atteint un pic.
 - **Dernière année provisoire.** Comptes de la protection sociale et pensions 2024, comptes de la santé 2025, ONDAM 2025, prévisions 2026–2027 de la Sécurité sociale : tous révisables.
 - **Champs géographiques.** France métropolitaine et France entière coexistent ; elles sont dans des colonnes séparées et ne se comparent pas entre elles.
-- **Ratios au PIB.** Les ratios publiés par la DREES ou le COR utilisent le PIB connu à leur date ; les ratios « déduits » de SRC-0162 utilisent le PIB de SRC-0101. Un écart de 0,1 point entre sources n'est pas une contradiction.
+- **Ratios au PIB.** Les ratios publiés par la DREES ou le COR utilisent le PIB connu à leur date ; les ratios « déduits » de SRC-0162 utilisent le PIB d’Eurostat (mêmes valeurs que SRC-0101 pour 2020-2025). Un écart de 0,1 point entre sources n'est pas une contradiction.
 
 ## SRC-0160 — Comptes de la Sécurité sociale
 
@@ -78,22 +81,22 @@ Cette fiche dit, pour chaque indicateur des séries SRC-0160 à SRC-0164, ce qu'
 
 | Indicateur | Ce qu'il mesure | Pièges de lecture | Dernière valeur (publication) |
 |---|---|---|---|
-| Dépense courante de santé (DCSi) | Dépense de santé au sens international, tous financeurs | Série lue à partir de 2010 ; révisée chaque année ; % du PIB déduit par le projet ; 2020–2021 gonflés par les dépenses de crise | 353,2 Md€ en 2025, soit 11,8 % du PIB (déduit) (fichier DREES du 26 novembre 2026) |
-| CSBM | Consommation de soins et de biens médicaux, partie de la DCSi | Ne pas additionner à la DCSi ; plus étroite que l'ONDAM sur certains postes, plus large sur d'autres | 256,5 Md€ en 2025, soit 8,6 % du PIB (déduit) |
-| Reste à charge des ménages | Part de la dépense payée directement par les ménages après Sécurité sociale, État et complémentaires | Part calculée par le projet à partir des montants DREES ; moyenne qui masque les écarts entre soins et entre ménages ; les cotisations aux complémentaires n'y figurent pas | 7,7 % de la CSBM et 9,7 % de la DCSi en 2025 (déduit) |
-| Médecins en activité, densité | Médecins inscrits au RPPS en activité au 1er janvier, et nombre pour 100 000 habitants | Série depuis 2012 seulement ; ne mesure ni le temps médical ni la répartition territoriale | 242 185 médecins au 1er janvier 2026 ; 350,6 pour 100 000 habitants (DREES, 2 juillet 2026) |
-| Lits d'hospitalisation complète | Lits installés au 31 décembre, tous secteurs | Ne compte pas les places d'hospitalisation partielle, qui augmentent ; série depuis 2013 ; valeurs légèrement révisées entre éditions | 367 128 lits fin 2024 (DREES, panorama édition 2026, juillet 2026) |
-| Passages aux urgences | Passages annuels dans les structures des urgences | Rupture entre 1999 et 2000 ; deux champs (métropole hors SSA depuis 1996, France avec SSA depuis 2013) ; un passage n'est pas un patient | 21,33 millions en 2024, France y compris SSA (juillet 2026) |
+| Dépense courante de santé (DCSi) | Dépense de santé au sens international, tous financeurs | Insee : 2020-2025 ; Eurostat : depuis 2006, autre version ; les deux ne se raccordent pas ; 2020–2021 gonflés par les dépenses de crise | 353,2 Md€ en 2025, soit 11,8 % du PIB (Insee, 10 décembre 2026) |
+| CSBM | Consommation de soins et de biens médicaux, partie de la DCSi | Ne pas additionner à la DCSi ; plus étroite que l'ONDAM sur certains postes, plus large sur d'autres | 256,5 Md€ en 2025, soit 8,6 % du PIB (déduit) (Insee) |
+| Reste à charge des ménages | Part de la dépense payée directement par les ménages après Sécurité sociale, État et complémentaires | Part publiée par l’Insee (2019-2024) ; moyenne qui masque les écarts entre soins et entre ménages ; les cotisations aux complémentaires n’y figurent pas | 7,8 % de la CSBM en 2024 (Insee, décembre 2025) ; paiements directs : 10,3 % de la dépense courante en 2025 (Eurostat) |
+| Médecins en activité, densité | Médecins inscrits au RPPS en activité au 1er janvier, et nombre pour 100 000 habitants | RPPS : 2012-2019 et 2024-2025 seulement, millésimes différents ; ne mesure ni le temps médical ni la répartition territoriale | 237 214 médecins au 1er janvier 2025 ; 346 pour 100 000 habitants (Insee) |
+| Lits d'hospitalisation complète | Lits installés au 31 décembre, tous secteurs | Total des lits d’hôpital ; série depuis 1997 ; ne compte pas les places d’hospitalisation partielle | 367 128 lits fin 2024 (Eurostat) |
+| Passages aux urgences | Passages annuels dans les structures des urgences | Non disponibles à une source ouverte aux robots, année par année et avec un champ précisé | Non disponible |
 
 ## SRC-0163 — Minima sociaux et prestations
 
 | Indicateur | Ce qu'il mesure | Pièges de lecture | Dernière valeur (publication) |
 |---|---|---|---|
-| Allocataires du RMI puis du RSA | Foyers percevant l'allocation au 31 décembre | Le RSA remplace le RMI **et** l'API le 1er juin 2009 (2011 outre-mer) : pas de continuité 2008–2009 ; rupture statistique en 2016 ; allocataires et non personnes couvertes | 1 840 200 en France fin 2024 (fichier DREES modifié le 4 décembre 2025) |
-| Allocataires de l'AAH | Personnes percevant l'allocation aux adultes handicapés au 31 décembre | Rupture statistique en 2016 ; les règles d'attribution ont changé au cours de la période (non détaillé dans la série) | 1 397 800 en France fin 2024 |
-| Allocataires du minimum vieillesse | Titulaires de l'ASV ou de l'Aspa au 31 décembre, France entière | Rupture en 2021 (mode de comptage) ; le nombre dépend du niveau du plafond, revalorisé à plusieurs reprises | 785 180 fin 2025 (DREES, décembre 2026) |
-| Montants de base | Montant mensuel maximal au 1er janvier pour une personne seule | Euros courants ; valeur au 1er janvier, qui ignore les revalorisations en cours d'année ; barème DREES arrêté au 1er janvier 2025 | Au 1er janvier 2025 : RSA 635,71 € ; AAH 1 016,05 € ; Aspa 1 034,28 €. Montants lus sur service-public.gouv.fr en décembre 2026 : RSA 651,69 € ; AAH 1 041,59 € ; Aspa 1 043,59 € |
-| Prestations de protection sociale en % du PIB | Total des prestations sociales, tous régimes et tous risques, rapporté au PIB | Prestations seules, hors frais de gestion ; 2024 provisoire ; une hausse n'est ni favorable ni défavorable en soi | 31,9 % du PIB en 2024, soit 932,5 Md€ (DREES, octobre 2026) |
+| Allocataires du RMI puis du RSA | Foyers percevant l'allocation au 31 décembre | Le RSA remplace le RMI **et** l'API le 1er juin 2009 (2011 outre-mer) : pas de continuité 2008–2009 ; rupture statistique en 2016 ; allocataires et non personnes couvertes | 1 840 200 en France fin 2024 (Insee) |
+| Allocataires de l'AAH | Personnes percevant l'allocation aux adultes handicapés au 31 décembre | Rupture statistique en 2016 ; les règles d'attribution ont changé au cours de la période (non détaillé dans la série) | 1 397 800 en France fin 2024 (Insee) |
+| Allocataires du minimum vieillesse | Titulaires de l'ASV ou de l'Aspa au 31 décembre, France entière | Rupture en 2021 (mode de comptage) ; le nombre dépend du niveau du plafond, revalorisé à plusieurs reprises | 754 500 fin 2024 (Insee) |
+| Montants de base | Montant mensuel maximal au 1er janvier pour une personne seule | Euros courants ; la date du barème varie selon la source (1er janvier, 1er avril ou année) | Montants lus sur service-public.gouv.fr en décembre 2026 : RSA 651,69 € ; AAH 1 041,59 € ; Aspa 1 043,59 € |
+| Prestations de protection sociale en % du PIB | Total des prestations sociales, tous régimes et tous risques, rapporté au PIB | Prestations seules, hors frais de gestion ; 2024 provisoire ; une hausse n'est ni favorable ni défavorable en soi | 31,8 % du PIB en 2024, soit 933,2 Md€ (Eurostat, 15 décembre 2026) |
 
 ## SRC-0164 — Demandeurs d'emploi inscrits
 
@@ -106,18 +109,18 @@ Cette fiche dit, pour chaque indicateur des séries SRC-0160 à SRC-0164, ce qu'
 
 1. SRC-0160 — Comptes de la Sécurité sociale (rapports à la CCSS, Cour des comptes, REPSS), fichier `A_STAT_NA_SOCIAL_NA_2026-10-20_A_v1_CCSS-comptes-Securite-sociale-…`, lu le 2026-12-11 ; rapport d'octobre 2026 : https://www.securite-sociale.fr/files/live/sites/SSFR/files/medias/CCSS/2026/CCSS-octobre-2026_assemble_VDEF.pdf
 2. SRC-0161 — Retraites (DREES, COR), fichier `A_STAT_NA_RETRAITES_NA_2026-10-14_A_v1_DREES-COR-retraites-…`, lu le 2026-12-11 ; https://drees.solidarites-sante.gouv.fr/publications-communique-de-presse/panoramas-de-la-drees/261014-les-retraites-et-les-retraites-edition-2026 ; https://www.cor-retraites.fr/rapports-du-cor/rapport-annuel-cor-juin-2026-evolutions-perspectives-retraites-france
-3. SRC-0162 — Santé (DREES), fichier `A_STAT_NA_SANTE_NA_2026-11-26_A_v1_DREES-sante-…`, lu le 2026-12-11 ; https://data.drees.solidarites-sante.gouv.fr/explore/dataset/cns_financement/information/
-4. SRC-0163 — Minima sociaux et prestations (DREES), fichier `A_STAT_NA_SOCIAL_NA_2026-12-09_A_v1_DREES-minima-sociaux-…`, lu le 2026-12-11 ; https://data.drees.solidarites-sante.gouv.fr/explore/dataset/336_minima-sociaux-rsa-et-prime-d-activite/information/
+3. SRC-0162 — Santé (Insee, Eurostat), fichier `A_STAT_NA_SANTE_NA_2026-11-26_A_v4_Insee-Eurostat-…`, lu le 2026-12-22 ; https://www.insee.fr/fr/statistiques/2384508
+4. SRC-0163 — Minima sociaux et prestations (Insee, Sénat, Eurostat), fichier `A_STAT_NA_SOCIAL_NA_2026-12-09_A_v3_Insee-Senat-Eurostat-…`, lu le 2026-12-22 ; https://www.insee.fr/fr/statistiques/2411049
 5. SRC-0164 — Demandeurs d'emploi inscrits (Insee, Dares, France Travail), fichier `A_STAT_NA_EMPLOI_NA_2026-10-28_A_v1_Dares-France-Travail-…`, lu le 2026-12-11 ; https://bdm.insee.fr/series/sdmx/data/SERIES_BDM/010598384
 6. Protocole des bilans, `20-bilans-1995-2026/00-protocole-des-bilans.md`, lu le 2026-12-11.
 
 ## Lacunes et points à revérifier
 
-- Les lacunes de chaque série sont détaillées dans sa propre fiche. Principales : soldes de la Sécurité sociale 1995–2001 et 2004 ; ONDAM voté et exécuté avant 2023 ; comptes de la santé avant 2010 ; médecins avant 2012 ; lits avant 2013 ; retraités, pension moyenne et âge de départ avant 2004 ; allocataires du RSA et de l'AAH fin 2025 ; montants des minima au 1er janvier 2026 avec leur date d'effet ; fichier Dares des demandeurs d'emploi (site inaccessible aux robots).
+- Les lacunes de chaque série sont détaillées dans sa propre fiche. Principales : soldes de la Sécurité sociale 1995–2001 et 2004 ; ONDAM voté et exécuté avant 2023 ; dépense de santé avant 2006 ; médecins avant 2012 et 2020-2023 ; lits avant 1997 ; passages aux urgences ; allocataires du RSA et de l'AAH 2019-2022 ; retraités, pension moyenne et âge de départ avant 2004 ; allocataires du RSA et de l'AAH fin 2025 ; montants des minima au 1er janvier 2026 avec leur date d'effet ; fichier Dares des demandeurs d'emploi (site inaccessible aux robots).
 - Aucune moyenne par mandat ni variation entre dates d'élection n'a été calculée : les ruptures (2009, 2016, 2020, 2021, 2025–2026) la rendraient trompeuse sans traitement série par série.
 - Les « dernières valeurs » sont celles lues le 11 décembre 2026 ; plusieurs seront remplacées avant avril 2027 (LFSS pour 2027, demandeurs d'emploi du 4e trimestre 2026, comptes de la protection sociale mis à jour en décembre 2026, rapport CCSS du printemps 2027).
 - Les règles d'attribution de l'AAH et les revalorisations du minimum vieillesse ne sont pas documentées dans SRC-0163 : mentions générales à sourcer avant usage.
-<<<<< FIN FICHE SRC-0169 · 20-bilans-1995-2026/series/A_FICHE_NA_SOCIAL_NA_2026-12-11_A_v1_Fiche-de-lecture-social-sante-Securite-sociale-retraites-sante-minima-demandeurs-emploi.md >>>>>
+<<<<< FIN FICHE SRC-0169 · 20-bilans-1995-2026/series/A_FICHE_NA_SOCIAL_NA_2026-12-11_A_v2_Fiche-de-lecture-social-sante-Securite-sociale-retraites-sante-minima-demandeurs-emploi.md >>>>>
 
 <<<<< DÉBUT FICHE SRC-0161 · fichier du corpus : 20-bilans-1995-2026/series/A_STAT_NA_RETRAITES_NA_2026-10-14_A_v1_DREES-COR-retraites-depenses-PIB-retraites-pension-moyenne-age-depart-cotisants-reformes-1995-2025.md >>>>>
 ---
@@ -305,7 +308,7 @@ Ce recueil complète SRC-0725 (qui signale le fichier sans le lire), SRC-0637 (s
 - **Fiches du corpus concernées** : SRC-0162 (ligne « Médecins en activité » : le fichier Adeli donne le point de départ 1999 ; les autres professions n'y figurent pas) ; SRC-0313 (section sur les professionnels de santé) ; SRC-0637 ; SRC-0725.
 <<<<< FIN FICHE SRC-0781 · 20-bilans-1995-2026/series/A_STAT_NA_SANTE_NA_2011-01-01_A_v1_Recueil-DREES-ADELI-autres-professionnels-de-sante-1999-2011.md >>>>>
 
-<<<<< DÉBUT FICHE SRC-0725 · fichier du corpus : 20-bilans-1995-2026/series/A_STAT_NA_SANTE_NA_2026-09-30_A_v2_Recueil-DREES-depenses-de-sante-2025-OCDE-Eurostat-CNAF-series-remplacement-1995-2025.md >>>>>
+<<<<< DÉBUT FICHE SRC-0725 · fichier du corpus : 20-bilans-1995-2026/series/A_STAT_NA_SANTE_NA_2026-09-30_A_v3_Recueil-DREES-depenses-de-sante-2025-OCDE-Eurostat-CNAF-series-remplacement-1995-2025.md >>>>>
 ---
 id: SRC-0725
 strate: A
@@ -314,18 +317,19 @@ theme: SANTE
 candidat_ou_president: NA
 source_primaire: Recueil de 22 documents (détail par section)
 url_origine: plusieurs (voir chaque section)
-auteur_ou_institution: Direction de la recherche, des études, de l'évaluation et des statistiques (DREES) ; OCDE ; Eurostat ; Caisse nationale des allocations familiales (CNAF)
+auteur_ou_institution: Direction de la recherche, des études, de l'évaluation et des statistiques (DREES) ; OCDE ; Eurostat
 orientation: NA (origine du classement : statistique publique et organisations internationales ; aucune orientation)
 fiabilite: A
-date_des_donnees: 2026-09-30 (comptes de la santé, édition 2026, dépenses 2025 ; séries CNAF jusqu'en mai 2026)
+date_des_donnees: 2026-09-30 (comptes de la santé, édition 2026, dépenses 2025)
 date_de_collecte: 2026-12-13
 statut: extrait
-version: 2
-date_de_mise_a_jour: 2026-12-13
+version: 3
+date_de_mise_a_jour: 2026-12-22
 modifications_v2: "Renvoi précisé pour le fichier Adeli : identique octet pour octet à R-147 ; médecins dans SRC-0637, autres professions dans SRC-0781 (C-10, X4)."
+modifications_v3: "22 décembre 2026 : Chiffres de la CNAF retirés : l'adresse d'export de data.caf.fr est fermée aux robots par le fichier robots.txt du site ; aucune autre fiche ne les utilisait. Titre et auteurs mis en accord avec le retrait des chiffres de la CNAF."
 ---
 
-# Recueil — Dépenses de santé en 2025 (DREES), séries de remplacement 1995-2025 : dépense de santé, médecins et lits (OCDE, Eurostat), RSA et AAH (CNAF), minima sociaux
+# Recueil — Dépenses de santé en 2025 (DREES), séries de remplacement 1995-2025 : dépense de santé, médecins et lits (OCDE, Eurostat), minima sociaux
 
 Ce recueil complète SRC-0637 (comptes sociaux, ONDAM, médecins) et les séries SRC-0162 (santé) et SRC-0163 (minima sociaux). Pièces collectées le 13 décembre 2026. Les séries de remplacement ne viennent pas de la DREES : elles ne se raccordent pas aux séries de la DREES (définitions différentes). Pour une série longue, seules les années clés sont relevées.
 
@@ -378,11 +382,7 @@ Ce recueil complète SRC-0637 (comptes sociaux, ONDAM, médecins) et les séries
 
 - **Source** : CNAF, data.caf.fr, jeux `s_ben_nat` (mensuel, régime général) et `ben_tr_nat` (annuel, tous régimes) : https://data.caf.fr/api/explore/v2.1/catalog/datasets/s_ben_nat/exports/csv ; https://data.caf.fr/api/explore/v2.1/catalog/datasets/ben_tr_nat/exports/csv
 - **Fichier original** : `05-sources-originales/20-bilans-1995-2026/R-242_cnaf-allocataires-rsa-aah-mensuels_remplacement.csv` ; `R-242_cnaf-beneficiaires-rsa-aah-tous-regimes-annuels_remplacement.csv`
-- **Ce que la pièce ajoute à SRC-0163** : RSA et AAH jusqu'en 2025.
-- **Chiffres et faits relevés** :
-  - Mensuel, CAF seule, décembre 2025 : 1 831 821 foyers au RSA ; 1 364 659 foyers à l'AAH, 1 392 343 bénéficiaires de l'AAH (note de remplacement).
-  - Annuel, tous régimes, France, milliers (bénéficiaires au titre de l'année) : AAH 1 022,3 (2013), 1 144,0 (2017), 1 273,3 (2022), 1 373,8 (2024), 1 382,2 (2025) ; RSA droit commun 2 329,8 (2013), 1 849,4 (2017), 1 890,2 (2022), 1 832,4 (2024), 1 855,7 (2025).
-- **Réserves** : bénéficiaires « au titre de l'année » (droits constatés), pas un effectif au 31 décembre. RSA avant 2016 : RSA activité compris. Valeur RSA 2016 (1 546,3) en rupture avec 2015 et 2017, non expliquée par la pièce. Recentralisation du RSA dans plusieurs départements entre 2019 et 2022.
+- **Chiffres** : retirés le 22 décembre 2026. Ils avaient été pris par une adresse d'export que le fichier robots.txt de data.caf.fr ferme aux robots. Pour le RSA et l'AAH, voir SRC-0163 (Insee, Sénat, Eurostat).
 
 ### DREES : Panorama des minima sociaux 2025 ; comptes de la santé 2016 à 2023 ; Adeli
 
@@ -392,130 +392,129 @@ Ce recueil complète SRC-0637 (comptes sociaux, ONDAM, médecins) et les séries
 - **Réserves** : les huit archives des comptes de la santé n'ont pas été ouvertes pour ce recueil (éditions antérieures, remplacées par l'édition 2026). Le fichier Adeli est identique octet pour octet à `R-147_drees-medecins-comptes-sante.xls`, déjà livré au lot B ; les médecins sont dans SRC-0637 et les autres professions dans SRC-0781 (note du 13 décembre 2026).
 
 - **Fiches du corpus concernées** : SRC-0162 ; SRC-0163 ; SRC-0150 (domaine comptes sociaux, santé).
-<<<<< FIN FICHE SRC-0725 · 20-bilans-1995-2026/series/A_STAT_NA_SANTE_NA_2026-09-30_A_v2_Recueil-DREES-depenses-de-sante-2025-OCDE-Eurostat-CNAF-series-remplacement-1995-2025.md >>>>>
+<<<<< FIN FICHE SRC-0725 · 20-bilans-1995-2026/series/A_STAT_NA_SANTE_NA_2026-09-30_A_v3_Recueil-DREES-depenses-de-sante-2025-OCDE-Eurostat-CNAF-series-remplacement-1995-2025.md >>>>>
 
-<<<<< DÉBUT FICHE SRC-0162 · fichier du corpus : 20-bilans-1995-2026/series/A_STAT_NA_SANTE_NA_2026-11-26_A_v3_DREES-sante-depense-courante-CSBM-reste-a-charge-medecins-lits-urgences-1995-2026.md >>>>>
+<<<<< DÉBUT FICHE SRC-0162 · fichier du corpus : 20-bilans-1995-2026/series/A_STAT_NA_SANTE_NA_2026-11-26_A_v4_Insee-Eurostat-sante-depense-CSBM-reste-a-charge-medecins-lits-1995-2026.md >>>>>
 ---
 id: SRC-0162
 strate: A
 type: STAT
 theme: SANTE
 candidat_ou_president: NA
-source_primaire: DREES, comptes de la santé, jeu « Les comptes de la santé – Répartition par financeur » (édition 2026 du panorama des dépenses de santé, modifié le 26 novembre 2026) ; DREES, « La démographie des professionnels de santé depuis 2012 », fichier Médecins RPPS 2012-2026 (publication du 2 juillet 2026) ; DREES, panorama « Les établissements de santé en 2024 – édition 2026 », fichiers Excel des fiches 2 et 21 et de la vue d'ensemble ; Insee, PIB en valeur (fiche SRC-0101 du dépôt) pour les ratios déduits
-url_origine: https://data.drees.solidarites-sante.gouv.fr/explore/dataset/cns_financement/information/ ; https://data.drees.solidarites-sante.gouv.fr/explore/dataset/la-demographie-des-professionnels-de-sante-depuis-2012/information/ ; https://drees.solidarites-sante.gouv.fr/publications-communique-de-presse-documents-de-reference/panoramas-de-la-drees/260520-Etablissements-de-sant%C3%A9-en-2024
-auteur_ou_institution: DREES (sources : comptes de la santé, RPPS, statistique annuelle des établissements de santé SAE)
+source_primaire: Insee (chiffres-clés « Dépense courante de santé », « Consommation de soins et de biens médicaux », « Structure du financement », Tableaux de l’économie française 2014-2020, « Professions de santé ») ; Eurostat (hlth_sha11_hf, hlth_rs_prs2, hlth_rs_bds1, nama_10_gdp)
+url_origine: https://www.insee.fr/fr/statistiques/2384508 ; https://www.insee.fr/fr/statistiques/2384340 ; https://www.insee.fr/fr/statistiques/2384693 ; https://www.insee.fr/fr/statistiques/2012677 ; https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/hlth_sha11_hf?geo=FR ; https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/hlth_rs_prs2?geo=FR ; https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/hlth_rs_bds1?geo=FR
+auteur_ou_institution: Insee ; Eurostat (producteur d’origine indiqué par ces éditeurs pour une partie des séries : DREES)
 orientation: NA
 fiabilite: A
-date_des_donnees: 2026-11-26
-date_de_collecte: 2026-12-11
+date_des_donnees: 2026-12-15
+date_de_collecte: 2026-12-22
 statut: données
-version: 3
-date_de_mise_a_jour: 2026-12-13
+version: 4
+date_de_mise_a_jour: 2026-12-22
 modifications_v2: "Médecins ADELI 1999-2011 notés (SRC-0637) ; séries de remplacement de l'OCDE et d'Eurostat pour la dépense, les médecins et les lits (SRC-0725), sans raccord avec la DREES."
 modifications_v3: "Précaution sur le raccord entre le répertoire Adeli (1999-2011) et le répertoire RPPS (depuis 2012) : recommandation de la DREES sur les effectifs de moins de 62 ans, 2012 non raccordé à 2011 (SRC-0781, R-242)."
+modifications_v4: "Changement de source : toutes les valeurs relues chez l’Insee et Eurostat ; les valeurs collectées sur data.drees ou dans des fichiers DREES sont retirées. Colonnes séparées par source et définition ; urgences non disponibles."
 ---
 
-# Santé — dépense de santé, reste à charge, médecins, lits, urgences, France, 1995–2026
+# Santé — dépense de santé, reste à charge, médecins, lits, France, 1995–2026
 
 ## Fiche indicateur
 
 | Champ | Contenu |
 |---|---|
-| Indicateurs | (1) Dépense courante de santé au sens international (DCSi) ; (2) consommation de soins et de biens médicaux (CSBM) ; (3) reste à charge des ménages ; (4) médecins en activité et densité ; (5) lits d'hospitalisation complète ; (6) passages aux urgences |
-| Définitions | **DCSi** : dépense courante de santé au sens international, tous financeurs (poste de niveau 0 du fichier). **CSBM** : consommation de soins et de biens médicaux ; c'est une partie de la DCSi (le fichier distingue « CSBM » et « DCSi hors CSBM »). **Reste à charge des ménages** : part payée directement par les ménages après intervention de la Sécurité sociale, de l'État et des organismes complémentaires (financeur « Ménages » du fichier). **Médecins en activité** : médecins inscrits au répertoire partagé des professionnels de santé (RPPS) en activité au 1er janvier, tous modes d'exercice. **Lit d'hospitalisation complète** : lit installé au 31 décembre en court séjour (MCO), psychiatrie à temps plein, soins médicaux et de réadaptation et soins de longue durée. **Passage aux urgences** : passage dans une structure des urgences générale ou pédiatrique autorisée, au cours de l'année |
-| Unité | Md€ courants ; % du PIB ; % ; nombre ; pour 100 000 habitants ; millions |
-| Source | DREES ; Insee pour le PIB |
-| Identifiants | Jeu `cns_financement` : postes `d00000` (DCSi) et `p00000` (CSBM), financeurs `f000` (tous financeurs) et `f300` (ménages). Jeu `la-demographie-des-professionnels-de-sante-depuis-2012`, fichier « Médecins RPPS 2012-2026 ». Fichiers « ES 2026 – Fiche 02 » (graphique 1), « ES 2026 – Fiche 21 » (graphique 1) |
-| Champ | France. Urgences : deux champs dans deux colonnes (France métropolitaine hors service de santé des armées depuis 1996 ; France y compris SSA depuis 2013) |
-| Fréquence | Annuelle |
-| Disponibilité dans les fichiers lus | Comptes de la santé : **2010–2025**. Médecins : **2012–2026**. Lits : **2013–2024**. Urgences : **1996–2024** |
-| Date de la dernière donnée | Comptes de la santé : 2025 (fichier du 2026-11-26). Médecins : 1er janvier 2026. Lits et urgences : 2024 (panorama mis en ligne en juillet 2026) |
-| Statut des dernières années | Le statut (provisoire, semi-définitif) des années 2024 et 2025 des comptes de la santé n'est pas indiqué dans le fichier lu ; **à traiter comme provisoire** : les comptes sont révisés à chaque édition |
-| Ce qui est déduit | Les % du PIB (montant DREES / PIB en valeur de la fiche SRC-0101, Insee, lu le 2026-11-27) et les parts de reste à charge (montant « Ménages » / montant « Tous financeurs » du même fichier) sont calculés par le projet : statut **déduit** |
+| Indicateurs | Dépense courante de santé (DCSi, SHA) ; CSBM ; reste à charge des ménages ; médecins ; lits. Passages aux urgences : retirés (voir Lacunes) |
+| Définitions | **DCSi** : dépense courante de santé au sens international (périmètre SHA d’Eurostat). **CSBM** : consommation de soins et de biens médicaux, partie de la DCSi. **Reste à charge (Insee)** : part des ménages dans le financement de la CSBM. **HF3 (Eurostat)** : paiements directs des ménages dans la dépense courante. **Médecins (Insee)** : médecins en activité au 1er janvier (RPPS). **PACT (Eurostat)** : praticiens professionnellement actifs, définition plus large ou différente. **HBEDT (Eurostat)** : lits d’hôpital, total |
+| Unité | Md€ courants ; % ; nombre ; pour 100 000 habitants |
+| Champ | France. Les pages lues ne précisent pas toutes le champ géographique exact |
+| Ce qui est déduit | CSBM en % du PIB ; HF3 en % de la dépense courante |
+| Statut des dernières années | Comptes de la santé 2024-2025 : à traiter comme provisoires |
+
+Règle de lecture : une colonne = une source et une définition. Les colonnes Insee et Eurostat ne se raccordent pas.
 
 ## Tableau annuel
 
-Les années 1992 à 1994 figurent pour l'alignement avec les autres séries ; aucune donnée n'y est disponible dans les fichiers lus. Case vide = non publié dans le fichier lu.
+n.d. = non disponible à une source ouverte aux robots (dans les pages lues). — = allocation inexistante à cette date.
 
-| Année | Dépense courante de santé au sens international, DCSi (Md€ courants) | DCSi (% du PIB, déduit) | Consommation de soins et de biens médicaux, CSBM (Md€ courants) | CSBM (% du PIB, déduit) | Reste à charge des ménages (% de la CSBM, déduit) | Reste à charge des ménages (% de la DCSi, déduit) | Médecins en activité au 1er janvier (RPPS, France entière) | Densité de médecins pour 100 000 habitants (au 1er janvier) | Lits d’hospitalisation complète au 31/12 (France, y compris SSA) | Passages aux urgences (millions, France métropolitaine hors SSA) | Passages aux urgences (millions, France y compris SSA) |
-|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| 1992 |  |  |  |  |  |  |  |  |  |  |  |
-| 1993 |  |  |  |  |  |  |  |  |  |  |  |
-| 1994 |  |  |  |  |  |  |  |  |  |  |  |
-| 1995 |  |  |  |  |  |  |  |  |  |  |  |
-| 1996 |  |  |  |  |  |  |  |  |  | 10,14 |  |
-| 1997 |  |  |  |  |  |  |  |  |  | 10,79 |  |
-| 1998 |  |  |  |  |  |  |  |  |  | 11,35 |  |
-| 1999 |  |  |  |  |  |  |  |  |  | 12,01 |  |
-| 2000 |  |  |  |  |  |  |  |  |  | 12,45 |  |
-| 2001 |  |  |  |  |  |  |  |  |  | 13,14 |  |
-| 2002 |  |  |  |  |  |  |  |  |  | 13,76 |  |
-| 2003 |  |  |  |  |  |  |  |  |  | 14,14 |  |
-| 2004 |  |  |  |  |  |  |  |  |  | 14,20 |  |
-| 2005 |  |  |  |  |  |  |  |  |  | 14,68 |  |
-| 2006 |  |  |  |  |  |  |  |  |  | 15,43 |  |
-| 2007 |  |  |  |  |  |  |  |  |  | 16,43 |  |
-| 2008 |  |  |  |  |  |  |  |  |  | 16,74 |  |
-| 2009 |  |  |  |  |  |  |  |  |  | 16,93 |  |
-| 2010 | 223,4 | 11,2 | 168,3 | 8,4 | 10,3 | 11,7 |  |  |  | 16,83 |  |
-| 2011 | 230,2 | 11,2 | 172,8 | 8,4 | 10,2 | 11,7 |  |  |  | 17,75 |  |
-| 2012 | 235,9 | 11,3 | 176,3 | 8,4 | 9,9 | 11,6 | 215 930 | 331,0 |  | 17,90 |  |
-| 2013 | 241,3 | 11,4 | 178,9 | 8,4 | 9,7 | 11,5 | 217 598 | 331,9 | 412 788 | 18,04 | 18,76 |
-| 2014 | 247,5 | 11,5 | 183,4 | 8,5 | 9,5 | 11,5 | 219 566 | 332,0 | 410 649 | 18,81 | 19,56 |
-| 2015 | 251,5 | 11,4 | 186,1 | 8,5 | 9,5 | 11,4 | 221 001 | 332,7 | 407 875 | 19,37 | 20,13 |
-| 2016 | 256,8 | 11,5 | 189,9 | 8,5 | 9,2 | 11,2 | 222 453 | 334,0 | 403 906 | 20,10 | 20,88 |
-| 2017 | 261,7 | 11,4 | 192,7 | 8,4 | 9,1 | 11,2 | 223 739 | 335,1 | 399 255 | 20,46 | 21,24 |
-| 2018 | 266,6 | 11,3 | 195,7 | 8,3 | 8,8 | 11,1 | 225 046 | 335,9 | 395 316 | 20,91 | 21,68 |
-| 2019 | 271,7 | 11,2 | 198,8 | 8,2 | 8,8 | 11,2 | 225 064 | 334,6 | 390 703 | 21,09 | 21,88 |
-| 2020 | 283,1 | 12,2 | 203,8 | 8,8 | 8,2 | 10,3 | 227 298 | 337,0 | 386 029 | 17,42 | 18,09 |
-| 2021 | 311,5 | 12,4 | 221,1 | 8,8 | 8,0 | 9,8 | 227 946 | 336,7 | 380 607 | 19,58 | 20,29 |
-| 2022 | 318,7 | 12,0 | 229,9 | 8,7 | 8,0 | 9,9 | 228 858 | 336,3 | 373 834 | 20,80 | 21,55 |
-| 2023 | 330,4 | 11,7 | 241,3 | 8,5 | 7,7 | 9,8 | 230 143 | 336,4 | 369 442 | 20,05 | 20,81 |
-| 2024 | 342,0 | 11,7 | 249,7 | 8,5 | 7,7 | 9,8 | 233 416 | 340,1 | 367 128 | 20,58 | 21,33 |
-| 2025 | 353,2 | 11,8 | 256,5 | 8,6 | 7,7 | 9,7 | 237 214 | 344,5 |  |  |  |
-| 2026 |  |  |  |  |  |  | 242 185 | 350,6 |  |  |  |
+| Année | DCSi (Md€ courants), Insee | DCSi (% du PIB), Insee | CSBM (Md€ courants), Insee | CSBM (% du PIB, déduit) | Reste à charge des ménages (% de la CSBM), publié par Insee | Dépense courante de santé (Md€), Eurostat SHA | Dépense courante de santé (% du PIB), Eurostat SHA | Paiements directs des ménages HF3 (% de la dépense courante, déduit), Eurostat | Médecins au 1er janvier, Tableaux de l’économie française (RPPS) | Médecins au 1er janvier, publications Insee 2025 (RPPS) | Densité pour 100 000 hab. au 1er janvier, Insee (RPPS) | Médecins professionnellement actifs, Eurostat (PACT) | Densité PACT pour 100 000 hab., Eurostat | Lits d’hôpital au 31/12 (HBEDT), Eurostat |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| 1992 | n.d. | n.d. | n.d. | n.d. | n.d. | n.d. | n.d. | n.d. | n.d. | n.d. | n.d. | 183 246 | 311,9 | n.d. |
+| 1993 | n.d. | n.d. | n.d. | n.d. | n.d. | n.d. | n.d. | n.d. | n.d. | n.d. | n.d. | 185 477 | 314,4 | n.d. |
+| 1994 | n.d. | n.d. | n.d. | n.d. | n.d. | n.d. | n.d. | n.d. | n.d. | n.d. | n.d. | 188 083 | 317,7 | n.d. |
+| 1995 | n.d. | n.d. | n.d. | n.d. | n.d. | n.d. | n.d. | n.d. | n.d. | n.d. | n.d. | 189 892 | 319,6 | n.d. |
+| 1996 | n.d. | n.d. | n.d. | n.d. | n.d. | n.d. | n.d. | n.d. | n.d. | n.d. | n.d. | 191 663 | 321,4 | n.d. |
+| 1997 | n.d. | n.d. | n.d. | n.d. | n.d. | n.d. | n.d. | n.d. | n.d. | n.d. | n.d. | 193 383 | 323,2 | 507 996 |
+| 1998 | n.d. | n.d. | n.d. | n.d. | n.d. | n.d. | n.d. | n.d. | n.d. | n.d. | n.d. | 194 834 | 324,5 | 500 846 |
+| 1999 | n.d. | n.d. | n.d. | n.d. | n.d. | n.d. | n.d. | n.d. | n.d. | n.d. | n.d. | 195 751 | 324,4 | 494 960 |
+| 2000 | n.d. | n.d. | n.d. | n.d. | n.d. | n.d. | n.d. | n.d. | n.d. | n.d. | n.d. | 197 977 | 325,8 | 484 279 |
+| 2001 | n.d. | n.d. | n.d. | n.d. | n.d. | n.d. | n.d. | n.d. | n.d. | n.d. | n.d. | 201 140 | 328,6 | 479 025 |
+| 2002 | n.d. | n.d. | n.d. | n.d. | n.d. | n.d. | n.d. | n.d. | n.d. | n.d. | n.d. | 203 962 | 330,9 | 475 431 |
+| 2003 | n.d. | n.d. | n.d. | n.d. | n.d. | n.d. | n.d. | n.d. | n.d. | n.d. | n.d. | 206 289 | 332,3 | 468 418 |
+| 2004 | n.d. | n.d. | n.d. | n.d. | n.d. | n.d. | n.d. | n.d. | n.d. | n.d. | n.d. | 208 769 | 333,9 | 462 143 |
+| 2005 | n.d. | n.d. | n.d. | n.d. | n.d. | n.d. | n.d. | n.d. | n.d. | n.d. | n.d. | 210 312 | 333,8 | 455 175 |
+| 2006 | n.d. | n.d. | n.d. | n.d. | n.d. | 191,9 | 10,40 | 9,4 | n.d. | n.d. | n.d. | 211 324 | 333,1 | 451 110 |
+| 2007 | n.d. | n.d. | n.d. | n.d. | n.d. | 200,3 | 10,33 | 9,5 | n.d. | n.d. | n.d. | 211 521 | 331,4 | 450 615 |
+| 2008 | n.d. | n.d. | n.d. | n.d. | n.d. | 209,2 | 10,51 | 10,0 | n.d. | n.d. | n.d. | 212 478 | 331,1 | 443 008 |
+| 2009 | n.d. | n.d. | n.d. | n.d. | n.d. | 218,6 | 11,29 | 10,2 | n.d. | n.d. | n.d. | 210 723 | 326,7 | 429 674 |
+| 2010 | n.d. | n.d. | n.d. | n.d. | n.d. | 220,0 | 11,02 | 12,0 | n.d. | n.d. | n.d. | 212 132 | 327,3 | 416 710 |
+| 2011 | n.d. | n.d. | n.d. | n.d. | n.d. | 226,3 | 10,97 | 11,9 | n.d. | n.d. | n.d. | 214 698 | 329,7 | 414 204 |
+| 2012 | n.d. | n.d. | n.d. | n.d. | n.d. | 231,9 | 11,11 | 11,9 | 216 762 | n.d. | n.d. | 216 382 | 330,7 | 414 840 |
+| 2013 | n.d. | n.d. | n.d. | n.d. | n.d. | 238,6 | 11,25 | 11,8 | 218 296 | n.d. | 333 | 218 372 | 331,4 | 412 788 |
+| 2014 | n.d. | n.d. | n.d. | n.d. | n.d. | 244,3 | 11,34 | 11,8 | 219 834 | n.d. | 334 | 219 831 | 331,5 | 410 649 |
+| 2015 | n.d. | n.d. | n.d. | n.d. | n.d. | 248,3 | 11,28 | 11,7 | 222 150 | n.d. | 337 | 221 292 | 332,5 | 407 875 |
+| 2016 | n.d. | n.d. | n.d. | n.d. | n.d. | 253,2 | 11,35 | 11,6 | 223 571 | n.d. | n.d. | 222 590 | 333,6 | 403 906 |
+| 2017 | n.d. | n.d. | n.d. | n.d. | n.d. | 257,7 | 11,25 | 11,6 | 224 875 | n.d. | n.d. | 223 906 | 334,6 | 399 255 |
+| 2018 | n.d. | n.d. | n.d. | n.d. | n.d. | 261,7 | 11,11 | 11,5 | 226 219 | n.d. | n.d. | 223 957 | 333,5 | 395 316 |
+| 2019 | n.d. | n.d. | n.d. | n.d. | 8,5 | 267,1 | 10,98 | 11,5 | 226 859 | n.d. | 339 | 226 217 | 335,7 | 390 703 |
+| 2020 | 283,1 | 12,2 | 203,8 | 8,8 | 7,9 | 276,2 | 11,92 | 10,7 | n.d. | n.d. | n.d. | 265 472 | 392,7 | 386 029 |
+| 2021 | 311,5 | 12,4 | 221,1 | 8,8 | 8,0 | 302,9 | 12,08 | 10,3 | n.d. | n.d. | n.d. | 269 004 | 396,1 | 380 607 |
+| 2022 | 318,7 | 12,0 | 229,9 | 8,7 | 8,0 | 310,5 | 11,70 | 10,4 | n.d. | n.d. | n.d. | 272 474 | 399,6 | 373 834 |
+| 2023 | 330,4 | 11,7 | 241,3 | 8,5 | 7,7 | 321,0 | 11,33 | 10,2 | n.d. | n.d. | n.d. | 277 644 | 405,5 | 369 442 |
+| 2024 | 342,0 | 11,7 | 249,7 | 8,5 | 7,8 | 332,4 | 11,33 | 10,2 | n.d. | 233 416 | n.d. | 281 899 | 409,9 | 367 128 |
+| 2025 | 353,2 | 11,8 | 256,5 | 8,6 | n.d. | 343,4 | 11,48 | 10,3 | n.d. | 237 214 | 346 | n.d. | n.d. | n.d. |
+| 2026 | n.d. | n.d. | n.d. | n.d. | n.d. | n.d. | n.d. | n.d. | n.d. | n.d. | n.d. | n.d. | n.d. | n.d. |
 
-Sources : DREES (fichiers cités) ; Insee pour le PIB (SRC-0101). Lecture du 2026-12-11.
+## Ruptures de série et précautions
 
-Autres valeurs lues : 21 332 067 passages aux urgences en 2024 (+2,5 % sur un an), dont 17 319 509 dans les établissements publics (DREES, fiche 21, tableau 2). Selon un résumé de recherche de la page DREES de l'édition 2026 du panorama des dépenses de santé (non relue) : DCSi de 353,2 Md€ en 2025, +3,3 % sur un an.
+- **Dépense courante de santé** : l’Insee et Eurostat diffèrent (2025 : 353,2 contre 343,4 Md€ ; 11,8 % contre 11,48 % du PIB) : versions et dates de calcul différentes. Ne pas passer de l’une à l’autre.
+- **Reste à charge** : la colonne Insee est l’édition de décembre 2025 (2024 : 7,8 %) ; elle n’est pas recalculée sur les montants 2026.
+- **Médecins** : Les valeurs « Tableaux de l’économie française » viennent d’éditions successives : chaque année est au millésime de son édition, non révisée ensuite. La colonne Eurostat PACT passe de 226 217 en 2019 à 265 472 en 2020 : saut non expliqué par la page lue, ne pas lire comme une hausse réelle.
+- **Lits** : la série Eurostat couvre 1997-2024.
 
-## Ruptures de série
+## Limites d’interprétation
 
-- **Comptes de la santé** : la série du fichier commence en 2010 ; les éditions antérieures (bases 2005, 2010, 2014) donnent des niveaux différents et ne doivent pas être raccordées sans précaution. Les montants sont révisés chaque année : l'édition 2025 donnait pour 2024 un reste à charge de 7,8 % de la CSBM et 10,2 % de la DCSi (résumé de recherche de la page DREES) ; le fichier de l'édition 2026 conduit à 7,7 % et 9,8 % pour la même année.
-- **2020–2021** : la DCSi passe de 271,7 Md€ en 2019 à 311,5 Md€ en 2021, la CSBM de 198,8 à 221,1 Md€ ; selon l'annexe 5 du PLFSS 2025, les dépenses de dépistage et de vaccination contre le Covid-19 ne relèvent pas de la CSBM. Le ratio au PIB de 2020 est en outre relevé par la baisse du PIB.
-- **Médecins** : la série RPPS commence en 2012 ; la série antérieure (répertoire ADELI, 1999–2011) repose sur une autre source et n'est pas raccordée : le répertoire Adeli (1999-2011) et le répertoire RPPS (depuis 2012) ont des sources et des règles d'inscription différentes, et la DREES recommande de retenir les effectifs de moins de 62 ans pour les tendances (onglet « Lisez-moi » du fichier Adeli, SRC-0781, R-242). Le point de départ de 2012 (215 930 médecins) n'est donc pas la suite de la série 1999-2011 (213 342 en 2011). Pour 2024, l'extraction a été faite au 30 septembre et l'activité au 1er janvier reconstruite par la DREES.
-- **Lits** : série SAE depuis 2013 dans le fichier lu. Les valeurs de l'édition 2026 diffèrent légèrement de celles du jeu « Graphique 1 » de data.drees (modifié le 12 novembre 2025) : 386 029 contre 385 973 en 2020 ; 373 834 contre 373 828 en 2022 ; 369 442 contre 369 363 en 2023 ; 367 128 contre 367 335 en 2024. Le tableau retient l'édition 2026.
-- **Urgences** : rupture entre 1999 et 2000 (modification du questionnaire de la SAE, note DREES). Deux champs à partir de 2013.
-
-## Limites d'interprétation
-
-- Une hausse de la dépense de santé en % du PIB n'est ni favorable ni défavorable en soi (protocole des bilans, § 8.4).
-- La baisse du nombre de lits d'hospitalisation complète va de pair avec une hausse des places d'hospitalisation partielle (67 779 fin 2013, 90 986 fin 2024, même fichier) : les lits seuls ne mesurent pas la capacité de prise en charge.
-- Le nombre de médecins ne mesure pas le temps médical disponible ni sa répartition sur le territoire ; la densité dépend aussi de la population retenue par la DREES.
-- **Crise sanitaire** : 18,09 millions de passages aux urgences en 2020 contre 21,88 en 2019 (France y compris SSA).
-- Le reste à charge moyen masque des écarts selon les soins (optique, dentaire, hôpital) et les ménages.
+- Une hausse de la dépense de santé en % du PIB n’est ni favorable ni défavorable en soi (protocole des bilans, § 8.4).
+- Les lits seuls ne mesurent pas la capacité de prise en charge.
+- Le nombre de médecins ne mesure ni le temps médical disponible ni sa répartition.
+- Le reste à charge moyen masque des écarts selon les soins et les ménages.
 
 ## Sources
 
-1. DREES, « Les comptes de la santé – Répartition par financeur » (export CSV complet) : https://data.drees.solidarites-sante.gouv.fr/explore/dataset/cns_financement/information/, lu le 2026-12-11.
-2. DREES, « La démographie des professionnels de santé depuis 2012 », fichier Médecins : https://data.drees.solidarites-sante.gouv.fr/explore/dataset/la-demographie-des-professionnels-de-sante-depuis-2012/information/, lu le 2026-12-11.
-3. DREES, « Les établissements de santé en 2024 – édition 2026 », fichiers Excel « Fiche 02 », « Fiche 21 », « Vue d'ensemble » : https://drees.solidarites-sante.gouv.fr/publications-communique-de-presse-documents-de-reference/panoramas-de-la-drees/260520-Etablissements-de-sant%C3%A9-en-2024, lus le 2026-12-11.
-4. DREES, Études et Résultats n° 1320, « Passages aux urgences entre 2017 et 2023 » (12 décembre 2024) : https://drees.solidarites-sante.gouv.fr/publications-communique-de-presse/etudes-et-resultats/241212_ER_passages-aux-urgences, lu le 2026-12-11.
-5. DREES, jeu « Graphique 1 – Évolution du nombre de lits et de places au 31 décembre, depuis fin 2013 » : https://data.drees.solidarites-sante.gouv.fr/explore/dataset/graphique-1-evolution-du-nombre-de-lits-et-de-places-au-31-decembre-depuis-fin-2013/information/, lu le 2026-12-11.
-6. Fiche SRC-0101 du dépôt (Insee, PIB en valeur), pour les dénominateurs.
-7. PLFSS 2025, annexe 5 « ONDAM et dépenses de santé » (comparaison ONDAM / CSBM) : https://www.securite-sociale.fr/files/live/sites/SSFR/files/medias/PLFSS/2025/PLFSS2025-Annexe05.pdf, lu le 2026-12-11.
+1. Insee, Dépense courante de santé au sens international (source Drees) : https://www.insee.fr/fr/statistiques/2384508, lu le 2026-12-22.
+2. Insee, Consommation de soins et de biens médicaux (source Drees) : https://www.insee.fr/fr/statistiques/2384340, lu le 2026-12-22.
+3. déduit : CSBM Insee / PIB Eurostat nama_10_gdp : https://www.insee.fr/fr/statistiques/2384340 ; https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nama_10_gdp?geo=FR&unit=CP_MEUR&na_item=B1GQ, lu le 2026-12-22.
+4. Insee, Structure du financement de la CSBM (source Drees, édition déc. 2025) : https://www.insee.fr/fr/statistiques/2384693, lu le 2026-12-22.
+5. Eurostat hlth_sha11_hf : https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/hlth_sha11_hf?geo=FR&unit=MIO_EUR&unit=PC_GDP&icha11_hf=TOT_HF&icha11_hf=HF3, lu le 2026-12-22.
+6. Insee, TEF édition 2014 : https://www.insee.fr/fr/statistiques/1288355?sommaire=1288404, lu le 2026-12-22.
+7. Insee, TEF édition 2015 : https://www.insee.fr/fr/statistiques/1288607?sommaire=1288637, lu le 2026-12-22.
+8. Insee, TEF édition 2016 : https://www.insee.fr/fr/statistiques/1906694?sommaire=1906743, lu le 2026-12-22.
+9. Insee, TEF édition 2017 : https://www.insee.fr/fr/statistiques/2569382?sommaire=2587886, lu le 2026-12-22.
+10. Insee, TEF édition 2018 : https://www.insee.fr/fr/statistiques/3303478?sommaire=3353488, lu le 2026-12-22.
+11. Insee, TEF édition 2019 : https://www.insee.fr/fr/statistiques/3676711?sommaire=3696937, lu le 2026-12-22.
+12. Insee, TEF édition 2020 : https://www.insee.fr/fr/statistiques/4277748?sommaire=4318291, lu le 2026-12-22.
+13. Insee, Professions de santé 2024 : https://www.insee.fr/fr/statistiques/5227153, lu le 2026-12-22.
+14. Insee, Professionnels de santé au 1er janvier 2025 : https://www.insee.fr/fr/statistiques/2012677, lu le 2026-12-22.
+15. Eurostat hlth_rs_prs2 (PACT, PHYS) : https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/hlth_rs_prs2?geo=FR, lu le 2026-12-22.
+16. Eurostat hlth_rs_bds1 (HBEDT) : https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/hlth_rs_bds1?geo=FR, lu le 2026-12-22.
 
 ## Lacunes et points à revérifier
 
-- **Dépense de santé 1995–2009** : absente du fichier lu. Séries de remplacement, sans raccord avec celles de la DREES (OCDE et Eurostat, SRC-0725) : dépense courante de santé en % du PIB, 9,92 en 1995 (avec une rupture), 10,08 en 2002, 11,11 en 2012, 11,70 en 2022 ; médecins professionnellement actifs, 189 892 en 1995, 211 521 en 2007, 223 906 en 2017 ; lits d'hôpital, 507 996 en 1997, 414 840 en 2012. Les niveaux de l'OCDE et de la DREES diffèrent (11,33 % contre 11,7 % en 2024) et le saut des médecins entre 2017 et 2022 n'est pas expliqué. À chercher dans les archives du jeu `306_les-comptes-de-la-sante` (https://data.drees.solidarites-sante.gouv.fr/explore/dataset/306_les-comptes-de-la-sante/information/) : séries rétropolées en base antérieure, à ne pas mélanger avec la colonne 2010–2025.
-- **Ratios publiés par la DREES** (DCSi en % du PIB, taux de reste à charge) : l'ouvrage « Les dépenses de santé en 2025 – édition 2026 » n'a pas été lu ; les ratios du tableau sont déduits et peuvent différer d'un dixième de point de ceux de la DREES (PIB de référence différent).
-- **Médecins 1995–2011** : médecins en activité au 1er janvier (ADELI, France entière) lus pour 1999-2011, de 196 293 (1999) à 213 342 (2011), série complète dans SRC-0637 ; ADELI n'est pas raccordé au RPPS (2012 : 215 930) ; fragilités du répertoire signalées par la DREES (désinscriptions tardives, inscriptions tardives des jeunes) ; série non reportée dans le tableau. Avant 1999 : non couvert. Ancien constat : le fichier « Séries professionnels de santé 1999-2011 -Adeli-.xls » du jeu `514_la-demographie-des-professionnels-de-sante-de-1999-a-2011` est au format .xls ancien : à ouvrir à la main (https://data.drees.solidarites-sante.gouv.fr/explore/dataset/514_la-demographie-des-professionnels-de-sante-de-1999-a-2011/information/). Avant 1999 : non cherché.
-- **Lits avant 2013** : non publiés dans les fichiers lus ; à chercher dans les éditions anciennes du panorama « Les établissements de santé » et dans la SAE (https://data.drees.solidarites-sante.gouv.fr/, base « ARES » et SAE diffusion).
-- **Lits et urgences 2025** : non publiés au niveau national détaillé ; un résumé de recherche signale des premiers résultats DREES (passages aux urgences +0,8 % en 2025), non lus à la source.
+- **Passages aux urgences (1996-2024)** : non disponibles, année par année et avec un champ précisé, à une source ouverte aux robots parmi celles lues. Un rapport du Sénat (https://www.senat.fr/rap/r21-587-1/r21-587-1_mono.html) donne des valeurs arrondies sans champ (21,2 millions en 2019 ; 10,1 millions daté de 1996 dans un passage et de 1992 dans un autre) : non reportées.
+- **DCSi avant 2006, DCSi et CSBM Insee avant 2020, reste à charge avant 2019, médecins RPPS 2020-2023 et 2026** : non disponibles dans les pages lues. Des éditions anciennes de l’Insee existent pour la CSBM, sur d’autres bases comptables : non mélangées.
+- **Places d’hospitalisation partielle** : non disponibles.
 - Moyennes par mandat : non calculées (séries partielles, ruptures).
-<<<<< FIN FICHE SRC-0162 · 20-bilans-1995-2026/series/A_STAT_NA_SANTE_NA_2026-11-26_A_v3_DREES-sante-depense-courante-CSBM-reste-a-charge-medecins-lits-urgences-1995-2026.md >>>>>
+<<<<< FIN FICHE SRC-0162 · 20-bilans-1995-2026/series/A_STAT_NA_SANTE_NA_2026-11-26_A_v4_Insee-Eurostat-sante-depense-CSBM-reste-a-charge-medecins-lits-1995-2026.md >>>>>
 
-<<<<< DÉBUT FICHE SRC-0637 · fichier du corpus : 20-bilans-1995-2026/series/A_STAT_NA_SOCIAL_NA_2011-01-01_A_v1_Recueil-CCSS-DREES-soldes-Securite-sociale-ONDAM-medecins.md >>>>>
+<<<<< DÉBUT FICHE SRC-0637 · fichier du corpus : 20-bilans-1995-2026/series/A_STAT_NA_SOCIAL_NA_2011-01-01_A_v2_Recueil-CCSS-DREES-soldes-Securite-sociale-ONDAM-medecins.md >>>>>
 ---
 id: SRC-0637
 strate: A
@@ -530,6 +529,9 @@ fiabilite: A
 date_des_donnees: 2011-01-01 (effectifs de médecins au 1er janvier 2011, dernier point du fichier ADELI ; les rapports de la Commission des comptes portent sur 1997 à 2005, résultats jusqu'à 2004)
 date_de_collecte: 2026-12-12
 statut: extrait
+version: 2
+date_de_mise_a_jour: 2026-12-22
+modifications_v2: "22 décembre 2026 : Origine du classeur Adeli précisée."
 ---
 
 # Recueil — Soldes du régime général et du FSV (1997-2004), ONDAM voté et réalisé (1999-2004), médecins en activité (1999-2011)
@@ -642,11 +644,12 @@ Ce recueil réunit deux rapports de la Commission des comptes de la sécurité s
 
   - Psychiatrie (l. 40) : 13 418 en 1999, 13 853 en 2011.
 - **Réserves** :
+  - Origine du classeur : première copie prise par une adresse que le fichier robots.txt de la DREES ferme aux robots ; la copie déposée ensuite à la main est identique octet pour octet, et c'est elle qui fait foi (22 décembre 2026).
   - Le fichier ADELI ne se raccorde pas à la série RPPS qui commence en 2012 : sources et règles d'inscription différentes.
   - La DREES conseille, pour les évolutions récentes, les effectifs de moins de 62 ans ; l'onglet qui les donne ne couvre pas les médecins.
   - L'ouvrage « Les dépenses de santé en 2025 » et les comptes de la santé avant 2010 ne sont pas dans la pièce.
 - **Fiches du corpus concernées** : SRC-0162 (santé).
-<<<<< FIN FICHE SRC-0637 · 20-bilans-1995-2026/series/A_STAT_NA_SOCIAL_NA_2011-01-01_A_v1_Recueil-CCSS-DREES-soldes-Securite-sociale-ONDAM-medecins.md >>>>>
+<<<<< FIN FICHE SRC-0637 · 20-bilans-1995-2026/series/A_STAT_NA_SOCIAL_NA_2011-01-01_A_v2_Recueil-CCSS-DREES-soldes-Securite-sociale-ONDAM-medecins.md >>>>>
 
 <<<<< DÉBUT FICHE SRC-0112 · fichier du corpus : 20-bilans-1995-2026/series/A_STAT_NA_SOCIAL_NA_2026-07-09_A_v1_INSEE-pauvrete-niveau-de-vie-inegalites-Gini-D9-D1-S80-S20-1996-2024.md >>>>>
 ---
@@ -982,24 +985,25 @@ Autres valeurs lues :
 - À surveiller : **LFSS pour 2027** (en discussion au 11 décembre 2026 ; texte adopté non lu), rapport CCSS du printemps 2027, transfert de dette à la Cades évoqué par la Cour des comptes « d'ici à la fin 2027 ».
 <<<<< FIN FICHE SRC-0160 · 20-bilans-1995-2026/series/A_STAT_NA_SOCIAL_NA_2026-10-20_A_v2_CCSS-comptes-Securite-sociale-soldes-regime-general-FSV-branches-ONDAM-dette-Cades-1995-2026.md >>>>>
 
-<<<<< DÉBUT FICHE SRC-0163 · fichier du corpus : 20-bilans-1995-2026/series/A_STAT_NA_SOCIAL_NA_2026-12-09_A_v2_DREES-minima-sociaux-RMI-RSA-AAH-minimum-vieillesse-montants-protection-sociale-1995-2025.md >>>>>
+<<<<< DÉBUT FICHE SRC-0163 · fichier du corpus : 20-bilans-1995-2026/series/A_STAT_NA_SOCIAL_NA_2026-12-09_A_v3_Insee-Senat-Eurostat-minima-sociaux-montants-protection-sociale-1995-2025.md >>>>>
 ---
 id: SRC-0163
 strate: A
 type: STAT
 theme: SOCIAL
 candidat_ou_president: NA
-source_primaire: DREES, jeu de données « Minima sociaux, RSA et prime d'activité » (fichiers « données nationales par dispositif » et « barèmes », modifié le 4 décembre 2025) ; DREES, « Le minimum vieillesse en 2025 » (données mises en ligne en décembre 2026) ; DREES, comptes de la protection sociale, fichier « La protection sociale en France de 1959 à 2024 » (23 octobre 2026) et panorama « Les retraités et les retraites – édition 2026 », fiche 10 (14 octobre 2026)
-url_origine: https://data.drees.solidarites-sante.gouv.fr/explore/dataset/336_minima-sociaux-rsa-et-prime-d-activite/information/ ; https://data.drees.solidarites-sante.gouv.fr/explore/dataset/1377_le-minimum-vieillesse/information/ ; https://data.drees.solidarites-sante.gouv.fr/explore/dataset/305_les-comptes-de-la-protection-sociale/information/ ; https://drees.solidarites-sante.gouv.fr/publications-communique-de-presse/panoramas-de-la-drees/261014-les-retraites-et-les-retraites-edition-2026
-auteur_ou_institution: DREES (sources : CNAF, MSA, CNAV, caisses de retraite, FSV, Caisse des dépôts)
+source_primaire: Insee (Allocataires de minima sociaux ; Tableaux de l’économie française 2013-2020 ; France, portrait social 2025 ; Économie de La Réunion n° 129) ; Sénat (avis a06-406) ; Eurostat (spr_exp_func) ; service-public.gouv.fr
+url_origine: https://www.insee.fr/fr/statistiques/2411049 ; https://www.insee.fr/fr/statistiques/8612542?sommaire=8612596 ; https://www.senat.fr/rap/a06-406/a06-4062.html ; https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/spr_exp_func?geo=FR
+auteur_ou_institution: Insee ; Sénat ; Eurostat (producteur d’origine indiqué par ces éditeurs pour une partie des séries : DREES, CNAF et caisses)
 orientation: NA
 fiabilite: A
-date_des_donnees: 2026-12-09
-date_de_collecte: 2026-12-11
+date_des_donnees: 2026-12-15
+date_de_collecte: 2026-12-22
 statut: données
-version: 2
-date_de_mise_a_jour: 2026-12-13
+version: 3
+date_de_mise_a_jour: 2026-12-22
 modifications_v2: "Décembre 2025 : foyers au RSA et à l'AAH, CAF seule (SRC-0725), champ différent de celui de la DREES."
+modifications_v3: "Changement de source : valeurs relues chez l’Insee, au Sénat, chez Eurostat et service-public ; les valeurs collectées sur data.drees ou dans des fichiers DREES, et les chiffres CAF repris de l’interface data.caf.fr, sont retirées."
 ---
 
 # Minima sociaux et prestations — allocataires, montants, dépenses de protection sociale, France, 1995–2025
@@ -1008,95 +1012,112 @@ modifications_v2: "Décembre 2025 : foyers au RSA et à l'AAH, CAF seule (SRC-07
 
 | Champ | Contenu |
 |---|---|
-| Indicateurs | (1) Allocataires du revenu minimum d'insertion (RMI) puis du revenu de solidarité active (RSA) ; (2) allocataires de l'allocation aux adultes handicapés (AAH) ; (3) allocataires du minimum vieillesse (ASV et Aspa) ; (4) montants mensuels de base au 1er janvier ; (5) prestations de protection sociale en milliards d'euros et en % du PIB |
-| Définition | Allocataire : personne ou foyer qui perçoit l'allocation au 31 décembre ; les conjoints et enfants à charge ne sont pas comptés dans les allocataires. RSA : depuis le 1er janvier 2016, le RSA « se restreint au RSA socle, le RSA activité ayant été remplacé par la prime d'activité » (note DREES) ; la colonne donne le RSA socle de 2009 à 2015, le RSA ensuite. Minimum vieillesse : allocation supplémentaire vieillesse (ASV) puis allocation de solidarité aux personnes âgées (Aspa, entrée en vigueur le 13 janvier 2007 pour les nouveaux bénéficiaires). Montants : « montants mensuels maximaux au 1er janvier (en euros courants) » (titre du fichier DREES) pour une personne seule sans enfant. Prestations de protection sociale : total des prestations des comptes de la protection sociale, tous régimes et tous risques |
-| Unité | Nombre d'allocataires ; euros courants par mois ; milliards d'euros courants ; % du PIB |
-| Source | DREES (fichiers cités en en-tête) |
-| Identifiants | Jeu `336_minima-sociaux-rsa-et-prime-d-activite` : fichier « minima-sociaux-données-nationales par dispositif.xlsx », tableau 1 (France métropolitaine, 1990–2024) et tableau 2 (France, 1999–2024) ; fichier « minima-sociaux-baremes.xlsx », feuille « Montants » (1980–2025). Jeu `1377_le-minimum-vieillesse` : fichier « Minimum_vieillesse_2025.xlsx », tableau A2 (1960–2025). Fiche 10 du panorama Retraites 2026, fichier Excel, feuille « F10_Graphique1 » (prestations et PIB, 1990–2024) |
-| Champ | Deux champs coexistent pour le RMI, le RSA et l'AAH : France métropolitaine (depuis 1990) et France (depuis 1999). Ils sont donnés dans des colonnes séparées. Minimum vieillesse : France entière. Protection sociale : France |
-| Fréquence | Annuelle |
-| Date de la dernière donnée | Allocataires RSA et AAH : 31 décembre 2024. Minimum vieillesse : 31 décembre 2025. Montants : 1er janvier 2025. Protection sociale : 2024 |
-| Statut des dernières années | Protection sociale : 1959–2023 définitif, **2024 semi-définitif** (fichier DREES) ; la part dans le PIB de 2024 est marquée **provisoire** dans la fiche 10. Allocataires : aucune mention « provisoire » dans les fichiers lus |
+| Indicateurs | Allocataires du RMI, du RSA, de l’AAH et du minimum vieillesse au 31 décembre ; montants mensuels maximaux (personne seule) ; prestations de protection sociale |
+| Définition | RSA publié par l’Insee comme minimum social : RSA « socle » jusqu’en 2015, RSA ensuite. Prestations : total des prestations sociales au sens d’ESSPROS (Eurostat) |
+| Unité | Milliers d’allocataires ; euros courants par mois ; Md€ ; % du PIB |
+| Champ | Métropole et France en colonnes séparées |
 
 ## Tableau annuel
 
-Les années 1992 à 1994 sont données pour situer la situation héritée. Case vide = allocation inexistante à cette date, ou donnée non publiée dans le fichier lu.
+n.d. = non disponible à une source ouverte aux robots (dans les pages lues). — = allocation inexistante à cette date.
 
-| Année | RMI, allocataires au 31/12, métropole | RMI, allocataires au 31/12, France | RSA (socle), allocataires au 31/12, métropole | RSA (socle), allocataires au 31/12, France | AAH, allocataires au 31/12, métropole | AAH, allocataires au 31/12, France | Minimum vieillesse (ASV + Aspa), allocataires au 31/12, France entière | RMI, montant au 1er janvier, personne seule (€/mois) | RSA, montant au 1er janvier, personne seule (€/mois) | AAH, montant maximal au 1er janvier (€/mois) | Minimum vieillesse, montant maximal au 1er janvier, personne seule (€/mois) | Prestations de protection sociale (Md€ courants) | Prestations de protection sociale (% du PIB) |
-|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| 1992 | 575 000 |  |  |  | 549 000 |  | 1 098 560 | 333,07 |  | 462,68 | 462,68 | 305,5 | 27,2 |
-| 1993 | 696 600 |  |  |  | 563 000 |  | 1 061 680 | 343,47 |  | 477,29 | 477,29 | 323,8 | 28,5 |
-| 1994 | 803 300 |  |  |  | 576 300 |  | 1 040 910 | 350,34 |  | 486,86 | 486,83 | 333,4 | 28,4 |
-| 1995 | 840 800 |  |  |  | 593 900 |  | 988 830 | 354,54 |  | 492,70 | 492,70 | 346,7 | 28,6 |
-| 1996 | 903 100 |  |  |  | 609 600 |  | 942 580 | 361,99 |  | 517,15 | 517,15 | 357,2 | 28,6 |
-| 1997 | 956 600 |  |  |  | 627 700 |  | 886 060 | 366,33 |  | 523,37 | 523,37 | 367,2 | 28,5 |
-| 1998 | 993 200 |  |  |  | 647 000 |  | 840 680 | 370,36 |  | 529,14 | 529,14 | 378,8 | 28,1 |
-| 1999 | 1 017 800 | 1 145 000 |  |  | 671 000 | 693 800 | 807 830 | 381,47 |  | 539,73 | 539,73 | 392,1 | 28,1 |
-| 2000 | 965 200 | 1 096 900 |  |  | 687 400 | 710 900 | 765 910 | 389,10 |  | 545,13 | 545,13 | 405,7 | 27,5 |
-| 2001 | 938 500 | 1 073 500 |  |  | 709 200 | 733 100 | 723 090 | 397,66 |  | 557,12 | 557,12 | 425,8 | 27,8 |
-| 2002 | 950 700 | 1 090 300 |  |  | 726 600 | 751 100 | 668 040 | 405,62 |  | 569,38 | 569,38 | 449,8 | 28,5 |
-| 2003 | 998 600 | 1 144 200 |  |  | 741 200 | 766 400 | 634 160 | 411,70 |  | 577,92 | 577,92 | 472,3 | 29,1 |
-| 2004 | 1 083 900 | 1 238 500 |  |  | 760 100 | 786 100 | 621 650 | 417,88 |  | 587,74 | 587,74 | 495,1 | 29,2 |
-| 2005 | 1 134 500 | 1 289 500 |  |  | 774 200 | 801 000 | 609 390 | 425,40 |  | 599,49 | 599,49 | 514,4 | 29,2 |
-| 2006 | 1 124 600 | 1 278 800 |  |  | 776 800 | 804 000 | 598 540 | 433,06 |  | 610,28 | 610,28 | 532,3 | 28,8 |
-| 2007 | 1 028 100 | 1 172 100 |  |  | 785 800 | 813 200 | 585 550 | 440,86 |  | 621,27 | 621,27 | 554,9 | 28,6 |
-| 2008 | 1 005 200 | 1 141 900 |  |  | 820 300 | 848 800 | 575 160 | 447,91 |  | 628,10 | 628,10 | 574,5 | 28,9 |
-| 2009 |  | 139 400 | 1 313 900 | 1 313 900 | 854 200 | 883 300 | 583 150 | 454,63 |  | 652,60 | 633,13 | 603,7 | 31,2 |
-| 2010 |  | 140 200 | 1 373 700 | 1 373 700 | 884 800 | 915 000 | 576 270 |  | 460,09 | 681,63 | 677,13 | 621,4 | 31,1 |
-| 2011 |  |  | 1 411 300 | 1 589 300 | 925 300 | 956 600 | 572 620 |  | 466,99 | 711,95 | 708,95 | 638,7 | 31,0 |
-| 2012 |  |  | 1 497 600 | 1 687 200 | 964 900 | 997 000 | 564 410 |  | 474,93 | 743,62 | 742,27 | 659,9 | 31,6 |
-| 2013 |  |  | 1 611 400 | 1 812 400 | 989 600 | 1 022 300 | 557 830 |  | 483,24 | 776,59 | 777,17 | 679,0 | 32,0 |
-| 2014 |  |  | 1 690 600 | 1 898 600 | 1 006 900 | 1 040 500 | 554 150 |  | 499,31 | 790,18 | 787,26 | 693,9 | 32,2 |
-| 2015 |  |  | 1 734 600 | 1 945 900 | 1 027 100 | 1 062 300 | 554 380 |  | 513,88 | 800,45 | 800,00 | 706,8 | 32,1 |
-| 2016 |  |  | 1 687 800 | 1 893 100 | 1 089 600 | 1 129 100 | 552 560 |  | 524,16 | 807,65 | 800,00 | 721,5 | 32,3 |
-| 2017 |  |  | 1 679 900 | 1 883 800 | 1 121 800 | 1 163 100 | 552 610 |  | 535,17 | 808,46 | 800,80 | 734,6 | 32,1 |
-| 2018 |  |  | 1 696 600 | 1 903 800 | 1 152 100 | 1 194 500 | 568 120 |  | 545,48 | 810,89 | 803,20 | 749,2 | 31,8 |
-| 2019 |  |  | 1 707 800 | 1 916 100 | 1 178 100 | 1 221 500 | 601 640 |  | 550,93 | 860,00 | 868,20 | 769,1 | 31,6 |
-| 2020 |  |  | 1 847 100 | 2 058 100 | 1 193 100 | 1 237 800 | 635 290 |  | 559,74 | 900,00 | 903,20 | 821,9 | 35,5 |
-| 2021 |  |  | 1 726 500 | 1 930 900 | 1 207 500 | 1 252 300 | 664 150 |  | 564,78 | 902,70 | 906,81 | 841,6 | 33,6 |
-| 2022 |  |  | 1 685 500 | 1 886 800 | 1 248 200 | 1 294 700 | 691 210 |  | 565,34 | 903,60 | 916,78 | 854,2 | 32,2 |
-| 2023 |  |  | 1 652 600 | 1 849 700 | 1 304 600 | 1 352 800 | 723 030 |  | 598,54 | 956,65 | 961,08 | 889,5 | 31,5 |
-| 2024 |  |  | 1 648 600 | 1 840 200 | 1 348 300 | 1 397 800 | 754 460 |  | 607,75 | 971,37 | 1 012,02 | 932,5 | 31,9 |
-| 2025 |  |  |  |  |  |  | 785 180 |  | 635,71 | 1 016,05 | 1 034,28 |  |  |
-| 2026 |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Année | RMI, métropole (milliers), Sénat | AAH, métropole (milliers), Sénat | RSA, France (milliers), Insee | AAH, France (milliers), Insee | Minimum vieillesse ASV + Aspa, France (milliers), Insee | Prestations de protection sociale (Md€), Eurostat | Prestations (% du PIB), Eurostat |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| 1992 | n.d. | n.d. | — | n.d. | n.d. | 305,5 | 27,24 |
+| 1993 | n.d. | n.d. | — | n.d. | n.d. | 323,8 | 28,53 |
+| 1994 | n.d. | n.d. | — | n.d. | n.d. | 333,4 | 28,42 |
+| 1995 | n.d. | n.d. | — | n.d. | n.d. | 346,7 | 28,56 |
+| 1996 | n.d. | n.d. | — | n.d. | n.d. | 357,2 | 28,64 |
+| 1997 | n.d. | n.d. | — | n.d. | n.d. | 367,2 | 28,47 |
+| 1998 | n.d. | n.d. | — | n.d. | n.d. | 378,8 | 28,14 |
+| 1999 | n.d. | n.d. | — | n.d. | n.d. | 392,1 | 28,10 |
+| 2000 | n.d. | n.d. | — | n.d. | n.d. | 405,7 | 27,53 |
+| 2001 | n.d. | n.d. | — | n.d. | n.d. | 425,8 | 27,83 |
+| 2002 | n.d. | n.d. | — | n.d. | n.d. | 449,8 | 28,50 |
+| 2003 | n.d. | n.d. | — | n.d. | n.d. | 472,3 | 29,11 |
+| 2004 | n.d. | n.d. | — | n.d. | n.d. | 495,1 | 29,19 |
+| 2005 | 1 134,5 | 774,2 | — | n.d. | 609,0 | 514,4 | 29,19 |
+| 2006 | n.d. | n.d. | — | n.d. | n.d. | 532,3 | 28,83 |
+| 2007 | n.d. | n.d. | — | n.d. | n.d. | 554,9 | 28,63 |
+| 2008 | n.d. | n.d. | — | n.d. | n.d. | 574,5 | 28,87 |
+| 2009 | n.d. | n.d. | n.d. | n.d. | 583,0 | 603,7 | 31,18 |
+| 2010 | n.d. | n.d. | n.d. | n.d. | 576,0 | 621,4 | 31,13 |
+| 2011 | n.d. | n.d. | 1 589,3 | 956,6 | 573,1 | 638,7 | 30,97 |
+| 2012 | — | n.d. | 1 687,2 | 997,0 | 564,4 | 659,9 | 31,60 |
+| 2013 | — | n.d. | 1 812,4 | 1 022,3 | 557,8 | 679,0 | 32,02 |
+| 2014 | — | n.d. | 1 898,6 | 1 040,5 | 554,1 | 693,9 | 32,22 |
+| 2015 | — | n.d. | 1 945,9 | 1 062,3 | 554,4 | 706,8 | 32,11 |
+| 2016 | — | n.d. | n.d. | n.d. | 552,6 | 721,5 | 32,33 |
+| 2017 | — | n.d. | 1 883,8 | 1 163,1 | 552,6 | 734,6 | 32,05 |
+| 2018 | — | n.d. | 1 903,8 | 1 194,5 | 568,1 | 749,2 | 31,81 |
+| 2019 | — | n.d. | n.d. | n.d. | n.d. | 769,1 | 31,62 |
+| 2020 | — | n.d. | n.d. | n.d. | 635,0 | 821,9 | 35,45 |
+| 2021 | — | n.d. | n.d. | n.d. | 664,0 | 841,6 | 33,56 |
+| 2022 | — | n.d. | n.d. | n.d. | 691,0 | 854,2 | 32,19 |
+| 2023 | — | n.d. | 1 849,7 | 1 352,8 | 723,0 | 890,8 | 31,43 |
+| 2024 | — | n.d. | 1 840,2 | 1 397,8 | 754,5 | 933,2 | 31,79 |
+| 2025 | — | n.d. | n.d. | n.d. | n.d. | 960,6 | 32,12 |
+| 2026 | — | n.d. | n.d. | n.d. | n.d. | n.d. | n.d. |
 
-Sources : DREES, fichiers cités dans la fiche indicateur (lecture du 2026-12-11). La part des prestations dans le PIB est celle calculée par la DREES (fiche 10, PIB de 2024 = 2 919,9 Md€ dans ce fichier).
+## Montants au 1er janvier ou « de l’année »
 
-Montants en vigueur lus sur service-public.gouv.fr (hors tableau, car postérieurs au 1er janvier 2025 et sans date d'effet précisée sur la page) : RSA personne seule = 651,69 € (page vérifiée le 1er avril 2026) ; AAH maximale = 1 041,59 € (page vérifiée le 14 septembre 2026) ; Aspa personne seule = 1 043,59 € par mois, seuil appliqué « depuis le 1er janvier 2026 » (page vérifiée le 23 juin 2026).
+| Date du barème (telle que publiée) | RMI (€/mois) | RSA (€/mois) | AAH (€/mois) | Minimum vieillesse (€/mois) |
+|---|---:|---:|---:|---:|
+| 1er janvier 2007 | 440,86 | — | 621,27 | 621,27 |
+| « en 2012 » | n.d. | 474,93 | 743,62 | 742,27 |
+| « en 2013 » | n.d. | 483,24 | 776,59 | 777,17 |
+| « en 2014 » | n.d. | 499,31 | 790,18 | 787,26 |
+| 1er janvier 2015 | — | 513,88 | 800,45 | 800,00 |
+| 1er janvier 2016 | — | 524,16 | 807,65 | 800,00 |
+
+## Montants à une autre date (ne pas comparer au tableau ci-dessus)
+
+| Date du barème (telle que publiée) | RMI (€/mois) | RSA (€/mois) | AAH (€/mois) | Minimum vieillesse (€/mois) |
+|---|---:|---:|---:|---:|
+| 1er avril 2017 | — | 536,78 | 810,89 | 803,20 |
+| 1er avril 2018 | — | 550,93 | 819,00 | 833,20 |
+| 1er avril 2019 | — | 559,74 | 860,00 | 868,20 |
+
+Montants en vigueur lus sur service-public.gouv.fr (relus le 2026-12-22) : RSA personne seule = 651,69 € (page vérifiée le 1er avril 2026) ; AAH maximale = 1 041,59 € (14 septembre 2026) ; Aspa personne seule = 1 043,59 € (23 juin 2026).
 
 ## Ruptures de série et changements de périmètre
 
-- **1er juin 2009 — le RSA remplace le RMI et l'allocation de parent isolé (API)** en France métropolitaine, puis au 1er janvier 2011 dans les départements d'outre-mer et au 1er janvier 2012 à Mayotte (note DREES). **Le RSA socle de 2009 n'est pas comparable au seul RMI de 2008** : il reprend aussi les allocataires de l'API (171 900 en métropole fin 2008, 200 400 en France). En France, il reste 139 400 allocataires du RMI fin 2009 et 140 200 fin 2010 (outre-mer).
-- **1er septembre 2010** : le RSA est ouvert aux moins de 25 ans sous condition d'activité (« RSA jeune », moins de 1 % des allocataires selon la DREES).
-- **1er janvier 2016** : le RSA activité est remplacé par la prime d'activité ; la série ne porte que sur le RSA socle, donc sans rupture à cette date pour la colonne retenue.
-- **2016 — changement du système statistique de la CNAF.** La DREES publie 2016 et 2017 dans les deux systèmes. Le tableau donne le nouveau. Ancien système : RSA France 1 863 200 (2016) et 1 853 800 (2017) ; RSA métropole 1 661 100 et 1 653 100 ; AAH France 1 090 300 et 1 129 300 ; AAH métropole 1 052 700 et 1 089 900.
-- **Minimum vieillesse** : l'Aspa remplace l'ASV pour les nouveaux bénéficiaires à partir du 13 janvier 2007 ; les effectifs de 2007 ont été révisés (note DREES) ; **rupture en 2021** : la CNAV, la MSA et le Saspa comptent désormais les allocataires en date d'entrée en jouissance et non plus en date de paiement. Le fichier « minima sociaux » (tableau 2) donne des effectifs un peu différents de ceux du fichier « minimum vieillesse » retenu ici (par exemple 754 500 contre 754 460 fin 2024 : arrondi ; 807 800 contre 807 830 fin 1999).
-- **Montants** : valeurs au 1er janvier ; une revalorisation intervenue en cours d'année n'apparaît que dans la colonne de l'année suivante. Les montants antérieurs à 2002 figurent en euros dans le fichier DREES. Le minimum vieillesse de 2009 (633,13 €) et le RMI/RSA de 2009–2010 sont lus tels quels dans le fichier.
-- **Comptes de la protection sociale** : les années 1959 à 2019 sont « rétropolées » (code R), 2020 à 2023 définitives, 2024 semi-définitive. Le PIB est celui des comptes nationaux en base 2020 tel que retenu par la DREES en octobre 2026.
+- **1er juin 2009** : le RSA remplace le RMI et l’API en métropole, en 2011 outre-mer (Insee, TEF 2013). Pas de continuité entre RMI et RSA.
+- **2016** : changement du système statistique. L’Insee (TEF 2019) publie pour 2016, dans l’ancien système, RSA 1 863,2 et AAH 1 090,3 milliers : non reportés dans le tableau, qui laisse 2016 vide.
+- **Millésimes** : chaque année des Tableaux de l’économie française est au millésime de son édition (2011 et 2012 possiblement provisoires).
+- **Portrait social 2025** : sa fiche donne des bénéficiaires du RSA et de l’AAH d’une autre définition (RSA 1 859 milliers fin 2023 contre 1 849,7) : seul le minimum vieillesse en est repris.
+- **Prestations** : série Eurostat ESSPROS, hors frais de gestion ; années récentes révisables.
 
-## Limites d'interprétation
+## Limites d’interprétation
 
-- Le nombre d'allocataires dépend des barèmes, des règles d'accès et de la conjoncture ; il ne mesure pas la pauvreté (fiche SRC-0112).
-- Le total des « minima sociaux » additionne des allocations versées, pas des personnes : une personne peut en cumuler deux (note DREES).
-- **Crise sanitaire** : le RSA atteint 2 058 100 allocataires fin 2020 en France, puis 1 930 900 fin 2021 ; les prestations de protection sociale passent de 31,6 % du PIB en 2019 à 35,5 % en 2020, sous l'effet conjoint de la hausse des prestations et de la baisse du PIB.
-- Une hausse des dépenses de protection sociale n'est ni un résultat favorable ni un résultat défavorable en soi (protocole des bilans, § 8.4).
+- Le nombre d’allocataires dépend des barèmes, des règles d’accès et de la conjoncture ; il ne mesure pas la pauvreté (fiche SRC-0112).
+- Une personne peut cumuler deux minima.
+- Une hausse des dépenses de protection sociale n’est ni favorable ni défavorable en soi (protocole des bilans, § 8.4).
 
 ## Sources
 
-1. DREES, « Minima sociaux, RSA et prime d'activité », fichiers « minima-sociaux-données-nationales par dispositif.xlsx », « minima-sociaux-baremes.xlsx », « RSA et prime d'activité-données nationales.xlsx » : https://data.drees.solidarites-sante.gouv.fr/explore/dataset/336_minima-sociaux-rsa-et-prime-d-activite/information/, lus le 2026-12-11.
-2. DREES, « Données sur le minimum vieillesse », fichier « Minimum_vieillesse_2025.xlsx » (tableaux A1 et A2) : https://data.drees.solidarites-sante.gouv.fr/explore/dataset/1377_le-minimum-vieillesse/information/, lu le 2026-12-11.
-3. DREES, « Les comptes de la protection sociale », fichier « La protection sociale en France de 1959 à 2024.xlsx », paru le 23/10/2026 : https://data.drees.solidarites-sante.gouv.fr/explore/dataset/305_les-comptes-de-la-protection-sociale/information/, lu le 2026-12-11.
-4. DREES, « Les retraités et les retraites – édition 2026 », fiche 10, fichier Excel (feuille F10_Graphique1) : https://drees.solidarites-sante.gouv.fr/publications-communique-de-presse/panoramas-de-la-drees/261014-les-retraites-et-les-retraites-edition-2026, lu le 2026-12-11.
-5. Service-public.gouv.fr, fiches F19778 (RSA), F12242 (AAH), F16871 (Aspa) : https://www.service-public.gouv.fr/particuliers/vosdroits/F19778, lues le 2026-12-11.
+1. Sénat, avis n° a06-406, tableau « allocataires au 31 décembre 2005 » (métropole) : https://www.senat.fr/rap/a06-406/a06-4062.html, lu le 2026-12-22.
+2. Insee, TEF édition 2013, fiche 5.7 : https://www.insee.fr/fr/statistiques/fichier/1374153/T13F057.pdf, lu le 2026-12-22.
+3. Insee, TEF édition 2014 : https://www.insee.fr/fr/statistiques/1288343?sommaire=1288404, lu le 2026-12-22.
+4. Insee, TEF édition 2015 : https://www.insee.fr/fr/statistiques/1288619?sommaire=1288637, lu le 2026-12-22.
+5. Insee, TEF édition 2016 : https://www.insee.fr/fr/statistiques/1906684?sommaire=1906743, lu le 2026-12-22.
+6. Insee, TEF édition 2018 : https://www.insee.fr/fr/statistiques/3303440?sommaire=3353488, lu le 2026-12-22.
+7. Insee, TEF édition 2020 : https://www.insee.fr/fr/statistiques/4277707?sommaire=4318291, lu le 2026-12-22.
+8. Insee, Allocataires de minima sociaux : https://www.insee.fr/fr/statistiques/2411049, lu le 2026-12-22.
+9. Insee, TEF édition 2013, fiche 5.6 : https://www.insee.fr/fr/statistiques/fichier/1374151/T13F056.pdf, lu le 2026-12-22.
+10. Insee, TEF édition 2019 : https://www.insee.fr/fr/statistiques/3676673?sommaire=3696937, lu le 2026-12-22.
+11. Insee, France portrait social 2025, Protection sociale : https://www.insee.fr/fr/statistiques/8612542?sommaire=8612596, lu le 2026-12-22.
+12. Eurostat spr_exp_func (ESSPROS, total des prestations) : https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/spr_exp_func?geo=FR, lu le 2026-12-22.
+13. Insee La Réunion, Économie de La Réunion n° 129 : https://www.insee.fr/fr/statistiques/fichier/1289392/revue129_minima_sociaux.pdf, lu le 2026-12-22.
+14. Insee, TEF édition 2013 : https://www.insee.fr/fr/statistiques/fichier/1374153/T13F057.pdf, lu le 2026-12-22.
+15. Insee, TEF édition 2017 : https://www.insee.fr/fr/statistiques/2569362, lu le 2026-12-22.
+16. service-public.gouv.fr, fiches F19778, F12242, F16871 : https://www.service-public.gouv.fr/particuliers/vosdroits/F19778, lu le 2026-12-22.
 
 ## Lacunes et points à revérifier
 
-- **Allocataires RSA et AAH fin 2025** : non publiés dans le fichier lu de la DREES (dernière modification du jeu : 4 décembre 2025). Décembre 2025, CAF seule (data.caf.fr, SRC-0725) : 1 831 821 foyers au RSA ; 1 364 659 foyers à l'AAH (1 392 343 bénéficiaires) ; le champ (CAF, droits constatés) n'est pas celui de la DREES. L'édition 2026 du panorama « Minima sociaux et prestations sociales » n'a pas été trouvée ; à chercher sur https://drees.solidarites-sante.gouv.fr/ (rubrique Prestations de solidarité et pauvreté) et, pour des données mensuelles, sur https://data.caf.fr/.
-- **Montants au 1er janvier 2026 et au 1er avril de chaque année** : le barème DREES s'arrête au 1er janvier 2025. Les montants 2026 lus sur service-public.gouv.fr n'ont pas de date d'effet explicite pour le RSA et l'AAH ; les décrets de revalorisation (Légifrance : non consulté pendant la collecte) restent à lire.
-- RMI, RSA et AAH pour la **France entière avant 1999** : non publiés ; seule la métropole est disponible.
-- **Dépenses totales** de protection sociale (prestations + frais de gestion + frais financiers) en % du PIB, et ratio 2025 : non repris. Le fichier DREES annonce une mise à jour « en décembre 2026, au moment de la parution du prochain ouvrage consacré à la Protection sociale en France et en Europe » : à vérifier avant usage.
-- Moyennes et variations par mandat : non calculées (ruptures de 2009 et 2016) ; à faire à partir du CSV avec les précautions ci-dessus.
-<<<<< FIN FICHE SRC-0163 · 20-bilans-1995-2026/series/A_STAT_NA_SOCIAL_NA_2026-12-09_A_v2_DREES-minima-sociaux-RMI-RSA-AAH-minimum-vieillesse-montants-protection-sociale-1995-2025.md >>>>>
+- **Non disponibles à une source ouverte aux robots dans les pages lues** : RMI et AAH avant 2011 (hors métropole 2005), RSA 2009-2010, 2016 et 2019-2022, AAH 2016 et 2019-2022, RSA métropole, allocataires et montants 2025 (sauf service-public), minimum vieillesse avant 2005, 2006-2008, 2019 et 2025, barèmes avant 2007 et 2008-2011.
+- Moyennes et variations par mandat : non calculées.
+<<<<< FIN FICHE SRC-0163 · 20-bilans-1995-2026/series/A_STAT_NA_SOCIAL_NA_2026-12-09_A_v3_Insee-Senat-Eurostat-minima-sociaux-montants-protection-sociale-1995-2025.md >>>>>
 
 <<<<< DÉBUT FICHE SRC-0134 · fichier du corpus : 20-bilans-1995-2026/series/A_STAT_NA_SOCIAL_NA_2026-12-10_A_v1_Eurostat-comparaison-europeenne-pauvrete-Gini-protection-sociale-1995-2025.md >>>>>
 ---
@@ -1403,45 +1424,45 @@ Drapeau « p » (provisional) : Allemagne 2024 ; Zone euro à 19 (EA19) 2020–2
 | 2026 |  |  |  |  |  |  |  |  |  |  |  |  |
 <<<<< FIN FICHE SRC-0161 · 20-bilans-1995-2026/series/A_STAT_NA_RETRAITES_NA_2026-10-14_A_v1_DREES-COR-retraites-depenses-PIB-retraites-pension-moyenne-age-depart-cotisants-reformes-1995-2025.csv >>>>>
 
-<<<<< DÉBUT FICHE sans identifiant · fichier du corpus : 20-bilans-1995-2026/series/A_STAT_NA_SANTE_NA_2026-11-26_A_v1_DREES-sante-depense-courante-CSBM-reste-a-charge-medecins-lits-urgences-1995-2026.csv >>>>>
-| annee | Dépense courante de santé au sens international, DCSi (Md€ courants) | DCSi (% du PIB, déduit) | Consommation de soins et de biens médicaux, CSBM (Md€ courants) | CSBM (% du PIB, déduit) | Reste à charge des ménages (% de la CSBM, déduit) | Reste à charge des ménages (% de la DCSi, déduit) | Médecins en activité au 1er janvier (RPPS, France entière) | Densité de médecins pour 100 000 habitants (au 1er janvier) | Lits d’hospitalisation complète au 31/12 (France, y compris SSA) | Passages aux urgences (millions, France métropolitaine hors SSA) | Passages aux urgences (millions, France y compris SSA) |
-|---|---|---|---|---|---|---|---|---|---|---|---|
-| 1992 |  |  |  |  |  |  |  |  |  |  |  |
-| 1993 |  |  |  |  |  |  |  |  |  |  |  |
-| 1994 |  |  |  |  |  |  |  |  |  |  |  |
-| 1995 |  |  |  |  |  |  |  |  |  |  |  |
-| 1996 |  |  |  |  |  |  |  |  |  | 10.14 |  |
-| 1997 |  |  |  |  |  |  |  |  |  | 10.79 |  |
-| 1998 |  |  |  |  |  |  |  |  |  | 11.35 |  |
-| 1999 |  |  |  |  |  |  |  |  |  | 12.01 |  |
-| 2000 |  |  |  |  |  |  |  |  |  | 12.45 |  |
-| 2001 |  |  |  |  |  |  |  |  |  | 13.14 |  |
-| 2002 |  |  |  |  |  |  |  |  |  | 13.76 |  |
-| 2003 |  |  |  |  |  |  |  |  |  | 14.14 |  |
-| 2004 |  |  |  |  |  |  |  |  |  | 14.2 |  |
-| 2005 |  |  |  |  |  |  |  |  |  | 14.68 |  |
-| 2006 |  |  |  |  |  |  |  |  |  | 15.43 |  |
-| 2007 |  |  |  |  |  |  |  |  |  | 16.43 |  |
-| 2008 |  |  |  |  |  |  |  |  |  | 16.74 |  |
-| 2009 |  |  |  |  |  |  |  |  |  | 16.93 |  |
-| 2010 | 223.4 | 11.2 | 168.3 | 8.4 | 10.3 | 11.7 |  |  |  | 16.83 |  |
-| 2011 | 230.2 | 11.2 | 172.8 | 8.4 | 10.2 | 11.7 |  |  |  | 17.75 |  |
-| 2012 | 235.9 | 11.3 | 176.3 | 8.4 | 9.9 | 11.6 | 215930 | 330.97 |  | 17.9 |  |
-| 2013 | 241.3 | 11.4 | 178.9 | 8.4 | 9.7 | 11.5 | 217598 | 331.88 | 412788 | 18.04 | 18.76 |
-| 2014 | 247.5 | 11.5 | 183.4 | 8.5 | 9.5 | 11.5 | 219566 | 332.02 | 410649 | 18.81 | 19.56 |
-| 2015 | 251.5 | 11.4 | 186.1 | 8.5 | 9.5 | 11.4 | 221001 | 332.72 | 407875 | 19.37 | 20.13 |
-| 2016 | 256.8 | 11.5 | 189.9 | 8.5 | 9.2 | 11.2 | 222453 | 334.0 | 403906 | 20.1 | 20.88 |
-| 2017 | 261.7 | 11.4 | 192.7 | 8.4 | 9.1 | 11.2 | 223739 | 335.07 | 399255 | 20.46 | 21.24 |
-| 2018 | 266.6 | 11.3 | 195.7 | 8.3 | 8.8 | 11.1 | 225046 | 335.93 | 395316 | 20.91 | 21.68 |
-| 2019 | 271.7 | 11.2 | 198.8 | 8.2 | 8.8 | 11.2 | 225064 | 334.63 | 390703 | 21.09 | 21.88 |
-| 2020 | 283.1 | 12.2 | 203.8 | 8.8 | 8.2 | 10.3 | 227298 | 337.03 | 386029 | 17.42 | 18.09 |
-| 2021 | 311.5 | 12.4 | 221.1 | 8.8 | 8.0 | 9.8 | 227946 | 336.71 | 380607 | 19.58 | 20.29 |
-| 2022 | 318.7 | 12.0 | 229.9 | 8.7 | 8.0 | 9.9 | 228858 | 336.26 | 373834 | 20.8 | 21.55 |
-| 2023 | 330.4 | 11.7 | 241.3 | 8.5 | 7.7 | 9.8 | 230143 | 336.44 | 369442 | 20.05 | 20.81 |
-| 2024 | 342.0 | 11.7 | 249.7 | 8.5 | 7.7 | 9.8 | 233416 | 340.07 | 367128 | 20.58 | 21.33 |
-| 2025 | 353.2 | 11.8 | 256.5 | 8.6 | 7.7 | 9.7 | 237214 | 344.53 |  |  |  |
-| 2026 |  |  |  |  |  |  | 242185 | 350.58 |  |  |  |
-<<<<< FIN FICHE sans identifiant · 20-bilans-1995-2026/series/A_STAT_NA_SANTE_NA_2026-11-26_A_v1_DREES-sante-depense-courante-CSBM-reste-a-charge-medecins-lits-urgences-1995-2026.csv >>>>>
+<<<<< DÉBUT FICHE SRC-0162 · fichier du corpus : 20-bilans-1995-2026/series/A_STAT_NA_SANTE_NA_2026-11-26_A_v4_Insee-Eurostat-sante-depense-CSBM-reste-a-charge-medecins-lits-1995-2026.csv >>>>>
+| annee | DCSi (Md€ courants), Insee | DCSi (% du PIB), Insee | CSBM (Md€ courants), Insee | CSBM (% du PIB, déduit) | Reste à charge des ménages (% de la CSBM), publié par Insee | Dépense courante de santé (Md€), Eurostat SHA | Dépense courante de santé (% du PIB), Eurostat SHA | Paiements directs des ménages HF3 (% de la dépense courante, déduit), Eurostat | Médecins au 1er janvier, Tableaux de l’économie française (RPPS) | Médecins au 1er janvier, publications Insee 2025 (RPPS) | Densité pour 100 000 hab. au 1er janvier, Insee (RPPS) | Médecins professionnellement actifs, Eurostat (PACT) | Densité PACT pour 100 000 hab., Eurostat | Lits d’hôpital au 31/12 (HBEDT), Eurostat |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| 1992 |  |  |  |  |  |  |  |  |  |  |  | 183246 | 311.9 |  |
+| 1993 |  |  |  |  |  |  |  |  |  |  |  | 185477 | 314.4 |  |
+| 1994 |  |  |  |  |  |  |  |  |  |  |  | 188083 | 317.7 |  |
+| 1995 |  |  |  |  |  |  |  |  |  |  |  | 189892 | 319.6 |  |
+| 1996 |  |  |  |  |  |  |  |  |  |  |  | 191663 | 321.4 |  |
+| 1997 |  |  |  |  |  |  |  |  |  |  |  | 193383 | 323.2 | 507996 |
+| 1998 |  |  |  |  |  |  |  |  |  |  |  | 194834 | 324.5 | 500846 |
+| 1999 |  |  |  |  |  |  |  |  |  |  |  | 195751 | 324.4 | 494960 |
+| 2000 |  |  |  |  |  |  |  |  |  |  |  | 197977 | 325.8 | 484279 |
+| 2001 |  |  |  |  |  |  |  |  |  |  |  | 201140 | 328.6 | 479025 |
+| 2002 |  |  |  |  |  |  |  |  |  |  |  | 203962 | 330.9 | 475431 |
+| 2003 |  |  |  |  |  |  |  |  |  |  |  | 206289 | 332.3 | 468418 |
+| 2004 |  |  |  |  |  |  |  |  |  |  |  | 208769 | 333.9 | 462143 |
+| 2005 |  |  |  |  |  |  |  |  |  |  |  | 210312 | 333.8 | 455175 |
+| 2006 |  |  |  |  |  | 191.9 | 10.40 | 9.4 |  |  |  | 211324 | 333.1 | 451110 |
+| 2007 |  |  |  |  |  | 200.3 | 10.33 | 9.5 |  |  |  | 211521 | 331.4 | 450615 |
+| 2008 |  |  |  |  |  | 209.2 | 10.51 | 10.0 |  |  |  | 212478 | 331.1 | 443008 |
+| 2009 |  |  |  |  |  | 218.6 | 11.29 | 10.2 |  |  |  | 210723 | 326.7 | 429674 |
+| 2010 |  |  |  |  |  | 220.0 | 11.02 | 12.0 |  |  |  | 212132 | 327.3 | 416710 |
+| 2011 |  |  |  |  |  | 226.3 | 10.97 | 11.9 |  |  |  | 214698 | 329.7 | 414204 |
+| 2012 |  |  |  |  |  | 231.9 | 11.11 | 11.9 | 216762 |  |  | 216382 | 330.7 | 414840 |
+| 2013 |  |  |  |  |  | 238.6 | 11.25 | 11.8 | 218296 |  | 333 | 218372 | 331.4 | 412788 |
+| 2014 |  |  |  |  |  | 244.3 | 11.34 | 11.8 | 219834 |  | 334 | 219831 | 331.5 | 410649 |
+| 2015 |  |  |  |  |  | 248.3 | 11.28 | 11.7 | 222150 |  | 337 | 221292 | 332.5 | 407875 |
+| 2016 |  |  |  |  |  | 253.2 | 11.35 | 11.6 | 223571 |  |  | 222590 | 333.6 | 403906 |
+| 2017 |  |  |  |  |  | 257.7 | 11.25 | 11.6 | 224875 |  |  | 223906 | 334.6 | 399255 |
+| 2018 |  |  |  |  |  | 261.7 | 11.11 | 11.5 | 226219 |  |  | 223957 | 333.5 | 395316 |
+| 2019 |  |  |  |  | 8.5 | 267.1 | 10.98 | 11.5 | 226859 |  | 339 | 226217 | 335.7 | 390703 |
+| 2020 | 283.1 | 12.2 | 203.8 | 8.8 | 7.9 | 276.2 | 11.92 | 10.7 |  |  |  | 265472 | 392.7 | 386029 |
+| 2021 | 311.5 | 12.4 | 221.1 | 8.8 | 8.0 | 302.9 | 12.08 | 10.3 |  |  |  | 269004 | 396.1 | 380607 |
+| 2022 | 318.7 | 12.0 | 229.9 | 8.7 | 8.0 | 310.5 | 11.70 | 10.4 |  |  |  | 272474 | 399.6 | 373834 |
+| 2023 | 330.4 | 11.7 | 241.3 | 8.5 | 7.7 | 321.0 | 11.33 | 10.2 |  |  |  | 277644 | 405.5 | 369442 |
+| 2024 | 342.0 | 11.7 | 249.7 | 8.5 | 7.8 | 332.4 | 11.33 | 10.2 |  | 233416 |  | 281899 | 409.9 | 367128 |
+| 2025 | 353.2 | 11.8 | 256.5 | 8.6 |  | 343.4 | 11.48 | 10.3 |  | 237214 | 346 |  |  |  |
+| 2026 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+<<<<< FIN FICHE SRC-0162 · 20-bilans-1995-2026/series/A_STAT_NA_SANTE_NA_2026-11-26_A_v4_Insee-Eurostat-sante-depense-CSBM-reste-a-charge-medecins-lits-1995-2026.csv >>>>>
 
 <<<<< DÉBUT FICHE SRC-0112 · fichier du corpus : 20-bilans-1995-2026/series/A_STAT_NA_SOCIAL_NA_2026-07-09_A_v1_INSEE-pauvrete-niveau-de-vie-inegalites-Gini-D9-D1-S80-S20-1996-2024.csv >>>>>
 | annee | Taux de pauvreté à 60 %, série rétropolée (%) | Personnes pauvres au seuil de 60 %, série rétropolée (milliers) | Niveau de vie médian (€ constants de 2024 par an) | Indice de Gini des niveaux de vie | Rapport interdécile D9/D1 | Rapport (100−S80)/S20 | Seuil de pauvreté à 60 % (€ constants de 2024 par mois) | Intensité de la pauvreté au seuil de 60 % (%) | Taux de pauvreté à 50 %, série rétropolée (%) | 1er décile de niveau de vie D1 (€ constants de 2024 par an) | 9e décile de niveau de vie D9 (€ constants de 2024 par an) | S20 : part des niveaux de vie des 20 % les plus modestes (%) | S80 : part des niveaux de vie des 80 % les moins aisés (%) | Taux de pauvreté à 60 %, série longue avec ruptures, valeur après rupture (%) | Taux de pauvreté à 60 %, série longue avec ruptures, valeur avant rupture aux années de rupture (%) |
@@ -1523,45 +1544,45 @@ Drapeau « p » (provisional) : Allemagne 2024 ; Zone euro à 19 (EA19) 2020–2
 | 2027 | -13.8 | -2.2 | -8.9 | 2.1 | -0.1 | -22.9 |  | -22.9 | -22.6 |  |  | 411.5 | 16.5 | 104.3 | CCSS 10/2026, prévision avant mesures ; Cades : prévision |
 <<<<< FIN FICHE sans identifiant · 20-bilans-1995-2026/series/A_STAT_NA_SOCIAL_NA_2026-10-20_A_v1_CCSS-comptes-Securite-sociale-soldes-regime-general-FSV-branches-ONDAM-dette-Cades-1995-2026.csv >>>>>
 
-<<<<< DÉBUT FICHE sans identifiant · fichier du corpus : 20-bilans-1995-2026/series/A_STAT_NA_SOCIAL_NA_2026-12-09_A_v1_DREES-minima-sociaux-RMI-RSA-AAH-minimum-vieillesse-montants-protection-sociale-1995-2025.csv >>>>>
-| annee | RMI, allocataires au 31/12, métropole | RMI, allocataires au 31/12, France | RSA (socle), allocataires au 31/12, métropole | RSA (socle), allocataires au 31/12, France | AAH, allocataires au 31/12, métropole | AAH, allocataires au 31/12, France | Minimum vieillesse (ASV + Aspa), allocataires au 31/12, France entière | RMI, montant au 1er janvier, personne seule (€/mois) | RSA, montant au 1er janvier, personne seule (€/mois) | AAH, montant maximal au 1er janvier (€/mois) | Minimum vieillesse, montant maximal au 1er janvier, personne seule (€/mois) | Prestations de protection sociale (Md€ courants) | Prestations de protection sociale (% du PIB) |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 1992 | 575000 |  |  |  | 549000 |  | 1098560 | 333.07 |  | 462.68 | 462.68 | 305.5 | 27.2 |
-| 1993 | 696600 |  |  |  | 563000 |  | 1061680 | 343.47 |  | 477.29 | 477.29 | 323.8 | 28.5 |
-| 1994 | 803300 |  |  |  | 576300 |  | 1040910 | 350.34 |  | 486.86 | 486.83 | 333.4 | 28.4 |
-| 1995 | 840800 |  |  |  | 593900 |  | 988830 | 354.54 |  | 492.7 | 492.7 | 346.7 | 28.6 |
-| 1996 | 903100 |  |  |  | 609600 |  | 942580 | 361.99 |  | 517.15 | 517.15 | 357.2 | 28.6 |
-| 1997 | 956600 |  |  |  | 627700 |  | 886060 | 366.33 |  | 523.37 | 523.37 | 367.2 | 28.5 |
-| 1998 | 993200 |  |  |  | 647000 |  | 840680 | 370.36 |  | 529.14 | 529.14 | 378.8 | 28.1 |
-| 1999 | 1017800 | 1145000 |  |  | 671000 | 693800 | 807830 | 381.47 |  | 539.73 | 539.73 | 392.1 | 28.1 |
-| 2000 | 965200 | 1096900 |  |  | 687400 | 710900 | 765910 | 389.1 |  | 545.13 | 545.13 | 405.7 | 27.5 |
-| 2001 | 938500 | 1073500 |  |  | 709200 | 733100 | 723090 | 397.66 |  | 557.12 | 557.12 | 425.8 | 27.8 |
-| 2002 | 950700 | 1090300 |  |  | 726600 | 751100 | 668040 | 405.62 |  | 569.38 | 569.38 | 449.8 | 28.5 |
-| 2003 | 998600 | 1144200 |  |  | 741200 | 766400 | 634160 | 411.7 |  | 577.92 | 577.92 | 472.3 | 29.1 |
-| 2004 | 1083900 | 1238500 |  |  | 760100 | 786100 | 621650 | 417.88 |  | 587.74 | 587.74 | 495.1 | 29.2 |
-| 2005 | 1134500 | 1289500 |  |  | 774200 | 801000 | 609390 | 425.4 |  | 599.49 | 599.49 | 514.4 | 29.2 |
-| 2006 | 1124600 | 1278800 |  |  | 776800 | 804000 | 598540 | 433.06 |  | 610.28 | 610.28 | 532.3 | 28.8 |
-| 2007 | 1028100 | 1172100 |  |  | 785800 | 813200 | 585550 | 440.86 |  | 621.27 | 621.27 | 554.9 | 28.6 |
-| 2008 | 1005200 | 1141900 |  |  | 820300 | 848800 | 575160 | 447.91 |  | 628.1 | 628.1 | 574.5 | 28.9 |
-| 2009 |  | 139400 | 1313900 | 1313900 | 854200 | 883300 | 583150 | 454.63 |  | 652.6 | 633.13 | 603.7 | 31.2 |
-| 2010 |  | 140200 | 1373700 | 1373700 | 884800 | 915000 | 576270 |  | 460.09 | 681.63 | 677.13 | 621.4 | 31.1 |
-| 2011 |  |  | 1411300 | 1589300 | 925300 | 956600 | 572620 |  | 466.99 | 711.95 | 708.95 | 638.7 | 31.0 |
-| 2012 |  |  | 1497600 | 1687200 | 964900 | 997000 | 564410 |  | 474.93 | 743.62 | 742.27 | 659.9 | 31.6 |
-| 2013 |  |  | 1611400 | 1812400 | 989600 | 1022300 | 557830 |  | 483.24 | 776.59 | 777.17 | 679.0 | 32.0 |
-| 2014 |  |  | 1690600 | 1898600 | 1006900 | 1040500 | 554150 |  | 499.31 | 790.18 | 787.26 | 693.9 | 32.2 |
-| 2015 |  |  | 1734600 | 1945900 | 1027100 | 1062300 | 554380 |  | 513.88 | 800.45 | 800 | 706.8 | 32.1 |
-| 2016 |  |  | 1687800 | 1893100 | 1089600 | 1129100 | 552560 |  | 524.16 | 807.65 | 800 | 721.5 | 32.3 |
-| 2017 |  |  | 1679900 | 1883800 | 1121800 | 1163100 | 552610 |  | 535.17 | 808.46 | 800.8 | 734.6 | 32.1 |
-| 2018 |  |  | 1696600 | 1903800 | 1152100 | 1194500 | 568120 |  | 545.48 | 810.89 | 803.2 | 749.2 | 31.8 |
-| 2019 |  |  | 1707800 | 1916100 | 1178100 | 1221500 | 601640 |  | 550.93 | 860 | 868.2 | 769.1 | 31.6 |
-| 2020 |  |  | 1847100 | 2058100 | 1193100 | 1237800 | 635290 |  | 559.74 | 900 | 903.2 | 821.9 | 35.5 |
-| 2021 |  |  | 1726500 | 1930900 | 1207500 | 1252300 | 664150 |  | 564.78 | 902.7 | 906.81 | 841.6 | 33.6 |
-| 2022 |  |  | 1685500 | 1886800 | 1248200 | 1294700 | 691210 |  | 565.34 | 903.6 | 916.78 | 854.2 | 32.2 |
-| 2023 |  |  | 1652600 | 1849700 | 1304600 | 1352800 | 723030 |  | 598.54 | 956.65 | 961.08 | 889.5 | 31.5 |
-| 2024 |  |  | 1648600 | 1840200 | 1348300 | 1397800 | 754460 |  | 607.75 | 971.37 | 1012.02 | 932.5 | 31.9 |
-| 2025 |  |  |  |  |  |  | 785180 |  | 635.71 | 1016.05 | 1034.28 |  |  |
-| 2026 |  |  |  |  |  |  |  |  |  |  |  |  |  |
-<<<<< FIN FICHE sans identifiant · 20-bilans-1995-2026/series/A_STAT_NA_SOCIAL_NA_2026-12-09_A_v1_DREES-minima-sociaux-RMI-RSA-AAH-minimum-vieillesse-montants-protection-sociale-1995-2025.csv >>>>>
+<<<<< DÉBUT FICHE SRC-0163 · fichier du corpus : 20-bilans-1995-2026/series/A_STAT_NA_SOCIAL_NA_2026-12-09_A_v3_Insee-Senat-Eurostat-minima-sociaux-montants-protection-sociale-1995-2025.csv >>>>>
+| annee | RMI, métropole (milliers), Sénat | AAH, métropole (milliers), Sénat | RSA, France (milliers), Insee | AAH, France (milliers), Insee | Minimum vieillesse ASV + Aspa, France (milliers), Insee | Prestations de protection sociale (Md€), Eurostat | Prestations (% du PIB), Eurostat |
+|---|---|---|---|---|---|---|---|
+| 1992 |  |  |  |  |  | 305.5 | 27.24 |
+| 1993 |  |  |  |  |  | 323.8 | 28.53 |
+| 1994 |  |  |  |  |  | 333.4 | 28.42 |
+| 1995 |  |  |  |  |  | 346.7 | 28.56 |
+| 1996 |  |  |  |  |  | 357.2 | 28.64 |
+| 1997 |  |  |  |  |  | 367.2 | 28.47 |
+| 1998 |  |  |  |  |  | 378.8 | 28.14 |
+| 1999 |  |  |  |  |  | 392.1 | 28.10 |
+| 2000 |  |  |  |  |  | 405.7 | 27.53 |
+| 2001 |  |  |  |  |  | 425.8 | 27.83 |
+| 2002 |  |  |  |  |  | 449.8 | 28.50 |
+| 2003 |  |  |  |  |  | 472.3 | 29.11 |
+| 2004 |  |  |  |  |  | 495.1 | 29.19 |
+| 2005 | 1134.5 | 774.2 |  |  | 609.0 | 514.4 | 29.19 |
+| 2006 |  |  |  |  |  | 532.3 | 28.83 |
+| 2007 |  |  |  |  |  | 554.9 | 28.63 |
+| 2008 |  |  |  |  |  | 574.5 | 28.87 |
+| 2009 |  |  |  |  | 583.0 | 603.7 | 31.18 |
+| 2010 |  |  |  |  | 576.0 | 621.4 | 31.13 |
+| 2011 |  |  | 1589.3 | 956.6 | 573.1 | 638.7 | 30.97 |
+| 2012 |  |  | 1687.2 | 997.0 | 564.4 | 659.9 | 31.60 |
+| 2013 |  |  | 1812.4 | 1022.3 | 557.8 | 679.0 | 32.02 |
+| 2014 |  |  | 1898.6 | 1040.5 | 554.1 | 693.9 | 32.22 |
+| 2015 |  |  | 1945.9 | 1062.3 | 554.4 | 706.8 | 32.11 |
+| 2016 |  |  |  |  | 552.6 | 721.5 | 32.33 |
+| 2017 |  |  | 1883.8 | 1163.1 | 552.6 | 734.6 | 32.05 |
+| 2018 |  |  | 1903.8 | 1194.5 | 568.1 | 749.2 | 31.81 |
+| 2019 |  |  |  |  |  | 769.1 | 31.62 |
+| 2020 |  |  |  |  | 635.0 | 821.9 | 35.45 |
+| 2021 |  |  |  |  | 664.0 | 841.6 | 33.56 |
+| 2022 |  |  |  |  | 691.0 | 854.2 | 32.19 |
+| 2023 |  |  | 1849.7 | 1352.8 | 723.0 | 890.8 | 31.43 |
+| 2024 |  |  | 1840.2 | 1397.8 | 754.5 | 933.2 | 31.79 |
+| 2025 |  |  |  |  |  | 960.6 | 32.12 |
+| 2026 |  |  |  |  |  |  |  |
+<<<<< FIN FICHE SRC-0163 · 20-bilans-1995-2026/series/A_STAT_NA_SOCIAL_NA_2026-12-09_A_v3_Insee-Senat-Eurostat-minima-sociaux-montants-protection-sociale-1995-2025.csv >>>>>
 
 <<<<< DÉBUT FICHE SRC-0134 · fichier du corpus : 20-bilans-1995-2026/series/A_STAT_NA_SOCIAL_NA_2026-12-10_A_v1_Eurostat-comparaison-europeenne-pauvrete-Gini-protection-sociale-1995-2025.csv >>>>>
 | indicateur | table_eurostat | annee | pays | valeur | drapeau |

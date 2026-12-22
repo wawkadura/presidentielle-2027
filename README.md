@@ -50,4 +50,4 @@ La base est mise à jour environ une fois par mois jusqu'à l'élection. Chaque 
 
 Le fichier `.mcp.json` branche le serveur MCP Google Drive, pour que Claude puisse lire le Drive (méthodologie et nouveaux documents). Chacun se connecte avec son propre compte Google et ne voit que ce qui lui est partagé.
 
-Dernière mise à jour : 21 décembre 2026.
+Dernière mise à jour : 22 décembre 2026.

@@ -12,9 +12,9 @@
 | 4 | SRC-0053 | Outils d'aide au vote et biais des assistants d'IA : ce que disent les études | NA | B | 2026-12-11 |
 | 5 | SRC-0052 | Comment les électeurs décident : ce que disent les études | NA | B | 2026-12-11 |
 | 6 | SRC-0051 | Fiabilité des sondages électoraux : ce que disent les études | NA | B | 2026-12-11 |
-| 7 | SRC-0050 | Tenue des promesses électorales : ce que disent les études | NA | B | 2026-12-11 |
-| 8 | SRC-0054 | Évaluer un bilan présidentiel : ce que disent les études | NA | B | 2026-12-11 |
-| 9 | SRC-0050 | Tenue des promesses electorales references academiques (tableau) | NA | B | 2026-12-11 |
+| 7 | SRC-0054 | Évaluer un bilan présidentiel : ce que disent les études | NA | B | 2026-12-11 |
+| 8 | SRC-0050 | Tenue des promesses électorales : ce que disent les études | NA | B | 2026-12-11 |
+| 9 | — | Tenue des promesses electorales references academiques (tableau) | NA | B | 2026-12-11 |
 
 <<<<< DÉBUT FICHE SRC-0606 · fichier du corpus : 10-socle-institutionnel/C_ACAD_NA_CAMPAGNE_NA_2026-12-12_B_v1_Recueil-references-academiques-sondages-campagnes-aide-au-vote.md >>>>>
 ---
@@ -598,7 +598,7 @@ Toutes lues le 2026-12-11, sauf mention. Les entrées 13 et 14 sont des interfac
 Révision du 2026-12-11 : report de l'essai des interfaces ouvertes (`02-registres/essai-interfaces-ouvertes-groupe-B.md`). Le Pennec et Pons : DOI confirmé, liste des dix pays ajoutée, France absente de l'échantillon (`déduit`), d'où l'avertissement sur les 17 % à 29 % ; reproduction et commentaire d'octobre 2026 signalés, non lus. *French Presidential Elections* : référence, date et sommaire confirmés. Sources 13 et 14 ajoutées ; lacunes mises à jour.
 <<<<< FIN FICHE SRC-0052 · 10-socle-institutionnel/C_FICHE_NA_CAMPAGNE_NA_2026-12-11_B_v3_Comment-les-electeurs-decident-references-academiques.md >>>>>
 
-<<<<< DÉBUT FICHE SRC-0051 · fichier du corpus : 10-socle-institutionnel/C_FICHE_NA_CAMPAGNE_NA_2026-12-11_B_v4_Fiabilite-des-sondages-electoraux-references-academiques.md >>>>>
+<<<<< DÉBUT FICHE SRC-0051 · fichier du corpus : 10-socle-institutionnel/C_FICHE_NA_CAMPAGNE_NA_2026-12-11_B_v5_Fiabilite-des-sondages-electoraux-references-academiques.md >>>>>
 ---
 id: SRC-0051
 strate: C
@@ -613,11 +613,12 @@ fiabilite: B
 date_des_donnees: 2026-12-11
 date_de_collecte: 2026-12-11
 statut: synthèse du projet
-version: 4
-date_de_mise_a_jour: 2026-12-13
+version: 5
+date_de_mise_a_jour: 2026-12-22
 modifications_v2: "Référence exacte de l'article de Durand, Blais et Larochelle (Public Opinion Quarterly, 2004) établie, compte rendu de l'université Laval lu (SRC-0606, R-072)."
 modifications_v3: "Valeurs du manuscrit accepté de Jennings et Wlezien (351 élections, erreurs à 50 et 200 jours, France parmi onze pays à longues séries, présidentielles) ; la mention « France citée » passe du communiqué au manuscrit, p. 18 ; erreur chiffrée pour la France toujours non récupérée (SRC-0761, R-042)."
 modifications_v4: "Taux de 2,1 % : la valeur du manuscrit (erreur absolue moyenne tous scrutins confondus, 1942-2017, p. 9) fait foi ; l'attribution du communiqué (années 1940 et 1950) passe en note (arbitrage A-01, SRC-0761 R-042)."
+modifications_v5: "22 décembre 2026 : Communiqué de Southampton : compatible avec le manuscrit."
 ---
 
 # Fiabilité des sondages électoraux : ce que disent les études
@@ -644,7 +645,7 @@ modifications_v4: "Taux de 2,1 % : la valeur du manuscrit (erreur absolue moyenn
 | Années 1960 et 1970 | décrit comme stable par rapport à la moyenne antérieure, sans chiffre | `confirmé` [2] |
 | Erreur à 200 jours, 50 jours et à la veille du scrutin (environ 4, 3 et 2 points) | — | `seconde main, non vérifié` (presse) |
 
-- **Note sur le taux de 2,1 %.** Le communiqué de l'université de Southampton du 16 mars 2018 [2] attribue ce taux de 2,1 % aux années 1940 et 1950 ; le manuscrit accepté le donne comme l'erreur absolue moyenne tous scrutins confondus sur 1942-2017 (p. 9). Le manuscrit, source primaire, fait foi ; le communiqué reste cité ici en note (arbitrage A-01).
+- **Note sur le taux de 2,1 %.** Le communiqué de l'université de Southampton du 16 mars 2018 [2] attribue ce taux de 2,1 % aux années 1940 et 1950 ; le manuscrit accepté le donne comme l'erreur absolue moyenne tous scrutins confondus sur 1942-2017 (p. 9). Le communiqué précise que la moyenne est restée la même dans les années 1960 et 1970 : les deux indications sont compatibles. Le manuscrit, source primaire, fait foi ; le communiqué reste cité ici en note (arbitrage A-01).
 - **Conclusions des auteurs** (`confirmé` [1], [2]). Pas de signe d'une hausse de l'erreur dans le temps ; la performance récente n'a rien d'exceptionnel. L'erreur varie selon le contexte : elle est plus forte pour les partis ou candidats qui obtiennent un score élevé ; elle est plus faible dans les systèmes proportionnels et dans les élections présidentielles, en particulier aux États-Unis et en France selon le communiqué [2].
 - **Limites.** Données arrêtées en 2017 : ni la présidentielle française de 2022 ni les scrutins de 2024 n'y figurent. L'erreur est une moyenne : elle n'exclut pas un écart important lors d'un scrutin donné. Texte intégral non lu (accès par authentification ; la version déposée à Southampton a répondu 401 [13]). L'erreur moyenne pour la France et la courbe selon la distance au scrutin restent `non récupérées` : le petit fichier de sondages 2015-2017 du dépôt ne contient pas la France.
 - **Correction de 2020** (`confirmé`, erratum du dépôt de données daté du 26 juin 2020 [15] et notice OpenAlex de l'« Author Correction », DOI 10.1038/s41562-020-0914-x [16], lus le 2026-12-11). Une erreur de code pondérait à tort l'erreur absolue moyenne sur l'écart entre les deux premiers ; les figures 2c et 2e ont été corrigées. Selon les auteurs, les conclusions et le texte ne changent pas. Cette fiche ne cite aucune de ces deux figures.
@@ -744,209 +745,7 @@ Toutes lues le 2026-12-11, sauf mention. Les entrées 14 à 20 sont des interfac
 | Mise à jour de l'étude de 2018 incluant 2022 et 2024 | Non trouvée au 2026-12-11 |
 
 Révision du 2026-12-11 : report de l'essai des interfaces ouvertes (`02-registres/essai-interfaces-ouvertes-groupe-B.md`). Jennings et Wlezien : correction d'auteur de 2020 signalée (figures 2c et 2e), identifiant Dataverse confirmé (licence CC0), France confirmée parmi les 45 pays ; l'erreur pour la France reste à récupérer. Van der Meer et al. : pays (Pays-Bas), N = 23 421, troisième auteur (Loes Aaldering), mise en ligne en 2015. Arzheimer et Evans, Dahlgaard et al. : références complétées, statut passé à confirmé (résumé officiel). Roy, Singh et Fournier : rien de nouveau. Sources 14 à 20 ajoutées ; lacunes mises à jour.
-<<<<< FIN FICHE SRC-0051 · 10-socle-institutionnel/C_FICHE_NA_CAMPAGNE_NA_2026-12-11_B_v4_Fiabilite-des-sondages-electoraux-references-academiques.md >>>>>
-
-<<<<< DÉBUT FICHE SRC-0050 · fichier du corpus : 10-socle-institutionnel/C_FICHE_NA_INSTITUTIONS_NA_2026-12-11_B_v3_Tenue-des-promesses-electorales-references-academiques.md >>>>>
----
-id: SRC-0050
-strate: C
-type: FICHE
-theme: INSTITUTIONS
-candidat_ou_president: NA
-source_primaire: Travaux académiques sur la réalisation des promesses électorales (Comparative Party Pledges Project ; projet ANR Partipol ; Guinaudeau, Grossman, Persico et coauteurs)
-url_origine: voir la section « Sources » (22 entrées)
-auteur_ou_institution: fiche du projet ; auteurs des études cités référence par référence
-orientation: NA (travaux universitaires évalués par les pairs ; aucune étiquette partisane attribuée par le projet)
-fiabilite: B
-date_des_donnees: 2026-12-11
-date_de_collecte: 2026-12-11
-statut: synthèse du projet
-version: 3
-date_de_mise_a_jour: 2026-12-13
-modifications_v2: "Taux de Sarkozy confirmés dans l'article de 2017 (54 % = 32 % intégral + 18 % partiel + 4 % mise à l'agenda, 164 engagements) et grille à cinq modalités ; l'article de 2018 ne donne pas de règle de classement (SRC-0605, R-035, R-036). Deux lignes ajoutées au CSV jumeau."
-modifications_v3: "Lectures visuelles du graphique de The Conversation (dont Hollande, environ 69 %) et notes des auteurs ; version soumise de Thomson et coauteurs lue (18 743 promesses et 54 campagnes contre plus de 20 000 et 57 dans le résumé publié : écart conservé), définition d'une promesse et test de fiabilité ; France absente du sommaire du livre de 2019 (SRC-0761, R-034, R-039). CSV jumeau mis à jour."
----
-
-# Tenue des promesses électorales : ce que disent les études
-
-**Question couverte.** Quelle part des promesses de campagne est réalisée ? Comment la mesure-t-on ? Qu'est-ce qui explique les écarts ? Que sait-on pour la France, mandat par mandat ?
-
-**Mode de lecture.** Chaque chiffre porte un statut : `confirmé` (lu le 2026-12-11 dans le résumé officiel de l'étude ou dans un texte signé de ses auteurs), `seconde main, non vérifié` (lu seulement dans un extrait de moteur de recherche, une recension ou la presse), `non confirmé` (figure dans nos notes mais introuvable à la source). Aucun texte d'article n'est reproduit ; les résumés sont rédigés par le projet. Depuis la révision du 2026-12-11, `confirmé` couvre aussi les notices et résumés officiels lus par les interfaces ouvertes (OpenAlex, Crossref, API de HAL) et les données de réplication déposées par les auteurs (Harvard Dataverse) ; `déduit` = tiré par le projet de données ou de listes sourcées.
-
-## 1. Ce que cette fiche permet de corriger dans nos notes
-
-Nos notes (méthodologie, section 7.4 ; point O-10 du registre des points à revérifier) citaient ces ordres de grandeur. Résultat de la vérification :
-
-| Affirmation dans nos notes | Statut après lecture | Où |
-|---|---|---|
-| Environ 60 % de réalisation sur 921 promesses, 1995–2022 | `confirmé` dans un article signé des auteurs : 921 promesses suivies, près de 60 % en moyenne, réalisation **partielle ou complète** | [1], [2] |
-| Plus de 70 % pour le premier mandat Macron | `confirmé` (supérieur à 70 %, premier quinquennat) | [1], [2] |
-| 54 % pour Sarkozy | `confirmé` dans l'article signé des auteurs. L'article scientifique de 2017 sur ce mandat (voir 3.3) parle d'un peu plus de la moitié de 164 promesses, réalisées au moins en partie : compatible avec 54 % ; le pourcentage exact est donné par le texte de l'article de 2017 (C. Bouillaud, I. Guinaudeau et S. Persico, *Gouvernement et action publique*, 2017/3) : sur 164 engagements du programme de 2007, 54 % = 32 % de réalisations intégrales + 18 % de réalisations partielles + 4 % de simples mises à l'agenda (SRC-0605, R-036), valeur identique à celle de l'article de 2026 | [1], [2], [16] |
-| 30 % pour le premier mandat Chirac | `confirmé` | [1], [2] |
-| Environ 65 % sous Hollande | **`non confirmé`** : les auteurs écrivent seulement que Hollande, le second mandat Chirac et Jospin (Premier ministre de cohabitation) « suivent de près » le taux de Macron. Le chiffre exact figure sur un graphique, sans valeurs écrites. Une lecture visuelle approximative de ce graphique, faite le 2026-12-13 par l'agent de collecte, donne environ 69 % pour Hollande (45 % de promesses réalisées en totalité et 24 % en partie), soit un chiffre différent de l'hypothèse de départ de 65 % ; les deux valeurs sont conservées, avec les statuts `non confirmé` (65 %) et `lecture visuelle` (environ 69 %) (SRC-0761, R-034). Voir aussi la section 3.1 | [1], [2] ; SRC-0761 (R-034) |
-
-Deux réserves. (a) Ces chiffres viennent d'un article de vulgarisation écrit par les deux chercheurs, pas du chapitre scientifique lui-même, dont l'accès passe par une authentification [3] et dont aucune interface ouverte ne donne de résumé [14] ; le chapitre n'a toujours pas été obtenu au 2026-12-13 (SRC-0761, R-034). (b) Les auteurs parlent des cinq derniers mandats présidentiels mais commentent six périodes (Chirac 1, Jospin, Chirac 2, Sarkozy, Hollande, Macron 1) : le découpage exact est à vérifier dans le chapitre.
-
-## 2. Études comparées
-
-### 2.1 Thomson et dix coauteurs (2017) — l'étude de référence
-
-- **Référence.** Robert Thomson, Terry Royed, Elin Naurin, Joaquín Artés, Rory Costello, Laurenz Ennser-Jedenastik, Mark Ferguson, Petia Kostadinova, Catherine Moury, François Pétry, Katrin Praprotnik, « The Fulfillment of Parties' Election Pledges: A Comparative Study on the Impact of Power Sharing », *American Journal of Political Science*, vol. 61, n° 3, 2017, p. 527-542. DOI : 10.1111/ajps.12313 [4]. Référence `confirmée` par OpenAlex (date de publication : 6 juin 2017) [19], lu le 2026-12-11.
-- **Résumé.** Première comparaison à grande échelle de la réalisation des promesses avec des définitions communes. Les partis qui entrent au gouvernement réalisent leurs promesses bien plus souvent que ceux qui restent dans l'opposition. Entre partis de gouvernement, l'écart s'explique par le partage du pouvoir.
-- **Méthode.** Codage manuel des promesses vérifiables des programmes, puis vérification de leur réalisation ; modèles statistiques sur l'ensemble.
-- **Chiffres.** Plus de 20 000 promesses, 57 campagnes électorales, 12 pays (`confirmé`, résumé officiel [4]). Le résumé ne donne aucun pourcentage de réalisation. **Divergence avec la version soumise du texte** (Université de Strathclyde, 42 pages, lue le 2026-12-13, SRC-0761, R-039) : 18 743 promesses, 54 campagnes, 12 pays (p. 2 et 5) ; pour les partis au gouvernement, 59 % de 8 547 promesses au moins partiellement réalisées (5 044 sur 8 547, p. 21) ; Royaume-Uni 86 % (494 sur 575, cohérent avec les 85,91 % du jeu de données) ; Suède 87 % (112 sur 129), contre 79,26 % sur 487 promesses dans le jeu de données de la figure 1 (voir plus bas). Les deux jeux de chiffres sont conservés ; l'écart n'est pas expliqué (versions différentes du texte ou champs différents).
-- **Les 12 pays** (`confirmé`, codebook des données de réplication déposées par les auteurs sur Harvard Dataverse, doi:10.7910/DVN/YJUIBI [19], lu le 2026-12-11) : États-Unis, Royaume-Uni, Pays-Bas, Irlande, Suède, Espagne, Allemagne, Italie, Portugal, Bulgarie, Canada, Autriche. **La France n'en fait pas partie.**
-- **Catégories de codage** (`confirmé`, même codebook [19]). Trois niveaux : non réalisée, partiellement réalisée, pleinement réalisée ; et une version à deux niveaux : non réalisée, réalisée au moins en partie. Le jeu de données distingue aussi les promesses de **résultat** des promesses d'**action** (variable `typoutcome`) et les promesses de maintien du statu quo. Les critères rédigés qui séparent « partiellement » de « pleinement » ne sont pas dans le codebook : `non récupéré`.
-- **Taille du jeu de données** [19]. 81 programmes de partis entrés au gouvernement (`confirmé`, readme du dépôt). Nombre de promesses : le readme écrit 20 032 ; le codebook numérote de 1 à 20 023 et le fichier de la figure 1 totalise 9 133 + 10 890 = 20 023 (`déduit`). Petite incohérence interne au dépôt.
-- **Données de réplication de la figure 1** (`confirmé`, fichier de données de la figure [19], lu le 2026-12-11 ; ces valeurs viennent du fichier de données, pas du texte de l'article). Part des promesses des partis de gouvernement réalisées au moins en partie :
-
-| Pays | Part réalisée au moins en partie (%) | dont pleinement (%) | Promesses testées |
-|---|---|---|---|
-| Royaume-Uni | 85,91 | 78,61 | 575 |
-| Suède | 79,26 | 75,36 | 487 |
-| Portugal | 78,63 | 67,74 | 248 |
-| Espagne | 71,55 | mesure à deux niveaux seulement | 348 |
-| Canada | 68,23 | 58,57 | 828 |
-| Allemagne | 62,44 | 46,50 | 671 |
-| États-Unis | 61,87 | 46,44 | 674 |
-| Pays-Bas | 56,70 | 44,70 | 575 |
-| Irlande | 52,12 | 37,96 | 1 865 |
-| Bulgarie | 51,52 | 43,52 | 988 |
-| Autriche | 49,76 | 43,70 | 1 254 |
-| Italie | 45,65 | mesure à deux niveaux seulement | 620 |
-| Ensemble, partis de gouvernement | 59,55 | — | 9 133 |
-| Ensemble, partis d'opposition | 34,29 | — | 10 890 |
-
-  Par type de gouvernement, partis au pouvoir : majorité d'un seul parti 74,03 % ; minorité d'un seul parti 65,51 % ; coalition majoritaire 52,93 % ; coalition minoritaire 59,13 % (même fichier).
-- **Résultat principal.** Les taux les plus élevés se trouvent dans les exécutifs d'un seul parti, avec ou sans majorité parlementaire. En coalition, une promesse a plus de chances d'aboutir si le parti détient le poste de chef de l'exécutif et si un partenaire a fait une promesse proche (`confirmé` [4]).
-- **Limites.** La France est absente des 12 pays (`confirmé` [19]) : cette étude ne donne aucun taux français. Version soumise du texte lue le 2026-12-13 (42 pages, Strathclyde ; ce n'est pas la version publiée) (SRC-0761, R-039). Elle définit une promesse comme un engagement vérifiable portant sur une action ou un résultat précis (p. 17) et indique un test de fiabilité du codage : 40 promesses codées par 7 chercheurs, 21 paires, concordance moyenne de 93 % (p. 18) ; l'Italie et l'Espagne n'ont que deux niveaux de codage (p. 18). Les critères écrits qui séparent « partiellement » de « pleinement » (matériel complémentaire en ligne, accès refusé) restent `non récupérés`. Toutes les promesses comptent pour une, quelle que soit leur importance (voir 4.1).
-
-### 2.2 Naurin, Royed et Thomson (dir., 2019) — le livre du même groupe
-
-- **Référence.** Elin Naurin, Terry J. Royed, Robert Thomson (dir.), *Party Mandates and Democracy: Making, Breaking, and Keeping Election Pledges in Twelve Countries*, University of Michigan Press, 2019, 368 p., ISBN 9780472131211. DOI : 10.3998/mpub.9796088 [5].
-- **Résumé.** Selon la présentation de l'éditeur, la plupart des promesses, souvent une large majorité, donnent lieu à une action dans la plupart des pays la plupart du temps. Échantillon : États-Unis, Canada, Bulgarie et neuf pays d'Europe de l'Ouest (`confirmé` [5]).
-- **Date.** OpenAlex date le livre du 18 octobre 2018 ; cette fiche écrit 2019 : à vérifier sur la page de l'éditeur [20].
-- **Limites.** Le résumé lu dans OpenAlex annonce les mêmes pays (États-Unis, Canada, neuf pays d'Europe de l'Ouest, Bulgarie ; `confirmé` [20], lu le 2026-12-11). Les douze pays de l'article de 2017 comptent justement neuf pays d'Europe de l'Ouest : la France est absente du sommaire du livre : douze pays listés, dont la France ne fait pas partie (`confirmé`, sommaire lu le 2026-12-13, SRC-0761, R-039).
-
-### 2.3 Royed (1996) — l'origine de la méthode
-
-- **Référence.** Terry J. Royed, « Testing the Mandate Model in Britain and the United States: Evidence from the Reagan and Thatcher Eras », *British Journal of Political Science*, vol. 26, n° 1, 1996, p. 45-80. DOI : 10.1017/S0007123400007419 (déduit de l'identifiant de l'éditeur) [6].
-- **Résumé.** Liste de promesses précises, vérifiées une à une. Les promesses du Parti conservateur britannique ont été réalisées plus souvent que celles des deux grands partis américains ; l'auteur l'explique par les institutions (`confirmé`, résumé [6] ; pas de chiffre dans le résumé).
-- **Définition.** La définition d'une « promesse » attribuée à Royed (un engagement sur une action ou un résultat précis dont on peut dire s'il a eu lieu) est `confirmé` par la version soumise de Thomson et coauteurs (2017), qui la reprend : un engagement vérifiable portant sur une action ou un résultat précis (p. 17 ; SRC-0761, R-039). Le texte de Royed lui-même n'a pas été lu.
-
-## 3. Études sur la France
-
-### 3.1 Grossman et Guinaudeau (2025-2026) — taux par mandat et popularité
-
-- **Référence** (`confirmé`, OpenAlex, Crossref et API de HAL [14], lus le 2026-12-11). Emiliano Grossman et Isabelle Guinaudeau (dans cet ordre), « Does It Pay to Keep One's Word? Pledge Performance, Executive Popularity in France », dans Élodie Druez, Frédéric Gonthier, Camille Kelbel, Nonna Mayer, Felix-Christopher von Nostitz et Vincent Tiberj (dir.), *French Democracy in Distress*, collection « French Politics, Society and Culture », Springer Nature Switzerland, 2025, p. 139-163. DOI : 10.1007/978-3-031-92213-8_6. Date de publication selon OpenAlex et HAL : 1er octobre 2025. Notice HAL : hal-05302375 (notice seule, sans fichier). Le numéro de chapitre (6), le sous-titre « Challenges and Opportunities in French Politics » et la marque Palgrave Macmillan viennent de la version précédente de cette fiche ; les interfaces ne les donnent pas. Aucune interface ne fournit de résumé du chapitre ; pas de version en accès libre signalée [3]. Version grand public par les mêmes auteurs : « En France, tenir ses promesses électorales ne rapporte rien », *The Conversation*, 22 janvier 2026, reprise par le Centre d'études européennes de Sciences Po le 19 mars 2026 [1], [2].
-- **Méthode.** Suivi de 921 promesses électorales sur les mandats présidentiels de 1995 à 2022 (données du projet Partipol), croisé avec la popularité mensuelle des présidents (Executive Approval Project).
-- **Chiffres** (`confirmé` dans [1] et [2], voir aussi le fichier CSV joint) :
-
-| Période | Taux de réalisation, partielle ou complète | Statut |
-|---|---|---|
-| Chirac, premier mandat (élu en 1995 ; bornes retenues par les auteurs à vérifier) | 30 % | `confirmé` |
-| Jospin, Premier ministre de cohabitation (1997-2002) | non chiffré dans le texte (proche de Macron selon les auteurs) | `non récupéré` |
-| Chirac, second mandat (2002-2007) | non chiffré dans le texte (même formule) | `non récupéré` |
-| Sarkozy (2007-2012) | 54 % | `confirmé` |
-| Hollande (2012-2017) | non chiffré dans le texte (même formule) ; lecture visuelle approximative du graphique : environ 69 % (45 + 24), non écrit dans le texte | `non récupéré` (texte) ; `lecture visuelle` (graphique) |
-| Macron, premier quinquennat (2017-2022) | supérieur à 70 % | `confirmé` |
-| Moyenne des cinq derniers mandats (formule des auteurs) | près de 60 % | `confirmé` |
-
-- **Résultat principal.** Aucun effet statistiquement significatif de la réalisation des promesses sur la popularité présidentielle. La popularité suit un cycle : état de grâce, puis baisse régulière, parfois léger rebond en fin de mandat. Les promesses sont rarement réalisées après la deuxième année de mandat (affirmation sans chiffre dans le texte lu ; l'article reprend ces deux constats, p. 5). Précisions tirées de la note 3 du texte déposé par les auteurs (quatre codeurs, double codage, désaccord sur 31,9 % des cas, concordance supérieure à 76 %) et de la note 5 (promesses de maintien du statu quo : moins de 4 %) (SRC-0761, R-034). Lectures visuelles du graphique de la page 2, approximatives, faites par l'agent de collecte (part réalisée en totalité / en partie) : Chirac 1995 : 20 / 10 ; Jospin 1997 : 49 / 15 ; Chirac 2002 : 51 / 16 ; Sarkozy 2007 : 29 / 25 ; Hollande 2012 : 45 / 24 ; Macron 2017 : 47 / 24. Les totaux déduits (30, 64, 67, 54, 69, 71 %) concordent avec les chiffres écrits pour Chirac 1, Sarkozy et Macron. Aucun nombre de promesses par mandat n'est donné. Ces faits viennent d'un article de vulgarisation des auteurs ; le chapitre reste non lu et sa pagination (p. 139-163) n'est pas confirmée par la pièce.
-- **Définitions.** Le taux additionne réalisation complète et réalisation partielle. La frontière entre les deux catégories n'est pas définie dans les textes lus pour les autres mandats : `non récupéré`. Pour le mandat Sarkozy, l'article de 2017 de la même équipe classe chaque engagement en cinq modalités : réalisation intégrale (32 %), partielle (18 %), simple mise à l'agenda (4 %), absence de décision (38 %), décision en sens contraire (9 %) ; son taux de 54 % inclut donc les mises à l'agenda (SRC-0605). L'article grand public de 2026 ne précise pas si son taux de 54 % suit la même définition. L'article de 2018 de I. Guinaudeau et S. Persico ne donne pas de règle explicite de classement (SRC-0605, R-035). Sarkozy (2007-2012), réalisation intégrale seulement : 32 % (`confirmé`, SRC-0605).
-- **Limites** (relevées dans le texte des auteurs). L'absence de lien statistique ne prouve pas que les promesses ne jouent aucun rôle ; les promesses les plus visibles sont aussi les plus difficiles à tenir ; les réactions des partisans et des opposants peuvent s'annuler ; la cohabitation de 1997-2002 brouille l'attribution.
-
-### 3.2 Le projet Partipol (ANR, 2014-2017)
-
-- **Référence.** Projet ANR-13-JSH1-0002, « Les politiques à l'épreuve des partis, ou vice-versa ? », coordonné par Isabelle Guinaudeau, laboratoires PACTE et Centre Émile Durkheim, 42 mois à partir de février 2014 [7].
-- **Méthode.** Méthodes mixtes : analyses quantitatives des programmes et des lois, études de cas par entretiens et archives (nucléaire, immigration irrégulière, CSG, impôt sur la fortune, brevets, OGM). Programmes de 1981 à 2012, et programme de Nicolas Sarkozy de 2007. Une communication de 2019 de la coordinatrice donne 1995-2017 pour l'analyse des promesses : les deux périodes renvoient à deux travaux différents (voir 3.3, [17] et [18]).
-- **Chiffre.** Taux de mise en œuvre supérieur à 60 % depuis 1995 ; les programmes sont devenus plus précis (`confirmé`, page de l'ANR [7]).
-- **Facteurs.** La réalisation dépend de la **capacité** des dirigeants et de leur **motivation**. En coalition, les promesses viennent surtout du courant majoritaire du principal parti de gouvernement (`confirmé` [7]).
-
-### 3.3 Publications issues du projet
-
-| Référence | Ce qui est établi | Statut |
-|---|---|---|
-| Isabelle Guinaudeau et Simon Persico, « Tenir promesse. Les conditions de réalisation des programmes électoraux », *Revue française de science politique*, vol. 68, n° 2, 2018, p. 215-237. DOI : 10.3917/rfsp.682.0215 [8] | Article d'introduction d'un numéro thématique. Modèle conditionnel : une promesse a plus de chances d'être tenue quand l'exécutif y a intérêt et en a la capacité (institutionnelle, opérationnelle, politique). La motivation dépend surtout des publics visés par la promesse. Le numéro repose sur des études de cas. Les définitions de « tenue », « partiellement tenue », « non tenue » ne sont pas dans le résumé : `non récupéré`. Texte consulté par la collecte le 12 décembre 2026 (SRC-0605, R-035) : l'article explique la réalisation des promesses par la capacité et la motivation de l'exécutif ; il ne donne pas de règle explicite pour classer une promesse en tenue, partiellement tenue ou non tenue. | `confirmé` (résumé officiel lu par l'API de HAL, notice halshs-01820422, et par OpenAlex [15], le 2026-12-11) ; le texte consulté le 12 décembre 2026 confirme l'absence de règle de classement ; les autres éléments du résumé (trois formes de capacité, études de cas) restent `seconde main, non vérifié` |
-| Sylvain Brouard, Emiliano Grossman, Isabelle Guinaudeau, Simon Persico et Caterina Froio, « Do Party Manifestos Matter in Policy-Making? Capacities, Incentives and Outcomes of Electoral Programmes in France », *Political Studies*, vol. 66, n° 4, 2018, p. 903-921. DOI : 10.1177/0032321717745433 [9], [17] | Compare le contenu des programmes des partis de gouvernement et les lois adoptées, France, 1981-2012 (données du French Agendas Project). Méthode : régressions binomiales négatives en panel sur les agendas électoraux et législatifs. Les thèmes du programme du parti au pouvoir pèsent sur son agenda législatif ; cet effet dépend des capacités et des incitations du parti. Les programmes comptent, mais sous conditions. | `confirmé` (résumé officiel lu par l'API de HAL, notice hal-02184151, et par OpenAlex [17], le 2026-12-11) ; fichier déposé sur HAL non lu |
-| Christophe Bouillaud, Isabelle Guinaudeau et Simon Persico, « Parole tenue ? Une étude de la trajectoire des promesses électorales du président Nicolas Sarkozy (2007-2012) », *Gouvernement et action publique*, vol. 6, n° 3, 2017, p. 85-113. DOI : 10.3917/gap.173.0085. Notice HAL : hal-01682404 [7], [16] | Le programme de 2007 de Nicolas Sarkozy contient 164 promesses. Un peu plus de la moitié ont été réalisées au moins en partie. Les promesses formulées avec précision et celles qui annoncent un moyen sont mieux tenues que celles qui annoncent un résultat. Taux (SRC-0605, R-036, graphique 5) : 32 % de réalisations intégrales, 54 % au sens large (avec 18 % de réalisations partielles et 4 % de simples mises à l'agenda), 38 % sans décision, 9 % en sens contraire ; ces 54 % concordent avec ceux de la section 1. | `confirmé` (résumés officiels français et anglais lus par OpenAlex, Crossref et l'API de HAL [16], le 2026-12-11 ; taux lus dans le texte de l'article, SRC-0605, R-036) |
-| Isabelle Guinaudeau, « Politics and Pledge Fulfillment. A Mixed-methods Analysis of French Electoral Pledges », communication au « AB B-Kolloquium », 13 mai 2019. Notice HAL : halshs-02429431 (sans fichier déposé) [13], [18] | C'est une communication, pas un article. Présentation du projet PARTIPOL : analyse quantitative de la réalisation des promesses électorales françaises sur 1995-2017, complétée par des études de cas « déviants » (promesses tenues malgré des conditions défavorables, et l'inverse). Deux conclusions : les incitations dépendent des publics visés ; la capacité du gouvernement est institutionnelle, opérationnelle et politique. Suites annoncées : codage à grande échelle et comparaison internationale. Définitions et distinction chiffrée moyens / résultats absentes du résumé. | `confirmé` (résumé officiel lu par l'API de HAL [18], le 2026-12-11) |
-| Emiliano Grossman et Isabelle Guinaudeau, *Do Elections (Still) Matter? Mandates, Institutions, and Policies in Western Europe*, Oxford University Press, 2021, 224 p., ISBN 9780192847218 [10] | Compare les thèmes des programmes gagnants et les thèmes des lois (Allemagne, Danemark, France, Italie, Royaume-Uni). Le lien n'a pas faibli depuis les années 1980. Les systèmes majoritaires comme la France ne font pas mieux que les systèmes proportionnels comme le Danemark. Pas de taux par président. | `confirmé` (communiqué du CNRS, 16 décembre 2021 [10]) |
-
-## 4. Où les résultats divergent
-
-### 4.1 Compter les promesses ou les pondérer
-
-Les études ci-dessus donnent le même poids à chaque promesse. Une étude britannique pondère chaque promesse par l'importance que lui donnent les électeurs (expérience de choix) : appliquée au programme conservateur de 2017, la pondération fait baisser l'évaluation de la tenue des promesses de 21 points de pourcentage, soit 1,3 écart-type des taux habituels des études comparatives. Le poids des promesses sur l'Union européenne est multiplié par sept, celui des promesses sur l'immigration par six ; le poids des promesses administratives diverses est réduit de plus de moitié. Référence : Jonathan Mellon, Christopher Prosser, Jordan Urban et Adam Feldman, « Which Promises Actually Matter? Election Pledge Centrality and Promissory Representation », *Political Studies*, vol. 71, n° 3, p. 573-596. DOI : 10.1177/00323217211027419. Mise en ligne : 15 juillet 2021 ; accès libre (licence CC BY) [11], [21]. Auteurs et chiffres `confirmés` (résumé officiel, OpenAlex [21], lu le 2026-12-11). L'année du volume (2023 dans la version précédente de cette fiche) n'est pas donnée par l'interface.
-
-**Conséquence pour le dépôt.** Un taux de 60 % ou de 70 % ne dit pas si les promesses jugées centrales par les électeurs ont été tenues.
-
-### 4.2 Institutions majoritaires : un avantage ou non
-
-- Thomson et coauteurs : les exécutifs d'un seul parti réalisent le plus de promesses [4].
-- Grossman et Guinaudeau : mesurée par les thèmes des lois, l'efficacité des systèmes majoritaires n'est pas supérieure à celle des systèmes proportionnels [10].
-- Explication probable (`déduit`) : les deux travaux ne mesurent pas la même chose (promesses une à une d'un côté, attention législative par thème de l'autre).
-
-### 4.3 Réalité des promesses tenues et perception par les citoyens
-
-- France : pas de gain de popularité mesurable [1], [2].
-- Selon une étude expérimentale (deux expériences d'enquête en ligne, 13 000 et 10 000 répondants, au début et au milieu d'un mandat, à partir de promesses réelles), les promesses rompues pèsent souvent plus dans le jugement porté sur le gouvernement que les promesses tenues. Tenir une promesse peut faire perdre chez les non-sympathisants plus de soutien que cela n'en fait gagner chez les sympathisants. Référence : Elin Naurin, Stuart Soroka et Niels Markwat, « Asymmetric Accountability: An Experimental Investigation of Biases in Evaluations of Governments' Election Pledges », *Comparative Political Studies*, vol. 52, n° 13-14, 2019, p. 2207-2234. DOI : 10.1177/0010414019830740. Mise en ligne : 14 mars 2019 [12], [22]. Auteurs et résultats `confirmés` (résumé officiel, OpenAlex [22], lu le 2026-12-11). Le pays de l'expérience n'est pas nommé dans le résumé : `non récupéré`.
-
-### 4.4 Moyens et résultats
-
-Notre méthodologie distingue promesses de moyens (voter une loi) et promesses de résultats (faire baisser un indicateur). Le sens de l'écart est désormais `confirmé` pour un cas : selon le résumé de l'article de 2017 sur le mandat de Nicolas Sarkozy, les promesses qui annoncent un moyen sont mieux tenues que celles qui annoncent un résultat [16]. Les données de réplication de l'étude comparée de 2017 codent aussi cette distinction (promesses de résultat ou d'action) [19]. La valeur de l'écart reste `non récupérée`. Les taux ci-dessus mesurent ce qui a été entrepris ou adopté, pas l'effet obtenu.
-
-## 5. Ce que le dépôt peut dire, et ne peut pas dire
-
-- **Peut dire** : selon les travaux d'I. Guinaudeau et E. Grossman, près de 60 % des 921 promesses présidentielles suivies entre 1995 et 2022 ont été réalisées au moins en partie, avec un écart de 30 % (Chirac 1) à plus de 70 % (Macron 1).
-- **Doit préciser** : « au moins en partie » ; pour Sarkozy, 54 % inclut 4 % de simples mises à l'agenda ; promesses non pondérées ; source lue = article des auteurs, pas le chapitre.
-- **Ne peut pas dire** : le taux de Hollande, de Chirac 2 ou de Jospin ; un taux pour le second mandat Macron (hors période étudiée) ; un taux de « promesses tenues en totalité », sauf pour le mandat Sarkozy : 32 % des 164 engagements du programme de 2007 (SRC-0605).
-
-## Sources
-
-Toutes lues le 2026-12-11. Les entrées 14 à 22 sont des interfaces ouvertes prévues pour les programmes (OpenAlex, Crossref, API de HAL, API de Harvard Dataverse), relevées dans `02-registres/essai-interfaces-ouvertes-groupe-B.md`.
-
-1. Sciences Po, Centre d'études européennes, « En France, tenir ses promesses électorales ne rapporte rien », 19 mars 2026 — https://www.sciencespo.fr/centre-etudes-europeennes/fr/actualites/en-france-tenir-ses-promesses-electorales-ne-rapporte-rien/
-2. I. Guinaudeau et E. Grossman, même titre, *The Conversation*, 22 janvier 2026 (mis à jour le 23) — https://theconversation.com/en-france-tenir-ses-promesses-electorales-ne-rapporte-rien-272193
-3. Chapitre Springer / Palgrave (non lu : authentification demandée ; OpenAlex le signale fermé) — https://link.springer.com/chapter/10.1007/978-3-031-92213-8_6
-4. Résumé officiel de Thomson et al. 2017 sur RePEc — https://ideas.repec.org/a/wly/amposc/v61y2017i3p527-542.html
-5. University of Michigan Press, page du livre — https://press.umich.edu/Books/P/Party-Mandates-and-Democracy
-6. Résumé officiel de Royed 1996 sur RePEc — https://ideas.repec.org/a/cup/bjposi/v26y1996i01p45-80_00.html
-7. Agence nationale de la recherche, projet PARTIPOL — https://anr.fr/Projet-ANR-13-JSH1-0002
-8. Guinaudeau et Persico 2018 (non lu : accès refusé aux robots) — https://shs.cairn.info/revue-francaise-de-science-politique-2018-2-page-215?lang=fr ; copie institutionnelle : https://oskar-bordeaux.fr/handle/20.500.12278/163364 (certificat expiré le jour de la lecture) ; adresse de la copie signalée par OpenAlex : https://oskar-bordeaux.fr/handle/20.500.12278/102624 (certificat toujours invalide le 2026-12-11, non lue). Résumé : voir [15]
-9. Brouard et al. 2018, notice HAL (page web non lue : accès refusé aux robots ; résumé lu par l'API, voir [17]) — https://hal-sciencespo.archives-ouvertes.fr/hal-02184151 ; fichier déposé (non lu) : https://sciencespo.hal.science/hal-02184151/document
-10. CNRS, communiqué « Election campaigns and platforms do have an impact on public policy », 16 décembre 2021 — https://www.cnrs.fr/en/press/election-campaigns-and-platforms-do-have-impact-public-policy
-11. Mellon et al., notice de l'université de Manchester (non lue : accès refusé ; résumé lu dans OpenAlex, voir [21]) — https://research.manchester.ac.uk/en/publications/which-promises-actually-matter-election-pledge-centrality-and-pro/
-12. Naurin et al. 2019, notice de l'université du Michigan (non lue : accès refusé ; résumé lu dans OpenAlex, voir [22]) — https://api.isr.umich.edu/?p=198685
-13. Notice HAL « Politics and Pledge Fulfillment. A Mixed-methods Analysis of French Electoral Pledges » (page web non lue : accès refusé ; résumé lu par l'API, voir [18]) — https://hal.science/halshs-02429431v1
-14. Chapitre de Grossman et Guinaudeau (2025), notices OpenAlex, Crossref et API de HAL (hal-05302375) — https://api.openalex.org/works/https://doi.org/10.1007/978-3-031-92213-8_6 ; https://api.crossref.org/works/10.1007/978-3-031-92213-8_6 ; https://api.archives-ouvertes.fr/search/?q=halId_s:hal-05302375&fl=…&wt=json
-15. Guinaudeau et Persico 2018, résumé officiel dans OpenAlex et l'API de HAL (halshs-01820422) — https://api.openalex.org/works/https://doi.org/10.3917/rfsp.682.0215 ; https://api.archives-ouvertes.fr/search/?q=halId_s:halshs-01820422&fl=…&wt=json
-16. Bouillaud, Guinaudeau et Persico 2017, résumé officiel dans OpenAlex, Crossref et l'API de HAL (hal-01682404) — https://api.openalex.org/works/https://doi.org/10.3917/gap.173.0085 ; https://api.crossref.org/works/10.3917/gap.173.0085 ; https://api.archives-ouvertes.fr/search/?q=halId_s:hal-01682404&fl=…&wt=json
-17. Brouard et al. 2018, résumé officiel dans l'API de HAL (hal-02184151) et OpenAlex — https://api.archives-ouvertes.fr/search/?q=halId_s:hal-02184151&fl=…&wt=json ; https://api.openalex.org/works?filter=title.search:Do Party Manifestos Matter in Policy-Making
-18. Guinaudeau, communication de 2019, résumé officiel dans l'API de HAL (halshs-02429431) — https://api.archives-ouvertes.fr/search/?q=halId_s:halshs-02429431&fl=…&wt=json
-19. Thomson et al. 2017, notice OpenAlex et données de réplication des auteurs (Harvard Dataverse, doi:10.7910/DVN/YJUIBI) — https://api.openalex.org/works/https://doi.org/10.1111/ajps.12313 ; https://dataverse.harvard.edu/api/datasets/:persistentId/?persistentId=doi:10.7910/DVN/YJUIBI ; fichiers lus : https://dataverse.harvard.edu/api/access/datafile/3011791 (codebook), https://dataverse.harvard.edu/api/access/datafile/3011782 (readme), https://dataverse.harvard.edu/api/access/datafile/3011786 (figure 1), https://dataverse.harvard.edu/api/access/datafile/3011785 (programmes)
-20. Livre de Naurin, Royed et Thomson, notice et résumé OpenAlex — https://api.openalex.org/works/https://doi.org/10.3998/mpub.9796088
-21. Mellon et al., notice et résumé officiel OpenAlex — https://api.openalex.org/works/https://doi.org/10.1177/00323217211027419
-22. Naurin, Soroka et Markwat 2019, notice et résumé officiel OpenAlex — https://api.openalex.org/works/https://doi.org/10.1177/0010414019830740
-
-Dans les adresses de l'API HAL, `fl=…` vaut : `halId_s,title_s,authFullName_s,abstract_s,uri_s,fileMain_s,files_s,openAccess_bool,submitType_s,docType_s,journalTitle_s,bookTitle_s,producedDate_s,doiId_s,conferenceTitle_s,page_s,volume_s,issue_s,publisher_s,licence_s,linkExtUrl_s,linkExtId_s`.
-
-## Lacunes et points à revérifier
-
-| Lacune | Où la combler |
-|---|---|
-| Taux exacts de Hollande, Chirac 2 et Jospin (seules des lectures visuelles du graphique existent, SRC-0761 R-034) ; nombre de promesses par mandat ; découpage des « cinq mandats » (le graphique montre six périodes) | Chapitre [3] (bibliothèque universitaire) ou graphiques de [2] à lire par un humain |
-| Définitions « tenue », « partiellement tenue », « non tenue » : critères rédigés du groupe comparatif (les catégories de codage sont connues, voir 2.1) ; définitions de Partipol (absentes des résumés lus) | Définitions du groupe comparatif : article [4] ; travaux issus de Partipol : notice [13]. L'article [8] n'en donne pas (SRC-0605, R-035) ; grille à cinq modalités de l'article de 2017 dans SRC-0605 (R-036). La notice [13] n'a pas de fichier déposé |
-| Livre du même groupe : année de parution (2018 selon OpenAlex, 2019 selon cette fiche et selon le sommaire lu le 2026-12-13) ; l'absence de la France est confirmée par le sommaire (SRC-0761, R-039) | Page de l'éditeur |
-| Pourcentage exact de promesses tenues dans l'article de 2017 de *Gouvernement et action publique* (le résumé dit seulement un peu plus de la moitié de 164 promesses ; à comparer aux 54 %) | Cairn, numéro 2017/3 (accès libre pour un humain), DOI 10.3917/gap.173.0085 |
-| Pays de l'expérience de Naurin, Soroka et Markwat (non nommé dans le résumé) ; année du volume de l'article de Mellon et al. | Articles [11], [12], par un humain |
-| Incohérence du dépôt de données de Thomson et al. sur le nombre de promesses (20 032 ou 20 023) ; écart avec la version soumise (18 743 promesses, 54 campagnes ; SRC-0761, R-039) | Version publiée de [4] |
-| Distinction chiffrée moyens / résultats : sens de l'écart connu pour le mandat Sarkozy, valeur toujours manquante | Article [16] (Cairn) ; article [8] |
-| Second mandat Macron (2022-2027) | Aucune étude publiée trouvée ; à rechercher avant avril 2027 |
-| Baromètres de promesses tenus par la presse ou des associations (non académiques) | Hors périmètre de cette fiche ; relèvent de la strate D |
-
-Révision du 2026-12-11 : report de l'essai des interfaces ouvertes (`02-registres/essai-interfaces-ouvertes-groupe-B.md`). Chapitre de 2025 : ordre des auteurs corrigé (Grossman, puis Guinaudeau), titre et référence complétés. Brouard et al. : prénoms, référence et résumé confirmés. Article de 2017 sur N. Sarkozy : titre exact, 164 promesses, sens de l'écart moyens / résultats. Guinaudeau et Persico 2018 et communication de 2019 : résumés confirmés (période 1995-2017 signalée). Thomson et al. 2017 : liste des 12 pays (France absente), catégories de codage, données de la figure 1. Mellon et al. et Naurin et al. : auteurs et chiffres confirmés. Livre de 2019 : date à vérifier (2018 selon OpenAlex). Sources 14 à 22 ajoutées ; lacunes mises à jour ; une ligne ajoutée au CSV.
-<<<<< FIN FICHE SRC-0050 · 10-socle-institutionnel/C_FICHE_NA_INSTITUTIONS_NA_2026-12-11_B_v3_Tenue-des-promesses-electorales-references-academiques.md >>>>>
+<<<<< FIN FICHE SRC-0051 · 10-socle-institutionnel/C_FICHE_NA_CAMPAGNE_NA_2026-12-11_B_v5_Fiabilite-des-sondages-electoraux-references-academiques.md >>>>>
 
 <<<<< DÉBUT FICHE SRC-0054 · fichier du corpus : 10-socle-institutionnel/C_FICHE_NA_INSTITUTIONS_NA_2026-12-11_B_v4_Evaluer-un-bilan-presidentiel-references-academiques.md >>>>>
 ---
@@ -1124,7 +923,210 @@ Toutes lues le 2026-12-11, sauf mention. Les entrées 14 à 18 sont des interfac
 Révision du 2026-12-11 : report de l'essai des interfaces ouvertes (`02-registres/essai-interfaces-ouvertes-groupe-B.md`). Leigh : 9 % et 4 % confirmés dans le document de travail de 2004 (8 % dans sa conclusion), à citer comme tels. Born et al. : revue identifiée (*Policy Studies*), titre de la version de travail et périodes précisés. Poguntke et Webb : thèse, sommaire et chapitre sur la France confirmés par les résumés officiels. Dowding : référence exacte et thèse confirmées. Blinder et Watson : le chiffre de 1,80 point reste non vérifié. Sources 14 à 18 ajoutées ; lacunes mises à jour.
 <<<<< FIN FICHE SRC-0054 · 10-socle-institutionnel/C_FICHE_NA_INSTITUTIONS_NA_2026-12-11_B_v4_Evaluer-un-bilan-presidentiel-references-academiques.md >>>>>
 
-<<<<< DÉBUT FICHE SRC-0050 · fichier du corpus : 10-socle-institutionnel/C_FICHE_NA_INSTITUTIONS_NA_2026-12-11_B_v3_Tenue-des-promesses-electorales-references-academiques.csv >>>>>
+<<<<< DÉBUT FICHE SRC-0050 · fichier du corpus : 10-socle-institutionnel/C_FICHE_NA_INSTITUTIONS_NA_2026-12-11_B_v4_Tenue-des-promesses-electorales-references-academiques.md >>>>>
+---
+id: SRC-0050
+strate: C
+type: FICHE
+theme: INSTITUTIONS
+candidat_ou_president: NA
+source_primaire: Travaux académiques sur la réalisation des promesses électorales (Comparative Party Pledges Project ; projet ANR Partipol ; Guinaudeau, Grossman, Persico et coauteurs)
+url_origine: voir la section « Sources » (22 entrées)
+auteur_ou_institution: fiche du projet ; auteurs des études cités référence par référence
+orientation: NA (travaux universitaires évalués par les pairs ; aucune étiquette partisane attribuée par le projet)
+fiabilite: B
+date_des_donnees: 2026-12-11
+date_de_collecte: 2026-12-11
+statut: synthèse du projet
+version: 4
+date_de_mise_a_jour: 2026-12-22
+modifications_v2: "Taux de Sarkozy confirmés dans l'article de 2017 (54 % = 32 % intégral + 18 % partiel + 4 % mise à l'agenda, 164 engagements) et grille à cinq modalités ; l'article de 2018 ne donne pas de règle de classement (SRC-0605, R-035, R-036). Deux lignes ajoutées au CSV jumeau."
+modifications_v3: "Lectures visuelles du graphique de The Conversation (dont Hollande, environ 69 %) et notes des auteurs ; version soumise de Thomson et coauteurs lue (18 743 promesses et 54 campagnes contre plus de 20 000 et 57 dans le résumé publié : écart conservé), définition d'une promesse et test de fiabilité ; France absente du sommaire du livre de 2019 (SRC-0761, R-034, R-039). CSV jumeau mis à jour."
+modifications_v4: "22 décembre 2026 : Suède : les deux taux ne portent pas sur les mêmes gouvernements."
+---
+
+# Tenue des promesses électorales : ce que disent les études
+
+**Question couverte.** Quelle part des promesses de campagne est réalisée ? Comment la mesure-t-on ? Qu'est-ce qui explique les écarts ? Que sait-on pour la France, mandat par mandat ?
+
+**Mode de lecture.** Chaque chiffre porte un statut : `confirmé` (lu le 2026-12-11 dans le résumé officiel de l'étude ou dans un texte signé de ses auteurs), `seconde main, non vérifié` (lu seulement dans un extrait de moteur de recherche, une recension ou la presse), `non confirmé` (figure dans nos notes mais introuvable à la source). Aucun texte d'article n'est reproduit ; les résumés sont rédigés par le projet. Depuis la révision du 2026-12-11, `confirmé` couvre aussi les notices et résumés officiels lus par les interfaces ouvertes (OpenAlex, Crossref, API de HAL) et les données de réplication déposées par les auteurs (Harvard Dataverse) ; `déduit` = tiré par le projet de données ou de listes sourcées.
+
+## 1. Ce que cette fiche permet de corriger dans nos notes
+
+Nos notes (méthodologie, section 7.4 ; point O-10 du registre des points à revérifier) citaient ces ordres de grandeur. Résultat de la vérification :
+
+| Affirmation dans nos notes | Statut après lecture | Où |
+|---|---|---|
+| Environ 60 % de réalisation sur 921 promesses, 1995–2022 | `confirmé` dans un article signé des auteurs : 921 promesses suivies, près de 60 % en moyenne, réalisation **partielle ou complète** | [1], [2] |
+| Plus de 70 % pour le premier mandat Macron | `confirmé` (supérieur à 70 %, premier quinquennat) | [1], [2] |
+| 54 % pour Sarkozy | `confirmé` dans l'article signé des auteurs. L'article scientifique de 2017 sur ce mandat (voir 3.3) parle d'un peu plus de la moitié de 164 promesses, réalisées au moins en partie : compatible avec 54 % ; le pourcentage exact est donné par le texte de l'article de 2017 (C. Bouillaud, I. Guinaudeau et S. Persico, *Gouvernement et action publique*, 2017/3) : sur 164 engagements du programme de 2007, 54 % = 32 % de réalisations intégrales + 18 % de réalisations partielles + 4 % de simples mises à l'agenda (SRC-0605, R-036), valeur identique à celle de l'article de 2026 | [1], [2], [16] |
+| 30 % pour le premier mandat Chirac | `confirmé` | [1], [2] |
+| Environ 65 % sous Hollande | **`non confirmé`** : les auteurs écrivent seulement que Hollande, le second mandat Chirac et Jospin (Premier ministre de cohabitation) « suivent de près » le taux de Macron. Le chiffre exact figure sur un graphique, sans valeurs écrites. Une lecture visuelle approximative de ce graphique, faite le 2026-12-13 par l'agent de collecte, donne environ 69 % pour Hollande (45 % de promesses réalisées en totalité et 24 % en partie), soit un chiffre différent de l'hypothèse de départ de 65 % ; les deux valeurs sont conservées, avec les statuts `non confirmé` (65 %) et `lecture visuelle` (environ 69 %) (SRC-0761, R-034). Voir aussi la section 3.1 | [1], [2] ; SRC-0761 (R-034) |
+
+Deux réserves. (a) Ces chiffres viennent d'un article de vulgarisation écrit par les deux chercheurs, pas du chapitre scientifique lui-même, dont l'accès passe par une authentification [3] et dont aucune interface ouverte ne donne de résumé [14] ; le chapitre n'a toujours pas été obtenu au 2026-12-13 (SRC-0761, R-034). (b) Les auteurs parlent des cinq derniers mandats présidentiels mais commentent six périodes (Chirac 1, Jospin, Chirac 2, Sarkozy, Hollande, Macron 1) : le découpage exact est à vérifier dans le chapitre.
+
+## 2. Études comparées
+
+### 2.1 Thomson et dix coauteurs (2017) — l'étude de référence
+
+- **Référence.** Robert Thomson, Terry Royed, Elin Naurin, Joaquín Artés, Rory Costello, Laurenz Ennser-Jedenastik, Mark Ferguson, Petia Kostadinova, Catherine Moury, François Pétry, Katrin Praprotnik, « The Fulfillment of Parties' Election Pledges: A Comparative Study on the Impact of Power Sharing », *American Journal of Political Science*, vol. 61, n° 3, 2017, p. 527-542. DOI : 10.1111/ajps.12313 [4]. Référence `confirmée` par OpenAlex (date de publication : 6 juin 2017) [19], lu le 2026-12-11.
+- **Résumé.** Première comparaison à grande échelle de la réalisation des promesses avec des définitions communes. Les partis qui entrent au gouvernement réalisent leurs promesses bien plus souvent que ceux qui restent dans l'opposition. Entre partis de gouvernement, l'écart s'explique par le partage du pouvoir.
+- **Méthode.** Codage manuel des promesses vérifiables des programmes, puis vérification de leur réalisation ; modèles statistiques sur l'ensemble.
+- **Chiffres.** Plus de 20 000 promesses, 57 campagnes électorales, 12 pays (`confirmé`, résumé officiel [4]). Le résumé ne donne aucun pourcentage de réalisation. **Divergence avec la version soumise du texte** (Université de Strathclyde, 42 pages, lue le 2026-12-13, SRC-0761, R-039) : 18 743 promesses, 54 campagnes, 12 pays (p. 2 et 5) ; pour les partis au gouvernement, 59 % de 8 547 promesses au moins partiellement réalisées (5 044 sur 8 547, p. 21) ; Royaume-Uni 86 % (494 sur 575, cohérent avec les 85,91 % du jeu de données) ; Suède 87 % (112 sur 129), contre 79,26 % sur 487 promesses dans le jeu de données de la figure 1 (voir plus bas). Pour la Suède, les 87 % ne valent que pour les gouvernements d'un seul parti minoritaire : ils ne se comparent pas aux 79,26 %. Pour le reste, les deux jeux de chiffres sont conservés ; l'écart n'est pas expliqué (versions différentes du texte ou champs différents).
+- **Les 12 pays** (`confirmé`, codebook des données de réplication déposées par les auteurs sur Harvard Dataverse, doi:10.7910/DVN/YJUIBI [19], lu le 2026-12-11) : États-Unis, Royaume-Uni, Pays-Bas, Irlande, Suède, Espagne, Allemagne, Italie, Portugal, Bulgarie, Canada, Autriche. **La France n'en fait pas partie.**
+- **Catégories de codage** (`confirmé`, même codebook [19]). Trois niveaux : non réalisée, partiellement réalisée, pleinement réalisée ; et une version à deux niveaux : non réalisée, réalisée au moins en partie. Le jeu de données distingue aussi les promesses de **résultat** des promesses d'**action** (variable `typoutcome`) et les promesses de maintien du statu quo. Les critères rédigés qui séparent « partiellement » de « pleinement » ne sont pas dans le codebook : `non récupéré`.
+- **Taille du jeu de données** [19]. 81 programmes de partis entrés au gouvernement (`confirmé`, readme du dépôt). Nombre de promesses : le readme écrit 20 032 ; le codebook numérote de 1 à 20 023 et le fichier de la figure 1 totalise 9 133 + 10 890 = 20 023 (`déduit`). Petite incohérence interne au dépôt.
+- **Données de réplication de la figure 1** (`confirmé`, fichier de données de la figure [19], lu le 2026-12-11 ; ces valeurs viennent du fichier de données, pas du texte de l'article). Part des promesses des partis de gouvernement réalisées au moins en partie :
+
+| Pays | Part réalisée au moins en partie (%) | dont pleinement (%) | Promesses testées |
+|---|---|---|---|
+| Royaume-Uni | 85,91 | 78,61 | 575 |
+| Suède | 79,26 | 75,36 | 487 |
+| Portugal | 78,63 | 67,74 | 248 |
+| Espagne | 71,55 | mesure à deux niveaux seulement | 348 |
+| Canada | 68,23 | 58,57 | 828 |
+| Allemagne | 62,44 | 46,50 | 671 |
+| États-Unis | 61,87 | 46,44 | 674 |
+| Pays-Bas | 56,70 | 44,70 | 575 |
+| Irlande | 52,12 | 37,96 | 1 865 |
+| Bulgarie | 51,52 | 43,52 | 988 |
+| Autriche | 49,76 | 43,70 | 1 254 |
+| Italie | 45,65 | mesure à deux niveaux seulement | 620 |
+| Ensemble, partis de gouvernement | 59,55 | — | 9 133 |
+| Ensemble, partis d'opposition | 34,29 | — | 10 890 |
+
+  Par type de gouvernement, partis au pouvoir : majorité d'un seul parti 74,03 % ; minorité d'un seul parti 65,51 % ; coalition majoritaire 52,93 % ; coalition minoritaire 59,13 % (même fichier).
+- **Résultat principal.** Les taux les plus élevés se trouvent dans les exécutifs d'un seul parti, avec ou sans majorité parlementaire. En coalition, une promesse a plus de chances d'aboutir si le parti détient le poste de chef de l'exécutif et si un partenaire a fait une promesse proche (`confirmé` [4]).
+- **Limites.** La France est absente des 12 pays (`confirmé` [19]) : cette étude ne donne aucun taux français. Version soumise du texte lue le 2026-12-13 (42 pages, Strathclyde ; ce n'est pas la version publiée) (SRC-0761, R-039). Elle définit une promesse comme un engagement vérifiable portant sur une action ou un résultat précis (p. 17) et indique un test de fiabilité du codage : 40 promesses codées par 7 chercheurs, 21 paires, concordance moyenne de 93 % (p. 18) ; l'Italie et l'Espagne n'ont que deux niveaux de codage (p. 18). Les critères écrits qui séparent « partiellement » de « pleinement » (matériel complémentaire en ligne, accès refusé) restent `non récupérés`. Toutes les promesses comptent pour une, quelle que soit leur importance (voir 4.1).
+
+### 2.2 Naurin, Royed et Thomson (dir., 2019) — le livre du même groupe
+
+- **Référence.** Elin Naurin, Terry J. Royed, Robert Thomson (dir.), *Party Mandates and Democracy: Making, Breaking, and Keeping Election Pledges in Twelve Countries*, University of Michigan Press, 2019, 368 p., ISBN 9780472131211. DOI : 10.3998/mpub.9796088 [5].
+- **Résumé.** Selon la présentation de l'éditeur, la plupart des promesses, souvent une large majorité, donnent lieu à une action dans la plupart des pays la plupart du temps. Échantillon : États-Unis, Canada, Bulgarie et neuf pays d'Europe de l'Ouest (`confirmé` [5]).
+- **Date.** OpenAlex date le livre du 18 octobre 2018 ; cette fiche écrit 2019 : à vérifier sur la page de l'éditeur [20].
+- **Limites.** Le résumé lu dans OpenAlex annonce les mêmes pays (États-Unis, Canada, neuf pays d'Europe de l'Ouest, Bulgarie ; `confirmé` [20], lu le 2026-12-11). Les douze pays de l'article de 2017 comptent justement neuf pays d'Europe de l'Ouest : la France est absente du sommaire du livre : douze pays listés, dont la France ne fait pas partie (`confirmé`, sommaire lu le 2026-12-13, SRC-0761, R-039).
+
+### 2.3 Royed (1996) — l'origine de la méthode
+
+- **Référence.** Terry J. Royed, « Testing the Mandate Model in Britain and the United States: Evidence from the Reagan and Thatcher Eras », *British Journal of Political Science*, vol. 26, n° 1, 1996, p. 45-80. DOI : 10.1017/S0007123400007419 (déduit de l'identifiant de l'éditeur) [6].
+- **Résumé.** Liste de promesses précises, vérifiées une à une. Les promesses du Parti conservateur britannique ont été réalisées plus souvent que celles des deux grands partis américains ; l'auteur l'explique par les institutions (`confirmé`, résumé [6] ; pas de chiffre dans le résumé).
+- **Définition.** La définition d'une « promesse » attribuée à Royed (un engagement sur une action ou un résultat précis dont on peut dire s'il a eu lieu) est `confirmé` par la version soumise de Thomson et coauteurs (2017), qui la reprend : un engagement vérifiable portant sur une action ou un résultat précis (p. 17 ; SRC-0761, R-039). Le texte de Royed lui-même n'a pas été lu.
+
+## 3. Études sur la France
+
+### 3.1 Grossman et Guinaudeau (2025-2026) — taux par mandat et popularité
+
+- **Référence** (`confirmé`, OpenAlex, Crossref et API de HAL [14], lus le 2026-12-11). Emiliano Grossman et Isabelle Guinaudeau (dans cet ordre), « Does It Pay to Keep One's Word? Pledge Performance, Executive Popularity in France », dans Élodie Druez, Frédéric Gonthier, Camille Kelbel, Nonna Mayer, Felix-Christopher von Nostitz et Vincent Tiberj (dir.), *French Democracy in Distress*, collection « French Politics, Society and Culture », Springer Nature Switzerland, 2025, p. 139-163. DOI : 10.1007/978-3-031-92213-8_6. Date de publication selon OpenAlex et HAL : 1er octobre 2025. Notice HAL : hal-05302375 (notice seule, sans fichier). Le numéro de chapitre (6), le sous-titre « Challenges and Opportunities in French Politics » et la marque Palgrave Macmillan viennent de la version précédente de cette fiche ; les interfaces ne les donnent pas. Aucune interface ne fournit de résumé du chapitre ; pas de version en accès libre signalée [3]. Version grand public par les mêmes auteurs : « En France, tenir ses promesses électorales ne rapporte rien », *The Conversation*, 22 janvier 2026, reprise par le Centre d'études européennes de Sciences Po le 19 mars 2026 [1], [2].
+- **Méthode.** Suivi de 921 promesses électorales sur les mandats présidentiels de 1995 à 2022 (données du projet Partipol), croisé avec la popularité mensuelle des présidents (Executive Approval Project).
+- **Chiffres** (`confirmé` dans [1] et [2], voir aussi le fichier CSV joint) :
+
+| Période | Taux de réalisation, partielle ou complète | Statut |
+|---|---|---|
+| Chirac, premier mandat (élu en 1995 ; bornes retenues par les auteurs à vérifier) | 30 % | `confirmé` |
+| Jospin, Premier ministre de cohabitation (1997-2002) | non chiffré dans le texte (proche de Macron selon les auteurs) | `non récupéré` |
+| Chirac, second mandat (2002-2007) | non chiffré dans le texte (même formule) | `non récupéré` |
+| Sarkozy (2007-2012) | 54 % | `confirmé` |
+| Hollande (2012-2017) | non chiffré dans le texte (même formule) ; lecture visuelle approximative du graphique : environ 69 % (45 + 24), non écrit dans le texte | `non récupéré` (texte) ; `lecture visuelle` (graphique) |
+| Macron, premier quinquennat (2017-2022) | supérieur à 70 % | `confirmé` |
+| Moyenne des cinq derniers mandats (formule des auteurs) | près de 60 % | `confirmé` |
+
+- **Résultat principal.** Aucun effet statistiquement significatif de la réalisation des promesses sur la popularité présidentielle. La popularité suit un cycle : état de grâce, puis baisse régulière, parfois léger rebond en fin de mandat. Les promesses sont rarement réalisées après la deuxième année de mandat (affirmation sans chiffre dans le texte lu ; l'article reprend ces deux constats, p. 5). Précisions tirées de la note 3 du texte déposé par les auteurs (quatre codeurs, double codage, désaccord sur 31,9 % des cas, concordance supérieure à 76 %) et de la note 5 (promesses de maintien du statu quo : moins de 4 %) (SRC-0761, R-034). Lectures visuelles du graphique de la page 2, approximatives, faites par l'agent de collecte (part réalisée en totalité / en partie) : Chirac 1995 : 20 / 10 ; Jospin 1997 : 49 / 15 ; Chirac 2002 : 51 / 16 ; Sarkozy 2007 : 29 / 25 ; Hollande 2012 : 45 / 24 ; Macron 2017 : 47 / 24. Les totaux déduits (30, 64, 67, 54, 69, 71 %) concordent avec les chiffres écrits pour Chirac 1, Sarkozy et Macron. Aucun nombre de promesses par mandat n'est donné. Ces faits viennent d'un article de vulgarisation des auteurs ; le chapitre reste non lu et sa pagination (p. 139-163) n'est pas confirmée par la pièce.
+- **Définitions.** Le taux additionne réalisation complète et réalisation partielle. La frontière entre les deux catégories n'est pas définie dans les textes lus pour les autres mandats : `non récupéré`. Pour le mandat Sarkozy, l'article de 2017 de la même équipe classe chaque engagement en cinq modalités : réalisation intégrale (32 %), partielle (18 %), simple mise à l'agenda (4 %), absence de décision (38 %), décision en sens contraire (9 %) ; son taux de 54 % inclut donc les mises à l'agenda (SRC-0605). L'article grand public de 2026 ne précise pas si son taux de 54 % suit la même définition. L'article de 2018 de I. Guinaudeau et S. Persico ne donne pas de règle explicite de classement (SRC-0605, R-035). Sarkozy (2007-2012), réalisation intégrale seulement : 32 % (`confirmé`, SRC-0605).
+- **Limites** (relevées dans le texte des auteurs). L'absence de lien statistique ne prouve pas que les promesses ne jouent aucun rôle ; les promesses les plus visibles sont aussi les plus difficiles à tenir ; les réactions des partisans et des opposants peuvent s'annuler ; la cohabitation de 1997-2002 brouille l'attribution.
+
+### 3.2 Le projet Partipol (ANR, 2014-2017)
+
+- **Référence.** Projet ANR-13-JSH1-0002, « Les politiques à l'épreuve des partis, ou vice-versa ? », coordonné par Isabelle Guinaudeau, laboratoires PACTE et Centre Émile Durkheim, 42 mois à partir de février 2014 [7].
+- **Méthode.** Méthodes mixtes : analyses quantitatives des programmes et des lois, études de cas par entretiens et archives (nucléaire, immigration irrégulière, CSG, impôt sur la fortune, brevets, OGM). Programmes de 1981 à 2012, et programme de Nicolas Sarkozy de 2007. Une communication de 2019 de la coordinatrice donne 1995-2017 pour l'analyse des promesses : les deux périodes renvoient à deux travaux différents (voir 3.3, [17] et [18]).
+- **Chiffre.** Taux de mise en œuvre supérieur à 60 % depuis 1995 ; les programmes sont devenus plus précis (`confirmé`, page de l'ANR [7]).
+- **Facteurs.** La réalisation dépend de la **capacité** des dirigeants et de leur **motivation**. En coalition, les promesses viennent surtout du courant majoritaire du principal parti de gouvernement (`confirmé` [7]).
+
+### 3.3 Publications issues du projet
+
+| Référence | Ce qui est établi | Statut |
+|---|---|---|
+| Isabelle Guinaudeau et Simon Persico, « Tenir promesse. Les conditions de réalisation des programmes électoraux », *Revue française de science politique*, vol. 68, n° 2, 2018, p. 215-237. DOI : 10.3917/rfsp.682.0215 [8] | Article d'introduction d'un numéro thématique. Modèle conditionnel : une promesse a plus de chances d'être tenue quand l'exécutif y a intérêt et en a la capacité (institutionnelle, opérationnelle, politique). La motivation dépend surtout des publics visés par la promesse. Le numéro repose sur des études de cas. Les définitions de « tenue », « partiellement tenue », « non tenue » ne sont pas dans le résumé : `non récupéré`. Texte consulté par la collecte le 12 décembre 2026 (SRC-0605, R-035) : l'article explique la réalisation des promesses par la capacité et la motivation de l'exécutif ; il ne donne pas de règle explicite pour classer une promesse en tenue, partiellement tenue ou non tenue. | `confirmé` (résumé officiel lu par l'API de HAL, notice halshs-01820422, et par OpenAlex [15], le 2026-12-11) ; le texte consulté le 12 décembre 2026 confirme l'absence de règle de classement ; les autres éléments du résumé (trois formes de capacité, études de cas) restent `seconde main, non vérifié` |
+| Sylvain Brouard, Emiliano Grossman, Isabelle Guinaudeau, Simon Persico et Caterina Froio, « Do Party Manifestos Matter in Policy-Making? Capacities, Incentives and Outcomes of Electoral Programmes in France », *Political Studies*, vol. 66, n° 4, 2018, p. 903-921. DOI : 10.1177/0032321717745433 [9], [17] | Compare le contenu des programmes des partis de gouvernement et les lois adoptées, France, 1981-2012 (données du French Agendas Project). Méthode : régressions binomiales négatives en panel sur les agendas électoraux et législatifs. Les thèmes du programme du parti au pouvoir pèsent sur son agenda législatif ; cet effet dépend des capacités et des incitations du parti. Les programmes comptent, mais sous conditions. | `confirmé` (résumé officiel lu par l'API de HAL, notice hal-02184151, et par OpenAlex [17], le 2026-12-11) ; fichier déposé sur HAL non lu |
+| Christophe Bouillaud, Isabelle Guinaudeau et Simon Persico, « Parole tenue ? Une étude de la trajectoire des promesses électorales du président Nicolas Sarkozy (2007-2012) », *Gouvernement et action publique*, vol. 6, n° 3, 2017, p. 85-113. DOI : 10.3917/gap.173.0085. Notice HAL : hal-01682404 [7], [16] | Le programme de 2007 de Nicolas Sarkozy contient 164 promesses. Un peu plus de la moitié ont été réalisées au moins en partie. Les promesses formulées avec précision et celles qui annoncent un moyen sont mieux tenues que celles qui annoncent un résultat. Taux (SRC-0605, R-036, graphique 5) : 32 % de réalisations intégrales, 54 % au sens large (avec 18 % de réalisations partielles et 4 % de simples mises à l'agenda), 38 % sans décision, 9 % en sens contraire ; ces 54 % concordent avec ceux de la section 1. | `confirmé` (résumés officiels français et anglais lus par OpenAlex, Crossref et l'API de HAL [16], le 2026-12-11 ; taux lus dans le texte de l'article, SRC-0605, R-036) |
+| Isabelle Guinaudeau, « Politics and Pledge Fulfillment. A Mixed-methods Analysis of French Electoral Pledges », communication au « AB B-Kolloquium », 13 mai 2019. Notice HAL : halshs-02429431 (sans fichier déposé) [13], [18] | C'est une communication, pas un article. Présentation du projet PARTIPOL : analyse quantitative de la réalisation des promesses électorales françaises sur 1995-2017, complétée par des études de cas « déviants » (promesses tenues malgré des conditions défavorables, et l'inverse). Deux conclusions : les incitations dépendent des publics visés ; la capacité du gouvernement est institutionnelle, opérationnelle et politique. Suites annoncées : codage à grande échelle et comparaison internationale. Définitions et distinction chiffrée moyens / résultats absentes du résumé. | `confirmé` (résumé officiel lu par l'API de HAL [18], le 2026-12-11) |
+| Emiliano Grossman et Isabelle Guinaudeau, *Do Elections (Still) Matter? Mandates, Institutions, and Policies in Western Europe*, Oxford University Press, 2021, 224 p., ISBN 9780192847218 [10] | Compare les thèmes des programmes gagnants et les thèmes des lois (Allemagne, Danemark, France, Italie, Royaume-Uni). Le lien n'a pas faibli depuis les années 1980. Les systèmes majoritaires comme la France ne font pas mieux que les systèmes proportionnels comme le Danemark. Pas de taux par président. | `confirmé` (communiqué du CNRS, 16 décembre 2021 [10]) |
+
+## 4. Où les résultats divergent
+
+### 4.1 Compter les promesses ou les pondérer
+
+Les études ci-dessus donnent le même poids à chaque promesse. Une étude britannique pondère chaque promesse par l'importance que lui donnent les électeurs (expérience de choix) : appliquée au programme conservateur de 2017, la pondération fait baisser l'évaluation de la tenue des promesses de 21 points de pourcentage, soit 1,3 écart-type des taux habituels des études comparatives. Le poids des promesses sur l'Union européenne est multiplié par sept, celui des promesses sur l'immigration par six ; le poids des promesses administratives diverses est réduit de plus de moitié. Référence : Jonathan Mellon, Christopher Prosser, Jordan Urban et Adam Feldman, « Which Promises Actually Matter? Election Pledge Centrality and Promissory Representation », *Political Studies*, vol. 71, n° 3, p. 573-596. DOI : 10.1177/00323217211027419. Mise en ligne : 15 juillet 2021 ; accès libre (licence CC BY) [11], [21]. Auteurs et chiffres `confirmés` (résumé officiel, OpenAlex [21], lu le 2026-12-11). L'année du volume (2023 dans la version précédente de cette fiche) n'est pas donnée par l'interface.
+
+**Conséquence pour le dépôt.** Un taux de 60 % ou de 70 % ne dit pas si les promesses jugées centrales par les électeurs ont été tenues.
+
+### 4.2 Institutions majoritaires : un avantage ou non
+
+- Thomson et coauteurs : les exécutifs d'un seul parti réalisent le plus de promesses [4].
+- Grossman et Guinaudeau : mesurée par les thèmes des lois, l'efficacité des systèmes majoritaires n'est pas supérieure à celle des systèmes proportionnels [10].
+- Explication probable (`déduit`) : les deux travaux ne mesurent pas la même chose (promesses une à une d'un côté, attention législative par thème de l'autre).
+
+### 4.3 Réalité des promesses tenues et perception par les citoyens
+
+- France : pas de gain de popularité mesurable [1], [2].
+- Selon une étude expérimentale (deux expériences d'enquête en ligne, 13 000 et 10 000 répondants, au début et au milieu d'un mandat, à partir de promesses réelles), les promesses rompues pèsent souvent plus dans le jugement porté sur le gouvernement que les promesses tenues. Tenir une promesse peut faire perdre chez les non-sympathisants plus de soutien que cela n'en fait gagner chez les sympathisants. Référence : Elin Naurin, Stuart Soroka et Niels Markwat, « Asymmetric Accountability: An Experimental Investigation of Biases in Evaluations of Governments' Election Pledges », *Comparative Political Studies*, vol. 52, n° 13-14, 2019, p. 2207-2234. DOI : 10.1177/0010414019830740. Mise en ligne : 14 mars 2019 [12], [22]. Auteurs et résultats `confirmés` (résumé officiel, OpenAlex [22], lu le 2026-12-11). Le pays de l'expérience n'est pas nommé dans le résumé : `non récupéré`.
+
+### 4.4 Moyens et résultats
+
+Notre méthodologie distingue promesses de moyens (voter une loi) et promesses de résultats (faire baisser un indicateur). Le sens de l'écart est désormais `confirmé` pour un cas : selon le résumé de l'article de 2017 sur le mandat de Nicolas Sarkozy, les promesses qui annoncent un moyen sont mieux tenues que celles qui annoncent un résultat [16]. Les données de réplication de l'étude comparée de 2017 codent aussi cette distinction (promesses de résultat ou d'action) [19]. La valeur de l'écart reste `non récupérée`. Les taux ci-dessus mesurent ce qui a été entrepris ou adopté, pas l'effet obtenu.
+
+## 5. Ce que le dépôt peut dire, et ne peut pas dire
+
+- **Peut dire** : selon les travaux d'I. Guinaudeau et E. Grossman, près de 60 % des 921 promesses présidentielles suivies entre 1995 et 2022 ont été réalisées au moins en partie, avec un écart de 30 % (Chirac 1) à plus de 70 % (Macron 1).
+- **Doit préciser** : « au moins en partie » ; pour Sarkozy, 54 % inclut 4 % de simples mises à l'agenda ; promesses non pondérées ; source lue = article des auteurs, pas le chapitre.
+- **Ne peut pas dire** : le taux de Hollande, de Chirac 2 ou de Jospin ; un taux pour le second mandat Macron (hors période étudiée) ; un taux de « promesses tenues en totalité », sauf pour le mandat Sarkozy : 32 % des 164 engagements du programme de 2007 (SRC-0605).
+
+## Sources
+
+Toutes lues le 2026-12-11. Les entrées 14 à 22 sont des interfaces ouvertes prévues pour les programmes (OpenAlex, Crossref, API de HAL, API de Harvard Dataverse), relevées dans `02-registres/essai-interfaces-ouvertes-groupe-B.md`.
+
+1. Sciences Po, Centre d'études européennes, « En France, tenir ses promesses électorales ne rapporte rien », 19 mars 2026 — https://www.sciencespo.fr/centre-etudes-europeennes/fr/actualites/en-france-tenir-ses-promesses-electorales-ne-rapporte-rien/
+2. I. Guinaudeau et E. Grossman, même titre, *The Conversation*, 22 janvier 2026 (mis à jour le 23) — https://theconversation.com/en-france-tenir-ses-promesses-electorales-ne-rapporte-rien-272193
+3. Chapitre Springer / Palgrave (non lu : authentification demandée ; OpenAlex le signale fermé) — https://link.springer.com/chapter/10.1007/978-3-031-92213-8_6
+4. Résumé officiel de Thomson et al. 2017 sur RePEc — https://ideas.repec.org/a/wly/amposc/v61y2017i3p527-542.html
+5. University of Michigan Press, page du livre — https://press.umich.edu/Books/P/Party-Mandates-and-Democracy
+6. Résumé officiel de Royed 1996 sur RePEc — https://ideas.repec.org/a/cup/bjposi/v26y1996i01p45-80_00.html
+7. Agence nationale de la recherche, projet PARTIPOL — https://anr.fr/Projet-ANR-13-JSH1-0002
+8. Guinaudeau et Persico 2018 (non lu : accès refusé aux robots) — https://shs.cairn.info/revue-francaise-de-science-politique-2018-2-page-215?lang=fr ; copie institutionnelle : https://oskar-bordeaux.fr/handle/20.500.12278/163364 (certificat expiré le jour de la lecture) ; adresse de la copie signalée par OpenAlex : https://oskar-bordeaux.fr/handle/20.500.12278/102624 (certificat toujours invalide le 2026-12-11, non lue). Résumé : voir [15]
+9. Brouard et al. 2018, notice HAL (page web non lue : accès refusé aux robots ; résumé lu par l'API, voir [17]) — https://hal-sciencespo.archives-ouvertes.fr/hal-02184151 ; fichier déposé (non lu) : https://sciencespo.hal.science/hal-02184151/document
+10. CNRS, communiqué « Election campaigns and platforms do have an impact on public policy », 16 décembre 2021 — https://www.cnrs.fr/en/press/election-campaigns-and-platforms-do-have-impact-public-policy
+11. Mellon et al., notice de l'université de Manchester (non lue : accès refusé ; résumé lu dans OpenAlex, voir [21]) — https://research.manchester.ac.uk/en/publications/which-promises-actually-matter-election-pledge-centrality-and-pro/
+12. Naurin et al. 2019, notice de l'université du Michigan (non lue : accès refusé ; résumé lu dans OpenAlex, voir [22]) — https://api.isr.umich.edu/?p=198685
+13. Notice HAL « Politics and Pledge Fulfillment. A Mixed-methods Analysis of French Electoral Pledges » (page web non lue : accès refusé ; résumé lu par l'API, voir [18]) — https://hal.science/halshs-02429431v1
+14. Chapitre de Grossman et Guinaudeau (2025), notices OpenAlex, Crossref et API de HAL (hal-05302375) — https://api.openalex.org/works/https://doi.org/10.1007/978-3-031-92213-8_6 ; https://api.crossref.org/works/10.1007/978-3-031-92213-8_6 ; https://api.archives-ouvertes.fr/search/?q=halId_s:hal-05302375&fl=…&wt=json
+15. Guinaudeau et Persico 2018, résumé officiel dans OpenAlex et l'API de HAL (halshs-01820422) — https://api.openalex.org/works/https://doi.org/10.3917/rfsp.682.0215 ; https://api.archives-ouvertes.fr/search/?q=halId_s:halshs-01820422&fl=…&wt=json
+16. Bouillaud, Guinaudeau et Persico 2017, résumé officiel dans OpenAlex, Crossref et l'API de HAL (hal-01682404) — https://api.openalex.org/works/https://doi.org/10.3917/gap.173.0085 ; https://api.crossref.org/works/10.3917/gap.173.0085 ; https://api.archives-ouvertes.fr/search/?q=halId_s:hal-01682404&fl=…&wt=json
+17. Brouard et al. 2018, résumé officiel dans l'API de HAL (hal-02184151) et OpenAlex — https://api.archives-ouvertes.fr/search/?q=halId_s:hal-02184151&fl=…&wt=json ; https://api.openalex.org/works?filter=title.search:Do Party Manifestos Matter in Policy-Making
+18. Guinaudeau, communication de 2019, résumé officiel dans l'API de HAL (halshs-02429431) — https://api.archives-ouvertes.fr/search/?q=halId_s:halshs-02429431&fl=…&wt=json
+19. Thomson et al. 2017, notice OpenAlex et données de réplication des auteurs (Harvard Dataverse, doi:10.7910/DVN/YJUIBI) — https://api.openalex.org/works/https://doi.org/10.1111/ajps.12313 ; https://dataverse.harvard.edu/api/datasets/:persistentId/?persistentId=doi:10.7910/DVN/YJUIBI ; fichiers lus : https://dataverse.harvard.edu/api/access/datafile/3011791 (codebook), https://dataverse.harvard.edu/api/access/datafile/3011782 (readme), https://dataverse.harvard.edu/api/access/datafile/3011786 (figure 1), https://dataverse.harvard.edu/api/access/datafile/3011785 (programmes)
+20. Livre de Naurin, Royed et Thomson, notice et résumé OpenAlex — https://api.openalex.org/works/https://doi.org/10.3998/mpub.9796088
+21. Mellon et al., notice et résumé officiel OpenAlex — https://api.openalex.org/works/https://doi.org/10.1177/00323217211027419
+22. Naurin, Soroka et Markwat 2019, notice et résumé officiel OpenAlex — https://api.openalex.org/works/https://doi.org/10.1177/0010414019830740
+
+Dans les adresses de l'API HAL, `fl=…` vaut : `halId_s,title_s,authFullName_s,abstract_s,uri_s,fileMain_s,files_s,openAccess_bool,submitType_s,docType_s,journalTitle_s,bookTitle_s,producedDate_s,doiId_s,conferenceTitle_s,page_s,volume_s,issue_s,publisher_s,licence_s,linkExtUrl_s,linkExtId_s`.
+
+## Lacunes et points à revérifier
+
+| Lacune | Où la combler |
+|---|---|
+| Taux exacts de Hollande, Chirac 2 et Jospin (seules des lectures visuelles du graphique existent, SRC-0761 R-034) ; nombre de promesses par mandat ; découpage des « cinq mandats » (le graphique montre six périodes) | Chapitre [3] (bibliothèque universitaire) ou graphiques de [2] à lire par un humain |
+| Définitions « tenue », « partiellement tenue », « non tenue » : critères rédigés du groupe comparatif (les catégories de codage sont connues, voir 2.1) ; définitions de Partipol (absentes des résumés lus) | Définitions du groupe comparatif : article [4] ; travaux issus de Partipol : notice [13]. L'article [8] n'en donne pas (SRC-0605, R-035) ; grille à cinq modalités de l'article de 2017 dans SRC-0605 (R-036). La notice [13] n'a pas de fichier déposé |
+| Livre du même groupe : année de parution (2018 selon OpenAlex, 2019 selon cette fiche et selon le sommaire lu le 2026-12-13) ; l'absence de la France est confirmée par le sommaire (SRC-0761, R-039) | Page de l'éditeur |
+| Pourcentage exact de promesses tenues dans l'article de 2017 de *Gouvernement et action publique* (le résumé dit seulement un peu plus de la moitié de 164 promesses ; à comparer aux 54 %) | Cairn, numéro 2017/3 (accès libre pour un humain), DOI 10.3917/gap.173.0085 |
+| Pays de l'expérience de Naurin, Soroka et Markwat (non nommé dans le résumé) ; année du volume de l'article de Mellon et al. | Articles [11], [12], par un humain |
+| Incohérence du dépôt de données de Thomson et al. sur le nombre de promesses (20 032 ou 20 023) ; écart avec la version soumise (18 743 promesses, 54 campagnes ; SRC-0761, R-039) | Version publiée de [4] |
+| Distinction chiffrée moyens / résultats : sens de l'écart connu pour le mandat Sarkozy, valeur toujours manquante | Article [16] (Cairn) ; article [8] |
+| Second mandat Macron (2022-2027) | Aucune étude publiée trouvée ; à rechercher avant avril 2027 |
+| Baromètres de promesses tenus par la presse ou des associations (non académiques) | Hors périmètre de cette fiche ; relèvent de la strate D |
+
+Révision du 2026-12-11 : report de l'essai des interfaces ouvertes (`02-registres/essai-interfaces-ouvertes-groupe-B.md`). Chapitre de 2025 : ordre des auteurs corrigé (Grossman, puis Guinaudeau), titre et référence complétés. Brouard et al. : prénoms, référence et résumé confirmés. Article de 2017 sur N. Sarkozy : titre exact, 164 promesses, sens de l'écart moyens / résultats. Guinaudeau et Persico 2018 et communication de 2019 : résumés confirmés (période 1995-2017 signalée). Thomson et al. 2017 : liste des 12 pays (France absente), catégories de codage, données de la figure 1. Mellon et al. et Naurin et al. : auteurs et chiffres confirmés. Livre de 2019 : date à vérifier (2018 selon OpenAlex). Sources 14 à 22 ajoutées ; lacunes mises à jour ; une ligne ajoutée au CSV.
+<<<<< FIN FICHE SRC-0050 · 10-socle-institutionnel/C_FICHE_NA_INSTITUTIONS_NA_2026-12-11_B_v4_Tenue-des-promesses-electorales-references-academiques.md >>>>>
+
+<<<<< DÉBUT FICHE sans identifiant · fichier du corpus : 10-socle-institutionnel/C_FICHE_NA_INSTITUTIONS_NA_2026-12-11_B_v3_Tenue-des-promesses-electorales-references-academiques.csv >>>>>
 | periode | annees | taux_realisation_partielle_ou_complete_pct | precision | nombre_promesses | statut | source_url | date_lecture |
 |---|---|---|---|---|---|---|---|
 | Chirac premier mandat | elu en 1995 (bornes a verifier) | 30 | valeur exacte | non recupere | confirme (article signe des auteurs) | https://theconversation.com/en-france-tenir-ses-promesses-electorales-ne-rapporte-rien-272193 | 2026-12-11 |
@@ -1138,7 +1140,7 @@ Révision du 2026-12-11 : report de l'essai des interfaces ouvertes (`02-registr
 | Sarkozy (article de Bouillaud Guinaudeau et Persico 2017 ; programme de 2007) | 2007-2012 |  | un peu plus de la moitie realisees au moins en partie ; pourcentage exact non recupere (compatible avec 54 sans le confirmer) | 164 | confirme (resume officiel) | https://api.openalex.org/works/https://doi.org/10.3917/gap.173.0085 | 2026-12-11 |
 | Sarkozy selon Bouillaud Guinaudeau Persico 2017 (realisation integrale seulement) | 2007-2012 | 32 | valeur exacte | 164 | confirme (SRC-0605 graphique 5) | https://shs.cairn.info/revue-gouvernement-et-action-publique-2017-3-page-85?lang=fr | 2026-12-12 |
 | Sarkozy selon Bouillaud Guinaudeau Persico 2017 (integrale partielle ou mise a l agenda) | 2007-2012 | 54 | valeur exacte (32 + 18 + 4) | 164 | confirme (SRC-0605 graphique 5) | https://shs.cairn.info/revue-gouvernement-et-action-publique-2017-3-page-85?lang=fr | 2026-12-12 |
-<<<<< FIN FICHE SRC-0050 · 10-socle-institutionnel/C_FICHE_NA_INSTITUTIONS_NA_2026-12-11_B_v3_Tenue-des-promesses-electorales-references-academiques.csv >>>>>
+<<<<< FIN FICHE sans identifiant · 10-socle-institutionnel/C_FICHE_NA_INSTITUTIONS_NA_2026-12-11_B_v3_Tenue-des-promesses-electorales-references-academiques.csv >>>>>
 
 ---
 

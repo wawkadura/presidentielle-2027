@@ -9,7 +9,7 @@
 | 1 | SRC-0315 | Fiche thématique 05 — Éducation et recherche | NA | B | 2026-12-12 |
 | 2 | SRC-0678 | Recueil — Thème 05 — Dédoublement des classes et crédit d'impôt recherche | NA | A | 2026-10-01 |
 
-<<<<< DÉBUT FICHE SRC-0315 · fichier du corpus : 30-themes/A_FICHE_NA_EDUCATION_NA_2026-12-12_B_v5_Fiche-thematique-05-education-recherche.md >>>>>
+<<<<< DÉBUT FICHE SRC-0315 · fichier du corpus : 30-themes/A_FICHE_NA_EDUCATION_NA_2026-12-12_B_v6_Fiche-thematique-05-education-recherche.md >>>>>
 ---
 id: SRC-0315
 titre: "Fiche thématique 05 — Éducation et recherche"
@@ -24,15 +24,16 @@ auteur_ou_institution: "Projet présidentielle 2027 (synthèse)"
 date_des_donnees: "1995 à 2026 (dernier point : rentrée 2025 pour les effectifs ; 2025, provisoire, pour la recherche)"
 date_de_collecte: 2026-12-12
 fiabilite: B
-version: 5
+version: 6
 statut: synthèse du projet
 sources_utilisees: [SRC-0001, SRC-0003, SRC-0004, SRC-0020, SRC-0043, SRC-0044, SRC-0104, SRC-0151, SRC-0152, SRC-0153, SRC-0154, SRC-0250, SRC-0251, SRC-0259, SRC-0300, SRC-0302, SRC-0430, SRC-0431, SRC-0432, SRC-0433, SRC-0434, SRC-0435, SRC-0436, SRC-0437, SRC-0438, SRC-0439, SRC-0440, SRC-0642, SRC-0643, SRC-0674, SRC-0678, SRC-0792, SRC-0793, SRC-0794, SRC-0795, SRC-0796, SRC-0797, SRC-0798, SRC-0799, SRC-0800, SRC-0801, SRC-0802, SRC-0803, SRC-0804, SRC-0805]
 confiance: "élevée pour la dépense, les effectifs et la recherche (SRC-0250, SRC-0251) ; moyenne pour le niveau des élèves (scores PISA et PIRLS lus à la source : SRC-0642) ; moyenne pour les positions des personnes suivies (programmes incomplets, plusieurs sources de presse)"
-date_de_mise_a_jour: 2026-12-21
+date_de_mise_a_jour: 2026-12-22
 modifications_v2: "Dépense intérieure d'éducation mise à jour (199,2 Md€ en 2025, SRC-0643) ; scores PISA 2025 lus à la source (SRC-0642) ; effets du dédoublement à l'entrée en 6e (SRC-0678) ; évaluation 2021 du crédit d'impôt recherche (SRC-0678) et objectif européen de 3 % (SRC-0643)."
 modifications_v3: "Idée reçue n° 1 : valeurs 2024 de l'édition 2026 de « L'état de l'École » (6,7 % du PIB, 196,8 Md€), arbitrage A-01."
 modifications_v4: "Ligne d'Édouard Philippe de la section 7 reprise du livret du volume 1 lu dans SRC-0792 (salaires, autonomie des écoles et sélection à l'université), à la place du site de campagne et de la presse."
 modifications_v5: "« Qui la défend » (section 6) refait pour chaque option à partir de la matrice des positions version 6 (SRC-0440) et des relevés de programmes SRC-0793 à SRC-0805 : une personne n'est nommée que si sa position relevée dit ce que dit l'option (phrase de la matrice ou ligne de son relevé de programme) ; un texte du parti seul est signalé à part et ne fait pas de la personne un défenseur de l'option (choix D-22 et D-23). Tableau de la section 7 refait pour les douze personnes, avec la provenance de chaque position."
+modifications_v6: "22 décembre 2026 : Rubriques « Qui la défend » refaites avec la même recherche pour les douze : personnes ajoutées quand un texte de leur campagne propose l'option, mentions sans rapport retirées. Attal : référence du remplacement ajoutée. Attal : fermeture ou refonte. Section 7, Dupont-Aignan : SRC-0791 ajouté (date de page du parti absente de SRC-0795). Philippe : salaires des enseignants, formulation du livret. Retailleau : exonérations des droits d'inscription rétablies. Ligne Villepin : date de lecture alignée sur le recueil (20 décembre 2026). Mention périmée sur PISA, source de 197,1 Md€, source du programme Attal, lacunes PISA périmées, matrice version 7. Attal : une page du site est datée du 5 mars 2025. Le Pen : position de la candidate ; Lisnard : portée de la suppression de Parcoursup établie (préface et Livre noir). Rubrique sans objet retirée (note de l'OCDE fournie). Mentions de copies de travail reformulées pour le lecteur. Article 11 : la condition d'une proposition du Gouvernement ou des assemblées est ajoutée."
 ---
 
 # Fiche thématique 05 — Éducation et recherche
@@ -67,7 +68,7 @@ Relèvent d'autres fiches : le budget de l'État dans son ensemble (01), l'emplo
 
 | Acteur | Ce qu'il décide | Outil | Délai indicatif | Renvoi |
 |---|---|---|---|---|
-| Président seul | Ni un programme scolaire ni un crédit ; il nomme le Premier ministre, peut dissoudre, peut soumettre au référendum un projet entrant dans le champ de l'article 11 | Articles 8, 11, 12 | Immédiat pour l'acte, sans effet direct sur l'école | SRC-0001, SRC-0004, SRC-0020 |
+| Président seul | Ni un programme scolaire ni un crédit ; il nomme le Premier ministre, peut dissoudre, peut soumettre au référendum un projet entrant dans le champ de l'article 11, sur proposition du Gouvernement ou des assemblées | Articles 8, 11, 12 | Immédiat pour l'acte, sans effet direct sur l'école | SRC-0001, SRC-0004, SRC-0020 |
 | Gouvernement et Parlement | Principes fondamentaux de l'enseignement (loi) ; crédits de l'éducation et de la recherche ; organisation de la scolarité par décret et arrêté | Articles 34 et 37 ; loi de finances | 70 jours d'examen pour une loi de finances ; 177 à 240 jours pour une loi ordinaire | SRC-0020, SRC-0043 |
 | Union européenne | Actions d'appui en éducation ; programmes de recherche qui n'empêchent pas les politiques nationales | Articles 4 et 6 du traité sur le fonctionnement de l'Union | Variable | SRC-0003 |
 | Collectivités locales | Départements : bâtiments, restauration et secteurs de recrutement des collèges ; régions : transports scolaires ; détail pour les écoles et les lycées non relu | Article 72 | Annuel | SRC-0020 ; [H7] |
@@ -102,7 +103,7 @@ La compétence présidentielle est indirecte sur ce thème (liste des thèmes du
 
 ### Précautions de lecture
 
-La DIE additionne tous les financeurs et tous les niveaux : ce n'est pas le budget de l'Éducation nationale. La dépense par élève augmente mécaniquement quand les effectifs baissent. Le salaire statutaire exclut primes et heures supplémentaires. Le taux de réussite au baccalauréat dépend des épreuves et de la notation, pas seulement du niveau. Les scores TIMSS et PISA ne se comparent pas entre eux ; aucun score PISA n'a été lu à la source (SRC-0250, SRC-0259).
+La DIE additionne tous les financeurs et tous les niveaux : ce n'est pas le budget de l'Éducation nationale. La dépense par élève augmente mécaniquement quand les effectifs baissent. Le salaire statutaire exclut primes et heures supplémentaires. Le taux de réussite au baccalauréat dépend des épreuves et de la notation, pas seulement du niveau. Les scores TIMSS et PISA ne se comparent pas entre eux (SRC-0250, SRC-0259).
 
 ## 4. Ce qui a été fait depuis 1995
 
@@ -144,7 +145,7 @@ Les cinq options sont présentées dans un ordre sans signification. Elles se co
 ### Option A — Revaloriser les enseignants et recruter
 
 - **Ce que c'est** : augmenter les salaires, recruter davantage d'enseignants, modifier leur statut ou leur formation.
-- **Qui la défend** : Nathalie Arthaud (recensement avec les personnels de l'éducation de leurs besoins d'embauche, SRC-0793) ; Gabriel Attal (+200 € nets par mois pour les enseignants, jusqu'à 500 € en milieu de carrière, SRC-0794) ; Raphaël Glucksmann (hausse de la rémunération des enseignants, plan de cinq ans pour l'école publique, SRC-0796) ; David Lisnard (hausse de 20 % des rémunérations des enseignants, SRC-0798) ; Édouard Philippe (salaires des enseignants augmentés de 20 % en moyenne pendant le quinquennat, SRC-0800) ; Bruno Retailleau (+135 € nets par mois en début de carrière et environ 300 € à mi-carrière, SRC-0801) ; Fabien Roussel (recrutement de 90 000 enseignants, SRC-0802) ; Dominique de Villepin (métiers pédagogiques revalorisés d'au moins 10 %, SRC-0803). Texte de parti, pas du candidat : Debout la France, que préside Nicolas Dupont-Aignan (salaires des professeurs en hausse de 15 % en 4 ans, SRC-0795).
+- **Qui la défend** : Nathalie Arthaud (recensement avec les personnels de l'éducation de leurs besoins d'embauche, SRC-0793) ; Gabriel Attal (+200 € nets par mois pour les enseignants, jusqu'à 500 € en milieu de carrière, SRC-0794) ; Raphaël Glucksmann (hausse de la rémunération des enseignants, plan de cinq ans pour l'école publique, SRC-0796) ; David Lisnard (hausse de 20 % des rémunérations des enseignants, SRC-0798) ; Jean-Luc Mélenchon (rattrapage du gel du point d'indice depuis 2010, plan pluriannuel de recrutement et pré-recrutement des personnels, SRC-0799) ; Édouard Philippe (salaires des enseignants augmentés de 20 % pendant le quinquennat, vers la moyenne européenne, SRC-0800) ; Bruno Retailleau (+135 € nets par mois en début de carrière et environ 300 € à mi-carrière, SRC-0801) ; Fabien Roussel (recrutement de 90 000 enseignants, SRC-0802) ; Dominique de Villepin (métiers pédagogiques revalorisés d'au moins 10 %, SRC-0803). Texte de parti, pas du candidat : Debout la France, que préside Nicolas Dupont-Aignan (salaires des professeurs en hausse de 15 % en 4 ans, SRC-0795).
 - **Arguments pour** : après quinze ans, le salaire statutaire d'un professeur des écoles est de 51 038 dollars en parité de pouvoir d'achat, contre 64 766 en moyenne dans l'OCDE (SRC-0250) ; la Cour des comptes constate une crise d'attractivité ([H4]).
 - **Objections** : 93 % du budget de l'Éducation nationale va déjà aux rémunérations ([H5]) ; selon la Cour des comptes, l'attractivité ne se résume pas au salaire ([H4]).
 - **Évaluations publiées** : le Haut-commissariat à la stratégie et au plan (août 2026) propose d'utiliser une partie des marges liées à la baisse des effectifs pour revaloriser les postes en pénurie, tout en jugeant ce levier probablement insuffisant ([H3]).
@@ -171,7 +172,7 @@ Les cinq options sont présentées dans un ordre sans signification. Elles se co
 ### Option D — Autonomie des établissements, choix de l'école et mixité sociale
 
 - **Ce que c'est** : soit confier recrutement et budget aux chefs d'établissement, financer à égalité public et privé, supprimer la carte scolaire ; soit associer le privé à la mixité et revoir la sectorisation.
-- **Qui la défend** : Gabriel Attal (plus d'autonomie pour les chefs d'établissement, qui organisent le remplacement des professeurs absents, SRC-0794) ; David Lisnard (suppression de la carte scolaire en milieu urbain, « crédit éducation » pour que les familles choisissent leur école, sectorisation gardée en zone rurale, SRC-0798) ; Édouard Philippe (statut d'école publique autonome : le chef d'établissement adapte méthodes, horaires, uniforme et discipline et participe au recrutement, SRC-0800) ; Bruno Retailleau (suppression de la carte scolaire, liberté de choisir l'école, 1 000 établissements publics innovants libres de leur recrutement et de leurs méthodes d'ici 2032, SRC-0801) ; à l'inverse, Raphaël Glucksmann (principe de mixité sociale appliqué au privé, SRC-0796), David Lisnard (financement public des écoles privées dépendant du respect de la laïcité, de la mixité et des objectifs nationaux, SRC-0798), Jean-Luc Mélenchon (nouvelle carte scolaire contre la ségrégation socio-scolaire, malus de financement public pour les établissements privés sous contrat qui y contribuent, SRC-0799) et Dominique de Villepin (le privé largement financé sur fonds publics doit prendre sa part de la mixité sociale, SRC-0803).
+- **Qui la défend** : Gabriel Attal (plus d'autonomie pour les chefs d'établissement, qui organisent le remplacement des professeurs absents, SRC-0794, SRC-0805) ; David Lisnard (suppression de la carte scolaire en milieu urbain, « crédit éducation » pour que les familles choisissent leur école, sectorisation gardée en zone rurale, SRC-0798) ; Édouard Philippe (statut d'école publique autonome : le chef d'établissement adapte méthodes, horaires, uniforme et discipline et participe au recrutement, SRC-0800) ; Bruno Retailleau (suppression de la carte scolaire, liberté de choisir l'école, 1 000 établissements publics innovants libres de leur recrutement et de leurs méthodes d'ici 2032, SRC-0801) ; à l'inverse, Raphaël Glucksmann (principe de mixité sociale appliqué au privé, SRC-0796), David Lisnard (financement public des écoles privées dépendant du respect de la laïcité, de la mixité et des objectifs nationaux, SRC-0798), Jean-Luc Mélenchon (nouvelle carte scolaire contre la ségrégation socio-scolaire, malus de financement public pour les établissements privés sous contrat qui y contribuent, SRC-0799) et Dominique de Villepin (le privé largement financé sur fonds publics doit prendre sa part de la mixité sociale, SRC-0803).
 - **Arguments pour** : autonomie : la Cour des comptes relève la rigidité des affectations au barème ([H5]) ; mixité : la part d'élèves très favorisés dans le privé sous contrat passe de 26,4 % à 40,2 % entre 2000 et 2021 ([H6]).
 - **Objections** : sans sectorisation, un risque de concentration accrue des élèves selon leur milieu ; avec des contraintes de mixité, moins de choix pour les familles ; effets non évalués.
 - **Évaluations publiées** : la Cour des comptes (mars 2026) recense 1 550 collèges très peu mixtes et juge que la sectorisation n'enraye que marginalement le recul de la mixité, le privé y étant insuffisamment associé ([H7]).
@@ -180,7 +181,7 @@ Les cinq options sont présentées dans un ordre sans signification. Elles se co
 ### Option E — Supérieur et recherche : accès, gratuité, financement
 
 - **Ce que c'est** : modifier l'accès à l'université (sélection ou fin de Parcoursup), le coût des études, le financement de la recherche (crédit d'impôt ou dotations).
-- **Qui la défend** : Gabriel Attal (réforme de Parcoursup autour d'un droit à l'orientation, fermeture des filières « voies de garage », SRC-0794) ; Jean-Luc Mélenchon (accès sans sélection de tous les bacheliers, démantèlement de Parcoursup, gratuité de l'enseignement supérieur de la licence au doctorat, SRC-0799) ; Édouard Philippe (sélection à l'université laissée aux universités, fermeture des formations à faible taux de diplomation et d'insertion, SRC-0800) ; Bruno Retailleau (universités qui choisissent leurs étudiants sur des critères transparents, droits d'inscription d'environ 1 000 € en licence et 2 500 € en master, SRC-0801) ; Fabien Roussel (abrogation de Parcoursup et de MonMaster, 300 000 places supplémentaires dans l'enseignement supérieur public, SRC-0802) ; Dominique de Villepin (frais d'inscription universitaires relevables, avec paiement différé via l'impôt, SRC-0803). Texte de parti, pas du candidat : Debout la France, que préside Nicolas Dupont-Aignan (accès gratuit à l'enseignement supérieur sans tirage au sort, recherche à plus de 3 % du PIB dès 2029, SRC-0795) ; le parti de Marine Le Pen (hausse des frais de scolarité des étudiants étrangers hors conventions, 1,1 Md€, dans son contre-budget du 23 octobre 2025, SRC-0797).
+- **Qui la défend** : Gabriel Attal (réforme de Parcoursup autour d'un droit à l'orientation, fermeture ou refonte des filières « voies de garage », SRC-0794) ; Jean-Luc Mélenchon (accès sans sélection de tous les bacheliers, démantèlement de Parcoursup, gratuité de l'enseignement supérieur de la licence au doctorat, SRC-0799) ; Édouard Philippe (sélection à l'université laissée aux universités, fermeture des formations à faible taux de diplomation et d'insertion, SRC-0800) ; Bruno Retailleau (universités qui choisissent leurs étudiants sur des critères transparents, droits d'inscription d'environ 1 000 € en licence et 2 500 € en master pour les résidents français, avec exonération des plus modestes et des plus méritants, SRC-0801) ; Fabien Roussel (abrogation de Parcoursup et de MonMaster, 300 000 places supplémentaires dans l'enseignement supérieur public, SRC-0802) ; Dominique de Villepin (frais d'inscription universitaires relevables, avec paiement différé via l'impôt, SRC-0803). Texte de parti, pas du candidat : Debout la France, que préside Nicolas Dupont-Aignan (accès gratuit à l'enseignement supérieur sans tirage au sort, recherche à plus de 3 % du PIB dès 2029, SRC-0795) ; Nouvelle Énergie, que préside David Lisnard (suppression de Parcoursup, libre accès à l'université pour toute filière non contingentée, SRC-0798) ; le parti de Marine Le Pen (hausse des frais de scolarité des étudiants étrangers hors conventions, 1,1 Md€, dans son contre-budget du 23 octobre 2025, SRC-0797).
 - **Arguments pour** : la DIRD est de 2,19 % du PIB en 2025, contre 2,25 % en 1995 ; la dépense par étudiant baisse de 14 410 € en 2009 à 13 300 € en 2024 (SRC-0251).
 - **Objections** : gratuité et accès sans sélection ont un coût non chiffré ; la sélection écarte une partie des bacheliers ; supprimer le CIR retire une aide à l'effet mesuré positif ([H9]).
 - **Évaluations publiées** : l'Institut des politiques publiques (2019) estime que la réforme du CIR de 2008 a accru de 15 % à 18 % la R&D des entreprises, sans exclure moins d'un euro de R&D par euro de crédit ; en 2021, l'IPP mesure des effets positifs mais modérés de la réforme de 2008 sur l'emploi, l'investissement immatériel et le chiffre d'affaires des entreprises déjà bénéficiaires, venus surtout des microentreprises et des PME ; aucun effet positif n'est détecté pour les plus grandes entreprises (SRC-0678) ; la Cour des comptes (2020) juge Parcoursup fonctionnel mais peu transparent ([H8], [H9]).
@@ -188,21 +189,21 @@ Les cinq options sont présentées dans un ordre sans signification. Elles se co
 
 ## 7. Positions des personnes suivies
 
-État au 21 décembre 2026, tiré de la matrice des positions (SRC-0440, version 6), elle-même tirée des relevés de programmes faits à la source les 20 et 21 décembre 2026 (SRC-0793 à SRC-0805). Le tableau donne la mesure mise en avant par chaque personne ; la position complète est dans la matrice et dans le dossier de la personne. Il ne déduit rien de l'étiquette partisane. Les chiffrages sont ceux des intéressés. « Texte du parti » : le texte est publié par le parti, ce n'est pas un engagement du candidat.
+État au 21 décembre 2026, tiré de la matrice des positions (SRC-0440, version 7), elle-même tirée des relevés de programmes faits à la source les 20 et 21 décembre 2026 (SRC-0793 à SRC-0805). Le tableau donne la mesure mise en avant par chaque personne ; la position complète est dans la matrice et dans le dossier de la personne. Il ne déduit rien de l'étiquette partisane. Les chiffrages sont ceux des intéressés. « Texte du parti » : le texte est publié par le parti, ce n'est pas un engagement du candidat.
 
 | Personne | Mesure mise en avant | D'où on la connaît | Source | Date |
 |---|---|---|---|---|
 | Nathalie Arthaud | Financer les écoles par la confiscation des profits | déclaration publique | SRC-0793 | 2026-06-26 ; 2026-09-26 ; 2026-11-03 |
-| Gabriel Attal | Hausse de 200 à 500 € nets par mois pour les enseignants | programme publié | SRC-0794 ; SRC-0805 | 2026-12-02 (livret) ; pages du site publiées du 2026-05-23 au 2026-12-02 |
-| Nicolas Dupont-Aignan | — | texte du parti, pas du candidat | SRC-0795 | 2026-09-19 ; 2026-10-12 (page du parti) ; 2024-02-05 (page du parti) |
+| Gabriel Attal | Hausse de 200 à 500 € nets par mois pour les enseignants | programme publié | SRC-0794 ; SRC-0805 | 2026-12-02 (livret) ; pages du site publiées du 2026-05-23 au 2026-12-02, sauf une datée du 2025-03-05 |
+| Nicolas Dupont-Aignan | — | texte du parti, pas du candidat | SRC-0795 ; SRC-0791 | 2026-09-19 ; 2026-10-12 (page du parti) ; 2024-02-05 (page du parti) |
 | Raphaël Glucksmann | Plan de cinq ans pour l'école publique | programme publié | SRC-0796 ; SRC-0431 ; SRC-0694 | 2026-11-09 ; 2026-08-24 ; 2026-05-26 |
-| Marine Le Pen | Pas de position du candidat relevée ; un texte du parti existe (voir la matrice) | texte du parti, pas du candidat | SRC-0797 | 2025-10-23 |
+| Marine Le Pen | Suppression de la contribution de vie étudiante et de campus | déclaration publique | SRC-0797 ; SRC-0432 | 2026-10-06 |
 | David Lisnard | Suppression de la carte scolaire en milieu urbain et « crédit éducation » | déclaration publique | SRC-0798 ; SRC-0433 | 2026-12-18 ; 2026-12-13 |
 | Jean-Luc Mélenchon | Gratuité réelle de l'école publique et fin de Parcoursup | programme publié | SRC-0799, SRC-0434 | édition 2027 (parue le 2026-11-06) ; 2026-10 (document budgétaire) |
 | Édouard Philippe | Statut d'école publique autonome et salaires des enseignants +20 % | programme publié | SRC-0800 ; SRC-0792 | 2026-11-16 (PDF du livret) ; 2026-11-18 (site) |
 | Bruno Retailleau | Examen d'entrée en sixième et groupes de niveau ; suppression de la carte scolaire | programme publié | SRC-0801 | 2026-09-22 ; 2026-09-24 ; 2026-12-15 |
 | Fabien Roussel | Recrutement de 90 000 enseignants | programme publié | SRC-0802 ; SRC-0437 | non daté (lu le 2026-12-21) |
-| Dominique de Villepin | Métiers pédagogiques revalorisés d'au moins 10 % | programme publié | SRC-0803 ; SRC-0438 | non daté (lu le 2026-12-21) |
+| Dominique de Villepin | Métiers pédagogiques revalorisés d'au moins 10 % | programme publié | SRC-0803 ; SRC-0438 | non daté (lu le 2026-12-20) |
 | Éric Zemmour | Fin du collège unique | programme publié | SRC-0804 ; SRC-0439 | non daté (lu le 2026-12-21) ; 2026-11-12 |
 
 ## 8. Questions à se poser pour comparer des propositions
@@ -221,7 +222,7 @@ Les cinq options sont présentées dans un ordre sans signification. Elles se co
 
 ### Trois idées plutôt entendues à gauche
 
-1. **« La France investit de moins en moins dans son école. »** La DIE passe de 7,8 % à 6,7 % du PIB entre 1995 et 2024, mais de 145,6 à 196,8 Md€ en euros constants (édition 2026 de « L'état de l'École » ; 6,8 % et 197,1 Md€ dans l'édition précédente) ; la dépense par élève du premier degré passe de 5 680 € à 9 080 € (SRC-0250).
+1. **« La France investit de moins en moins dans son école. »** La DIE passe de 7,8 % à 6,7 % du PIB entre 1995 et 2024, mais de 145,6 à 196,8 Md€ en euros constants (édition 2026 de « L'état de l'École » ; 6,8 % et 197,1 Md€ dans les « Repères et références statistiques » 2026) ; la dépense par élève du premier degré passe de 5 680 € à 9 080 € (SRC-0250).
 2. **« Les enseignants français sont parmi les moins bien payés d'Europe. »** Après quinze ans, le salaire statutaire du primaire est inférieur d'environ 21 % à la moyenne de l'OCDE (SRC-0250, déduit) ; le corpus ne contient pas de classement européen.
 3. **« Le privé sous contrat concentre les élèves favorisés avec de l'argent public. »** La part des élèves très favorisés y passe de 26,4 % à 40,2 % entre 2000 et 2021 ; l'État y finance 55 % de la dépense dans le premier degré et 68 % dans le second, contre 59 % et 74 % dans le public ([H6]).
 
@@ -235,11 +236,11 @@ Les cinq options sont présentées dans un ordre sans signification. Elles se co
 
 Corpus : SRC-0001, SRC-0003, SRC-0004, SRC-0020, SRC-0043, SRC-0044 (socle) ; SRC-0250 (école), SRC-0251 (supérieur et recherche), SRC-0259 (fiche de lecture), SRC-0104 (dépenses par fonction) ; SRC-0151 à SRC-0154 (bilans, section 4) ; SRC-0300, SRC-0302 (préoccupations) ; SRC-0430 à SRC-0439 (dossiers de personnes) ; SRC-0642 (DEPP, PISA 2025), SRC-0643 (état de l'École 2026, Barcelone), SRC-0674 (Cour des comptes, dépenses fiscales), SRC-0678 (DEPP et IPP, dédoublement et CIR).
 
-Relevés de programmes faits à la source les 20 et 21 décembre 2026, utilisés pour « Qui la défend » (section 6) et pour la section 7 : SRC-0793 à SRC-0805 ; matrice des positions, version 6 (SRC-0440). Les renvois [H…] ci-dessous qui visaient d'anciennes pages de campagne ne sont plus cités dans la section 6.
+Relevés de programmes faits à la source les 20 et 21 décembre 2026, utilisés pour « Qui la défend » (section 6) et pour la section 7 : SRC-0793 à SRC-0805 ; matrice des positions, version 7 (SRC-0440). Les renvois [H…] ci-dessous qui visaient d'anciennes pages de campagne ne sont plus cités dans la section 6.
 
 Hors corpus, lues le 12 décembre 2026 sauf mention :
 
-- [H1] Cour des comptes, « Contribution au rétablissement des finances publiques », synthèse, novembre 2026 (copie locale d'un autre agent du projet). https://www.ccomptes.fr/sites/default/files/2026-11/20261109-synthese-Contribution-retablissement-finances-publiques.pdf
+- [H1] Cour des comptes, « Contribution au rétablissement des finances publiques », synthèse, novembre 2026 (copie enregistrée). https://www.ccomptes.fr/sites/default/files/2026-11/20261109-synthese-Contribution-retablissement-finances-publiques.pdf
 - [H2] Conseil d'analyse économique, Focus n° 113, « Efficacité économique de la réduction de la taille des classes », mai 2025. https://cae-eco.fr/static/pdf/Focus_113_taille_classes_250521.pdf
 - [H3] Haut-commissariat à la stratégie et au plan, « Niveau scolaire : éléments de diagnostic et propositions », août 2026. https://www.strategie-plan.gouv.fr/files/files/Publications/2026/2026-08-31%20-%20Rapport%20Niveau%20scolaire/HCSP-2026-RAPPORT-Niveau-scolaire.pdf
 - [H4] Cour des comptes, « Devenir enseignant : la formation initiale et le recrutement des enseignants des premier et second degrés », février 2023. https://www.ccomptes.fr/sites/default/files/2023-10/20230201-devenir-enseignant-recrutement-formation-initiale-enseignants.pdf
@@ -249,32 +250,28 @@ Hors corpus, lues le 12 décembre 2026 sauf mention :
 - [H8] Cour des comptes, « Un premier bilan de l'accès à l'enseignement supérieur dans le cadre de la loi ORE », février 2020. https://www.ccomptes.fr/system/files/2020-03/20200227-rapport-premier-bilan-loi-ORE-3.pdf
 - [H9] Institut des politiques publiques, « Évaluation de l'impact de la réforme du crédit d'impôt recherche », mars 2019. https://www.ipp.eu/wp-content/uploads/2019/03/evaluation-impact-reforme-credit-impot-recherche-ipp-mars-2019.pdf
 - [H10] Public Sénat, propositions de Bruno Retailleau sur l'école, 31 août 2026. https://www.publicsenat.fr/actualites/politique/presidentielle-2027-bruno-retailleau-veut-refonder-lecole-autour-de-quatre-axes-principaux
-- [H11] Public Sénat, propositions de Raphaël Glucksmann, 24 août 2026, copie locale faite par un autre agent du projet. https://www.publicsenat.fr/actualites/politique/fiscalite-ecole-immigration-ce-que-propose-raphael-glucksmann
+- [H11] Public Sénat, propositions de Raphaël Glucksmann, 24 août 2026, copie enregistrée. https://www.publicsenat.fr/actualites/politique/fiscalite-ecole-immigration-ce-que-propose-raphael-glucksmann
 - [H12] « L'Avenir en commun », édition 2027, partie 4 chapitre 2. https://melenchon2027.fr/programme/livre/
-- [H13] Site de campagne d'Édouard Philippe, page « école », copie locale du 12 décembre 2026 faite par un autre agent du projet. https://www.edouardphilippe.fr/programme/ecole
-- [H14] Site de campagne de Fabien Roussel, « En 20 mesures », copie locale du 12 décembre 2026. https://www.fabienroussel2027.fr/pages/1rwsiNi7SAI0XvTGq0MO4N/nos-propositions
+- [H13] Site de campagne d'Édouard Philippe, page « école », copie enregistrée le 12 décembre 2026. https://www.edouardphilippe.fr/programme/ecole
+- [H14] Site de campagne de Fabien Roussel, « En 20 mesures », copie enregistrée le 12 décembre 2026. https://www.fabienroussel2027.fr/pages/1rwsiNi7SAI0XvTGq0MO4N/nos-propositions
 - [H15] Dominique de Villepin, « Réussir à nouveau », propositions 189 à 211. https://lafrancehumaniste.fr/programme/reussir-a-nouveau/
-- [H16] Nouvelle Énergie, programme, page « Éducation » (copie locale du 12 décembre 2026). https://www.unenouvelleenergie.fr/notre-programme/education/
-- [H17] Site de campagne d'Éric Zemmour, page « Priorités » (copie locale du 12 décembre 2026). https://www.ericzemmour.fr/priorites
+- [H16] Nouvelle Énergie, programme, page « Éducation » (copie enregistrée le 12 décembre 2026). https://www.unenouvelleenergie.fr/notre-programme/education/
+- [H17] Site de campagne d'Éric Zemmour, page « Priorités » (copie enregistrée le 12 décembre 2026). https://www.ericzemmour.fr/priorites
 - [H18] franceinfo, Éric Zemmour dans l'émission « Nos services publics », 12 novembre 2026. https://www.franceinfo.fr/elections/presidentielle/presidentielle-eric-zemmour-souhaite-supprimer-800-000-postes-dans-la-fonction-publique_8279303.html
 
-Le programme en ligne de Gabriel Attal (https://attalpresident.fr/programme) est cité d'après SRC-0430 et une copie locale du 11 décembre 2026.
+Le programme en ligne de Gabriel Attal (https://attalpresident.fr/programme) est cité d'après SRC-0794 et SRC-0805.
 
 ## Lacunes et points à revérifier
 
-- **PISA** : scores 2000-2025 en écrit et 2003-2025 en mathématiques lus dans la note de la DEPP (SRC-0642) ; historique des sciences et note par pays de l'OCDE non fournis.
+- **PISA** : scores 2000-2025 en écrit et 2003-2025 en mathématiques lus dans la note de la DEPP (SRC-0642).
 - **Dédoublement** : effets mesurés à l'entrée en 6e seulement (SRC-0678) ; ni collège ni lycée, ni coût de la mesure.
 - **Absents du corpus** : comparaisons européennes des élèves par classe et de la dépense par élève ; la moyenne européenne de 19 élèves citée par Jean-Luc Mélenchon n'est pas vérifiée.
 - **Objectif européen de 3 % du PIB pour la recherche** : fixé par le Conseil européen de Barcelone (15 et 16 mars 2002, point 47) : approcher 3 % du PIB pour l'ensemble de l'Union d'ici 2010 (SRC-0643).
 - **Crédit d'impôt recherche** : évaluations de 2019 (dépense de recherche) et de 2021 (performance économique, SRC-0678) ; aucune ne chiffre l'effet d'une suppression.
-- **Lisnard** : sa page « Santé » propose de supprimer Parcoursup ; portée (toutes filières ou études de santé) non établie.
+- **Lisnard** : la préface de la page « Santé » propose de supprimer Parcoursup pour les études de médecine ; le Livre noir de son parti (p. 9) propose de le supprimer en général et de rétablir le libre accès à l'université pour toute filière non contingentée (texte du parti).
 - **Numérotation des thèmes** : celle de SRC-0302 est suivie ici ; la méthodologie du projet en utilise une autre.
 
-### À récupérer à la main
-
-- Résultats PISA 2025, note de l'OCDE sur la France : https://www.oecd.org/fr/publications/resultats-du-pisa-2025-volume-i_5a2c9236-fr/france_9840dc6b-fr.html
-
-<<<<< FIN FICHE SRC-0315 · 30-themes/A_FICHE_NA_EDUCATION_NA_2026-12-12_B_v5_Fiche-thematique-05-education-recherche.md >>>>>
+<<<<< FIN FICHE SRC-0315 · 30-themes/A_FICHE_NA_EDUCATION_NA_2026-12-12_B_v6_Fiche-thematique-05-education-recherche.md >>>>>
 
 <<<<< DÉBUT FICHE SRC-0678 · fichier du corpus : 30-themes/A_INST_NA_EDUCATION_NA_2026-10-01_A_v1_Recueil-theme-05-dedoublement-des-classes-et-credit-impot-recherche.md >>>>>
 ---

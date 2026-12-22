@@ -435,7 +435,7 @@ Ce recueil complète SRC-0636, écrit à partir des pièces du 12 décembre. Il 
 - **Fiches du corpus concernées** : SRC-0193 (immigration et séjour).
 <<<<< FIN FICHE SRC-0720 · 20-bilans-1995-2026/series/A_STAT_NA_IMMIGRATION_NA_2026-09-28_A_v1_Recueil-DGEF-titres-de-sejour-2007-2015-eloignements-2012-2025-rapport-au-Parlement-2025.md >>>>>
 
-<<<<< DÉBUT FICHE SRC-0193 · fichier du corpus : 20-bilans-1995-2026/series/A_STAT_NA_IMMIGRATION_NA_2026-11-26_A_v3_Insee-DGEF-Eurostat-immigration-sejour-premiers-titres-immigres-etrangers-acquisitions-nationalite-1995-2025.md >>>>>
+<<<<< DÉBUT FICHE SRC-0193 · fichier du corpus : 20-bilans-1995-2026/series/A_STAT_NA_IMMIGRATION_NA_2026-11-26_A_v4_Insee-DGEF-Eurostat-immigration-sejour-premiers-titres-immigres-etrangers-acquisitions-nationalite-1995-2025.md >>>>>
 ---
 id: SRC-0193
 strate: A
@@ -450,10 +450,11 @@ fiabilite: A
 date_des_donnees: 2026-11-26
 date_de_collecte: 2026-12-11
 statut: données
-version: 3
-date_de_mise_a_jour: 2026-12-13
+version: 4
+date_de_mise_a_jour: 2026-12-22
 modifications_v2: "Concordance des acquisitions précisée (écart de 2020 et de 2021, localisé) ; valeurs exactes des premiers titres 2025 et deux valeurs provisoires ; Brexit ; stock de titres ; série DGEF 2007-2015 (SRC-0636, SRC-0720)."
 modifications_v3: "Valeur de référence 2025 des premiers titres de séjour : 384 230 (rapport au Parlement du 28 septembre 2026, SRC-0720) ; 377 462 (classeur du 30 juin 2026, SRC-0636) conservée en note (arbitrage A-01). CSV jumeau : colonne de référence ajoutée."
+modifications_v4: "22 décembre 2026 : Titres délivrés à des Britanniques en 2021 : 99 954 ; acquisitions de 2021 : 128 560 est la dernière valeur publiée."
 ---
 
 # Immigration et séjour : population immigrée et étrangère, premiers titres de séjour, acquisitions de la nationalité — France, 1995–2025
@@ -600,10 +601,10 @@ Motifs en 2025 (provisoire, France, arrondis au millier lus dans l'Insee Référ
 - **Population, 2024.** L'Insee signale une rupture en 2024 liée à la collecte du recensement ; les données 2019–2023 ont été réajustées ; 2024 et 2025 sont provisoires.
 - **Population, champ.** France métropolitaine avant 1990 ; France hors Mayotte de 1990 à 2013 ; France y compris Mayotte à partir de 2014.
 - **Flux d'immigrés.** Entrées de 2020 estimées par l'Insee à partir des primo-délivrances de titres ; sorties et solde de 2023 et 2024 non disponibles.
-- **Titres de séjour, Brexit.** La DGEF compte 99 954 premiers titres délivrés à des Britanniques en 2021 (classeur du 30 juin 2026), dont environ 96 000 liés au Brexit (publication n° 144) ; l'écart avec le chiffre de 99 600 n'est pas expliqué par la pièce. Sur le champ France, pays tiers, hors Britanniques : 282 772 en 2021 (calcul du projet, SRC-0636), valeur intermédiaire entre 270 925 (métropole) et 382 726 (France, Britanniques compris). Ancien constat : en 2021, 99 600 premiers titres ont été délivrés à des Britanniques. La série par motif (tableau B) les exclut ; le total France de 2021 cité par l'Insee (382 700) les inclut. Les deux séries ne se raccordent pas : 270 925 (métropole, hors Britanniques) et 382 700 (France) pour la même année.
+- **Titres de séjour, Brexit.** La DGEF compte 99 954 premiers titres délivrés à des Britanniques en 2021 (classeur du 30 juin 2026), dont environ 96 000 liés au Brexit (publication n° 144) ; le chiffre de 99 600 que donnait ce recueil n'a été retrouvé dans aucune source et n'est plus retenu. Sur le champ France, pays tiers, hors Britanniques : 282 772 en 2021 (calcul du projet, SRC-0636), valeur intermédiaire entre 270 925 (métropole) et 382 726 (France, Britanniques compris). La série par motif (tableau B) les exclut ; le total France de 2021 cité par l'Insee (382 700) les inclut. Les deux séries ne se raccordent pas : 270 925 (métropole, hors Britanniques) et 382 700 (France) pour la même année.
 - **Titres de séjour, nomenclatures.** La nomenclature nationale a cinq motifs ; Eurostat en a quatre et classe la protection internationale dans « autres raisons ». Les totaux diffèrent aussi (2019 : 277 466 en métropole selon AGDREF ; 287 443 selon Eurostat).
 - **2020.** Baisse des délivrances l'année de la crise sanitaire (223 093 contre 277 466 en 2019, tableau B).
-- **Acquisitions, 2021.** Deux valeurs : 130 385 (Insee, édition 2023, et Eurostat) et 128 560 (Insee, chiffres-clés du 9 juillet 2026). Les deux sont conservées. Eurostat, l'Insee 2026 et la DGEF concordent pour 2008 à 2019 et 2022 à 2024 ; ils diffèrent en 2020 (Eurostat 86 483 ; Insee 2026 et DGEF 84 864) et en 2021 (130 385 ; 128 560) (SRC-0636). Aucune note n'explique l'écart de 2021 dans les fichiers de 2026 ; la part du ministère de l'Intérieur (94 092) est la même dans l'édition 2023 de l'Insee et dans l'annexe de la DGEF, l'écart de 1 825 porte donc sur les acquisitions relevant du ministère de la Justice (calcul du projet). Point maintenu ouvert.
+- **Acquisitions, 2021.** Deux valeurs : 130 385 (Insee, édition 2023, et Eurostat) et 128 560 (Insee, chiffres-clés du 9 juillet 2026). La seconde est la dernière publiée ; la première vient d'une édition antérieure. Eurostat, l'Insee 2026 et la DGEF concordent pour 2008 à 2019 et 2022 à 2024 ; ils diffèrent en 2020 (Eurostat 86 483 ; Insee 2026 et DGEF 84 864) et en 2021 (130 385 ; 128 560) (SRC-0636). Aucune note n'explique l'écart de 2021 dans les fichiers de 2026 ; la part du ministère de l'Intérieur (94 092) est la même dans l'édition 2023 de l'Insee et dans l'annexe de la DGEF, l'écart de 1 825 porte donc sur les acquisitions relevant du ministère de la Justice (calcul du projet).
 - **Acquisitions, périmètre.** La colonne « ressort du ministère de l'Intérieur » (décret, déclaration à raison du mariage ou en tant qu'ascendant, frère ou sœur de Français, effets collectifs compris) n'inclut pas les déclarations relevant du ministère de la Justice ; elle est inférieure à l'ensemble.
 
 ## Limites d'interprétation
@@ -630,10 +631,9 @@ Motifs en 2025 (provisoire, France, arrondis au millier lus dans l'Insee Référ
 - **Total France 2023** : non lu à l'Insee ; Eurostat donne 338 877 ; la DGEF donne 340 019 (SRC-0636).
 - **Population immigrée et étrangère 1995–1998 et 2000–2005** : pas d'estimation annuelle publiée dans les pages lues ; seuls les recensements de 1990 et 1999 existent.
 - **Acquisitions de la nationalité 1995–1997** : non lues (Eurostat commence en 1998 pour la France) ; le fichier Insee lu commence en 2008 et ne contient pas les années 1995 à 1997 (SRC-0636) ; les pièces de 2026 (publication n° 147, rapport au Parlement 2025) commencent en 2010 ou 2021 ; la DGEF attribue la baisse de 2025 des acquisitions par décret (42 246, −13,5 %) notamment à la circulaire du 2 mai 2025 (n° 147, p. 1, SRC-0720). Série longue dans le fichier `.xlsx` des chiffres-clés Insee (non lisible par programme) : https://www.insee.fr/fr/statistiques/2381644 .
-- **Acquisitions 2021** : origine de l'écart entre 130 385 et 128 560 à vérifier dans la note du tableau Insee.
 - **Solde migratoire d'ensemble** : voir SRC-0111 (`A_STAT_NA_BILAN_NA_2026-10-30_A_v1_INSEE-demographie-…`).
 - **Ined** : site indisponible le 2026-12-11 (erreur 503) ; aucune donnée reprise.
-<<<<< FIN FICHE SRC-0193 · 20-bilans-1995-2026/series/A_STAT_NA_IMMIGRATION_NA_2026-11-26_A_v3_Insee-DGEF-Eurostat-immigration-sejour-premiers-titres-immigres-etrangers-acquisitions-nationalite-1995-2025.md >>>>>
+<<<<< FIN FICHE SRC-0193 · 20-bilans-1995-2026/series/A_STAT_NA_IMMIGRATION_NA_2026-11-26_A_v4_Insee-DGEF-Eurostat-immigration-sejour-premiers-titres-immigres-etrangers-acquisitions-nationalite-1995-2025.md >>>>>
 
 <<<<< DÉBUT FICHE SRC-0194 · fichier du corpus : 20-bilans-1995-2026/series/A_STAT_NA_IMMIGRATION_NA_2026-12-08_A_v2_Ofpra-DGEF-Eurostat-asile-eloignement-demandes-protection-OQTF-eloignements-1995-2025.md >>>>>
 ---

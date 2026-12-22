@@ -468,7 +468,7 @@ La recherche « publique » correspond, dans la présentation du SIES, à la DIR
 - Prochaines publications : Eurostat révise la DIRD 2025 courant 2027 ; note du SIES sur les effectifs de la rentrée 2026 attendue au premier semestre 2027 (date **non confirmée**).
 <<<<< FIN FICHE SRC-0251 · 20-bilans-1995-2026/series/A_STAT_NA_EDUCATION_NA_2026-12-10_A_v2_SIES-Eurostat-enseignement-superieur-recherche-etudiants-depense-par-etudiant-diplomes-25-34-ans-DIRD-1995-2025.md >>>>>
 
-<<<<< DÉBUT FICHE SRC-0250 · fichier du corpus : 20-bilans-1995-2026/series/A_STAT_NA_EDUCATION_NA_2026-12-10_A_v4_DEPP-Eurostat-OCDE-ecole-depense-education-effectifs-baccalaureat-sorties-precoces-TIMSS-salaires-enseignants-1995-2025.md >>>>>
+<<<<< DÉBUT FICHE SRC-0250 · fichier du corpus : 20-bilans-1995-2026/series/A_STAT_NA_EDUCATION_NA_2026-12-10_A_v5_DEPP-Eurostat-OCDE-ecole-depense-education-effectifs-baccalaureat-sorties-precoces-TIMSS-salaires-enseignants-1995-2025.md >>>>>
 ---
 id: SRC-0250
 strate: A
@@ -484,10 +484,11 @@ date_des_donnees: 2026-12-10
 date_de_collecte: 2026-12-11
 statut: données
 modifications_v2: "Modifications v2 : ligne ajoutée aux limites d'interprétation : les deux scores PISA de mathématiques (511 en 2003, 474 en 2022) viennent d'une source secondaire, le rapport du Haut-commissariat à la stratégie et au plan d'août 2026, et n'ont pas été vérifiés à la source primaire (OCDE). Le CSV n'est pas modifié."
-version: 4
-date_de_mise_a_jour: 2026-12-13
+version: 5
+date_de_mise_a_jour: 2026-12-22
 modifications_v3: "Scores PISA 2000-2025 (écrit et mathématiques) et part sous le niveau 2, PIRLS 2001-2021, dépense intérieure d'éducation 2025 et 2021-2022, effectifs du premier degré 1996-2009, recalage RERS 1.02 vérifié ; scores secondaires confirmés (SRC-0642, SRC-0643, SRC-0727)."
 modifications_v4: "Valeur de référence pour la dépense intérieure d'éducation 2024 : 196,8 Md€ courants et 6,7 % du PIB (« L'état de l'École » 2026, SRC-0643) ; 197,1 Md€, 6,8 % et 10 920 € de la fiche 10.01 conservés en note (arbitrage A-01). CSV jumeau mis à jour (2024 et 2025)."
+modifications_v5: "22 décembre 2026 : PISA : scores de la France en sciences de 2006 à 2022 ajoutés."
 ---
 
 # École — dépense d'éducation, effectifs, classes, baccalauréat, sorties précoces, évaluations internationales, salaires des enseignants — France, 1995–2025
@@ -703,15 +704,15 @@ Source : DEPP-IEA, fiches RERS 5.28 et 5.29. La France n'a pas participé en qua
 |---|---:|---:|---:|---:|---:|---:|---:|
 | 2000 | 505 | 499 |  |  |  |  | DEPP, note d'information n° 26.40 (SRC-0642) |
 | 2003 | 496 | 497 | 511 | 502 |  |  | DEPP, note 26.40 (SRC-0642) ; 511 confirmé (510,8 à la source) |
-| 2006 | 488 | 495 | 496 | 501 |  |  | DEPP, note 26.40 (SRC-0642) |
-| 2009 | 496 | 498 | 497 | 501 |  |  | DEPP, note 26.40 (SRC-0642) |
-| 2012 | 505 | 501 | 495 | 499 |  |  | DEPP, note 26.40 (SRC-0642) |
-| 2015 | 499 | 497 | 493 | 496 |  |  | DEPP, note 26.40 (SRC-0642) |
-| 2018 | 493 | 492 | 495 | 496 |  |  | DEPP, note 26.40 (SRC-0642) |
-| 2022 | 474 | 482 | 474 | 481 |  |  | DEPP, note 26.40 (SRC-0642) ; 474 confirmé (473,94 à la source) |
+| 2006 | 488 | 495 | 496 | 501 | 495 |  | DEPP, note 26.40 (SRC-0642) |
+| 2009 | 496 | 498 | 497 | 501 | 498 |  | DEPP, note 26.40 (SRC-0642) |
+| 2012 | 505 | 501 | 495 | 499 | 499 |  | DEPP, note 26.40 (SRC-0642) |
+| 2015 | 499 | 497 | 493 | 496 | 495 |  | DEPP, note 26.40 (SRC-0642) |
+| 2018 | 493 | 492 | 495 | 496 | 493 |  | DEPP, note 26.40 (SRC-0642) |
+| 2022 | 474 | 482 | 474 | 481 | 487 |  | DEPP, note 26.40 (SRC-0642) ; 474 confirmé (473,94 à la source) |
 | 2025 | 456 | 466 | 458 | 470 | 483 | 482 | DEPP, note 26.40 ; OCDE, tableau I.1 et note pays France du 8 septembre 2026 (SRC-0642, SRC-0727) |
 
-Les moyennes de l'OCDE du tableau sont celles de l'OCDE-24 (moyenne des 24 pays membres en 2025 qui ont participé à tous les cycles depuis 2000, calcul de la DEPP). Moyenne de l'ensemble des pays de l'OCDE en 2025 (OCDE, tableau I.1) : écrit 461, mathématiques 463, sciences 482 ; France, sciences : 483. Domaines majeurs : écrit en 2000, 2009 et 2018 ; mathématiques en 2003, 2012 et 2022 ; sciences en 2006, 2015 et 2025. Passation sur ordinateur depuis 2015, test adaptatif depuis 2018 ; Mayotte exclue en 2025 (SRC-0642). Sciences 2000-2022 : non lus. Part des élèves sous le niveau 2 en France : écrit 15,2 % (2000), 20,9 % (2018), 26,9 % (2022), 32,7 % (2025) ; mathématiques 16,6 % (2003), 21,3 % (2018), 28,8 % (2022), 35,7 % (2025) ; moyenne OCDE en 2025 selon la DEPP : 30 % en écrit, 35 % en mathématiques (SRC-0642). Part en 2025 par rapport à 2015 : +12 points en mathématiques, +11 en compréhension de l'écrit, +4 en sciences ; élèves au niveau 2 ou plus : 74 % en sciences, 64 % en mathématiques, 67 % en compréhension de l'écrit ; écart de score en sciences entre favorisés et défavorisés : 100 points (OCDE 85) (SRC-0727). Part des élèves sous le niveau 2 en 2022 (OCDE, PISA 2022, repris par la DEPP, fiche RERS 8.26) : compréhension de l'écrit 26,9 % en France et 26,2 % dans l'UE ; mathématiques 28,8 % et 29,5 % ; sciences 23,8 % et 24,2 %.
+Les moyennes de l'OCDE du tableau sont celles de l'OCDE-24 (moyenne des 24 pays membres en 2025 qui ont participé à tous les cycles depuis 2000, calcul de la DEPP). Moyenne de l'ensemble des pays de l'OCDE en 2025 (OCDE, tableau I.1) : écrit 461, mathématiques 463, sciences 482 ; France, sciences : 483. Domaines majeurs : écrit en 2000, 2009 et 2018 ; mathématiques en 2003, 2012 et 2022 ; sciences en 2006, 2015 et 2025. Passation sur ordinateur depuis 2015, test adaptatif depuis 2018 ; Mayotte exclue en 2025 (SRC-0642). Scores de la France en sciences de 2006 à 2022 : relus le 22 décembre 2026 dans les rapports nationaux du Conseil des ministres de l'Éducation du Canada, qui publient les résultats de tous les pays ; moyennes de l'OCDE correspondantes non relevées. Part des élèves sous le niveau 2 en France : écrit 15,2 % (2000), 20,9 % (2018), 26,9 % (2022), 32,7 % (2025) ; mathématiques 16,6 % (2003), 21,3 % (2018), 28,8 % (2022), 35,7 % (2025) ; moyenne OCDE en 2025 selon la DEPP : 30 % en écrit, 35 % en mathématiques (SRC-0642). Part en 2025 par rapport à 2015 : +12 points en mathématiques, +11 en compréhension de l'écrit, +4 en sciences ; élèves au niveau 2 ou plus : 74 % en sciences, 64 % en mathématiques, 67 % en compréhension de l'écrit ; écart de score en sciences entre favorisés et défavorisés : 100 points (OCDE 85) (SRC-0727). Part des élèves sous le niveau 2 en 2022 (OCDE, PISA 2022, repris par la DEPP, fiche RERS 8.26) : compréhension de l'écrit 26,9 % en France et 26,2 % dans l'UE ; mathématiques 28,8 % et 29,5 % ; sciences 23,8 % et 24,2 %.
 
 ### PIRLS (IEA ; compréhension de l'écrit en CM1)
 
@@ -751,7 +752,7 @@ Score moyen de la France (DEPP, note d'information n° 23.21, mai 2023, SRC-0642
 
 ## Lacunes et points à revérifier
 
-- **PISA, scores moyens de la France et de l'OCDE, toutes éditions 2000–2025** : écrit et mathématiques lus à la source (tableau ci-dessus) ; sciences 2006-2022 non lus. Ancien constat : non lus à la source. Les sites www.oecd.org et gpseducation.oecd.org renvoient une erreur 403, www.education.gouv.fr aussi. À relever à la main : OCDE, « Résultats du PISA 2025 (Volume I) », note France, https://www.oecd.org/fr/publications/resultats-du-pisa-2025-volume-i_5a2c9236-fr/france_9840dc6b-fr.html ; DEPP, note d'information « PISA 2025 : les acquis des élèves de 15 ans en compréhension de l'écrit et en culture mathématique », https://www.education.gouv.fr/depp/pisa-2025-les-acquis-des-eleves-de-15-ans-en-comprehension-de-l-ecrit-et-en-culture-mathematique-en-505645. Y relever, par édition, le score de la France et la moyenne OCDE en écrit, mathématiques et sciences. Valeurs vues seulement dans des extraits de moteur de recherche, **non confirmées** : PISA 2025 publié le 8 septembre 2026, France 458 en mathématiques (OCDE 463), 456 en compréhension de l'écrit (OCDE 461), 483 en sciences.
+- **PISA, scores moyens de la France et de l'OCDE, toutes éditions 2000–2025** : écrit et mathématiques lus à la source (tableau ci-dessus) ; sciences de 2006 à 2022 : scores de la France relevés le 22 décembre 2026, moyennes de l'OCDE non relevées. Les sites www.oecd.org et www.education.gouv.fr refusent la lecture automatique (erreur 403).
 - **PIRLS 2001–2021** : scores de la France lus (voir PIRLS) ; moyenne européenne 2001-2011 non lue. Ancien constat : scores non lus (pirls2021.org et les archives statistiques de la DEPP n'ont pas répondu). À relever : DEPP, note d'information « Pirls 2021 : la France stabilise ses résultats contrairement aux autres pays européens » (2023), sur https://www.education.gouv.fr/depp.
 - **DIE 2025 provisoire** : la fiche 10.01 de l'édition interactive s'arrête à 2024. « L'état de l'École 2026 » donne 199,2 Md€, 6,7 % du PIB et 11 140 € par élève en 2025 : valeurs lues à la source (SRC-0643, voir le tableau A).
 - **Effectifs d'élèves** : premier degré 1996-2009 lu (SRC-0643) ; 1995 et 2012-2014 non lus ; années intermédiaires du second degré (série DEPP, 1995 à 2025) non reportées dans le tableau. Ancien constat : années intermédiaires non lues (premier degré avant 2011 sauf 2000 et 2010 ; second degré hors années repères avant 2020). L'interface de données ouvertes de la DEPP (data.education.gouv.fr) est interdite aux robots. À relever : RERS 2026, fiches 3.01 et 4.01, tableaux de séries longues, https://www.education.gouv.fr/reperes-et-references-statistiques-2026-505320.
@@ -761,7 +762,7 @@ Score moyen de la France (DEPP, note d'information n° 23.21, mai 2023, SRC-0642
 - **Salaires OCDE** : indices France 2001–2004 et moyenne OCDE 2000–2004 et 2008 absents du jeu ; comparaison avec les salaires effectifs (Regards sur l'éducation, indicateur D3) non faite.
 - **Objectif européen de sorties précoces** (moins de 9 % en 2030) : mentionné par la fiche RERS 8.26, libellé exact non relevé.
 - Prochaines publications : RERS 2027 et « L'état de l'École 2027 » (automne 2027, après l'élection) ; résultats provisoires du baccalauréat 2027 en juillet 2027.
-<<<<< FIN FICHE SRC-0250 · 20-bilans-1995-2026/series/A_STAT_NA_EDUCATION_NA_2026-12-10_A_v4_DEPP-Eurostat-OCDE-ecole-depense-education-effectifs-baccalaureat-sorties-precoces-TIMSS-salaires-enseignants-1995-2025.md >>>>>
+<<<<< FIN FICHE SRC-0250 · 20-bilans-1995-2026/series/A_STAT_NA_EDUCATION_NA_2026-12-10_A_v5_DEPP-Eurostat-OCDE-ecole-depense-education-effectifs-baccalaureat-sorties-precoces-TIMSS-salaires-enseignants-1995-2025.md >>>>>
 
 <<<<< DÉBUT FICHE sans identifiant · fichier du corpus : 20-bilans-1995-2026/series/A_STAT_NA_EDUCATION_NA_2026-12-10_A_v1_SIES-Eurostat-enseignement-superieur-recherche-etudiants-depense-par-etudiant-diplomes-25-34-ans-DIRD-1995-2025.csv >>>>>
 | annee | Inscriptions dans l'enseignement supérieur, ensemble (milliers, SIES) | dont public (milliers) | dont privé (milliers) | Étudiants du supérieur CITE 5-8 (milliers, Eurostat UOE) | Dépense moyenne par étudiant (€ 2024) | Diplômés du supérieur parmi les 25-34 ans, France (%) | Diplômés du supérieur parmi les 25-34 ans, UE-27 (%) | DIRD (% du PIB, Eurostat) | DIRD des entreprises (% du PIB, Eurostat) | DIRD de l'État (% du PIB, Eurostat) | DIRD de l'enseignement supérieur (% du PIB, Eurostat) | DIRD des institutions sans but lucratif (% du PIB, Eurostat) | DIRD (M€ courants, Eurostat) | DIRD UE-27 (% du PIB) | DIRD Allemagne (% du PIB) | DIRD (% du PIB, SIES) | DIRD des entreprises (% du PIB, SIES) | DIRD des administrations (% du PIB, SIES) | notes |

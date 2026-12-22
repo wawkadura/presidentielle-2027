@@ -12,7 +12,7 @@
 | 4 | SRC-0607 | Recueil — Actes du Journal officiel : fins de gouvernements, nomination d'Édouard Philippe, compositions d'octobre 2025 et de février 2026 | NA | A | 2026-12-12 |
 | 5 | SRC-0660 | Recueil — Résultats électoraux par nuance : législatives de 2007 à 2024, régionales de 2004 et 2010, européennes de 2009 | NA | A | 2024-07-07 |
 
-<<<<< DÉBUT FICHE SRC-0040 · fichier du corpus : 20-bilans-1995-2026/A_FICHE_NA_BILAN_NA_2026-12-10_A_v3_Chronologie-1995-2026.md >>>>>
+<<<<< DÉBUT FICHE SRC-0040 · fichier du corpus : 20-bilans-1995-2026/A_FICHE_NA_BILAN_NA_2026-12-10_A_v4_Chronologie-1995-2026.md >>>>>
 ---
 id: SRC-0040
 strate: A
@@ -30,9 +30,10 @@ statut: synthèse du projet
 sources_utilisees: CSV jumeau de SRC-0040 (table des gouvernements ; fichier A_FICHE_NA_BILAN_NA_2026-12-10_A_v2_Chronologie-1995-2026.csv)
 confiance: élevée pour les résultats présidentiels, les effectifs des groupes, les lois et les votes de censure (sources primaires lues) ; moyenne pour les dates de décret des gouvernements 1995-2022 (jeu de données secondaire recoupé avec une réponse ministérielle) ; moyenne pour les notations souveraines (2025-2026 confirmées, SRC-0630 ; historique antérieur absent) ; faible pour les sièges 2024 par bloc (source secondaire)
 modifications_v2: "Modifications v2 : le CSV des gouvernements porte le même identifiant SRC-0040 et est désigné comme « CSV jumeau de SRC-0040 », avec son nom de fichier exact ; le CSV n'est pas modifié. Version établie à partir de la v1 du Drive (qui disait déjà SRC-0040), et non de l'ancienne copie qui disait SRC-0041."
-version: 3
-date_de_mise_a_jour: 2026-12-13
+version: 4
+date_de_mise_a_jour: 2026-12-22
 modifications_v3: "Fins de six gouvernements, démission du 6 octobre 2025 et remaniement du 26 février 2026 confirmés par les décrets (SRC-0607) ; notations souveraines 2025-2026 confirmées (SRC-0630) ; résultats par nuance et dates des législatives (SRC-0660, SRC-0723) ; repères des crises financières et situation de la procédure pour déficit excessif (SRC-0661). Le CSV jumeau passe en v2 (statuts des gouvernements, ligne Lecornu scindée)."
+modifications_v4: "22 décembre 2026 : Budget de la Sécurité sociale pour 2027 : adoption définitive le 18 décembre 2026."
 ---
 
 # Chronologie 1995–2026 : présidents, gouvernements, majorités, chocs
@@ -214,7 +215,7 @@ Nature : `extérieur` (monde), `européen` (UE, zone euro), `intérieur` (France
 | 17 juin et 16 sept. 2026 | Nouvelles hausses des taux de la BCE | européen | Facilité de dépôt portée à 2,25 % le 17 juin 2026, puis à 2,50 % le 16 septembre 2026. | confirmé | [19] |
 | 27 nov. 2026 | Recul du PIB au 3e trimestre 2026 | intérieur | PIB en volume : −0,2 % au 3e trimestre 2026 après 0,0 % au 2e ; acquis de croissance 2026 : +0,1 % (INSEE, résultats détaillés). | confirmé | [22] |
 | 1er oct. – 9 déc. 2026 | Budget 2027 : rejets à l'Assemblée | intérieur | PLF 2027 (n° 3210) et PLFSS 2027 (n° 3211) déposés le 1er octobre 2026 ; tous deux rejetés en première lecture à l'Assemblée, adoptés au Sénat (2 et 19 novembre) ; désaccord en commission mixte paritaire (20 novembre et 9 décembre). | confirmé | [26] |
-| 8 déc. 2026 | Article 49, alinéa 3, sur le PLFSS 2027 | intérieur | Engagement de responsabilité sur la première partie en nouvelle lecture ; deux motions de censure déposées le 8 décembre 2026 ; vote non encore enregistré au 10 décembre 2026. | confirmé | [4] [26] |
+| 8 déc. 2026 | Article 49, alinéa 3, sur le PLFSS 2027 | intérieur | Engagement de responsabilité sur la première partie en nouvelle lecture ; deux motions de censure déposées le 8 décembre 2026 ; motions rejetées. Après le rejet de deux autres motions, le texte est considéré comme adopté en lecture définitive le 18 décembre 2026. | confirmé | [4] [26] |
 
 Autres événements de 2025 et 2026 repérés mais non vérifiés sur source primaire (à traiter dans une fiche d'actualité) : canicules de l'été 2026, mouvement social de l'automne 2026, élections sénatoriales du 27 septembre 2026, décisions de justice visant des responsables politiques, conflit Iran–États-Unis de mars 2026 [29]. Aucun de ces faits n'est affirmé ici.
 
@@ -407,8 +408,8 @@ Toutes lues le 2026-12-10.
 9. **Chiffres INSEE révisés.** Les taux cités sont ceux de la publication indiquée. Le PIB 2020 (−7,9 %) et l'inflation 2022 (+5,2 %) ont pu être révisés dans les publications suivantes. Le chiffre du 3e trimestre 2026 est un résultat détaillé, encore révisable.
 10. **Procédure pour déficit excessif** : l'avis de la Commission du 24 novembre 2026 met les étapes de la procédure en suspens (« held in abeyance »), sans la clôturer (SRC-0661). Un résultat de recherche attribue à l'Assemblée nationale la mention d'une procédure « suspendue » à l'été 2025 ; cette page n'a pas été lue.
 11. **Incohérences relevées dans les pages de l'Assemblée nationale** [4] [5] : total des motions de censure « 49-3 » affiché (95) différent de la somme des lignes (93) ; ligne Lecornu à 6 motions alors que le détail en liste 8 ; dates manifestement erronées (« 12.02.2026 » pour un vote de février 2025). Voir la fiche SRC-0042.
-12. **Faits susceptibles de changer avant avril 2027** : sort des deux motions de censure déposées le 8 décembre 2026 ; adoption des budgets 2027 ; maintien du gouvernement Lecornu ; effectifs des groupes ; notations ; taux de la BCE ; chiffres INSEE du 4e trimestre 2026.
-<<<<< FIN FICHE SRC-0040 · 20-bilans-1995-2026/A_FICHE_NA_BILAN_NA_2026-12-10_A_v3_Chronologie-1995-2026.md >>>>>
+12. **Faits susceptibles de changer avant avril 2027** : adoption du budget de l'État pour 2027 ; maintien du gouvernement Lecornu ; effectifs des groupes ; notations ; taux de la BCE ; chiffres INSEE du 4e trimestre 2026.
+<<<<< FIN FICHE SRC-0040 · 20-bilans-1995-2026/A_FICHE_NA_BILAN_NA_2026-12-10_A_v4_Chronologie-1995-2026.md >>>>>
 
 <<<<< DÉBUT FICHE sans identifiant · fichier du corpus : 20-bilans-1995-2026/A_FICHE_NA_BILAN_NA_2026-12-10_A_v2_Chronologie-1995-2026.csv >>>>>
 | id_ligne | premier_ministre | gouvernement | date_debut | date_fin | president | legislature | type_majorite | statut_dates | sources |
