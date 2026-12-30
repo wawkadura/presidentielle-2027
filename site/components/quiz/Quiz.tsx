@@ -81,6 +81,7 @@ export default function Quiz({ d }: { d: DonneesQuiz }) {
             )}
           </div>
           <p className="aide">Environ 8 minutes, 15 si vous lisez les explications. Chaque question est expliquée en mots simples, avec la situation actuelle en France. Ce quiz n&apos;est pas un conseil de vote : il compare vos réponses à ce que disent les documents, sur ces questions seulement. <a href="/methodologie/#quiz">Comment il est fait</a></p>
+          <p className="aide">Vous préférez choisir entre des mesures, sans savoir qui les propose ? <a href="/quiz-mesures/">Faire le quiz des mesures</a></p>
         </header>
       )}
 

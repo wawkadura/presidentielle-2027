@@ -4,6 +4,7 @@ import Picto from "@/components/Picto";
 import { methode, themes, sources, documents, nomTheme } from "@/lib/data";
 import { personnes } from "@/lib/candidats";
 import { donneesQuiz } from "@/lib/quiz";
+import { donneesMesures } from "@/lib/quiz-mesures";
 
 export const metadata = { title: "Méthode" };
 
@@ -170,7 +171,7 @@ export default function Methode() {
             <article className="piege">
               <div className="piege-icone"><Icone nom="podium" taille={40} /></div>
               <h3>Le classement</h3>
-              <p>Pas de note, pas de « meilleur candidat ». Le site montre ; vous décidez selon vos priorités. Une seule exception, assumée : <a href="#quiz">le quiz</a>, qui compare vos propres réponses aux positions documentées.</p>
+              <p>Pas de note, pas de « meilleur candidat ». Le site montre ; vous décidez selon vos priorités. Une seule exception, assumée : les deux quiz (<a href="#quiz">curseurs</a> et <a href="#quiz-mesures">mesures</a>), qui comparent vos propres réponses aux positions documentées.</p>
             </article>
             <article className="piege">
               <div className="piege-icone"><Icone nom="balance" taille={40} /></div>
@@ -182,11 +183,11 @@ export default function Methode() {
 
         <section className="m-bloc" id="quiz">
           <h2>Comment marche le quiz</h2>
-          <p>Le <a href="/quiz/">quiz</a> est le seul endroit du site où un pourcentage apparaît à côté d&apos;un nom. Ce n&apos;est pas un classement du site : c&apos;est la comparaison entre vos réponses et ce que disent les documents. Voici ses règles.</p>
+          <p>Le <a href="/quiz/">quiz</a> est, avec le <a href="#quiz-mesures">quiz des mesures</a>, le seul endroit du site où un pourcentage apparaît à côté d&apos;un nom. Ce n&apos;est pas un classement du site : c&apos;est la comparaison entre vos réponses et ce que disent les documents. Voici ses règles.</p>
           <ul className="quiz-regles">
             <li><strong>Tout reste chez vous.</strong> Vos réponses sont gardées dans votre navigateur. Elles ne sont envoyées ni au site, ni à personne. Le calcul se fait sur votre appareil. Pour les effacer : le bouton « Tout effacer et recommencer », en bas du résultat.</li>
             <li><strong>Les curseurs viennent des fiches.</strong> Chaque curseur reprend deux options de la partie « Les grandes options en débat » d&apos;un thème, avec leurs arguments et leurs objections.</li>
-            <li><strong>Des explications en clair.</strong> Pour chaque curseur, le quiz explique la question, donne un exemple, définit les mots, et résume la situation actuelle en France et les arguments de chaque côté. Ce texte est une version simplifiée des fiches : c&apos;est le seul endroit du site où un texte est réécrit. Chaque fait donné sur la situation actuelle est contrôlé contre la fiche du thème à chaque mise à jour, et le texte complet de la fiche, avec ses sources, reste à un clic.</li>
+            <li><strong>Des explications en clair.</strong> Pour chaque curseur, le quiz explique la question, donne un exemple, définit les mots, et résume la situation actuelle en France et les arguments de chaque côté. Ce texte est une version simplifiée des fiches : les deux quiz sont les seuls endroits du site où un texte est réécrit. Chaque fait donné sur la situation actuelle est contrôlé contre la fiche du thème à chaque mise à jour, et le texte complet de la fiche, avec ses sources, reste à un clic.</li>
             <li><strong>Une place = une preuve.</strong> Un candidat n&apos;est placé d&apos;un côté que si la fiche le nomme parmi ceux qui défendent cette option, ou si sa position publiée le dit. La preuve est affichée. Sans preuve, il n&apos;est pas placé : ce n&apos;est compté ni pour, ni contre.</li>
             <li><strong>« Tout à fait » ou « plutôt ».</strong> Un candidat est placé « tout à fait » du côté où la fiche le cite. Il est placé « plutôt » quand les documents disent aussi autre chose : une mesure qui va dans l&apos;autre sens, une version plus légère, ou seulement une partie de la proposition. Il est placé « entre les deux » quand la fiche le cite des deux côtés. La raison est écrite, avec les mots du document : touchez le visage d&apos;un candidat pour la lire, avec ce qu&apos;il propose sur le thème.</li>
             <li><strong>Le calcul.</strong> Pour chaque curseur commun, même place = 100 % d&apos;accord, bouts opposés = 0 %. Le résultat est la moyenne. Vos sujets prioritaires pèsent jusqu&apos;à {donneesQuiz.reglages.poidsMax} fois plus.</li>
@@ -195,6 +196,21 @@ export default function Methode() {
             <li><strong>Toujours les deux côtés.</strong> Pour la personne la plus proche comme pour la plus éloignée, vous lisez sa position, ses arguments et les objections qu&apos;on lui fait.</li>
           </ul>
           <p><strong>Les limites.</strong> {donneesQuiz.questions.filter((q) => q.quiz).length} curseurs ne résument pas un programme. Ranger une personne d&apos;un côté, et choisir entre « tout à fait » et « plutôt », simplifie sa position : ce rangement est un choix d&apos;édition, vérifiable ligne par ligne. Une mesure absente des documents n&apos;est pas prise en compte : si vous en connaissez une, avec sa source, <a href="/demandes/">signalez-la</a>. Les candidats qui ont publié un programme détaillé sont placés sur plus de curseurs que les autres. Le quiz n&apos;est pas un conseil de vote.</p>
+        </section>
+
+        <section className="m-bloc" id="quiz-mesures">
+          <h2>Comment marche le quiz des mesures</h2>
+          <p>Le <a href="/quiz-mesures/">quiz des mesures</a> pose {donneesMesures.questions.length} questions et montre {donneesMesures.questions.reduce((a, q) => a + q.mesures.length, 0)} mesures. Vous dites celles que vous aimez et celles que vous n&apos;aimez pas, sans savoir qui les propose.</p>
+          <ul className="quiz-regles">
+            <li><strong>Les noms sont cachés.</strong> Aucun nom de candidat ni de parti n&apos;est affiché avant le résultat. Un contrôle automatique le vérifie à chaque mise à jour. L&apos;ordre des mesures est tiré au hasard sur votre appareil.</li>
+            <li><strong>Une mesure = une preuve.</strong> Chaque mesure est attribuée à une personne avec un extrait exact de sa position, montré au résultat. Ce que propose seulement son parti ne lui est pas attribué.</li>
+            <li><strong>Des mesures expliquées.</strong> Le texte est une version simplifiée des positions. Les avis pour et contre viennent de la fiche du thème. Quand la fiche n&apos;en contient pas, c&apos;est écrit.</li>
+            <li><strong>Une seule carte pour des mesures très proches.</strong> Si plusieurs personnes proposent presque la même chose, la mesure n&apos;apparaît qu&apos;une fois et compte pour toutes. Ses différences sont écrites dans l&apos;explication.</li>
+            <li><strong>Le calcul.</strong> Votre préférée compte 1. Une mesure qui vous va aussi compte {String(donneesMesures.reglages.poidsAussi).replace(".", ",")}. Une mesure que vous n&apos;aimez pas retire {String(donneesMesures.reglages.poidsRejet).replace(".", ",")}, une seule fois par personne et par question : un résultat peut donc passer sous 0. Pour chaque personne, le pourcentage est la moyenne sur les questions où vous avez répondu et où elle propose une mesure. Toutes les questions pèsent pareil.</li>
+            <li><strong>Pas de pourcentage sans matière.</strong> Il faut au moins {donneesMesures.reglages.minReponses} réponses, et {donneesMesures.reglages.minCommunes} questions en commun avec une personne.</li>
+            <li><strong>Tout reste chez vous.</strong> Vos choix sont gardés dans votre navigateur et ne sont envoyés à personne.</li>
+          </ul>
+          <p><strong>Les limites.</strong> Choisir les questions, résumer une mesure et réunir celles qui se ressemblent sont des choix d&apos;édition, vérifiables au résultat. Une personne peut proposer jusqu&apos;à {donneesMesures.reglages.maxParPersonne} mesures dans une question, ce qui augmente ses chances d&apos;être choisie. Un lecteur qui choisirait une préférée au hasard à chaque question, sans rien rejeter, obtiendrait en moyenne {donneesMesures.hasard[0]} à {donneesMesures.hasard[1]}&nbsp;% selon la personne : un petit écart dans cette zone ne veut rien dire. Certaines mesures très connues peuvent être reconnues malgré l&apos;absence de nom. Ce quiz n&apos;est pas un conseil de vote.</p>
         </section>
 
         <section className="m-bloc">

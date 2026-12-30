@@ -74,14 +74,20 @@ export default function Accueil() {
       <section className="bloc">
         <div className="bloc-tete">
           <h2>Voir d&apos;un coup d&apos;œil, et vous situer</h2>
-          <p>Deux outils pour aller plus vite que la lecture des douze fiches.</p>
+          <p>Trois outils pour aller plus vite que la lecture des douze fiches.</p>
         </div>
         <div className="portes">
           <a className="porte porte-quiz" href="/quiz/">
             <span className="porte-jauge" aria-hidden="true"><i /></span>
-            <strong>Le quiz : et vous, où êtes-vous ?</strong>
+            <strong>Le quiz&nbsp;: et vous, où êtes-vous&nbsp;?</strong>
             <span>Classez vos priorités, placez les curseurs. Vous voyez qui est proche de vos réponses, qui en est loin, et ce que chacun répond. Rien ne quitte votre appareil.</span>
             <em>Commencer le quiz</em>
+          </a>
+          <a className="porte porte-mesures" href="/quiz-mesures/">
+            <span className="porte-cartes" aria-hidden="true"><i /><i /><i /></span>
+            <strong>Le quiz des mesures, sans les noms</strong>
+            <span>Pour chaque question, choisissez la mesure que vous préférez. Vous découvrez à la fin quels candidats les proposent.</span>
+            <em>Choisir des mesures</em>
           </a>
           <a className="porte porte-comparer" href="/comparer/">
             <span className="porte-grille" aria-hidden="true">{Array.from({ length: 24 }, (_, i) => <i key={i} className={["p", "p", "d", "p", "v", "p", "s", "p"][(i * 5) % 8]} />)}</span>
@@ -113,7 +119,7 @@ export default function Accueil() {
           <div><Icone nom="grille" taille={30} /><h3>Même grille pour tous</h3><p>Mêmes rubriques, même format pour chaque candidat. Une information absente est signalée, jamais cachée.</p></div>
           <div><Icone nom="stat" taille={30} /><h3>Des chiffres officiels</h3><p>{sources.length} sources (Insee, Eurostat, Banque de France…) et {nbGraphes} graphes que vous pouvez filtrer et télécharger.</p></div>
           <div><Icone nom="balance" taille={30} /><h3>Tous les points de vue</h3><p>Chaque option en débat vient avec ses arguments et ses critiques, et on dit qui les avance.</p></div>
-          <div><Icone nom="podium" taille={30} /><h3>Aucun classement du site</h3><p>Pas de note, pas de « meilleur candidat », pas de recommandation. Seul le quiz calcule une proximité : à partir de vos réponses, sur votre appareil.</p></div>
+          <div><Icone nom="podium" taille={30} /><h3>Aucun classement du site</h3><p>Pas de note, pas de « meilleur candidat », pas de recommandation. Seuls les deux quiz calculent une proximité : à partir de vos réponses, sur votre appareil.</p></div>
         </div>
         <div className="bloc-liens">
           <a className="bouton" href="/methodologie/">Voir la méthode, étape par étape</a>

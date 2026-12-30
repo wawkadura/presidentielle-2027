@@ -138,7 +138,7 @@ export function Axe({ q, d, moi, vedette }: { q: Question; d: DonneesQuiz; moi?:
 }
 
 // La situation actuelle en France sur la question, en phrases simples, chaque fait retrouvé dans la fiche du thème.
-export function Aujourdhui({ q, date }: { q: Question; date: string }) {
+export function Aujourdhui({ q, date }: { q: { theme: string; explication: Pick<Question["explication"], "aujourdhui"> }; date: string }) {
   const parties = [...new Set(q.explication.aujourdhui.map((a) => a.partie))];
   return (
     <section className="aujourdhui">
@@ -150,7 +150,7 @@ export function Aujourdhui({ q, date }: { q: Question; date: string }) {
 }
 
 // Les mots de la question, expliqués en une phrase.
-export function Mots({ q }: { q: Question }) {
+export function Mots({ q }: { q: { explication: Pick<Question["explication"], "mots"> } }) {
   return (
     <dl className="mots">
       {q.explication.mots.map(([mot, sens]) => <div key={mot}><dt>{mot}</dt><dd>{sens}</dd></div>)}
