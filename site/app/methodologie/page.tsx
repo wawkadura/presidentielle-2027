@@ -182,8 +182,8 @@ export default function Methode() {
         </section>
 
         <section className="m-bloc" id="quiz">
-          <h2>Comment marche le quiz</h2>
-          <p>Le <a href="/quiz/">quiz</a> est, avec le <a href="#quiz-mesures">quiz des mesures</a>, le seul endroit du site où un pourcentage apparaît à côté d&apos;un nom. Ce n&apos;est pas un classement du site : c&apos;est la comparaison entre vos réponses et ce que disent les documents. Voici ses règles.</p>
+          <h2>Comment marche le quiz par curseurs</h2>
+          <p>Le <a href="/quiz-curseurs/">quiz par curseurs</a> est, avec le <a href="#quiz-mesures">quiz par programme</a>, le seul endroit du site où un pourcentage apparaît à côté d&apos;un nom. Ce n&apos;est pas un classement du site : c&apos;est la comparaison entre vos réponses et ce que disent les documents. Voici ses règles.</p>
           <ul className="quiz-regles">
             <li><strong>Tout reste chez vous.</strong> Vos réponses sont gardées dans votre navigateur. Elles ne sont envoyées ni au site, ni à personne. Le calcul se fait sur votre appareil. Pour les effacer : le bouton « Tout effacer et recommencer », en bas du résultat.</li>
             <li><strong>Les curseurs viennent des fiches.</strong> Chaque curseur reprend deux options de la partie « Les grandes options en débat » d&apos;un thème, avec leurs arguments et leurs objections.</li>
@@ -199,8 +199,8 @@ export default function Methode() {
         </section>
 
         <section className="m-bloc" id="quiz-mesures">
-          <h2>Comment marche le quiz des mesures</h2>
-          <p>Le <a href="/quiz-mesures/">quiz des mesures</a> pose {donneesMesures.questions.length} questions et montre {donneesMesures.questions.reduce((a, q) => a + q.mesures.length, 0)} mesures. Vous dites celles que vous aimez et celles que vous n&apos;aimez pas, sans savoir qui les propose.</p>
+          <h2>Comment marche le quiz par programme</h2>
+          <p>Le <a href="/quiz-mesures/">quiz par programme</a> pose {donneesMesures.questions.length} questions et montre {donneesMesures.questions.reduce((a, q) => a + q.mesures.length, 0)} mesures. Vous dites celles que vous aimez et celles que vous n&apos;aimez pas, sans savoir qui les propose.</p>
           <ul className="quiz-regles">
             <li><strong>Les noms sont cachés.</strong> Aucun nom de candidat ni de parti n&apos;est affiché avant le résultat. Un contrôle automatique le vérifie à chaque mise à jour. L&apos;ordre des mesures est tiré au hasard sur votre appareil.</li>
             <li><strong>Une mesure = une preuve.</strong> Chaque mesure est attribuée à une personne avec un extrait exact de sa position, montré au résultat. Ce que propose seulement son parti ne lui est pas attribué.</li>

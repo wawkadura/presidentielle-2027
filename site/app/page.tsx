@@ -77,17 +77,17 @@ export default function Accueil() {
           <p>Trois outils pour aller plus vite que la lecture des douze fiches.</p>
         </div>
         <div className="portes">
-          <a className="porte porte-quiz" href="/quiz/">
+          <a className="porte porte-quiz" href="/quiz-curseurs/">
             <span className="porte-jauge" aria-hidden="true"><i /></span>
-            <strong>Le quiz&nbsp;: et vous, où êtes-vous&nbsp;?</strong>
-            <span>Classez vos priorités, placez les curseurs. Vous voyez qui est proche de vos réponses, qui en est loin, et ce que chacun répond. Rien ne quitte votre appareil.</span>
-            <em>Commencer le quiz</em>
+            <strong>Quiz par curseurs</strong>
+            <span>Donnez votre avis sur les grands débats : classez vos priorités, placez les curseurs. Vous voyez qui est proche de vos réponses, qui en est loin, et ce que chacun répond. Rien ne quitte votre appareil.</span>
+            <em>Faire le quiz par curseurs</em>
           </a>
           <a className="porte porte-mesures" href="/quiz-mesures/">
             <span className="porte-cartes" aria-hidden="true"><i /><i /><i /></span>
-            <strong>Le quiz des mesures, sans les noms</strong>
-            <span>Pour chaque question, choisissez la mesure que vous préférez. Vous découvrez à la fin quels candidats les proposent.</span>
-            <em>Choisir des mesures</em>
+            <strong>Quiz par programme</strong>
+            <span>Pour chaque question, choisissez les mesures que vous préférez, sans les noms. Vous découvrez à la fin quels candidats les proposent.</span>
+            <em>Faire le quiz par programme</em>
           </a>
           <a className="porte porte-comparer" href="/comparer/">
             <span className="porte-grille" aria-hidden="true">{Array.from({ length: 24 }, (_, i) => <i key={i} className={["p", "p", "d", "p", "v", "p", "s", "p"][(i * 5) % 8]} />)}</span>

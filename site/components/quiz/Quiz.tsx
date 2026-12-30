@@ -21,8 +21,10 @@ export default function Quiz({ d }: { d: DonneesQuiz }) {
   const premier = useRef(true);
 
   useEffect(() => {
+    let deja = false;
     try {
       const brut = JSON.parse(localStorage.getItem(CLE) ?? "null");
+      deja = Boolean(brut?.rangs?.length || Object.keys(brut?.reponses ?? {}).length);
       if (brut && Array.isArray(brut.rangs) && brut.reponses) {
         const connus = new Set(d.questions.map((q) => q.id));
         setEtat({
@@ -31,6 +33,8 @@ export default function Quiz({ d }: { d: DonneesQuiz }) {
         });
       }
     } catch { /* stockage indisponible : le quiz marche quand même */ }
+    // Venu de la page /quiz/, qui a déjà tout expliqué : on ouvre la première étape.
+    if (!deja && location.hash === "#commencer") setEtape("priorites");
     setCharge(true);
   }, [d]);
   useEffect(() => {
@@ -62,7 +66,7 @@ export default function Quiz({ d }: { d: DonneesQuiz }) {
       )}
       {etape === "accueil" && (
         <header className="quiz-accueil">
-          <p className="quiz-sur">Le quiz</p>
+          <p className="quiz-sur"><a href="/quiz/">Les deux quiz</a> · Quiz par curseurs</p>
           <h1>Et vous, où êtes-vous ?</h1>
           <p className="quiz-chapo">Classez vos priorités, placez {d.questions.length} curseurs, puis regardez où vous êtes par rapport aux {d.personnes.length} candidats suivis.</p>
           <ul className="quiz-promesses">
@@ -81,7 +85,7 @@ export default function Quiz({ d }: { d: DonneesQuiz }) {
             )}
           </div>
           <p className="aide">Environ 8 minutes, 15 si vous lisez les explications. Chaque question est expliquée en mots simples, avec la situation actuelle en France. Ce quiz n&apos;est pas un conseil de vote : il compare vos réponses à ce que disent les documents, sur ces questions seulement. <a href="/methodologie/#quiz">Comment il est fait</a></p>
-          <p className="aide">Vous préférez choisir entre des mesures, sans savoir qui les propose ? <a href="/quiz-mesures/">Faire le quiz des mesures</a></p>
+          <p className="aide">Vous préférez choisir entre des mesures, sans savoir qui les propose ? <a href="/quiz-mesures/">Faire le quiz par programme</a></p>
         </header>
       )}
 

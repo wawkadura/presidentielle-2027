@@ -36,7 +36,7 @@ export default function Entete({ depot }: { depot: string }) {
     };
   }, [ouvert]);
 
-  const actif = (href: string) => (chemin?.startsWith(href) ? "page" : undefined);
+  const actif = (href: string) => (chemin?.startsWith(href) || (href === "/quiz/" && chemin?.startsWith("/quiz-")) ? "page" : undefined);
 
   return (
     <>

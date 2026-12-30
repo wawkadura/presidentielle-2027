@@ -7,7 +7,7 @@ import type { DonneesMesures, Mesure, QuestionMesures } from "@/lib/quiz-mesures
 import { Aujourdhui, Mots, Visage } from "./Morceaux";
 import { melanger, pourcent } from "./outils";
 
-// Le quiz des mesures. Les noms ne sont affichés qu'à l'étape « résultat ».
+// Le quiz par programme (« quiz des mesures » dans le code). Les noms ne sont affichés qu'à l'étape « résultat ».
 // Tout est gardé dans le navigateur (localStorage) : aucune réponse n'est envoyée.
 const CLE = "presidentielle-2027-quiz-mesures-v1";
 type Etape = "accueil" | "themes" | "questions" | "resultat";
@@ -79,6 +79,8 @@ export default function QuizMesures({ d }: { d: DonneesMesures }) {
     // L'ordre des mesures est tiré au hasard, puis gardé pour s'y retrouver en revenant en arrière.
     for (const q of d.questions) neuf.ordre[q.id] ??= melanger(q.mesures.map((m) => m.id));
     setEtat(neuf);
+    // Venu de la page /quiz/, qui a déjà tout expliqué : on ouvre la première étape.
+    if (!Object.keys(neuf.choix).length && location.hash === "#commencer") setEtape("themes");
     setCharge(true);
   }, [d]);
   useEffect(() => {
@@ -117,7 +119,7 @@ export default function QuizMesures({ d }: { d: DonneesMesures }) {
 
       {etape === "accueil" && (
         <header className="quiz-accueil">
-          <p className="quiz-sur">Le quiz des mesures</p>
+          <p className="quiz-sur"><a href="/quiz/">Les deux quiz</a> · Quiz par programme</p>
           <h1>Choisissez des mesures, pas des noms</h1>
           <p className="quiz-chapo">{d.questions.length} questions, {nbMesures} mesures proposées par les candidats. Dites celles que vous aimez et celles que vous n&apos;aimez pas : vous saurez à la fin qui les propose.</p>
           <ul className="quiz-promesses">
@@ -134,7 +136,7 @@ export default function QuizMesures({ d }: { d: DonneesMesures }) {
             ) : <button type="button" className="bouton" disabled={!charge} onClick={() => setEtape("themes")}>Commencer</button>}
           </div>
           <p className="aide">Vous pouvez ne garder que les sujets qui vous intéressent, et vous arrêter dès {d.reglages.minReponses} réponses. Ce quiz n&apos;est pas un conseil de vote. <a href="/methodologie/#quiz-mesures">Comment il est fait</a></p>
-          <p className="aide">Vous préférez dire si vous êtes d&apos;accord ou non ? <a href="/quiz/">Faire le quiz des curseurs</a></p>
+          <p className="aide">Vous préférez donner votre avis sur les grands débats ? <a href="/quiz-curseurs/">Faire le quiz par curseurs</a></p>
         </header>
       )}
 
@@ -363,7 +365,7 @@ function LeResultat({ d, etat, questions, revoir, sujets, effacer }: {
           <button type="button" className="bouton" onClick={() => revoir()}>Revoir mes réponses</button>
           <button type="button" className="bouton bouton-clair" onClick={sujets}>Changer les sujets</button>
           <button type="button" className="bouton bouton-clair" onClick={effacer}>Tout effacer et recommencer</button>
-          <a className="bouton bouton-clair" href="/quiz/">Faire le quiz des curseurs</a>
+          <a className="bouton bouton-clair" href="/quiz-curseurs/">Faire le quiz par curseurs</a>
         </div>
       </section>
     </div>
